@@ -1,0 +1,79 @@
+[
+  {
+    "action": "add",
+    "question": "Who are the key decision-makers and IT procurement stakeholders at British Sugar (specific to King's Lynn and other manufacturing facilities) responsible for connectivity infrastructure decisions?",
+    "parent": "I am a BDR at Virgin Media O2 Business. I want to sell Virgin Media O2 Business Products to\nBritish Sugar. How should I pitch 4G private network to British Sugar?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to British Sugar or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+  },
+  {
+    "action": "add",
+    "question": "What is Associated British Foods (ABF) corporate strategy for digital transformation and connectivity infrastructure across its UK manufacturing operations?",
+    "parent": "I am a BDR at Virgin Media O2 Business. I want to sell Virgin Media O2 Business Products to\nBritish Sugar. How should I pitch 4G private network to British Sugar?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to British Sugar or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+  },
+  {
+    "action": "add",
+    "question": "What specific connectivity infrastructure requirements exist for sugar beet processing operations and warehouse logistics at British Sugar facilities?",
+    "parent": "I am a BDR at Virgin Media O2 Business. I want to sell Virgin Media O2 Business Products to\nBritish Sugar. How should I pitch 4G private network to British Sugar?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to British Sugar or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+  },
+  {
+    "action": "decompose_deeper",
+    "node": "What are the core capabilities, coverage specifications, and deployment constraints of Virgin Media O2 Business 4G private network?",
+    "sub_questions": [
+      "What is the official product name for O2 Business 4G/5G private network solutions available in the UK market?",
+      "What are the confirmed technical capabilities, coverage areas, and deployment constraints of O2 Business Private Network solutions in agricultural and industrial settings?",
+      "Are there documented case studies or deployments of O2 Business Private Network at other Associated British Foods sites or similar industrial manufacturing facilities?"
+    ]
+  },
+  {
+    "action": "decompose_deeper",
+    "node": "What specific operational challenges and connectivity pain points does British Sugar face at their manufacturing sites or supply chain locations?",
+    "sub_questions": [
+      "What connectivity requirements exist for automation and IoT deployment at British Sugar King's Lynn processing facility?",
+      "Are there public reports or news about digital infrastructure investments at British Sugar manufacturing sites?",
+      "What operational challenges related to warehouse connectivity and logistics tracking are common at large agricultural processing facilities?"
+    ]
+  },
+  {
+    "action": "decompose_deeper",
+    "node": "What are the current telecommunications and connectivity providers serving British Sugar's operational facilities?",
+    "sub_questions": [
+      "Are there any public records, procurement notices, or vendor announcements indicating British Sugar's current network service providers?",
+      "Does British Sugar participate in any industry consortiums or initiatives with specific technology vendors that might indicate current infrastructure partners?",
+      "What connectivity infrastructure challenges are documented in the broader agricultural/food processing sector in the UK?"
+    ]
+  },
+  {
+    "action": "add",
+    "question": "What was the outcome, status, and technical specifications of the 5G private network trial between British Sugar King's Lynn facility, EE, and Nokia?",
+    "parent": "I am a BDR at Virgin Media O2 Business. I want to sell Virgin Media O2 Business Products to\nBritish Sugar. How should I pitch 4G private network to British Sugar?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to British Sugar or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+  },
+  {
+    "action": "add",
+    "question": "What are Associated British Foods' documented technology procurement patterns and vendor partnership agreements for digital infrastructure across their UK manufacturing sites?",
+    "parent": "I am a BDR at Virgin Media O2 Business. I want to sell Virgin Media O2 Business Products to\nBritish Sugar. How should I pitch 4G private network to British Sugar?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to British Sugar or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+  },
+  {
+    "action": "add",
+    "question": "Are there documented deployments of EE/UK 5G private network solutions in food processing or sugar manufacturing facilities in Europe?",
+    "parent": "What are the core capabilities, coverage specifications, and deployment constraints of Virgin Media O2 Business 4G private network?"
+  },
+  {
+    "action": "add",
+    "question": "What connectivity requirements and SLA standards does the sugar processing industry have for warehouse automation and logistics tracking systems?",
+    "parent": "I am a BDR at Virgin Media O2 Business. I want to sell Virgin Media O2 Business Products to\nBritish Sugar. How should I pitch 4G private network to British Sugar?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to British Sugar or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+  },
+  {
+    "action": "add",
+    "question": "What industry benchmark data exists on connectivity ROI and digital transformation outcomes in UK food manufacturing facilities?",
+    "parent": "What are the core capabilities, coverage specifications, and deployment constraints of Virgin Media O2 Business 4G private network?"
+  },
+  {
+    "action": "add",
+    "question": "Are there recent technology partnerships or vendor announcements between Associated British Foods and telecommunications providers in 2023-2024?",
+    "parent": "I am a BDR at Virgin Media O2 Business. I want to sell Virgin Media O2 Business Products to\nBritish Sugar. How should I pitch 4G private network to British Sugar?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to British Sugar or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+  },
+  {
+    "action": "add",
+    "question": "What connectivity pain points and challenges have been reported in news or industry publications regarding large-scale food processing operations in rural UK locations?",
+    "parent": "What specific operational challenges and connectivity pain points does British Sugar face at their manufacturing sites or supply chain locations?"
+  }
+]

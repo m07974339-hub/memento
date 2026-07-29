@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Distinguish between production and research network environments when researching university or R&D organizations
+When to use: When pitching security infrastructure to research-intensive institutions or academic settings
+Why it works: Universities operate multiple network zones with different risk profiles; research infrastructure requires different controls (IP protection, data sharing) than production/admin networks
+
+Strategy: Align security sales research with national or regional cybersecurity strategy documents
+When to use: When targeting public sector, government-funded institutions, or regions with strong cybersecurity mandates
+Why it works: Organizations must comply with national frameworks; understanding government strategy reveals compliance drivers and funding availability
+
+Strategy: Verify product model continuity and naming conventions before making technical claims
+When to use: When pitching legacy or established product lines to enterprise customers
+Why it works: Product naming evolves over time; outdated documentation may reference End-of-Life hardware that lacks subscription support, making the pitch technically invalid
+
+Strategy: Use industry-vertical threat patterns as proxy when prospect-specific threat data is unavailable
+When to use: When direct security vulnerability data for a specific prospect cannot be discovered through public research
+Why it works: Traditional industries (agriculture, manufacturing, logistics) share sector-specific risk patterns that can be used to build reasonable value propositions even without prospect-specific intelligence
+
+Strategy: Apply regulatory framework verification before any procurement-related selling
+When to use: Selling to organizations in regulated industries (energy, healthcare, critical infrastructure, manufacturing)
+Why it works: Regulatory requirements like KRITIS in Germany impose non-negotiable standards on vendors regarding supply chain security, vulnerability management timelines, and incident reporting, which fundamentally shape procurement contracts and vendor eligibility
+
+## Declarative Knowledge
+
+Fact: Technical sales for security hardware must account for product lifecycle status and End-of-Life considerations
+Domain: Enterprise Security Sales
+Context: Exploration revealed that legacy product series research requires validation against current support
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Australian universities operate under the Australian Government Cyber Security Strategy 2020, which includes $1.67 billion investment affecting IT procurement decisions
+Domain: Public Sector Cybersecurity Policy and Funding
+Context: Government strategy documents discovered during research on higher education infrastructure
+
+Fact: Research-intensive universities maintain separate network infrastructures for research activities versus administrative/production operations, each with distinct security requirements
+Domain: Higher Education Technology Architecture
+Context: Understanding of university IT complexity during procurement research
+
+Fact: Higher education cybersecurity threats center on research data protection, student device proliferation, and multi-departmental access management
+Domain: Higher Education Security Priorities
+Context: Sector vulnerability patterns identified during Australian university research
+
+Fact: Australian public sector IT procurement follows rigid fiscal cycles and capital expenditure classifications tied to government governance laws
+Domain: Public Sector Procurement Constraints
+Context: Discovery of funding cycle implications during university research
+
+Fact: Industry verticals share common threat patterns that can be leveraged for value proposition building when prospect-specific threat intelligence is unavailable
+Domain: Cybersecurity Industry Knowledge
+Context: Learnings about using sector-level threat patterns as sales research proxy
+
+Fact: 57% of B2B buying process completes before initial sales rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement

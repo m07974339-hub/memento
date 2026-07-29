@@ -1,0 +1,50 @@
+{
+  "customer_company": "Fire-Dex",
+  "seller_company": "JPMorganChase",
+  "industry": "",
+  "products": [
+    "Capital financing, treasury services, and merchant processing support"
+  ],
+  "story_url": "",
+  "published_date": "2023-10-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Capital financing solved the limited production capacity of Fire-Dex because of funding that enabled acquisitions and facility expansion, resulting in sales growth from $10 million to over $100 million.",
+      "Capital financing solved Fire-Dex's need for innovative product development because of funding that enabled the acquisition of a fabric patent, resulting in a new line of lightweight firefighter turnout gear.",
+      "Treasury services solved the operational inefficiencies of Fire-Dex because of JPMorganChase's tailored financial solutions, enabling streamlined growth and acquisition management.",
+      "Merchant processing support solved the financial transaction management challenges of Fire-Dex because of JPMorganChase's end-to-end processing capabilities, enabling seamless operations for global sales."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Capital financing solved the limited production capacity of Fire-Dex because of funding that enabled acquisitions and facility expansion, resulting in sales growth from $10 million to over $100 million.",
+        "evidence": [
+          "With capital support from JPMorganChase, Fire-Dex purchased a helmet manufacturer and built out sewing operations in Georgia and North Carolina to expand its production capacity.",
+          "The two companies started working together in 2007, when sales at Fire-Dex were about $10 million. That number has since soared to more than $100 million."
+        ]
+      },
+      {
+        "summary": "Capital financing solved Fire-Dex's need for innovative product development because of funding that enabled the acquisition of a fabric patent, resulting in a new line of lightweight firefighter turnout gear.",
+        "evidence": [
+          "Another acquisition brought the patent for an advanced fabric that supplied the foundation for a new line of lightweight firefighter turnout gear.",
+          "With capital support from JPMorganChase, Fire-Dex purchased a helmet manufacturer and built out sewing operations in Georgia and North Carolina to expand its production capacity."
+        ]
+      },
+      {
+        "summary": "Treasury services solved the operational inefficiencies of Fire-Dex because of JPMorganChase's tailored financial solutions, enabling streamlined growth and acquisition management.",
+        "evidence": [
+          "JPMorganChase has helped fuel much of that success by providing Fire-Dex with capital, treasury services, merchant processing and more.",
+          "Matt Gausman, an Executive Director at JPMorganChase Commercial Banking, handles the day-to-day banking relationship with Fire-Dex."
+        ]
+      },
+      {
+        "summary": "Merchant processing support solved the financial transaction management challenges of Fire-Dex because of JPMorganChase's end-to-end processing capabilities, enabling seamless operations for global sales.",
+        "evidence": [
+          "JPMorganChase has helped fuel much of that success by providing Fire-Dex with capital, treasury services, merchant processing and more.",
+          "JPMorganChase's solutions helped Fire-Dex expand its operations to serve firefighters in 100 countries and all 50 states."
+        ]
+      }
+    ]
+  }
+}

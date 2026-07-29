@@ -1,0 +1,115 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Searching for prospect intelligence on entities that are defunct, acquired, or misidentified wastes significant time; confirming the company is actively operating first is a critical gating step
+
+Strategy: Map the full buying committee composition and identify champion roles before initiating outreach
+When to use: When prospecting enterprise-level targets where multiple stakeholders influence the decision
+Why it works: Research indicates enterprise buying committees have grown in size and complexity; understanding the committee composition allows for tailored messaging to specific decision-makers rather than generic outreach
+
+Strategy: Segment signals into Personal, Company, and Industry buckets
+When to use: When categorizing trigger events for sales intelligence platforms or account prioritization
+Why it works: Discrete categorization prevents signal dilution; it distinguishes between individual prospect intent and organizational context, enabling more targeted value proposition mapping
+
+Strategy: Conduct pre-outreach role verification before crafting any messaging
+When to use: Before creating any sales pitch, email, or outreach material for a target prospect
+Why it works: A pitch sent to a business owner assuming they're a hiring manager fails immediately. Verifying job title, function, and decision authority ensures messaging aligns with their actual needs and authority level
+
+Strategy: Derive messaging FROM positioning, not the other way around
+When to use: When developing sales scripts, emails, or pitch decks
+Why it works: Positioning is the strategic foundation; messaging is the tactical communication. Without clear positioning first, messaging becomes inconsistent, generic, and fails to resonate
+
+Strategy: Cross-reference and verify quantitative metrics from multiple sources before incorporating them into sales narratives
+When to use: Any research requiring performance data, KPIs, or case study metrics for value propositions
+Why it works: Data discrepancies and misattributions are common across sources; relying on unverified metrics can invalidate credibility with discerning decision-makers
+
+Strategy: Research first, pitch second—use account research to surface "telling details" rather than generic value statements
+When to use: In B2B sales prospect research and value proposition development for enterprise accounts
+Why it works: 57% of B2B buying process completes before rep contact, meaning buyers expect you to validate their research and provide new insights, not basic information
+
+Strategy: Apply stakeholder segmentation by mapping different decision-makers and tailoring value propositions to their specific metrics and priorities
+When to use: When creating multi-perspective pitches for accounts with complex buying committees
+Why it works: B2B purchases involve multiple stakeholders with different evaluation criteria, and research allows reps to segment account intelligence by role
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Buying committees have grown from 5.4 to 6.8 average participants over time
+Domain: B2B Sales Dynamics / Buying Committee Research
+Context: ABM research methodology guides
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: 80% of B2B sales require an average of 5 follow-ups to convert, with campaigns having 4-7 follow-ups seeing 3x higher response rates
+Domain: Sales Outreach Methodology and Persistence Strategies
+Context: Cold email best practices
+
+Fact: Account-Based Marketing (ABM) delivers a higher ROI than other marketing activities according to 87% of B2B marketers
+Domain: B2B Marketing Approach Effectiveness and Strategy Selection
+Context: B2B sales and marketing integration research
+
+Fact: Companies with a structured sales process see an 18% boost in revenue
+Domain: Sales Operations / Process Optimization
+Context: Industry performance data
+
+I have learned that a single entity name can refer to multiple unrelated organizations across different industries and geographies, necessitating a verification step to confirm the specific target's sector, location, and operational status before allocating research resources.
+
+I have learned that technology pain points, such as data fragmentation, AI implementation barriers, and regulatory compliance gaps, vary significantly by industry vertical, meaning that generic technology solutions often fail to address the specific operational realities of distinct sectors like construction, manufacturing, or foodservice distribution.
+
+I have learned that public information regarding C-suite IT leadership is frequently incomplete or outdated, requiring researchers to triangulate data through annual reports, industry associations, and direct professional networks to map the true decision-making hierarchy rather than relying on search engine snippets.
+
+I have learned that the absence of public case studies or press releases regarding a vendor-client relationship often indicates confidentiality agreements (NDAs) or that the engagement was executed under the subsidiary's operating name rather than the parent brand, meaning a lack of digital footprint does not prove a lack of commercial activity.
+
+I have learned that a company's strategic branding phrase (e.g., "technology-driven growth") can be a transferable signal across different entities using the same name, serving as a reliable anchor to connect leadership goals to specific operational pain points and procurement initiatives.
+
+I have learned that the existence of a specific, quantifiable success story in one functional area (e.g., sourcing savings) does not guarantee the existence of a broader, verified technology stack in core areas like ERP or EDI, creating a "black box" scenario where surface-level wins mask underlying legacy systems or manual processes.
+
+I have learned that vendor partnerships are often constrained by geographic regulatory ecosystems (e.g., Peppol for Nordic/European markets), making it critical to assess whether a prospect's global supply chain partners necessitate specific regional compliance standards even if the prospect is headquartered elsewhere.
+
+I have learned that the ambiguity of an entity's legal identity (e.g., a former parent company being acquired or renamed) can render historical procurement data obsolete, requiring researchers to verify the current legal structure and reporting lines of any target to avoid pitching to a defunct organization.
+
+I have learned that value propositions for technology implementation must be framed around specific, quantifiable operational risks (such as chargeback fees, rejection costs, or labor shortages) rather than generic efficiency gains, as these tangible financial levers resonate more deeply with procurement and operational leaders.
+
+I have learned that effective sales positioning requires distinguishing between a vendor's implementation expertise (services) and their software ownership (products), as misrepresenting a service provider as a software vendor can destroy credibility with technically literate buyers who understand the ecosystem.
+
+I have learned that a "vendor-neutral" approach to digital transformation is a powerful differentiator for prospects already using niche or legacy tools (like reverse auction platforms), as it allows for the integration of best-of-breed solutions without forcing a disruptive "rip and replace" strategy that risks business continuity.
+
+I have learned that the absence of public EDI trading partner lists or integration mandates for a specific entity suggests these requirements are proprietary, meaning researchers cannot assume standard industry practices apply and must deduce integration needs from the prospect's specific partner ecosystem.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Triangulate C-suite IT leadership data across annual reports and professional networks rather than relying on search snippets
+When to use: When mapping technical decision-makers for enterprise-level technology pitches
+Why it works: Public profiles often lag or lack authority depth; triangulation ensures outreach aligns with actual decision-making power rather than public perception
+
+Strategy: Treat absence of public case studies as a signal of confidentiality (NDAs) rather than a lack of commercial activity
+When to use: When evaluating a prospect's vendor experience or compliance history during account research
+Why it works: Successful engagements are frequently executed under subsidiary operating names or protected by NDA, creating false negatives in digital footprint analysis
+
+Strategy: Verify core technology stack maturity independently of surface-level operational wins
+When to use: When assessing readiness for ERP or EDI implementation proposals
+Why it works: Functional efficiency gains (e.g., sourcing savings) can mask reliance on legacy systems that pose significant implementation risk and technical debt
+
+## Declarative Cache Updates
+Fact: Vendor partnerships are frequently constrained by geographic regulatory ecosystems (e.g., Peppol for Nordic/European markets)
+Domain: B2B Supply Chain Compliance & Technology Regulation
+Source context: Analysis of vendor partnership constraints during target research
+
+Fact: Public availability of integration requirements (e.g., EDI trading partner lists) is often proprietary rather than standardized
+Domain: B2B Integration Standards & Transparency
+Source context: Exploration session findings on digital footprint gaps
+
+Fact: Technology pain points vary significantly by industry vertical (e.g., construction vs. foodservice distribution)
+Domain: Vertical-Specific B2B Sales Dynamics
+Source context: Industry research insights during prospect targeting

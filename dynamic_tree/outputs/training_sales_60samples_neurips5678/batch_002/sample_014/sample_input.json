@@ -1,0 +1,63 @@
+{
+  "customer_company": "Ovation Medical",
+  "seller_company": "Salesforce",
+  "industry": "",
+  "products": [
+    "Sales Cloud, B2B Commerce"
+  ],
+  "story_url": "",
+  "published_date": "2021-03-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Salesforce B2B Commerce solved the time-consuming manual order processing of Ovation Medical because of its digital commerce platform that automated repeat business operations, resulting in a doubling of sales rep productivity.",
+      "Salesforce B2B Commerce solved Ovation Medical's lack of infrastructure for online sales because of its seamless integration with Sales Cloud and MVP approach, allowing the company to deploy a digital platform in just four weeks.",
+      "Salesforce B2B Commerce solved Ovation Medical's inefficient reordering process for returning customers because of its self-service and automation features, making reordering as simple as clicking a button.",
+      "Salesforce B2B Commerce solved Ovation Medical's challenge of maintaining custom order flows because of its ability to support customizations that align with specific business requirements, ensuring continuity of established processes.",
+      "Salesforce B2B Commerce solved Ovation Medical's difficulty in managing online orders and tracking fulfillment because of its integration with Salesforce CRM and the inventory management system, ensuring uninterrupted order fulfillment and automated pipeline monitoring."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Salesforce B2B Commerce solved the time-consuming manual order processing of Ovation Medical because of its digital commerce platform that automated repeat business operations, resulting in a doubling of sales rep productivity.",
+        "evidence": [
+          "\u2018Most of our business comes from repeat orders, but our sales reps were spending most of their time manually inputting up to $10,000 in orders a day.\u2019",
+          "\u2018This new portal improved customer experiences, while freeing up sales reps to focus on new business.\u2019",
+          "\u2018Since the deployment of the new site in mid-2020, repeat order processing time has been cut in half. As a result, the productivity of sales reps has doubled.\u2019"
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved Ovation Medical's lack of infrastructure for online sales because of its seamless integration with Sales Cloud and MVP approach, allowing the company to deploy a digital platform in just four weeks.",
+        "evidence": [
+          "\u2018Ovation didn't have the infrastructure to deploy a digital commerce platform. The first thing it needed to do was change that.\u2019",
+          "\u2018Using B2B Commerce as the platform for their digital commerce site was a natural fit because B2B Commerce uses the same data model as Sales Cloud so there\u2019s no integration required.\u2019",
+          "\u2018They went live in just four weeks.\u2019"
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved Ovation Medical's inefficient reordering process for returning customers because of its self-service and automation features, making reordering as simple as clicking a button.",
+        "evidence": [
+          "\u2018Ovation and Forte Group built self-service and automation into the system.\u2019",
+          "\u2018As a result, a customized \u201cOrder now\u201d page is created for each registered user, providing them with immediate access to their previous orders with pricing built in.\u2019",
+          "\u2018Returning customers can easily reorder any items, update their order, or purchase new products without getting sales reps involved.\u2019"
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved Ovation Medical's challenge of maintaining custom order flows because of its ability to support customizations that align with specific business requirements, ensuring continuity of established processes.",
+        "evidence": [
+          "\u2018During implementation, project stakeholders shared their requirements.\u2019",
+          "\u2018This allowed the implementation teams to create custom features that complemented B2B Commerce\u2019s out-of-box functionality and supported Ovation\u2019s specific order flows for more than 500 active products in different sizes and colors.\u2019",
+          "\u2018The Forte Group also built customized features to preserve the standard order process and custom order flows.\u2019"
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved Ovation Medical's difficulty in managing online orders and tracking fulfillment because of its integration with Salesforce CRM and the inventory management system, ensuring uninterrupted order fulfillment and automated pipeline monitoring.",
+        "evidence": [
+          "\u2018Ovation uses B2B Commerce to create, manage, and track online orders.\u2019",
+          "\u2018The portal is integrated with Salesforce CRM and the inventory management system, ensuring the fulfillment process remains uninterrupted.\u2019",
+          "\u2018Orders appear in the CRM as closed and converted to Salesforce opportunities for automated sales pipeline monitoring.\u2019"
+        ]
+      }
+    ]
+  }
+}

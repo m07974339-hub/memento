@@ -1,0 +1,1196 @@
+{
+  "input_dir": "/home/colligo/webasasignal/dynamic_tree/judge/eval_results",
+  "confidence_intervals": {
+    "memento_qwen": {
+      "method": "memento",
+      "judge": "qwen",
+      "score": {
+        "mean": 2.2346974789915963,
+        "std": 1.0700700005189099,
+        "ci_lower": 2.0419,
+        "ci_upper": 2.4229,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.44692436974789906,
+        "std": 0.21400269916180986,
+        "ci_lower": 0.4083,
+        "ci_upper": 0.4846,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "memento_gpt5mini": {
+      "method": "memento",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 1.8163613445378153,
+        "std": 0.8721153392377468,
+        "ci_lower": 1.6599,
+        "ci_upper": 1.9705,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.36327731092436977,
+        "std": 0.17444050631534821,
+        "ci_lower": 0.332,
+        "ci_upper": 0.3941,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "memento_gpt4omini": {
+      "method": "memento",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 2.36681512605042,
+        "std": 1.1662733636469258,
+        "ci_lower": 2.1571,
+        "ci_upper": 2.5683,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.4733697478991597,
+        "std": 0.2332723681045879,
+        "ci_lower": 0.4314,
+        "ci_upper": 0.5137,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_qwen": {
+      "method": "react",
+      "judge": "qwen",
+      "score": {
+        "mean": 0.9110420168067227,
+        "std": 1.0285954253578442,
+        "ci_lower": 0.7299,
+        "ci_upper": 1.0996,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.18220168067226888,
+        "std": 0.2057175774990233,
+        "ci_lower": 0.146,
+        "ci_upper": 0.2199,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_gpt5mini": {
+      "method": "react",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 0.708873949579832,
+        "std": 0.8099112585268252,
+        "ci_lower": 0.5684,
+        "ci_upper": 0.8579,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.14178991596638654,
+        "std": 0.1619696494874198,
+        "ci_lower": 0.1137,
+        "ci_upper": 0.1716,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_gpt4omini": {
+      "method": "react",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 0.7743613445378151,
+        "std": 1.0057158824042756,
+        "ci_lower": 0.6037,
+        "ci_upper": 0.9603,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.15487394957983194,
+        "std": 0.20113965780706503,
+        "ci_lower": 0.1207,
+        "ci_upper": 0.1921,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_qr_qwen": {
+      "method": "react_qr",
+      "judge": "qwen",
+      "score": {
+        "mean": 1.0512521008403362,
+        "std": 1.0771805886908328,
+        "ci_lower": 0.8626,
+        "ci_upper": 1.2386,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.2102605042016807,
+        "std": 0.21545350130242125,
+        "ci_lower": 0.1725,
+        "ci_upper": 0.2477,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_qr_gpt5mini": {
+      "method": "react_qr",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 0.8862268907563025,
+        "std": 0.9471546187466606,
+        "ci_lower": 0.7188,
+        "ci_upper": 1.0504,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.17723529411764705,
+        "std": 0.18941295151439833,
+        "ci_lower": 0.1438,
+        "ci_upper": 0.2101,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_qr_gpt4omini": {
+      "method": "react_qr",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 0.9232352941176472,
+        "std": 1.0861508206434534,
+        "ci_lower": 0.7342,
+        "ci_upper": 1.1164,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.18464705882352941,
+        "std": 0.2172316809087218,
+        "ci_lower": 0.1468,
+        "ci_upper": 0.2233,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_rerank_qwen": {
+      "method": "react_rerank",
+      "judge": "qwen",
+      "score": {
+        "mean": 0.8043865546218486,
+        "std": 1.1335893653829037,
+        "ci_lower": 0.6078,
+        "ci_upper": 1.0108,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.160890756302521,
+        "std": 0.22671567312220317,
+        "ci_lower": 0.1216,
+        "ci_upper": 0.2022,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_rerank_gpt5mini": {
+      "method": "react_rerank",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 0.6808823529411764,
+        "std": 0.9511350238002496,
+        "ci_lower": 0.515,
+        "ci_upper": 0.8578,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.1361596638655462,
+        "std": 0.19021651281904683,
+        "ci_lower": 0.103,
+        "ci_upper": 0.1715,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_rerank_gpt4omini": {
+      "method": "react_rerank",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 0.7590672268907563,
+        "std": 1.189495076835178,
+        "ci_lower": 0.5517,
+        "ci_upper": 0.9791,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.15179831932773105,
+        "std": 0.23789648724018442,
+        "ci_lower": 0.1103,
+        "ci_upper": 0.1958,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_qr_rerank_qwen": {
+      "method": "react_qr_rerank",
+      "judge": "qwen",
+      "score": {
+        "mean": 1.0212857142857144,
+        "std": 1.1668932106808967,
+        "ci_lower": 0.8242,
+        "ci_upper": 1.2352,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.20428571428571426,
+        "std": 0.23338838448930538,
+        "ci_lower": 0.1649,
+        "ci_upper": 0.2471,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_qr_rerank_gpt5mini": {
+      "method": "react_qr_rerank",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 0.7826050420168067,
+        "std": 0.9875159146410137,
+        "ci_lower": 0.6166,
+        "ci_upper": 0.9647,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.15651260504201678,
+        "std": 0.19751124686046762,
+        "ci_lower": 0.1233,
+        "ci_upper": 0.1929,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    },
+    "react_qr_rerank_gpt4omini": {
+      "method": "react_qr_rerank",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 0.9056554621848738,
+        "std": 1.1583604751791214,
+        "ci_lower": 0.7075,
+        "ci_upper": 1.1183,
+        "ci_level": 0.95,
+        "n": 119
+      },
+      "coverage": {
+        "mean": 0.18110924369747902,
+        "std": 0.2316626634993059,
+        "ci_lower": 0.1415,
+        "ci_upper": 0.2236,
+        "ci_level": 0.95,
+        "n": 119
+      }
+    }
+  },
+  "paired_tests": {
+    "memento_vs_react_qwen": {
+      "pair": "MEMENTO vs React",
+      "n_paired": 119,
+      "mean_diff": 1.3237,
+      "std_diff": 1.276,
+      "cohens_d": 1.0373,
+      "mean_diff_ci95_bootstrap": [
+        1.0965,
+        1.5533
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 442.0,
+      "wilcoxon_p_value": 1.7024995411923296e-15,
+      "ttest_statistic": 11.3158,
+      "ttest_p_value": 1.4943619578988145e-20,
+      "mean_diff_ci95_ttest": [
+        1.092,
+        1.5553
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "qwen"
+    },
+    "memento_vs_react_gpt5mini": {
+      "pair": "MEMENTO vs React",
+      "n_paired": 119,
+      "mean_diff": 1.1075,
+      "std_diff": 1.0272,
+      "cohens_d": 1.0782,
+      "mean_diff_ci95_bootstrap": [
+        0.927,
+        1.2903
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 379.0,
+      "wilcoxon_p_value": 9.643793010365082e-16,
+      "ttest_statistic": 11.7615,
+      "ttest_p_value": 1.3106425084809987e-21,
+      "mean_diff_ci95_ttest": [
+        0.921,
+        1.294
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt5mini"
+    },
+    "memento_vs_react_gpt4omini": {
+      "pair": "MEMENTO vs React",
+      "n_paired": 119,
+      "mean_diff": 1.5925,
+      "std_diff": 1.4341,
+      "cohens_d": 1.1104,
+      "mean_diff_ci95_bootstrap": [
+        1.3337,
+        1.8429
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 422.0,
+      "wilcoxon_p_value": 1.0700738967782271e-15,
+      "ttest_statistic": 12.1133,
+      "ttest_p_value": 1.9307747054203478e-22,
+      "mean_diff_ci95_ttest": [
+        1.3321,
+        1.8528
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt4omini"
+    },
+    "memento_vs_react_qr_qwen": {
+      "pair": "MEMENTO vs React + QR",
+      "n_paired": 119,
+      "mean_diff": 1.1834,
+      "std_diff": 1.4024,
+      "cohens_d": 0.8439,
+      "mean_diff_ci95_bootstrap": [
+        0.938,
+        1.4308
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 719.0,
+      "wilcoxon_p_value": 4.674278465455044e-13,
+      "ttest_statistic": 9.2056,
+      "ttest_p_value": 1.5161414031063121e-15,
+      "mean_diff_ci95_ttest": [
+        0.9289,
+        1.438
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "qwen"
+    },
+    "memento_vs_react_qr_gpt5mini": {
+      "pair": "MEMENTO vs React + QR",
+      "n_paired": 119,
+      "mean_diff": 0.9301,
+      "std_diff": 1.1779,
+      "cohens_d": 0.7897,
+      "mean_diff_ci95_bootstrap": [
+        0.7209,
+        1.1421
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 662.5,
+      "wilcoxon_p_value": 1.2154901056649301e-11,
+      "ttest_statistic": 8.6145,
+      "ttest_p_value": 3.6687000316838394e-14,
+      "mean_diff_ci95_ttest": [
+        0.7163,
+        1.144
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt5mini"
+    },
+    "memento_vs_react_qr_gpt4omini": {
+      "pair": "MEMENTO vs React + QR",
+      "n_paired": 119,
+      "mean_diff": 1.4436,
+      "std_diff": 1.4571,
+      "cohens_d": 0.9907,
+      "mean_diff_ci95_bootstrap": [
+        1.1837,
+        1.704
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 541.0,
+      "wilcoxon_p_value": 2.6083149256214243e-14,
+      "ttest_statistic": 10.8077,
+      "ttest_p_value": 2.411485086865982e-19,
+      "mean_diff_ci95_ttest": [
+        1.1791,
+        1.7081
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt4omini"
+    },
+    "memento_vs_react_rerank_qwen": {
+      "pair": "MEMENTO vs React + Rerank",
+      "n_paired": 119,
+      "mean_diff": 1.4303,
+      "std_diff": 1.5823,
+      "cohens_d": 0.904,
+      "mean_diff_ci95_bootstrap": [
+        1.1406,
+        1.7049
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 648.0,
+      "wilcoxon_p_value": 3.9393580670622895e-14,
+      "ttest_statistic": 9.8609,
+      "ttest_p_value": 4.286659104463539e-17,
+      "mean_diff_ci95_ttest": [
+        1.1431,
+        1.7175
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "qwen"
+    },
+    "memento_vs_react_rerank_gpt5mini": {
+      "pair": "MEMENTO vs React + Rerank",
+      "n_paired": 119,
+      "mean_diff": 1.1355,
+      "std_diff": 1.3271,
+      "cohens_d": 0.8556,
+      "mean_diff_ci95_bootstrap": [
+        0.8972,
+        1.3657
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 528.0,
+      "wilcoxon_p_value": 1.3263150439203726e-13,
+      "ttest_statistic": 9.3337,
+      "ttest_p_value": 7.570034046613423e-16,
+      "mean_diff_ci95_ttest": [
+        0.8946,
+        1.3764
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt5mini"
+    },
+    "memento_vs_react_rerank_gpt4omini": {
+      "pair": "MEMENTO vs React + Rerank",
+      "n_paired": 119,
+      "mean_diff": 1.6077,
+      "std_diff": 1.7319,
+      "cohens_d": 0.9283,
+      "mean_diff_ci95_bootstrap": [
+        1.2914,
+        1.9097
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 572.0,
+      "wilcoxon_p_value": 1.3730397197423169e-13,
+      "ttest_statistic": 10.1269,
+      "ttest_p_value": 1.0023990497562527e-17,
+      "mean_diff_ci95_ttest": [
+        1.2934,
+        1.9221
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt4omini"
+    },
+    "memento_vs_react_qr_rerank_qwen": {
+      "pair": "MEMENTO vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": 1.2134,
+      "std_diff": 1.4526,
+      "cohens_d": 0.8354,
+      "mean_diff_ci95_bootstrap": [
+        0.9517,
+        1.4672
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 655.5,
+      "wilcoxon_p_value": 1.4260041284012172e-12,
+      "ttest_statistic": 9.1128,
+      "ttest_p_value": 2.5068667485648548e-15,
+      "mean_diff_ci95_ttest": [
+        0.9497,
+        1.4771
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "qwen"
+    },
+    "memento_vs_react_qr_rerank_gpt5mini": {
+      "pair": "MEMENTO vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": 1.0338,
+      "std_diff": 1.1594,
+      "cohens_d": 0.8917,
+      "mean_diff_ci95_bootstrap": [
+        0.8257,
+        1.2361
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 672.0,
+      "wilcoxon_p_value": 2.822524781773078e-13,
+      "ttest_statistic": 9.7269,
+      "ttest_p_value": 8.9104824311123e-17,
+      "mean_diff_ci95_ttest": [
+        0.8233,
+        1.2442
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt5mini"
+    },
+    "memento_vs_react_qr_rerank_gpt4omini": {
+      "pair": "MEMENTO vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": 1.4612,
+      "std_diff": 1.5787,
+      "cohens_d": 0.9256,
+      "mean_diff_ci95_bootstrap": [
+        1.1724,
+        1.7316
+      ],
+      "bootstrap_ci_excludes_zero": true,
+      "wilcoxon_statistic": 710.5,
+      "wilcoxon_p_value": 3.8864390231162476e-13,
+      "ttest_statistic": 10.0967,
+      "ttest_p_value": 1.1819955447147345e-17,
+      "mean_diff_ci95_ttest": [
+        1.1746,
+        1.7477
+      ],
+      "ttest_ci_excludes_zero": true,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt4omini"
+    },
+    "react_qr_vs_react_qwen": {
+      "pair": "React + QR vs React",
+      "n_paired": 119,
+      "mean_diff": 0.1402,
+      "std_diff": 1.2577,
+      "cohens_d": 0.1115,
+      "mean_diff_ci95_bootstrap": [
+        -0.0844,
+        0.3596
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1333.5,
+      "wilcoxon_p_value": 0.12360756719140788,
+      "ttest_statistic": 1.2161,
+      "ttest_p_value": 0.22635501963952367,
+      "mean_diff_ci95_ttest": [
+        -0.0881,
+        0.3685
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "qwen"
+    },
+    "react_qr_vs_react_gpt5mini": {
+      "pair": "React + QR vs React",
+      "n_paired": 119,
+      "mean_diff": 0.1774,
+      "std_diff": 1.0405,
+      "cohens_d": 0.1704,
+      "mean_diff_ci95_bootstrap": [
+        -0.0078,
+        0.3627
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1364.0,
+      "wilcoxon_p_value": 0.04219905104031451,
+      "ttest_statistic": 1.8594,
+      "ttest_p_value": 0.06546760577263211,
+      "mean_diff_ci95_ttest": [
+        -0.0115,
+        0.3662
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "*",
+      "ttest_significance": "n.s.",
+      "judge": "gpt5mini"
+    },
+    "react_qr_vs_react_gpt4omini": {
+      "pair": "React + QR vs React",
+      "n_paired": 119,
+      "mean_diff": 0.1489,
+      "std_diff": 1.1326,
+      "cohens_d": 0.1315,
+      "mean_diff_ci95_bootstrap": [
+        -0.0507,
+        0.3458
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1060.0,
+      "wilcoxon_p_value": 0.1101175850723199,
+      "ttest_statistic": 1.434,
+      "ttest_p_value": 0.15423110704506166,
+      "mean_diff_ci95_ttest": [
+        -0.0567,
+        0.3545
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt4omini"
+    },
+    "react_rerank_vs_react_qwen": {
+      "pair": "React + Rerank vs React",
+      "n_paired": 119,
+      "mean_diff": -0.1067,
+      "std_diff": 1.3991,
+      "cohens_d": -0.0762,
+      "mean_diff_ci95_bootstrap": [
+        -0.3523,
+        0.1443
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1653.0,
+      "wilcoxon_p_value": 0.348852650220418,
+      "ttest_statistic": -0.8316,
+      "ttest_p_value": 0.40733151131504275,
+      "mean_diff_ci95_ttest": [
+        -0.3606,
+        0.1473
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "qwen"
+    },
+    "react_rerank_vs_react_gpt5mini": {
+      "pair": "React + Rerank vs React",
+      "n_paired": 119,
+      "mean_diff": -0.028,
+      "std_diff": 1.1448,
+      "cohens_d": -0.0245,
+      "mean_diff_ci95_bootstrap": [
+        -0.2304,
+        0.1775
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1816.5,
+      "wilcoxon_p_value": 0.8160847025835072,
+      "ttest_statistic": -0.2667,
+      "ttest_p_value": 0.7901513305450792,
+      "mean_diff_ci95_ttest": [
+        -0.2358,
+        0.1798
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt5mini"
+    },
+    "react_rerank_vs_react_gpt4omini": {
+      "pair": "React + Rerank vs React",
+      "n_paired": 119,
+      "mean_diff": -0.0153,
+      "std_diff": 1.4376,
+      "cohens_d": -0.0106,
+      "mean_diff_ci95_bootstrap": [
+        -0.2708,
+        0.2437
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1433.0,
+      "wilcoxon_p_value": 0.8765413014791588,
+      "ttest_statistic": -0.1161,
+      "ttest_p_value": 0.907809172731358,
+      "mean_diff_ci95_ttest": [
+        -0.2763,
+        0.2457
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt4omini"
+    },
+    "react_qr_rerank_vs_react_qwen": {
+      "pair": "React + QR + Rerank vs React",
+      "n_paired": 119,
+      "mean_diff": 0.1102,
+      "std_diff": 1.188,
+      "cohens_d": 0.0928,
+      "mean_diff_ci95_bootstrap": [
+        -0.1028,
+        0.3253
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1312.0,
+      "wilcoxon_p_value": 0.3358322441102942,
+      "ttest_statistic": 1.0123,
+      "ttest_p_value": 0.31345429419913795,
+      "mean_diff_ci95_ttest": [
+        -0.1054,
+        0.3259
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "qwen"
+    },
+    "react_qr_rerank_vs_react_gpt5mini": {
+      "pair": "React + QR + Rerank vs React",
+      "n_paired": 119,
+      "mean_diff": 0.0737,
+      "std_diff": 0.9578,
+      "cohens_d": 0.077,
+      "mean_diff_ci95_bootstrap": [
+        -0.0977,
+        0.2486
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1462.0,
+      "wilcoxon_p_value": 0.5640722916413832,
+      "ttest_statistic": 0.8397,
+      "ttest_p_value": 0.4027546349232186,
+      "mean_diff_ci95_ttest": [
+        -0.1001,
+        0.2476
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt5mini"
+    },
+    "react_qr_rerank_vs_react_gpt4omini": {
+      "pair": "React + QR + Rerank vs React",
+      "n_paired": 119,
+      "mean_diff": 0.1313,
+      "std_diff": 1.1464,
+      "cohens_d": 0.1145,
+      "mean_diff_ci95_bootstrap": [
+        -0.0709,
+        0.3393
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1238.5,
+      "wilcoxon_p_value": 0.3246330184315581,
+      "ttest_statistic": 1.2494,
+      "ttest_p_value": 0.21400179867487132,
+      "mean_diff_ci95_ttest": [
+        -0.0768,
+        0.3394
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt4omini"
+    },
+    "react_qr_vs_react_rerank_qwen": {
+      "pair": "React + QR vs React + Rerank",
+      "n_paired": 119,
+      "mean_diff": 0.2469,
+      "std_diff": 1.4473,
+      "cohens_d": 0.1706,
+      "mean_diff_ci95_bootstrap": [
+        -0.0103,
+        0.5021
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1368.5,
+      "wilcoxon_p_value": 0.04422508162505613,
+      "ttest_statistic": 1.8607,
+      "ttest_p_value": 0.0652770783210662,
+      "mean_diff_ci95_ttest": [
+        -0.0159,
+        0.5096
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "*",
+      "ttest_significance": "n.s.",
+      "judge": "qwen"
+    },
+    "react_qr_vs_react_rerank_gpt5mini": {
+      "pair": "React + QR vs React + Rerank",
+      "n_paired": 119,
+      "mean_diff": 0.2053,
+      "std_diff": 1.2532,
+      "cohens_d": 0.1639,
+      "mean_diff_ci95_bootstrap": [
+        -0.0183,
+        0.4273
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1212.5,
+      "wilcoxon_p_value": 0.05059550922433765,
+      "ttest_statistic": 1.7875,
+      "ttest_p_value": 0.07643079617468936,
+      "mean_diff_ci95_ttest": [
+        -0.0222,
+        0.4328
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt5mini"
+    },
+    "react_qr_vs_react_rerank_gpt4omini": {
+      "pair": "React + QR vs React + Rerank",
+      "n_paired": 119,
+      "mean_diff": 0.1642,
+      "std_diff": 1.4065,
+      "cohens_d": 0.1167,
+      "mean_diff_ci95_bootstrap": [
+        -0.0908,
+        0.4099
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1050.0,
+      "wilcoxon_p_value": 0.25978178867988366,
+      "ttest_statistic": 1.2733,
+      "ttest_p_value": 0.20542003058812525,
+      "mean_diff_ci95_ttest": [
+        -0.0912,
+        0.4195
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt4omini"
+    },
+    "react_qr_vs_react_qr_rerank_qwen": {
+      "pair": "React + QR vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": 0.03,
+      "std_diff": 1.2542,
+      "cohens_d": 0.0239,
+      "mean_diff_ci95_bootstrap": [
+        -0.1943,
+        0.2526
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1497.5,
+      "wilcoxon_p_value": 0.5567803208356928,
+      "ttest_statistic": 0.2606,
+      "ttest_p_value": 0.7948210944770039,
+      "mean_diff_ci95_ttest": [
+        -0.1977,
+        0.2576
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "qwen"
+    },
+    "react_qr_vs_react_qr_rerank_gpt5mini": {
+      "pair": "React + QR vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": 0.1036,
+      "std_diff": 0.9847,
+      "cohens_d": 0.1052,
+      "mean_diff_ci95_bootstrap": [
+        -0.0714,
+        0.2769
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1290.5,
+      "wilcoxon_p_value": 0.11380218565102813,
+      "ttest_statistic": 1.1479,
+      "ttest_p_value": 0.2533355401995271,
+      "mean_diff_ci95_ttest": [
+        -0.0751,
+        0.2824
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt5mini"
+    },
+    "react_qr_vs_react_qr_rerank_gpt4omini": {
+      "pair": "React + QR vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": 0.0176,
+      "std_diff": 1.3065,
+      "cohens_d": 0.0135,
+      "mean_diff_ci95_bootstrap": [
+        -0.2136,
+        0.2489
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1360.5,
+      "wilcoxon_p_value": 0.7333590781341407,
+      "ttest_statistic": 0.1468,
+      "ttest_p_value": 0.8835504361590946,
+      "mean_diff_ci95_ttest": [
+        -0.2196,
+        0.2547
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt4omini"
+    },
+    "react_rerank_vs_react_qr_rerank_qwen": {
+      "pair": "React + Rerank vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": -0.2169,
+      "std_diff": 1.4257,
+      "cohens_d": -0.1521,
+      "mean_diff_ci95_bootstrap": [
+        -0.4715,
+        0.0365
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1309.0,
+      "wilcoxon_p_value": 0.1356931373695622,
+      "ttest_statistic": -1.6596,
+      "ttest_p_value": 0.09964739121827197,
+      "mean_diff_ci95_ttest": [
+        -0.4757,
+        0.0419
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "qwen"
+    },
+    "react_rerank_vs_react_qr_rerank_gpt5mini": {
+      "pair": "React + Rerank vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": -0.1017,
+      "std_diff": 1.2194,
+      "cohens_d": -0.0834,
+      "mean_diff_ci95_bootstrap": [
+        -0.3213,
+        0.115
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1317.0,
+      "wilcoxon_p_value": 0.568383130792365,
+      "ttest_statistic": -0.91,
+      "ttest_p_value": 0.36467586282236614,
+      "mean_diff_ci95_ttest": [
+        -0.3231,
+        0.1196
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt5mini"
+    },
+    "react_rerank_vs_react_qr_rerank_gpt4omini": {
+      "pair": "React + Rerank vs React + QR + Rerank",
+      "n_paired": 119,
+      "mean_diff": -0.1466,
+      "std_diff": 1.4607,
+      "cohens_d": -0.1004,
+      "mean_diff_ci95_bootstrap": [
+        -0.4042,
+        0.119
+      ],
+      "bootstrap_ci_excludes_zero": false,
+      "wilcoxon_statistic": 1111.5,
+      "wilcoxon_p_value": 0.33993692509391127,
+      "ttest_statistic": -1.0948,
+      "ttest_p_value": 0.2758530761369837,
+      "mean_diff_ci95_ttest": [
+        -0.4117,
+        0.1186
+      ],
+      "ttest_ci_excludes_zero": false,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt4omini"
+    }
+  },
+  "summary_table": [
+    {
+      "method": "MEMENTO",
+      "judge": "Qwen (Local)",
+      "avg_score": 2.235,
+      "score_ci_lower": 2.0419,
+      "score_ci_upper": 2.4229,
+      "avg_coverage": 0.447,
+      "coverage_ci_lower": 0.4083,
+      "coverage_ci_upper": 0.4846,
+      "n": 119
+    },
+    {
+      "method": "MEMENTO",
+      "judge": "GPT-5-mini",
+      "avg_score": 1.816,
+      "score_ci_lower": 1.6599,
+      "score_ci_upper": 1.9705,
+      "avg_coverage": 0.363,
+      "coverage_ci_lower": 0.332,
+      "coverage_ci_upper": 0.3941,
+      "n": 119
+    },
+    {
+      "method": "MEMENTO",
+      "judge": "GPT-4o-mini",
+      "avg_score": 2.367,
+      "score_ci_lower": 2.1571,
+      "score_ci_upper": 2.5683,
+      "avg_coverage": 0.473,
+      "coverage_ci_lower": 0.4314,
+      "coverage_ci_upper": 0.5137,
+      "n": 119
+    },
+    {
+      "method": "React",
+      "judge": "Qwen (Local)",
+      "avg_score": 0.911,
+      "score_ci_lower": 0.7299,
+      "score_ci_upper": 1.0996,
+      "avg_coverage": 0.182,
+      "coverage_ci_lower": 0.146,
+      "coverage_ci_upper": 0.2199,
+      "n": 119
+    },
+    {
+      "method": "React",
+      "judge": "GPT-5-mini",
+      "avg_score": 0.709,
+      "score_ci_lower": 0.5684,
+      "score_ci_upper": 0.8579,
+      "avg_coverage": 0.142,
+      "coverage_ci_lower": 0.1137,
+      "coverage_ci_upper": 0.1716,
+      "n": 119
+    },
+    {
+      "method": "React",
+      "judge": "GPT-4o-mini",
+      "avg_score": 0.774,
+      "score_ci_lower": 0.6037,
+      "score_ci_upper": 0.9603,
+      "avg_coverage": 0.155,
+      "coverage_ci_lower": 0.1207,
+      "coverage_ci_upper": 0.1921,
+      "n": 119
+    },
+    {
+      "method": "React + QR",
+      "judge": "Qwen (Local)",
+      "avg_score": 1.051,
+      "score_ci_lower": 0.8626,
+      "score_ci_upper": 1.2386,
+      "avg_coverage": 0.21,
+      "coverage_ci_lower": 0.1725,
+      "coverage_ci_upper": 0.2477,
+      "n": 119
+    },
+    {
+      "method": "React + QR",
+      "judge": "GPT-5-mini",
+      "avg_score": 0.886,
+      "score_ci_lower": 0.7188,
+      "score_ci_upper": 1.0504,
+      "avg_coverage": 0.177,
+      "coverage_ci_lower": 0.1438,
+      "coverage_ci_upper": 0.2101,
+      "n": 119
+    },
+    {
+      "method": "React + QR",
+      "judge": "GPT-4o-mini",
+      "avg_score": 0.923,
+      "score_ci_lower": 0.7342,
+      "score_ci_upper": 1.1164,
+      "avg_coverage": 0.185,
+      "coverage_ci_lower": 0.1468,
+      "coverage_ci_upper": 0.2233,
+      "n": 119
+    },
+    {
+      "method": "React + Rerank",
+      "judge": "Qwen (Local)",
+      "avg_score": 0.804,
+      "score_ci_lower": 0.6078,
+      "score_ci_upper": 1.0108,
+      "avg_coverage": 0.161,
+      "coverage_ci_lower": 0.1216,
+      "coverage_ci_upper": 0.2022,
+      "n": 119
+    },
+    {
+      "method": "React + Rerank",
+      "judge": "GPT-5-mini",
+      "avg_score": 0.681,
+      "score_ci_lower": 0.515,
+      "score_ci_upper": 0.8578,
+      "avg_coverage": 0.136,
+      "coverage_ci_lower": 0.103,
+      "coverage_ci_upper": 0.1715,
+      "n": 119
+    },
+    {
+      "method": "React + Rerank",
+      "judge": "GPT-4o-mini",
+      "avg_score": 0.759,
+      "score_ci_lower": 0.5517,
+      "score_ci_upper": 0.9791,
+      "avg_coverage": 0.152,
+      "coverage_ci_lower": 0.1103,
+      "coverage_ci_upper": 0.1958,
+      "n": 119
+    },
+    {
+      "method": "React + QR + Rerank",
+      "judge": "Qwen (Local)",
+      "avg_score": 1.021,
+      "score_ci_lower": 0.8242,
+      "score_ci_upper": 1.2352,
+      "avg_coverage": 0.204,
+      "coverage_ci_lower": 0.1649,
+      "coverage_ci_upper": 0.2471,
+      "n": 119
+    },
+    {
+      "method": "React + QR + Rerank",
+      "judge": "GPT-5-mini",
+      "avg_score": 0.783,
+      "score_ci_lower": 0.6166,
+      "score_ci_upper": 0.9647,
+      "avg_coverage": 0.157,
+      "coverage_ci_lower": 0.1233,
+      "coverage_ci_upper": 0.1929,
+      "n": 119
+    },
+    {
+      "method": "React + QR + Rerank",
+      "judge": "GPT-4o-mini",
+      "avg_score": 0.906,
+      "score_ci_lower": 0.7075,
+      "score_ci_upper": 1.1183,
+      "avg_coverage": 0.181,
+      "coverage_ci_lower": 0.1415,
+      "coverage_ci_upper": 0.2236,
+      "n": 119
+    }
+  ],
+  "markdown_table": "| Method | Judge | Avg Score | 95% CI | Coverage | 95% CI | n |\n|--------|-------|-----------|--------|----------|--------|---|\n| MEMENTO | Qwen (Local) | 2.235 | [2.042, 2.423] | 0.447 | [0.408, 0.485] | 119 |\n| MEMENTO | GPT-5-mini | 1.816 | [1.660, 1.970] | 0.363 | [0.332, 0.394] | 119 |\n| MEMENTO | GPT-4o-mini | 2.367 | [2.157, 2.568] | 0.473 | [0.431, 0.514] | 119 |\n| React | Qwen (Local) | 0.911 | [0.730, 1.100] | 0.182 | [0.146, 0.220] | 119 |\n| React | GPT-5-mini | 0.709 | [0.568, 0.858] | 0.142 | [0.114, 0.172] | 119 |\n| React | GPT-4o-mini | 0.774 | [0.604, 0.960] | 0.155 | [0.121, 0.192] | 119 |\n| React + QR | Qwen (Local) | 1.051 | [0.863, 1.239] | 0.210 | [0.172, 0.248] | 119 |\n| React + QR | GPT-5-mini | 0.886 | [0.719, 1.050] | 0.177 | [0.144, 0.210] | 119 |\n| React + QR | GPT-4o-mini | 0.923 | [0.734, 1.116] | 0.185 | [0.147, 0.223] | 119 |\n| React + Rerank | Qwen (Local) | 0.804 | [0.608, 1.011] | 0.161 | [0.122, 0.202] | 119 |\n| React + Rerank | GPT-5-mini | 0.681 | [0.515, 0.858] | 0.136 | [0.103, 0.172] | 119 |\n| React + Rerank | GPT-4o-mini | 0.759 | [0.552, 0.979] | 0.152 | [0.110, 0.196] | 119 |\n| React + QR + Rerank | Qwen (Local) | 1.021 | [0.824, 1.235] | 0.204 | [0.165, 0.247] | 119 |\n| React + QR + Rerank | GPT-5-mini | 0.783 | [0.617, 0.965] | 0.157 | [0.123, 0.193] | 119 |\n| React + QR + Rerank | GPT-4o-mini | 0.906 | [0.708, 1.118] | 0.181 | [0.141, 0.224] | 119 |\n\n### Paired Tests (Wilcoxon Signed-Rank + 95% CI on the paired difference)\n| Pair | Judge | \u0394 Mean | 95% CI (\u0394, bootstrap) | Cohen's d | Wilcoxon p | Sig | CI excl. 0 |\n|------|-------|--------|-----------------------|-----------|------------|-----|-----------|\n| MEMENTO vs React | Qwen (Local) | +1.3237 | [+1.097, +1.553] | 1.037 | 0.0000 | *** | yes |\n| MEMENTO vs React | GPT-5-mini | +1.1075 | [+0.927, +1.290] | 1.078 | 0.0000 | *** | yes |\n| MEMENTO vs React | GPT-4o-mini | +1.5925 | [+1.334, +1.843] | 1.110 | 0.0000 | *** | yes |\n| MEMENTO vs React + QR | Qwen (Local) | +1.1834 | [+0.938, +1.431] | 0.844 | 0.0000 | *** | yes |\n| MEMENTO vs React + QR | GPT-5-mini | +0.9301 | [+0.721, +1.142] | 0.790 | 0.0000 | *** | yes |\n| MEMENTO vs React + QR | GPT-4o-mini | +1.4436 | [+1.184, +1.704] | 0.991 | 0.0000 | *** | yes |\n| MEMENTO vs React + Rerank | Qwen (Local) | +1.4303 | [+1.141, +1.705] | 0.904 | 0.0000 | *** | yes |\n| MEMENTO vs React + Rerank | GPT-5-mini | +1.1355 | [+0.897, +1.366] | 0.856 | 0.0000 | *** | yes |\n| MEMENTO vs React + Rerank | GPT-4o-mini | +1.6077 | [+1.291, +1.910] | 0.928 | 0.0000 | *** | yes |\n| MEMENTO vs React + QR + Rerank | Qwen (Local) | +1.2134 | [+0.952, +1.467] | 0.835 | 0.0000 | *** | yes |\n| MEMENTO vs React + QR + Rerank | GPT-5-mini | +1.0338 | [+0.826, +1.236] | 0.892 | 0.0000 | *** | yes |\n| MEMENTO vs React + QR + Rerank | GPT-4o-mini | +1.4612 | [+1.172, +1.732] | 0.926 | 0.0000 | *** | yes |\n| React + QR vs React | Qwen (Local) | +0.1402 | [-0.084, +0.360] | 0.112 | 0.1236 | n.s. | no |\n| React + QR vs React | GPT-5-mini | +0.1774 | [-0.008, +0.363] | 0.170 | 0.0422 | * | no |\n| React + QR vs React | GPT-4o-mini | +0.1489 | [-0.051, +0.346] | 0.132 | 0.1101 | n.s. | no |\n| React + Rerank vs React | Qwen (Local) | -0.1067 | [-0.352, +0.144] | -0.076 | 0.3489 | n.s. | no |\n| React + Rerank vs React | GPT-5-mini | -0.0280 | [-0.230, +0.177] | -0.025 | 0.8161 | n.s. | no |\n| React + Rerank vs React | GPT-4o-mini | -0.0153 | [-0.271, +0.244] | -0.011 | 0.8765 | n.s. | no |\n| React + QR + Rerank vs React | Qwen (Local) | +0.1102 | [-0.103, +0.325] | 0.093 | 0.3358 | n.s. | no |\n| React + QR + Rerank vs React | GPT-5-mini | +0.0737 | [-0.098, +0.249] | 0.077 | 0.5641 | n.s. | no |\n| React + QR + Rerank vs React | GPT-4o-mini | +0.1313 | [-0.071, +0.339] | 0.115 | 0.3246 | n.s. | no |\n| React + QR vs React + Rerank | Qwen (Local) | +0.2469 | [-0.010, +0.502] | 0.171 | 0.0442 | * | no |\n| React + QR vs React + Rerank | GPT-5-mini | +0.2053 | [-0.018, +0.427] | 0.164 | 0.0506 | n.s. | no |\n| React + QR vs React + Rerank | GPT-4o-mini | +0.1642 | [-0.091, +0.410] | 0.117 | 0.2598 | n.s. | no |\n| React + QR vs React + QR + Rerank | Qwen (Local) | +0.0300 | [-0.194, +0.253] | 0.024 | 0.5568 | n.s. | no |\n| React + QR vs React + QR + Rerank | GPT-5-mini | +0.1036 | [-0.071, +0.277] | 0.105 | 0.1138 | n.s. | no |\n| React + QR vs React + QR + Rerank | GPT-4o-mini | +0.0176 | [-0.214, +0.249] | 0.013 | 0.7334 | n.s. | no |\n| React + Rerank vs React + QR + Rerank | Qwen (Local) | -0.2169 | [-0.471, +0.036] | -0.152 | 0.1357 | n.s. | no |\n| React + Rerank vs React + QR + Rerank | GPT-5-mini | -0.1017 | [-0.321, +0.115] | -0.083 | 0.5684 | n.s. | no |\n| React + Rerank vs React + QR + Rerank | GPT-4o-mini | -0.1466 | [-0.404, +0.119] | -0.100 | 0.3399 | n.s. | no |",
+  "latex_table": "\\begin{table}[h]\n\\centering\n\\caption{LLM Judge Evaluation Results (0--5 Likert Scale)}\n\\label{tab:eval_results}\n\\begin{tabular}{llccc}\n\\toprule\nMethod & Judge & Avg Score & 95\\% CI & Coverage \\\\\n\\midrule\n  MEMENTO & Qwen (Local) & 2.235 & [2.042, 2.423] & 0.447 \\\\\n  MEMENTO & GPT-5-mini & 1.816 & [1.660, 1.970] & 0.363 \\\\\n  MEMENTO & GPT-4o-mini & 2.367 & [2.157, 2.568] & 0.473 \\\\\n  React & Qwen (Local) & 0.911 & [0.730, 1.100] & 0.182 \\\\\n  React & GPT-5-mini & 0.709 & [0.568, 0.858] & 0.142 \\\\\n  React & GPT-4o-mini & 0.774 & [0.604, 0.960] & 0.155 \\\\\n  React + QR & Qwen (Local) & 1.051 & [0.863, 1.239] & 0.210 \\\\\n  React + QR & GPT-5-mini & 0.886 & [0.719, 1.050] & 0.177 \\\\\n  React + QR & GPT-4o-mini & 0.923 & [0.734, 1.116] & 0.185 \\\\\n  React + Rerank & Qwen (Local) & 0.804 & [0.608, 1.011] & 0.161 \\\\\n  React + Rerank & GPT-5-mini & 0.681 & [0.515, 0.858] & 0.136 \\\\\n  React + Rerank & GPT-4o-mini & 0.759 & [0.552, 0.979] & 0.152 \\\\\n  React + QR + Rerank & Qwen (Local) & 1.021 & [0.824, 1.235] & 0.204 \\\\\n  React + QR + Rerank & GPT-5-mini & 0.783 & [0.617, 0.965] & 0.157 \\\\\n  React + QR + Rerank & GPT-4o-mini & 0.906 & [0.708, 1.118] & 0.181 \\\\\n\\bottomrule\n\\end{tabular}\n\\end{table}\n\n\\begin{table}[h]\n\\centering\n\\caption{Paired Significance Tests (Wilcoxon Signed-Rank)}\n\\label{tab:paired_tests}\n\\begin{tabular}{llcccc}\n\\toprule\nPair & Judge & $\\Delta$ Mean & Cohen's $d$ & $p$-value & Sig. \\\\\n\\midrule\n  MEMENTO vs React & Qwen (Local) & +1.3237 & 1.037 & 0.0000 & *** \\\\\n  MEMENTO vs React & GPT-5-mini & +1.1075 & 1.078 & 0.0000 & *** \\\\\n  MEMENTO vs React & GPT-4o-mini & +1.5925 & 1.110 & 0.0000 & *** \\\\\n  MEMENTO vs React + QR & Qwen (Local) & +1.1834 & 0.844 & 0.0000 & *** \\\\\n  MEMENTO vs React + QR & GPT-5-mini & +0.9301 & 0.790 & 0.0000 & *** \\\\\n  MEMENTO vs React + QR & GPT-4o-mini & +1.4436 & 0.991 & 0.0000 & *** \\\\\n  MEMENTO vs React + Rerank & Qwen (Local) & +1.4303 & 0.904 & 0.0000 & *** \\\\\n  MEMENTO vs React + Rerank & GPT-5-mini & +1.1355 & 0.856 & 0.0000 & *** \\\\\n  MEMENTO vs React + Rerank & GPT-4o-mini & +1.6077 & 0.928 & 0.0000 & *** \\\\\n  MEMENTO vs React + QR + Rerank & Qwen (Local) & +1.2134 & 0.835 & 0.0000 & *** \\\\\n  MEMENTO vs React + QR + Rerank & GPT-5-mini & +1.0338 & 0.892 & 0.0000 & *** \\\\\n  MEMENTO vs React + QR + Rerank & GPT-4o-mini & +1.4612 & 0.926 & 0.0000 & *** \\\\\n  React + QR vs React & Qwen (Local) & +0.1402 & 0.112 & 0.1236 & n.s. \\\\\n  React + QR vs React & GPT-5-mini & +0.1774 & 0.170 & 0.0422 & * \\\\\n  React + QR vs React & GPT-4o-mini & +0.1489 & 0.132 & 0.1101 & n.s. \\\\\n  React + Rerank vs React & Qwen (Local) & -0.1067 & -0.076 & 0.3489 & n.s. \\\\\n  React + Rerank vs React & GPT-5-mini & -0.0280 & -0.025 & 0.8161 & n.s. \\\\\n  React + Rerank vs React & GPT-4o-mini & -0.0153 & -0.011 & 0.8765 & n.s. \\\\\n  React + QR + Rerank vs React & Qwen (Local) & +0.1102 & 0.093 & 0.3358 & n.s. \\\\\n  React + QR + Rerank vs React & GPT-5-mini & +0.0737 & 0.077 & 0.5641 & n.s. \\\\\n  React + QR + Rerank vs React & GPT-4o-mini & +0.1313 & 0.115 & 0.3246 & n.s. \\\\\n  React + QR vs React + Rerank & Qwen (Local) & +0.2469 & 0.171 & 0.0442 & * \\\\\n  React + QR vs React + Rerank & GPT-5-mini & +0.2053 & 0.164 & 0.0506 & n.s. \\\\\n  React + QR vs React + Rerank & GPT-4o-mini & +0.1642 & 0.117 & 0.2598 & n.s. \\\\\n  React + QR vs React + QR + Rerank & Qwen (Local) & +0.0300 & 0.024 & 0.5568 & n.s. \\\\\n  React + QR vs React + QR + Rerank & GPT-5-mini & +0.1036 & 0.105 & 0.1138 & n.s. \\\\\n  React + QR vs React + QR + Rerank & GPT-4o-mini & +0.0176 & 0.013 & 0.7334 & n.s. \\\\\n  React + Rerank vs React + QR + Rerank & Qwen (Local) & -0.2169 & -0.152 & 0.1357 & n.s. \\\\\n  React + Rerank vs React + QR + Rerank & GPT-5-mini & -0.1017 & -0.083 & 0.5684 & n.s. \\\\\n  React + Rerank vs React + QR + Rerank & GPT-4o-mini & -0.1466 & -0.100 & 0.3399 & n.s. \\\\\n\\bottomrule\n\\end{tabular}\n\\end{table}"
+}

@@ -1,0 +1,10 @@
+{
+  "Predict the outcome of the Supreme Court case 'United States v. Hemani'. Petitioner: United States of America. Respondent: [Respondent]. Facts: A grand jury indicted [Respondent] in February 2023 for violating 18 U.S.C. \u00a7 922(g)(3), a federal law prohibiting firearm possession by an \u201cunlawful user of\u2026a controlled substance.\u201d The indictment alleged that in August 2022, [Respondent] knowingly possessed a Glock 19 9mm pistol while being an unlawful user of controlled substances. The government specified that [Respondent] allegedly used marijuana, promethazine, and cocaine.\n\nThe pistol was located in the closet of [Respondent]\u2019s parents\u2019 home. Crucially, the prosecution did not allege that [Respondent] was intoxicated or using a controlled substance at the precise time he possessed the firearm. The government\u2019s case rested on his status as a regular drug user, not on simultaneous use and possession.\n\n[Respondent] filed a motion to dismiss the indictment, arguing the law was unconstitutional as applied to him. The U.S. District Court for the Eastern District of Texas granted the motion and dismissed the indictment. The U.S. Court of Appeals for the Fifth Circuit affirmed the dismissal, concluding that a binding regional precedent (United States v. Connelly) rendered the law\u2019s application to [Respondent] unconstitutional. Legal Question: Does a federal law that prohibits the possession of firearms by a person who \u201cis an unlawful user of or addicted to any controlled substance\u201d violate the respondent\u2019s Second Amendment right to bear arms? Who wins this case \u2014 the petitioner or respondent? State the winning party name explicitly and explain why.": {
+    "depth": 0,
+    "prompt_mode": "shared_standard",
+    "child_budget": 5,
+    "raw_child_count": 5,
+    "kept_child_count": 5,
+    "budget_truncated": false
+  }
+}

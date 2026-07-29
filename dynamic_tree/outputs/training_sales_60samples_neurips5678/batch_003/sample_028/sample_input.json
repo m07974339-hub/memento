@@ -1,0 +1,50 @@
+{
+  "customer_company": "ULab Co-working",
+  "seller_company": "ASSA ABLOY",
+  "industry": "",
+  "products": [
+    "SMARTair\u00ae Wireless Online access control system"
+  ],
+  "story_url": "",
+  "published_date": "2021-06-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "SMARTair Wireless Online access control system solved the need for real-time security monitoring at ULab Coworking because of its ability to monitor building security status remotely and in real time, resulting in enhanced operational control.",
+      "SMARTair Wireless Online access control system solved the issue of replacing locks due to lost credentials at ULab Coworking because of its RFID smart-card solution, where credentials can be canceled remotely instead of replacing mechanical locks, resulting in quicker and less expensive security management.",
+      "SMARTair Wireless Online access control system solved ULab Coworking's need for flexible access control to accommodate daily traffic and one-off events because of its ability to schedule access rights for different profiles and control access remotely, supporting up to 100 daily users and 10x that during events.",
+      "SMARTair Wireless Online access control system solved the need to maintain a sleek, ultra-modern design aesthetic at ULab Coworking because of its contemporary and integrated design features, resulting in components that complement the workspace's aesthetic and brand identity."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "SMARTair Wireless Online access control system solved the need for real-time security monitoring at ULab Coworking because of its ability to monitor building security status remotely and in real time, resulting in enhanced operational control.",
+        "evidence": [
+          "ULab\u2019s facility manager can monitor building security status in real time, controlling who enters and when.",
+          "Their installation permits remote opening of every door from the SMARTair software, Web Manager or mobile app."
+        ]
+      },
+      {
+        "summary": "SMARTair Wireless Online access control system solved the issue of replacing locks due to lost credentials at ULab Coworking because of its RFID smart-card solution, where credentials can be canceled remotely instead of replacing mechanical locks, resulting in quicker and less expensive security management.",
+        "evidence": [
+          "Because locks open with RFID smart-cards, security is not compromised if someone loses a credential.",
+          "A simple click cancels the credential \u2014 much quicker and less expensive than replacing a mechanical lock."
+        ]
+      },
+      {
+        "summary": "SMARTair Wireless Online access control system solved ULab Coworking's need for flexible access control to accommodate daily traffic and one-off events because of its ability to schedule access rights for different profiles and control access remotely, supporting up to 100 daily users and 10x that during events.",
+        "evidence": [
+          "Access control able to monitor the building in real time.",
+          "A flexible system adaptable to both daily traffic and one-off events."
+        ]
+      },
+      {
+        "summary": "SMARTair Wireless Online access control system solved the need to maintain a sleek, ultra-modern design aesthetic at ULab Coworking because of its contemporary and integrated design features, resulting in components that complement the workspace's aesthetic and brand identity.",
+        "evidence": [
+          "Crucially for ULab, SMARTair components complement the design aesthetic and capture the spirit of ULab.",
+          "SMARTair devices integrate the latest design at ULab."
+        ]
+      }
+    ]
+  }
+}

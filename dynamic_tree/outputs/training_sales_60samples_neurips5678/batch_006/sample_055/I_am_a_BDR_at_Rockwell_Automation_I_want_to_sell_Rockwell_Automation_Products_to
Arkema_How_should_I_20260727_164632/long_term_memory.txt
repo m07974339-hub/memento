@@ -1,0 +1,112 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Segment prospects by installed asset age and support horizon to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems) or firmware dependency
+Why it works: Existing equipment age and end-of-support dates are primary drivers of replacement probability; targeting the 12–36 month window or firmware obsolescence allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles or fragmented entities
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between OEM producer and end-user operator when mapping target value propositions
+When to use: When researching capital equipment companies that build machinery for other industries
+Why it works: Manufacturers (producers) and facility operators have distinct CapEx drivers, maintenance strategies, and technical requirements; conflating these leads to misaligned value propositions
+
+## Declarative Knowledge
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Context: Research on heavy machinery and electronics obsolescence patterns
+
+Fact: Technology procurement authority in regulated sectors is typically split between technical leadership (strategy) and financial leadership (CapEx approval)
+Domain: Regulated Industry Procurement Governance
+Context: Patterns of dual authority in technology decision-making hierarchies
+
+Fact: B2B buying committees in industrial sectors average 9-10 decision-makers with champion influence holding 59% of purchasing power
+Domain: B2B Industrial Sales Dynamics
+Context: Modern industrial procurement and stakeholder mapping findings
+
+Fact: Industrial sales cycles average 3-9 months with complex technical validation requirements
+Domain: B2B Industrial Sales Process
+Context: Heavy equipment and automation sales research findings
+
+Fact: Vendor agnosticism is common in mid-sized manufacturing firms; proprietary control strategies may block standard ecosystem assumptions
+Domain: Industrial Automation Market Dynamics
+Context: Industrial procurement and technology ecosystem research
+
+Fact: In regulated manufacturing sectors (automotive, aerospace), compliance documentation and traceability standards are mandatory procurement gates rather than differentiators
+Domain: B2B Manufacturing Compliance Requirements
+Context: Procurement workflow patterns in regulated manufacturing industries
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Operational intent signals (permits, hiring) precede formal procurement announcements in capital-intensive sectors
+Domain: Industrial Procurement Intelligence
+Context: Digital and behavioral intent signals in prospecting
+
+I have learned that when researching complex B2B prospects, a complete absence of explicit "buying signals" like permits or job postings does not indicate a lack of need, as capital-intensive sectors often operate in a "quiet planning" phase where strategic intent precedes public procurement announcements by 12–36 months.
+
+I have learned that in large, decentralized industrial organizations, purchasing authority is often split between functional silos, requiring researchers to map both the technical authority for validating safety and performance specifications and the centralized procurement authority for vendor selection to understand the full decision pathway.
+
+I have learned that search engine failures to return specific corporate data are frequently caused by name collisions with similarly named entities in unrelated sectors, necessitating a research strategy that relies on verifying legal entity names, checking specific document titles like "Universal Registration Documents," and cross-referencing against known subsidiary structures.
+
+I have learned that quantitative ROI data and specific CapEx breakdowns for capital projects are rarely found in web snippets and often require accessing and parsing full-text PDF technical case studies or financial reports, as web aggregators typically obscure the hard numbers behind metadata or historical data.
+
+I have learned that legacy automation systems often create pain points not just through hardware obsolescence but through fragmented architectures that utilize multiple controller types, making integration and training complex and driving the need for a unified, standardized programming environment to reduce engineering hours.
+
+I have learned that sustainability and "Green Chemistry" initiatives, such as Mass Balance certifications, act as powerful "soft" buying signals for digital traceability and process control systems, even when traditional keywords for modernization or automation yield no direct results in public records.
+
+I have learned that regulatory compliance in high-risk industries (e.g., chemical processing) creates specific automation needs for immutable audit trails, real-time inventory monitoring, and automated recordkeeping that can be framed as solutions to prevent human error and meet OSHA/EPA standards, even in the absence of specific, recent penalty citations.
+
+I have learned that case studies from adjacent industries (like Oil & Gas) cannot be directly assumed to validate a solution for specialty chemical applications due to fundamental differences in production volumes, batch complexity, and fluid dynamics, requiring researchers to distinguish between sector-specific operational profiles when building value propositions.
+
+I have learned that the distinction between "strategic intent" (high-level roadmap goals) and "tactical project signals" (specific budgets, vendor announcements, or timelines) is critical, as a company may have a strong digitalization strategy without yet having the publicly indexed details required to confirm an active project phase.
+
+I have learned that financial reporting structures in large conglomerates often hide specific technology spend under broad categories like "Innovation" or "Low Carbon," meaning researchers must look beyond high-level CapEx totals to find the specific percentage or allocation dedicated to automation and digitalization within these sub-categories.
+
+I have learned that indirect evidence of a prospect's specific technology stack can be found in their R&D focus areas and product portfolios, as high-value, complex chemical synthesis processes imply a need for precision automation and advanced process control, even if the specific vendor choices are not publicly named.
+
+I have learned that verifying the existence of specific success stories or vendor partnerships is often a data gap in open web research, requiring researchers to treat industry assumptions about vendor adoption (e.g., hybrid multi-vendor environments) as hypotheses until direct evidence like job descriptions or partnership disclosures is found.
+
+I have learned that in regulated environments, compliance documentation and traceability standards serve as mandatory procurement gates rather than differentiators, meaning that a solution's ability to meet specific regulatory frameworks (like ISA-88 or IEC 62443) is often the primary criterion for entry rather than a secondary benefit.
+
+I have learned that the "silent" nature of buying intent in capital equipment sectors often leads to significant search noise, where irrelevant legal documents, bankruptcy filings, or competitor data drown out the actual operational signals, requiring a shift from keyword searching to targeted retrieval of specific technical and financial reports.
+
+I have learned that the replacement cycle for industrial automation and control systems is distinct from physical infrastructure, typically occurring on an 8–10 year horizon driven by end-of-support dates and firmware obsolescence, which serves as a primary indicator for renewal opportunities independent of explicit company announcements.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+(no updates)
+
+## Declarative Cache Updates
+(no updates)
+
+**Rationale for No Updates:**
+The exploration session's search results were predominantly unproductive—yielding academic papers, marketing content, and generic documents rather than actionable research insights. The valuable learnings about B2B prospect research methodology were already captured in the "Existing procedural knowledge" section provided at the start of the session. 
+
+The key constraint this session revealed is that **practitioner-level research guidance on web searches is scarce**; most indexed content is either academic (peer-reviewed papers) or commercial (marketing/sales tool descriptions). This suggests a research craft lesson: when seeking methodology for B2B prospect research, prioritize industry practitioner communities (LinkedIn, specialized forums, vendor partner networks) over general web search results, as these sources contain more actionable, field-tested techniques.
+
+Since no new transferable strategies or domain facts emerged beyond what was already documented, and the session's primary output was confirming existing research constraints rather than expanding knowledge, the caches remain unchanged. The research task itself was not completed (no JSON array generated), which further suggests that the difficulty of finding Arkema-specific automation data is itself a valid signal about the challenge of B2B prospect intelligence in industrial sectors.

@@ -1,0 +1,50 @@
+{
+  "customer_company": "F5 Distributed Cloud Services",
+  "seller_company": "Telstra",
+  "industry": "",
+  "products": [
+    "Global network infrastructure and connectivity services"
+  ],
+  "story_url": "",
+  "published_date": "2021-12-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Telstra's global network infrastructure solved F5's challenges with regulatory compliance, environmental risks, and network redundancy in Asia Pacific because of Telstra's extensive regional knowledge, owned infrastructure, and ability to meet regulatory requirements, resulting in a more diverse and resilient network backbone.",
+      "Telstra's network rearchitecture solution solved F5's need for improved network capacity and diversity because of Telstra's expertise in designing infrastructure with low latency, high availability, and physical path diversity, ensuring reliability across regions.",
+      "Telstra's technical expertise and consultative approach solved F5's region-specific connectivity challenges because Telstra provided collaborative planning, interim solutions during maintenance, and assistance in addressing outages and repairs.",
+      "Telstra's infrastructure diversity enabled F5 to deliver secure and fast services globally because Telstra broadened infrastructure diversity and ensured resiliency, helping F5 deploy multi-cloud solutions for extraordinary digital experiences."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Telstra's global network infrastructure solved F5's challenges with regulatory compliance, environmental risks, and network redundancy in Asia Pacific because of Telstra's extensive regional knowledge, owned infrastructure, and ability to meet regulatory requirements, resulting in a more diverse and resilient network backbone.",
+        "evidence": [
+          "F5 sought to improve network redundancy and increase network diversity in Asia Pacific by removing isolated infrastructure and potential points of failure within the network.",
+          "Telstra owns a large amount of network infrastructure (PoPs, subsea cables, cable landing stations, etc.), holds licenses to do business, and routinely meets regulatory requirements in most countries in Asia Pacific, stemming from its decades of experience and extensive workforces on the ground."
+        ]
+      },
+      {
+        "summary": "Telstra's network rearchitecture solution solved F5's need for improved network capacity and diversity because of Telstra's expertise in designing infrastructure with low latency, high availability, and physical path diversity, ensuring reliability across regions.",
+        "evidence": [
+          "Telstra helped to rearchitect F5\u2019s network design and backbone to dramatically increase capacity across the Pacific Rim, ensuring the highest levels of diversity and resiliency within the existing subsea cable systems and terrestrial networks.",
+          "This provided low latency, high availability, and physical path diversity across Asia Pacific, the United States, and Australia."
+        ]
+      },
+      {
+        "summary": "Telstra's technical expertise and consultative approach solved F5's region-specific connectivity challenges because Telstra provided collaborative planning, interim solutions during maintenance, and assistance in addressing outages and repairs.",
+        "evidence": [
+          "The Telstra team was instrumental in developing collaborative plans to address outages, repairs, and capacity, as well as providing additional planning assistance and offering interim solutions during scheduled maintenance.",
+          "Telstra\u2019s technical expertise, combined with its agility, consultative approach, and detailed regional knowledge were instrumental in helping F5 navigate some of the Asia Pacific region\u2019s challenges."
+        ]
+      },
+      {
+        "summary": "Telstra's infrastructure diversity enabled F5 to deliver secure and fast services globally because Telstra broadened infrastructure diversity and ensured resiliency, helping F5 deploy multi-cloud solutions for extraordinary digital experiences.",
+        "evidence": [
+          "By broadening infrastructure diversity with Telstra, F5 is able to provide services more quickly and securely to customers around the world.",
+          "Additionally, the deployment gives F5 the network infrastructure capabilities to provide comprehensive multi-cloud solutions aimed at helping their customers deliver extraordinary digital experiences, simplify operations, and digitize their organizations."
+        ]
+      }
+    ]
+  }
+}

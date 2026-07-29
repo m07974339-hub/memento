@@ -1,0 +1,31 @@
+{
+  "I am a BDR at Salesforce. I want to sell Salesforce Products to\nOvation Medical. How should I pitch Sales Cloud, B2B Commerce to Ovation Medical?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Ovation Medical or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "Is Ovation Medical an actively operating healthcare company, and what is their current business model and industry focus?",
+    "What are the specific business challenges and pain points facing Ovation Medical in their healthcare operations, sales, or commerce activities?",
+    "What technology systems and platforms does Ovation Medical currently use for sales, customer management, and e-commerce operations?",
+    "What are the core capabilities and value propositions of Salesforce Sales Cloud for healthcare and medical industry companies?",
+    "What are the core capabilities and value propositions of Salesforce B2B Commerce for companies in the medical and healthcare sector?",
+    "Who are the key decision-makers, executives, and buying committee members at Ovation Medical who would evaluate enterprise CRM and e-commerce solutions?",
+    "What are the typical sales and distribution challenges faced by orthopedic manufacturers that distribute products through thousands of healthcare providers globally?",
+    "What recent business developments, partnerships, growth milestones, or strategic initiatives has Ovation Medical announced in 2023-2024?",
+    "What competitive CRM platforms or e-commerce solutions are commonly used by mid-sized orthopedic and medical device manufacturers in North America?",
+    "What sales process, quote-to-cash, and provider management workflows do medical device manufacturers typically use when managing orders from thousands of healthcare providers?",
+    "What documented customer success stories, case studies, or testimonials exist for Salesforce Sales Cloud implementation at orthopedic or medical bracing device manufacturers?",
+    "What are the typical implementation timelines, costs, and resource requirements for Salesforce Sales Cloud deployment at mid-sized medical device manufacturers?",
+    "How does Salesforce B2B Commerce specifically address consignment inventory management and provider portal needs in the medical bracing industry?",
+    "What specific sales automation features does Salesforce Sales Cloud offer for managing consignment inventory at healthcare provider locations?",
+    "What competitive differentiation advantages does Salesforce offer over standard CRM platforms specifically for medical device manufacturers with global distributor networks?"
+  ],
+  "What are the specific business challenges and pain points facing Ovation Medical in their healthcare operations, sales, or commerce activities?": [
+    "What documented industry trends and operational challenges are orthopedic medical device manufacturers facing in the 2023-2024 period related to sales, distribution, or provider relationships?",
+    "What CRM adoption trends, digital transformation initiatives, or technology modernization efforts are common among orthopedic and medical device companies in the past 3 years?"
+  ],
+  "What are the typical sales and distribution challenges faced by orthopedic manufacturers that distribute products through thousands of healthcare providers globally?": [
+    "What specific inventory tracking and consignment management challenges do medical bracing manufacturers face when managing thousands of healthcare provider locations?",
+    "How do medical device manufacturers typically handle order consolidation, recurring orders, and automated reordering for orthopedic supplies distributed to healthcare providers?"
+  ],
+  "What sales process, quote-to-cash, and provider management workflows do medical device manufacturers typically use when managing orders from thousands of healthcare providers?": [
+    "What are the typical order fulfillment, shipping, and billing complexities for medical bracing products with multiple SKUs and healthcare provider locations?",
+    "What provider portal requirements do healthcare providers expect from medical device manufacturers for ordering orthopedic supplies and tracking inventory?"
+  ]
+}

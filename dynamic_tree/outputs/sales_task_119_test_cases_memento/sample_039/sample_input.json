@@ -1,0 +1,41 @@
+{
+  "customer_company": "PFL Group",
+  "seller_company": "Yamaha",
+  "industry": "",
+  "products": [
+    "Yamaha audio gear - QL5 and QL1 digital mixing consoles, Rio1608-D2 I/O rack units"
+  ],
+  "story_url": "",
+  "published_date": "2019-05-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The Yamaha QL5 and QL1 digital mixing consoles solved the need for an all-in-one, reliable mixing solution for small to medium-sized live events of PFL Group because of their trusted and impressive mixing, processing, and routing capabilities, resulting in enhanced support for corporate events like panel sessions and product launches.",
+      "The Yamaha QL1 mixing consoles solved the inefficiency and setup complexity for corporate meetings at PFL Group because of their compact design, Dan Dugan automixing feature, and wireless microphone integration, resulting in faster, reliable setup and great sound quality.",
+      "The Yamaha Rio1608-D2 I/O rack units solved the need for flexibility and optimal sound quality of PFL Group because of their utilization of Dante network audio protocol, resulting in natural, musical sound and freedom in setup and placement."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The Yamaha QL5 and QL1 digital mixing consoles solved the need for an all-in-one, reliable mixing solution for small to medium-sized live events of PFL Group because of their trusted and impressive mixing, processing, and routing capabilities, resulting in enhanced support for corporate events like panel sessions and product launches.",
+        "evidence": [
+          "The impressive, trusted QL series offers an excellent all-in-one mixing solution for small to medium-sized live events.",
+          "With the new QL series in house, we are now able to support corporate events - such as panel sessions or product launches - even better than before."
+        ]
+      },
+      {
+        "summary": "The Yamaha QL1 mixing consoles solved the inefficiency and setup complexity for corporate meetings at PFL Group because of their compact design, Dan Dugan automixing feature, and wireless microphone integration, resulting in faster, reliable setup and great sound quality.",
+        "evidence": [
+          "Kitted out with wireless microphones, lapel headsets and everything else needed for a fast, reliable set up, these meeting racks are compact, easy to transport and extremely flexible.",
+          "In a very short time, they can be installed and set up to form a complete technical solution for any meeting or breakout session, delivering great sound quality (aided by the QL1\u2019s Dan Dugan automixing) and reassuring the customer with their cast iron reliability."
+        ]
+      },
+      {
+        "summary": "The Yamaha Rio1608-D2 I/O rack units solved the need for flexibility and optimal sound quality of PFL Group because of their utilization of Dante network audio protocol, resulting in natural, musical sound and freedom in setup and placement.",
+        "evidence": [
+          "Rio Series I/O racks employ Dante network audio protocol for exceptional flexibility and freedom in setup and placement, while delivering natural, musical sound that brings out the full sonic potential of mixing consoles and other system components."
+        ]
+      }
+    ]
+  }
+}

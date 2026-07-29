@@ -1,0 +1,29 @@
+{
+  "base_rules": [
+    "First identify the constitutional clause, statute, or legal doctrine at issue in the case.",
+    "Allocate one sub-question to determine the applicable standard of review (e.g., strict scrutiny, rational basis, AEDPA deference).",
+    "Allocate one sub-question to identify relevant precedent cases and their holdings.",
+    "For cases involving statutory interpretation, create a sub-question about legislative text and intent.",
+    "Each sub-question must name the specific legal principle, party, or constitutional provision it investigates."
+  ],
+  "candidate_rules": [],
+  "full_rule_bank": [
+    "First identify the constitutional clause, statute, or legal doctrine at issue in the case.",
+    "Allocate one sub-question to determine the applicable standard of review (e.g., strict scrutiny, rational basis, AEDPA deference).",
+    "Allocate one sub-question to identify relevant precedent cases and their holdings.",
+    "For cases involving statutory interpretation, create a sub-question about legislative text and intent.",
+    "Each sub-question must name the specific legal principle, party, or constitutional provision it investigates."
+  ],
+  "selected_candidate_rule_indices": [],
+  "selected_candidate_rules": [],
+  "selected_rules": [
+    "First identify the constitutional clause, statute, or legal doctrine at issue in the case.",
+    "Allocate one sub-question to determine the applicable standard of review (e.g., strict scrutiny, rational basis, AEDPA deference).",
+    "Allocate one sub-question to identify relevant precedent cases and their holdings.",
+    "For cases involving statutory interpretation, create a sub-question about legislative text and intent.",
+    "Each sub-question must name the specific legal principle, party, or constitutional provision it investigates."
+  ],
+  "selected_rules_text": "- First identify the constitutional clause, statute, or legal doctrine at issue in the case.\n- Allocate one sub-question to determine the applicable standard of review (e.g., strict scrutiny, rational basis, AEDPA deference).\n- Allocate one sub-question to identify relevant precedent cases and their holdings.\n- For cases involving statutory interpretation, create a sub-question about legislative text and intent.\n- Each sub-question must name the specific legal principle, party, or constitutional provision it investigates.",
+  "selection_reason": "",
+  "selection_status": "no_candidate_rules"
+}

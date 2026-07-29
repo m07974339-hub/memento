@@ -1,0 +1,43 @@
+{
+  "customer_company": "A&E Real Estate",
+  "seller_company": "JPMorgan Chase",
+  "industry": "",
+  "products": [
+    "Capital financing"
+  ],
+  "story_url": "",
+  "published_date": "2021-11-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Capital financing solved the challenge of refinancing and preserving affordable housing units for A&E Real Estate because of JPMorgan Chase's provision of $600 million in financing, ensuring the affordability of 975 units and maintaining 96.5% of the property as affordable.",
+      "Capital financing solved the problem of maintaining long-term affordability for diverse income brackets in Riverton Square because of a regulatory agreement ensuring affordability for income levels at 60%, 80%, and 125% of area median income.",
+      "Capital financing addressed the historical inequity of housing discrimination in East Harlem because the financing preserved Riverton Square, originally constructed to provide housing to predominantly Black families as an alternative to discriminatory housing projects."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Capital financing solved the challenge of refinancing and preserving affordable housing units for A&E Real Estate because of JPMorgan Chase's provision of $600 million in financing, ensuring the affordability of 975 units and maintaining 96.5% of the property as affordable.",
+        "evidence": [
+          "JPMorgan Chase, through the Corporate & Investment Bank, provided $600 million of financing to A&E Real Estate to facilitate the refinancing and preservation of a portfolio of 53 rent-regulated residential buildings comprising 3,531 rental units located in high-cost areas throughout the Manhattan, Brooklyn, Queens and Bronx boroughs of New York City.",
+          "Riverton Square is subject to a regulatory agreement to maintain 975 affordable units (79% of the property), which ensures long term affordability at the complex.",
+          "As of October 2021, 96.5% of the property was classified as affordable."
+        ]
+      },
+      {
+        "summary": "Capital financing solved the problem of maintaining long-term affordability for diverse income brackets in Riverton Square because of a regulatory agreement ensuring affordability for income levels at 60%, 80%, and 125% of area median income.",
+        "evidence": [
+          "The agreement establishes that as leases expire on the units, they remain affordable to various income brackets (60%, 80% and 125% of area median income)."
+        ]
+      },
+      {
+        "summary": "Capital financing addressed the historical inequity of housing discrimination in East Harlem because the financing preserved Riverton Square, originally constructed to provide housing to predominantly Black families as an alternative to discriminatory housing projects.",
+        "evidence": [
+          "The largest single property in the portfolio is the 1,229-unit Riverton Square complex in East Harlem.",
+          "Originally constructed in the 1940s, the development provided an alternative to the many housing projects that discriminated against non-White residents that were built in the same period.",
+          "As such, it provided housing opportunities to predominantly Black families and represents the storied history of the Black community in New York."
+        ]
+      }
+    ]
+  }
+}

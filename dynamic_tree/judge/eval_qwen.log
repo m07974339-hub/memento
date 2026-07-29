@@ -1,0 +1,402 @@
+nohup: ignoring input
+
+======================================================================
+  SCORING: method=memento  judge=qwen
+======================================================================
+Loaded 119 samples for memento
+[QwenManager] Created shared backend pool with 1 instance(s): http://localhost:8000/v1 | strategy=least_inflight
+  sample_005: avg_score=2.33
+  sample_019: avg_score=4.00
+  sample_011: avg_score=1.75
+  sample_010: avg_score=2.75
+  sample_004: avg_score=1.83
+  sample_015: avg_score=2.67
+  sample_025: avg_score=1.40
+  sample_027: avg_score=1.17
+  sample_007: avg_score=1.25
+  sample_013: avg_score=2.67
+  sample_006: avg_score=0.00
+  sample_008: avg_score=3.00
+  sample_029: avg_score=0.20
+  sample_016: avg_score=2.00
+  sample_022: avg_score=1.62
+  sample_003: avg_score=2.00
+  sample_002: avg_score=3.60
+  sample_012: avg_score=2.33
+  sample_018: avg_score=1.40
+  sample_009: avg_score=0.33
+  sample_000: avg_score=2.00
+  sample_017: avg_score=3.38
+  sample_014: avg_score=3.00
+  sample_021: avg_score=1.83
+  sample_024: avg_score=0.83
+  sample_020: avg_score=0.50
+  sample_026: avg_score=2.00
+  sample_023: avg_score=1.75
+  sample_001: avg_score=1.40
+  sample_028: avg_score=3.50
+  sample_031: avg_score=3.80
+  sample_030: avg_score=2.17
+  sample_032: avg_score=4.17
+  sample_039: avg_score=3.00
+  sample_040: avg_score=1.83
+  sample_036: avg_score=1.80
+  sample_034: avg_score=2.40
+  sample_035: avg_score=1.40
+  sample_049: avg_score=2.50
+  sample_041: avg_score=2.50
+  sample_042: avg_score=2.50
+  sample_033: avg_score=1.86
+  sample_055: avg_score=1.40
+  sample_046: avg_score=1.83
+  sample_038: avg_score=2.33
+  sample_037: avg_score=4.40
+  sample_054: avg_score=1.83
+  sample_048: avg_score=2.67
+  sample_044: avg_score=3.00
+  sample_043: avg_score=1.00
+  sample_051: avg_score=3.00
+  sample_045: avg_score=2.60
+  sample_057: avg_score=2.40
+  sample_050: avg_score=1.67
+  sample_056: avg_score=1.25
+  sample_052: avg_score=2.60
+  sample_058: avg_score=4.00
+  sample_047: avg_score=2.75
+  sample_061: avg_score=2.40
+  sample_059: avg_score=3.50
+  sample_053: avg_score=2.60
+  sample_060: avg_score=1.80
+  sample_067: avg_score=2.25
+  sample_072: avg_score=1.60
+  sample_065: avg_score=2.67
+  sample_062: avg_score=1.67
+  sample_069: avg_score=0.25
+  sample_078: avg_score=2.00
+  sample_068: avg_score=2.40
+  sample_064: avg_score=2.00
+  sample_066: avg_score=0.80
+  sample_063: avg_score=2.00
+  sample_070: avg_score=2.80
+  sample_073: avg_score=1.00
+  sample_076: avg_score=1.00
+  sample_081: avg_score=2.33
+  sample_079: avg_score=3.25
+  sample_080: avg_score=2.00
+  sample_071: avg_score=3.00
+  sample_082: avg_score=2.20
+  sample_088: avg_score=1.60
+  sample_087: avg_score=2.25
+  sample_085: avg_score=4.00
+  sample_074: avg_score=0.67
+  sample_090: avg_score=2.60
+  sample_084: avg_score=2.00
+  sample_107: avg_score=0.00
+  sample_086: avg_score=3.25
+  sample_089: avg_score=2.00
+  sample_075: avg_score=3.00
+  sample_083: avg_score=1.80
+  sample_099: avg_score=0.00
+  sample_095: avg_score=1.80
+  sample_106: avg_score=4.00
+  sample_091: avg_score=3.60
+  sample_096: avg_score=2.60
+  sample_092: avg_score=2.67
+  sample_097: avg_score=0.57
+  sample_077: avg_score=1.00
+  sample_104: avg_score=3.75
+  sample_093: avg_score=1.25
+  sample_094: avg_score=1.50
+  sample_113: avg_score=4.60
+  sample_100: avg_score=1.60
+  sample_101: avg_score=3.25
+  sample_114: avg_score=3.75
+  sample_098: avg_score=4.40
+  sample_115: avg_score=0.00
+  sample_108: avg_score=3.33
+  sample_109: avg_score=2.40
+  sample_110: avg_score=2.40
+  sample_103: avg_score=4.67
+  sample_105: avg_score=2.67
+  sample_111: avg_score=3.75
+  sample_102: avg_score=0.67
+  sample_112: avg_score=4.00
+  sample_118: avg_score=2.00
+  sample_117: avg_score=1.67
+  sample_116: avg_score=2.20
+
+======================================================================
+  DONE: memento × qwen
+  Scored: 119/119 | Errors: 0 | Empty: 0
+  Avg score: 2.2347 | Avg coverage: 0.4469
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/memento_qwen_scores.json
+======================================================================
+
+
+======================================================================
+  SCORING: method=react  judge=qwen
+======================================================================
+Loaded 119 samples for react
+  (35 samples have empty predictions → auto-scored as 0)
+[QwenManager] Reusing shared backend pool with 1 instance(s): http://localhost:8000/v1 | strategy=least_inflight
+  sample_000: avg_score=0.00
+  sample_014: avg_score=0.00
+  sample_009: avg_score=0.00
+  sample_029: avg_score=0.00
+  sample_025: avg_score=0.00
+  sample_005: avg_score=0.00
+  sample_020: avg_score=0.00
+  sample_010: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_034: avg_score=0.00
+  sample_002: avg_score=0.00
+  sample_003: avg_score=0.00
+  sample_004: avg_score=0.00
+  sample_015: avg_score=0.00
+  sample_007: avg_score=0.00
+  sample_018: avg_score=0.00
+  sample_031: avg_score=1.20
+  sample_046: avg_score=0.00
+  sample_011: avg_score=3.00
+  sample_048: avg_score=0.00
+  sample_024: avg_score=0.50
+  sample_050: avg_score=0.00
+  sample_026: avg_score=1.00
+  sample_052: avg_score=0.00
+  sample_053: avg_score=0.00
+  sample_054: avg_score=0.00
+  sample_016: avg_score=2.20
+  sample_023: avg_score=0.50
+  sample_032: avg_score=3.00
+  sample_013: avg_score=1.67
+  sample_035: avg_score=1.20
+  sample_001: avg_score=1.40
+  sample_028: avg_score=0.00
+  sample_006: avg_score=1.80
+  sample_036: avg_score=1.40
+  sample_064: avg_score=0.00
+  sample_065: avg_score=0.00
+  sample_066: avg_score=0.00
+  sample_012: avg_score=1.50
+  sample_039: avg_score=3.00
+  sample_037: avg_score=1.00
+  sample_070: avg_score=0.00
+  sample_019: avg_score=1.67
+  sample_021: avg_score=0.67
+  sample_022: avg_score=0.12
+  sample_008: avg_score=2.17
+  sample_033: avg_score=2.29
+  sample_076: avg_score=0.00
+  sample_027: avg_score=0.00
+  sample_078: avg_score=0.00
+  sample_017: avg_score=2.50
+  sample_040: avg_score=2.00
+  sample_049: avg_score=0.00
+  sample_058: avg_score=5.00
+  sample_083: avg_score=0.00
+  sample_044: avg_score=1.33
+  sample_085: avg_score=0.00
+  sample_086: avg_score=0.00
+  sample_056: avg_score=0.00
+  sample_041: avg_score=1.00
+  sample_038: avg_score=2.33
+  sample_090: avg_score=0.00
+  sample_091: avg_score=0.00
+  sample_043: avg_score=1.20
+  sample_047: avg_score=1.75
+  sample_094: avg_score=0.00
+  sample_095: avg_score=0.00
+  sample_059: avg_score=2.25
+  sample_045: avg_score=0.80
+  sample_072: avg_score=0.20
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+  sample_074: avg_score=1.00
+  sample_102: avg_score=0.00
+  sample_042: avg_score=0.50
+  sample_062: avg_score=2.50
+  sample_105: avg_score=0.00
+  sample_061: avg_score=1.20
+  sample_060: avg_score=1.40
+  sample_063: avg_score=1.33
+  sample_075: avg_score=0.00
+  sample_082: avg_score=0.20
+  sample_069: avg_score=1.75
+  sample_079: avg_score=2.25
+  sample_084: avg_score=1.00
+  sample_089: avg_score=0.00
+  sample_115: avg_score=0.00
+  sample_073: avg_score=0.20
+  sample_051: avg_score=2.00
+  sample_104: avg_score=0.00
+  sample_068: avg_score=0.00
+  sample_071: avg_score=0.00
+  sample_057: avg_score=1.60
+  sample_096: avg_score=0.60
+  sample_103: avg_score=0.00
+  sample_081: avg_score=2.00
+  sample_067: avg_score=1.00
+  sample_080: avg_score=1.67
+  sample_077: avg_score=2.25
+  sample_092: avg_score=0.50
+  sample_097: avg_score=1.29
+  sample_098: avg_score=1.80
+  sample_101: avg_score=0.75
+  sample_109: avg_score=1.60
+  sample_088: avg_score=1.80
+  sample_093: avg_score=1.25
+  sample_112: avg_score=1.25
+  sample_111: avg_score=2.00
+  sample_107: avg_score=1.25
+  sample_110: avg_score=1.80
+  sample_108: avg_score=2.33
+  sample_106: avg_score=3.50
+  sample_117: avg_score=3.00
+  sample_113: avg_score=2.40
+  sample_087: avg_score=2.00
+  sample_118: avg_score=1.20
+  sample_114: avg_score=2.00
+  sample_116: avg_score=0.60
+  sample_055: avg_score=0.00
+
+======================================================================
+  DONE: react × qwen
+  Scored: 119/119 | Errors: 0 | Empty: 35
+  Avg score: 0.9110 | Avg coverage: 0.1822
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_qwen_scores.json
+======================================================================
+
+
+======================================================================
+  SCORING: method=react_qr  judge=qwen
+======================================================================
+Loaded 119 samples for react_qr
+  (42 samples have empty predictions → auto-scored as 0)
+[QwenManager] Reusing shared backend pool with 1 instance(s): http://localhost:8000/v1 | strategy=least_inflight
+  sample_025: avg_score=0.00
+  sample_042: avg_score=0.00
+  sample_035: avg_score=0.00
+  sample_029: avg_score=0.00
+  sample_003: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_017: avg_score=0.00
+  sample_024: avg_score=0.00
+  sample_015: avg_score=0.00
+  sample_004: avg_score=0.00
+  sample_005: avg_score=0.00
+  sample_010: avg_score=0.00
+  sample_033: avg_score=0.00
+  sample_013: avg_score=0.00
+  sample_009: avg_score=0.00
+  sample_008: avg_score=0.00
+  sample_045: avg_score=0.00
+  sample_018: avg_score=0.80
+  sample_040: avg_score=0.00
+  sample_002: avg_score=1.20
+  sample_026: avg_score=2.60
+  sample_032: avg_score=2.17
+  sample_011: avg_score=1.00
+  sample_019: avg_score=2.33
+  sample_016: avg_score=1.40
+  sample_034: avg_score=2.20
+  sample_055: avg_score=0.00
+  sample_044: avg_score=1.50
+  sample_014: avg_score=2.33
+  sample_058: avg_score=0.00
+  sample_021: avg_score=1.50
+  sample_012: avg_score=0.83
+  sample_007: avg_score=2.75
+  sample_043: avg_score=1.60
+  sample_063: avg_score=0.00
+  sample_064: avg_score=0.00
+  sample_065: avg_score=0.00
+  sample_027: avg_score=1.83
+  sample_067: avg_score=0.00
+  sample_031: avg_score=1.80
+  sample_041: avg_score=2.25
+  sample_070: avg_score=0.00
+  sample_071: avg_score=0.00
+  sample_072: avg_score=0.00
+  sample_073: avg_score=0.00
+  sample_000: avg_score=2.33
+  sample_075: avg_score=0.00
+  sample_076: avg_score=0.00
+  sample_001: avg_score=2.20
+  sample_020: avg_score=1.33
+  sample_037: avg_score=3.80
+  sample_006: avg_score=3.40
+  sample_036: avg_score=1.20
+  sample_054: avg_score=0.00
+  sample_083: avg_score=0.00
+  sample_028: avg_score=0.00
+  sample_085: avg_score=0.00
+  sample_086: avg_score=0.00
+  sample_039: avg_score=0.00
+  sample_088: avg_score=0.00
+  sample_089: avg_score=0.00
+  sample_023: avg_score=1.25
+  sample_091: avg_score=0.00
+  sample_046: avg_score=1.67
+  sample_049: avg_score=0.00
+  sample_038: avg_score=1.83
+  sample_022: avg_score=3.00
+  sample_059: avg_score=2.25
+  sample_060: avg_score=3.00
+  sample_052: avg_score=1.40
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+  sample_074: avg_score=1.67
+  sample_102: avg_score=0.00
+  sample_103: avg_score=0.00
+  sample_104: avg_score=0.00
+  sample_047: avg_score=2.50
+  sample_050: avg_score=0.17
+  sample_107: avg_score=0.00
+  sample_078: avg_score=1.67
+  sample_056: avg_score=1.00
+  sample_110: avg_score=0.00
+  sample_066: avg_score=1.80
+  sample_068: avg_score=0.00
+  sample_051: avg_score=2.50
+  sample_048: avg_score=2.50
+  sample_053: avg_score=1.60
+  sample_116: avg_score=0.00
+  sample_061: avg_score=1.20
+  sample_077: avg_score=1.75
+  sample_069: avg_score=2.50
+  sample_084: avg_score=1.25
+  sample_092: avg_score=1.83
+  sample_062: avg_score=1.83
+  sample_095: avg_score=1.40
+  sample_093: avg_score=1.25
+  sample_057: avg_score=1.80
+  sample_097: avg_score=2.00
+  sample_082: avg_score=1.40
+  sample_115: avg_score=0.00
+  sample_079: avg_score=1.50
+  sample_094: avg_score=1.17
+  sample_090: avg_score=1.20
+  sample_087: avg_score=2.50
+  sample_098: avg_score=2.20
+  sample_080: avg_score=2.00
+  sample_114: avg_score=1.25
+  sample_096: avg_score=1.00
+  sample_117: avg_score=0.00
+  sample_108: avg_score=2.33
+  sample_106: avg_score=3.50
+  sample_081: avg_score=1.67
+  sample_105: avg_score=1.00
+  sample_111: avg_score=2.25
+  sample_113: avg_score=1.60
+  sample_118: avg_score=1.20
+  sample_109: avg_score=1.60
+  sample_112: avg_score=4.25
+  sample_101: avg_score=0.50
+
+======================================================================
+  DONE: react_qr × qwen
+  Scored: 119/119 | Errors: 0 | Empty: 42
+  Avg score: 1.0513 | Avg coverage: 0.2103
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_qr_qwen_scores.json
+======================================================================
+

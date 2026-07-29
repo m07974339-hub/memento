@@ -1,0 +1,58 @@
+{
+  "customer_company": "STW Group",
+  "seller_company": "Palo Alto Networks",
+  "industry": "",
+  "products": [
+    "PA-5020 next-generation firewall, PA-5000 Series next-generation firewalls"
+  ],
+  "story_url": "",
+  "published_date": "2013-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The Palo Alto Networks PA-5020 next-generation firewall solved the inability to handle increased bandwidth requirements of STW Group because of its high-performance threat prevention and capability to accommodate 300Mb throughput, resulting in seamless handling of their upgraded internet link.",
+      "The Palo Alto Networks PA-5020 next-generation firewall solved the issue of inadequate threat detection and prevention at STW Group because of its granular application control and integrated threat prevention capabilities.",
+      "The Palo Alto Networks PA-5020 next-generation firewall solved the user productivity and visibility issues caused by legacy IPS at STW Group because of its ability to integrate with directory systems and provide uninterrupted visibility into applications without user downtime.",
+      "The Palo Alto Networks PA-5020 next-generation firewall solved the lack of business intelligence and planning capabilities for STW Group because of its deep visibility and detailed logging functionality, resulting in actionable insights for planning and reporting.",
+      "The Palo Alto Networks PA-5020 next-generation firewall solved STW Group\u2019s inability to enforce user-specific application policies because of its integration with Active Directory and unmatched granular control tied to user identity."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The Palo Alto Networks PA-5020 next-generation firewall solved the inability to handle increased bandwidth requirements of STW Group because of its high-performance threat prevention and capability to accommodate 300Mb throughput, resulting in seamless handling of their upgraded internet link.",
+        "evidence": [
+          "\u2018The problem was that our legacy firewall was experiencing limitations with our old, lower-bandwidth link, so there was no way it was going to handle moving to a link that was six times the capacity.\u2019",
+          "\u2018With our throughput moving from 50Mb to 300Mb, high-performance threat prevention is also a clear benefit, helping us to maintain strong security procedures and policies.\u2019"
+        ]
+      },
+      {
+        "summary": "The Palo Alto Networks PA-5020 next-generation firewall solved the issue of inadequate threat detection and prevention at STW Group because of its granular application control and integrated threat prevention capabilities.",
+        "evidence": [
+          "\u2018In addition to finding a solution that could accommodate greater bandwidth, Ceglarek and team was also finding that the legacy firewall\u2019s Intrusion Prevention System (IPS) capabilities were lacking.\u2019",
+          "\u2018The PA-5000 Series enables businesses to accurately identify and control applications by user, scan content to stop threats, and prevent data leakage \u2013 all with a single network device.\u2019"
+        ]
+      },
+      {
+        "summary": "The Palo Alto Networks PA-5020 next-generation firewall solved the user productivity and visibility issues caused by legacy IPS at STW Group because of its ability to integrate with directory systems and provide uninterrupted visibility into applications without user downtime.",
+        "evidence": [
+          "\u2018Whenever we switched it (IPS) on, there was a very noticeable impact on the network and it slowed key applications to a point where it was having a negative effect on the business.\u2019",
+          "\u2018What we love about the Palo Alto Networks next-generation firewall is the fact it integrates with our directory system and transparently gathers the intelligence we need, without users having to face downtime or move away from their computers.\u2019"
+        ]
+      },
+      {
+        "summary": "The Palo Alto Networks PA-5020 next-generation firewall solved the lack of business intelligence and planning capabilities for STW Group because of its deep visibility and detailed logging functionality, resulting in actionable insights for planning and reporting.",
+        "evidence": [
+          "\u2018We are now able to gain clear business intelligence and insights that we can use for planning and development of new systems and strategies thanks to the deep visibility the PA-5020 provides.\u2019",
+          "\u2018The ease of policy creation and detailed logging functionality integrated with the Palo Alto Networks next-generation firewall have been a great help in locking down the policies required for our business.\u2019"
+        ]
+      },
+      {
+        "summary": "The Palo Alto Networks PA-5020 next-generation firewall solved STW Group\u2019s inability to enforce user-specific application policies because of its integration with Active Directory and unmatched granular control tied to user identity.",
+        "evidence": [
+          "\u2018The Palo Alto Networks PA-5000 Series next-generation firewalls provide granular visibility of threats and better control of Internet applications, with capabilities to isolate and protect data through security policies that are based on the user or group identity from within Active Directory.\u2019",
+          "\u2018The ability to set application policy based on user has also proven beneficial to the STW Group.\u2019"
+        ]
+      }
+    ]
+  }
+}

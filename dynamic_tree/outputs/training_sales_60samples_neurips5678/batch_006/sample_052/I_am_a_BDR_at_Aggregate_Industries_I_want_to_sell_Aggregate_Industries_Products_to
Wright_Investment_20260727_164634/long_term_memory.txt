@@ -1,0 +1,131 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Segment prospects by installed asset age and support horizon to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems) or firmware dependency
+Why it works: Existing equipment age and end-of-support dates are primary drivers of replacement probability; targeting the 12–36 month window or firmware obsolescence allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles or fragmented entities
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between OEM producer and end-user operator when mapping target value propositions
+When to use: When researching capital equipment companies that build machinery for other industries
+Why it works: Manufacturers (producers) and facility operators have distinct CapEx drivers, maintenance strategies, and technical requirements; conflating these leads to misaligned value propositions
+
+Strategy: Interpret absence of public case studies as likely NDA governance rather than absence of contract success
+When to use: Prospecting large enterprise clients in highly regulated sectors where public disclosures are restricted
+Why it works: Competitive sectors intentionally obscure vendor stacks to protect intellectual property; lack of public info is a feature of the market, not a lack of capability
+
+Strategy: Verify commercial relationships versus ownership structures during due diligence on acquired entities
+When to use: Investigating prospects with complex acquisition histories or mixed brand identities
+Why it works: Acquiring entities are frequently mistaken for vendors or partners in market data; manual verification prevents misattribution of commercial capacity and prevents targeting the wrong entity
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+## Declarative Knowledge
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Context: Research on heavy machinery and electronics obsolescence patterns
+
+Fact: B2B buying committees in industrial sectors average 9-10 decision-makers with champion influence holding 59% of purchasing power
+Domain: B2B Industrial Sales Dynamics
+Context: Modern industrial procurement and stakeholder mapping findings
+
+Fact: Industrial sales cycles average 3-9 months with complex technical validation requirements
+Domain: B2B Industrial Sales Process
+Context: Heavy equipment and automation sales research findings
+
+Fact: In regulated manufacturing sectors (automotive, aerospace), compliance documentation and traceability standards are mandatory procurement gates rather than differentiators
+Domain: B2B Manufacturing Compliance Requirements
+Context: Procurement workflow patterns in regulated manufacturing industries
+
+Fact: Facility decision-making in construction materials procurement typically involves operational leaders initiating decisions and financial leaders approving CapEx
+Domain: Construction Industry Buying Committee Structure
+Context: Analysis of construction materials procurement decision flows
+
+Fact: Regulatory transitions (stricter building codes) create opportunities for higher-performance product adoption as legacy buildings must upgrade to comply
+Domain: Regulatory Impact on Building Materials Market
+Context: Danish building code BR18 analysis and retrofit barrier identification
+
+Fact: The distinction between purchasing renewable energy and improving building envelope efficiency is meaningful to facility decision-makers
+Domain: Energy Efficiency vs. Green Energy Procurement
+Context: Research on corporate sustainability claim specificity
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+I have learned that research into corporate entities must account for the fragmentation of brand names across different jurisdictions and legal structures, as a single name often refers to multiple distinct companies with vastly different operational profiles.
+
+I have learned that search results frequently conflate modern commercial entities with historical figures or unrelated legacy innovations, creating false causal links that must be verified against specific timelines and geographic footprints.
+
+I have learned that product nomenclature often suffers from historical drift or user conflation, where generic descriptive terms or misremembered names become the primary search identifiers even when the actual proprietary brand names have changed ownership or evolved.
+
+I have learned that technical performance metrics such as thermal conductivity, density ranges, and structural strength are highly dependent on the specific raw material composition and manufacturing process, requiring verification of the exact proprietary brand before applying general industry standards.
+
+I have learned that public records for corporate procurement and supply chain data are inherently limited, often revealing only the top-level company structure while obscuring the actual material sourcing channels which are frequently mediated by intermediate tiers like main contractors or ready-mix providers.
+
+I have learned that identifying a company's operational role requires analyzing its specific SIC codes or industry classifications to distinguish between passive asset holders and active developers, as this distinction fundamentally dictates their direct engagement with material suppliers.
+
+I have learned that the absence of documented supplier relationships in public records is often a result of the B2B procurement hierarchy rather than a lack of commercial activity, with major material contracts typically held by Tier 1 contractors or ready-mix providers rather than the end-project owner.
+
+I have learned that product ownership can shift significantly over time due to mergers, acquisitions, and divestments, meaning that historical technical data or case studies may no longer apply to the current owner of the brand or the product line.
+
+I have learned that technical performance data attributed to a specific product name (such as acoustic or thermal metrics) is often proprietary to a specific manufacturer and cannot be generalized to all products using similar aggregate types or names.
+
+I have learned that the economic justification for premium construction materials often relies on systemic efficiencies like reduced structural loads and logistical savings rather than direct material cost reductions, requiring a holistic value analysis rather than a unit-price comparison.
+
+I have learned that specific application performance (such as thermal insulation versus thermal transfer) dictates regulatory compliance strategies, and selecting the wrong material type for a specific function can lead to specification failures even if the general material category is suitable.
+
+I have learned that regulatory frameworks are structured in specific ways (Parts, Schedules) rather than generic sections, and assuming the existence of specific regulatory citations is a common error that can undermine the credibility of any compliance-based proposal.
+
+I have learned that decision-making authority in large organizational structures is distributed across strategic, operational, and technical layers, with capital expenditure approval following a tiered workflow based on value thresholds rather than a single point of contact.
+
+I have learned that internal procurement workflows for maintenance and replacement are often driven by long-term asset management plans and funding cycles, meaning that immediate need signals may be absent until a specific budget window opens.
+
+I have learned that industry trends regarding asset lifecycles and regulatory transitions can serve as a reliable proxy for identifying replacement needs in sectors where specific tender data or internal pain points are confidential.
+
+I have learned that distinguishing between the raw material source (such as fly ash versus expanded clay) is critical for defining sustainability value propositions, as the environmental benefit varies significantly based on the specific manufacturing input.
+
+I have learned that the distinction between a brand's historical identity and its current market positioning is vital when synthesizing competitive intelligence, as legacy data may refer to a product now owned and marketed by a different entity.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Treat academic literature on sales and knowledge management as having a significant obsolescence lag; prioritize practitioner-led sources for current tactical applications.
+When to use: When researching modern B2B sales methodologies, prospecting frameworks, or intelligence gathering techniques.
+Why it works: Search results for "sales prospecting research framework methodology intelligence gathering 2024" returned papers from 2012-2017, indicating theoretical content is outdated compared to market reality.
+
+Strategy: When specific search queries for research methodologies yield no indexed results, treat the absence of documentation as a signal that the process is likely proprietary or tacit rather than non-existent.
+When to use: When investigating validation techniques, quality assessment frameworks, or niche research protocols where no immediate public documentation appears.
+Why it works: Queries for "B2B prospect research validation triangulation methodology" returned no promising result cards, confirming that high-level research craft is often unindexed or protected information.
+
+## Declarative Cache Updates
+
+Fact: Academic and public literature on B2B sales methodologies typically lags behind practical industry adoption by 7-10 years.
+Domain: B2B Sales Methodology Lifecycle
+Source context: Step 2 and 3 search results returned scholarly articles dated 2012-2017 despite queries targeting 2024-2025 best practices.
+
+Fact: Advanced B2B research validation methodologies are rarely published as standardized public best practices.
+Domain: B2B Sales Intelligence Operations
+Source context: Step 1 search for "B2B prospect research validation triangulation methodology" returned no result cards, indicating this knowledge is not part of the public indexed information ecosystem.

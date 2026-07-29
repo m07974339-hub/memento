@@ -1,0 +1,42 @@
+{
+  "customer_company": "Telkomsel",
+  "seller_company": "Wipro",
+  "industry": "",
+  "products": [
+    "Wipro Customer Campaign Management solution"
+  ],
+  "story_url": "",
+  "published_date": "2021-04-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Wipro Customer Campaign Management solution solved the challenge of limited personalization and scalability in Telkomsel's marketing campaigns because of its real-time personalized campaigns with multistage, multichannel capabilities, resulting in enhanced subscriber experience and better contextual services.",
+      "Wipro Customer Campaign Management solution solved Telkomsel's need for improved campaign delivery across its vast customer base because of its ability to train the CMS system for better predictions, resulting in gaining the trust of business leaders in the model's effectiveness.",
+      "Wipro Customer Campaign Management solution addressed Telkomsel's need to digitize and contextualize its customer engagement by enabling dynamic segmentation and offers, allowing Telkomsel to adapt to individual customer preferences in real time."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Wipro Customer Campaign Management solution solved the challenge of limited personalization and scalability in Telkomsel's marketing campaigns because of its real-time personalized campaigns with multistage, multichannel capabilities, resulting in enhanced subscriber experience and better contextual services.",
+        "evidence": [
+          "The new campaign management solution has ushered in new capabilities for real-time personalized campaigns, with multistage, multichannel capabilities, and a substantially larger campaign scale.",
+          "Telkomsel is now able to provide multistage campaigns, dynamic segmentation, and dynamic offers to its subscribers in near real time, enhancing the subscriber experience and providing services that are contextual to the individual."
+        ]
+      },
+      {
+        "summary": "Wipro Customer Campaign Management solution solved Telkomsel's need for improved campaign delivery across its vast customer base because of its ability to train the CMS system for better predictions, resulting in gaining the trust of business leaders in the model's effectiveness.",
+        "evidence": [
+          "The primary goal of training the CMS system was to improve campaign delivery across Telkomsel's customer population to better serve the entire customer base.",
+          "This milestone was critical in gaining the trust of business leaders in the model's predictions."
+        ]
+      },
+      {
+        "summary": "Wipro Customer Campaign Management solution addressed Telkomsel's need to digitize and contextualize its customer engagement by enabling dynamic segmentation and offers, allowing Telkomsel to adapt to individual customer preferences in real time.",
+        "evidence": [
+          "Telkomsel has been actively digitizing how it serves/targets its customers.",
+          "Telkomsel is now able to provide multistage campaigns, dynamic segmentation, and dynamic offers to its subscribers in near real time, enhancing the subscriber experience and providing services that are contextual to the individual."
+        ]
+      }
+    ]
+  }
+}

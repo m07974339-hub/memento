@@ -1,0 +1,31 @@
+{
+  "I am a BDR at Sopra Steria. I want to sell Sopra Steria Products to\nLux Airport. How should I pitch SAP S/4HANA to Lux Airport?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Lux Airport or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What ERP or IT systems are currently deployed at Lux Airport, and which vendors or platforms are their incumbent providers?",
+    "What are the specific operational pain points, technology challenges, or process inefficiencies that Lux Airport has publicly identified or experienced in their business operations?",
+    "What strategic business goals, digital transformation initiatives, or compliance requirements has Lux Airport announced for their organizational development?",
+    "Who are the specific decision-makers, stakeholders, or executive leadership at Lux Airport responsible for technology infrastructure and digital transformation purchases?",
+    "What are the core capabilities, industry-specific features, and proven implementation track records of Sopra Steria's SAP S/4HANA solutions for airport or aviation sector clients?",
+    "What are the typical budget cycles, procurement processes, and RFP triggers for airport IT infrastructure projects in Luxembourg and the Greater Region?",
+    "What ERP or IT system implementations have comparable European airports (e.g., Strasbourg, Nancy, Brussels, Frankfurt) recently completed or announced?",
+    "What SAP S/4HANA implementation partners and case studies exist for European airports that can serve as reference benchmarks?",
+    "What data residency and GDPR compliance requirements apply to Luxembourg airport IT infrastructure, and how do they impact cloud/ERP deployment architecture?",
+    "What aviation-specific systems (AODB, passenger information systems, ground handling systems) does Lux Airport need to integrate ERP solutions with?",
+    "What budget allocations or IT infrastructure investments has Lux Airport announced for the 2024-2025 fiscal period?",
+    "How does the 'airport city' commercial development at Lux Airport impact their ERP and enterprise system requirements?",
+    "What are Sopra Steria's specific SAP S/4HANA case studies and implementation track records for airport cargo operations, airfreight logistics, or aviation ground handling specifically?",
+    "What recent tender announcements, RFP releases, or procurement signals has Luxembourg Airport (Lux-Airport) issued in 2023-2024 that would indicate timing for ERP or IT infrastructure evaluation cycles?",
+    "What SAP S/4HANA implementations have completed at European cargo-dominant airports (e.g., Frankfurt, Brussels Cargo, Leipzig, Li\u00e8ge) in the past 5 years, and what were their implementation timelines and outcomes?",
+    "What budget allocation patterns and procurement approval thresholds exist for IT infrastructure investments exceeding \u20ac10M at Luxembourg regional airports, and how does the \u20ac1 Billion modernization program affect IT budget prioritization?"
+  ],
+  "What ERP or IT systems are currently deployed at Lux Airport, and which vendors or platforms are their incumbent providers?": [
+    "What SITA or other airport management systems are commonly used by Luxembourg-sized airports, and can Lux Airport be inferred to use similar vendors?",
+    "What public procurement contracts or vendor relationships has Lux Airport been involved with in recent years that might reveal IT system dependencies?",
+    "What third-party technology service providers or managed service vendors work with Lux Airport based on public service contracts or partnership announcements?",
+    "What ERP software specifically supports cargo logistics and freight management at major European cargo airports (e.g., Lufthansa Cargo Frankfurt, Cargolux Luxembourg hubs, Brussels Cargo), and can Lux Airport's cargo ERP requirements be inferred from these comparable installations?"
+  ],
+  "Who are the specific decision-makers, stakeholders, or executive leadership at Lux Airport responsible for technology infrastructure and digital transformation purchases?": [
+    "What is the typical organizational structure for IT procurement decisions at Luxembourg regional airports, including board involvement levels?",
+    "Are there external IT advisory boards, consultants, or vendor partners that Lux Airport publicly associates with for technology strategic guidance?",
+    "What tender or RFP processes does Lux Airport publicly announce for IT infrastructure that would reveal decision-maker information?"
+  ]
+}

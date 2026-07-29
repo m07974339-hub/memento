@@ -1,0 +1,153 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+Strategy: Distinguish between entity names to avoid ambiguity and misalignment
+When to use: Any prospect research where organization identity affects solution recommendations
+Why it works: Ambiguous entity names lead to misaligned value propositions; verifying legal status prevents pitching the wrong solution
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Understanding a client's specific operational friction points is more critical for value proposition design than general narratives
+Domain: Enterprise Sales / Value Proposition Design
+Context: Revealing the true bottleneck preventing strategic goals from being met is more valuable than the general "digital transformation" narrative
+
+Fact: The "Three-Layer" narrative framework is essential for positioning an integrated offering as a distinct alternative
+Domain: Enterprise Sales / Value Proposition Design
+Context: Countering the "tool-only" limitation by providing a single accountability model
+
+I have learned that in highly regulated or mission-driven sectors, accessibility compliance is not merely a feature requirement but often serves as a structural veto mechanism held by specific functional leaders who can halt projects regardless of cost or strategic urgency.
+
+I have learned that organizations in the nonprofit and public sectors frequently operate under a "Co-production" mandate where end-users (such as the visually impaired) are legally or ethically required as active participants in the testing phase, making the absence of a protocol for direct user involvement a primary disqualifier for vendors.
+
+I have learned that large organizations often utilize a layered approval hierarchy where strategic initiatives are validated by an Economic Buyer (evaluating ROI), a Technical Buyer (evaluating integration and security), and a Functional Gatekeeper (evaluating specific domain compliance), requiring distinct narratives for each tier.
+
+I have learned that the operational definition of "Digital Exclusion" creates a specific procurement driver where legacy manual processes (such as converting print to accessible formats) become the bottleneck that justifies investment in automation or AI, rather than general efficiency needs.
+
+I have learned that in the charity and non-profit sector, public documentation often lacks granular tactical details (such as specific vendor lists or KPIs) because contracts are held under frameworks like G-Cloud or are marked commercial-in-confidence, necessitating alternative research methods like FOI requests or analysis of tender announcements.
+
+I have learned that for organizations relying on third-party ecosystems, the most critical architectural constraint is often "Functional Residency," meaning tools must be built with native accessibility support rather than relying on add-ons, as the procurement process rejects solutions that cannot architecturally meet compliance standards.
+
+I have learned that vendor consolidation is a primary lever for organizations facing funding volatility, as reducing disparate contracts across connectivity, security, and device management allows them to optimize limited resources and increase "impact per pound."
+
+I have learned that when researching complex B2B entities, specific product names can often be hallucinations or conflations of technical acronyms (e.g., mixing hardware modules with software suffixes), requiring verification against actual portfolio structures rather than relying on search snippets.
+
+I have learned that there is a significant gap between a provider's general accessibility statements (for marketing sites) and the technical compliance of their business-grade tools, meaning verified accessibility for employees often requires direct inquiry into API integrations and third-party partner SLAs rather than relying on public documentation.
+
+I have learned that strategic shifts in sector organizations often move from episodic project launches to continuous intensification of pre-existing pillars (such as scaling digital inclusion), requiring sales narratives to align with enduring transformational goals rather than reacting to non-existent discrete events.
+
+I have learned that the absence of public information regarding specific operational gaps or internal inefficiencies does not imply their non-existence, but rather that such data is often derived from sector-wide generalizations or requires direct access to full financial reports to verify.
+
+I have learned that in enterprise security contexts, the ability to pitch remote access capabilities depends on distinguishing between proprietary software features and the underlying infrastructure that enables indirect accessibility support, requiring a verification path that questions specific integration points with assistive technologies.
+
+I have learned that the "Inaccessible by Design" concept is shifting from a reactive testing model to a proactive ecosystem shaping strategy, where organizations invest in test labs to certify emerging technologies (like AI or smart home devices) before they reach the market.
+
+I have learned that for organizations with a "no-app" stance or a reliance on industry giants, the solution is often an integration hub model that leverages built-in APIs of major platforms (like Microsoft or Google) rather than building siloed proprietary tools, changing the value proposition from "custom software" to "ecosystem orchestration."
+
+I have learned that specific operational triggers for technology adoption, such as "Book Hunger" (the gap between content volume and production capacity), can be mapped directly to infrastructure solutions (like eSIM for rapid device provisioning) to accelerate the production pipeline itself.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Validate tool and product claims against actual enterprise implementation documentation, not marketing materials
+When to use: When evaluating technology solutions for B2B enterprise sales, particularly for accessibility or compliance-critical products
+Why it works: The gap between public accessibility statements and actual technical compliance of business-grade tools is significant; verification requires direct inquiry into API integrations and third-party partner SLAs rather than relying on public documentation
+
+Strategy: Map operational constraints to procurement drivers by identifying quantifiable bottlenecks like content production gaps
+When to use: When constructing value propositions around infrastructure or tooling solutions in nonprofit, public, or regulated sectors
+Why it works: Specific operational triggers (such as content volume versus production capacity gaps) can be mapped directly to infrastructure solutions, creating justification narratives that align with existing pain rather than abstract needs
+
+Strategy: Research funding volatility and vendor consolidation patterns as primary discovery levers in nonprofit and public sector opportunities
+When to use: When identifying pain points and timing indicators for enterprise sales in mission-driven or publicly funded organizations
+Why it works: Organizations facing funding volatility typically consolidate disparate contracts to optimize limited resources, making vendor consolidation a reliable procurement driver to identify in research
+
+Strategy: Recognize "accessibility compliance as structural veto" in regulated or mission-driven sectors when evaluating requirements
+When to use: When constructing value propositions for accessibility-critical products in nonprofit, public, or regulated environments
+Why it works: Accessibility compliance is not merely a feature requirement but often serves as a structural veto mechanism held by specific functional leaders who can halt projects regardless of cost or strategic urgency
+
+Strategy: Cross-reference multiple source types when researching public sector and nonprofit entities due to information gaps in public documentation
+When to use: When gathering intelligence on nonprofit, public sector, or regulated industry entities where contracts may be held under frameworks or marked commercial-in-confidence
+Why it works: Public documentation often lacks granular tactical details; alternatives include FOI requests, tender announcements, or analysis of award notices to verify actual operational capabilities
+
+## Declarative Cache Updates
+Fact: Accessibility compliance in regulated sectors often functions as a functional veto point held by specific leaders who can halt projects regardless of cost or strategic urgency
+Domain: Regulated Industries / Compliance Technology / Procurement Strategy
+Context: In highly regulated or mission-driven sectors, accessibility compliance is not merely a feature requirement but a structural gatekeeper that can stop deals before they reach budget discussions
+
+Fact: "Co-production" mandates in nonprofit and public sectors legally or ethically require end-user involvement in testing phases
+Domain: Nonprofit Sector / Public Sector Procurement / User-Centric Design
+Context: Organizations frequently operate under mandates requiring end-users (such as the visually impaired) as active participants in the testing phase, making absence of direct user involvement protocols a primary disqualifier for vendors
+
+Fact: Operational definitions of digital exclusion create specific procurement drivers where legacy manual processes become bottlenecks that justify investment in automation
+Domain: Digital Inclusion / Public Sector Procurement / Technology Justification
+Context: The operational definition of "Digital Exclusion" creates specific procurement drivers where legacy manual processes become the bottleneck that justifies investment, rather than general efficiency needs
+
+Fact: Vendor consolidation is a primary financial optimization lever for organizations facing funding volatility across multiple sectors
+Domain: Enterprise Procurement / Financial Strategy / Budget Management
+Context: Organizations facing funding volatility typically consolidate disparate contracts to optimize limited resources and increase "impact per pound" across connectivity, security, and device management
+
+Fact: Public documentation in charity and nonprofit sectors often lacks granular tactical details because contracts are held under frameworks like G-Cloud or marked commercial-in-confidence
+Domain: Nonprofit Sector / Public Sector Procurement / Market Intelligence
+Context: Contracts are frequently held under frameworks or marked commercial-in-confidence, necessitating alternative research methods like FOI requests or analysis of tender announcements
+
+Fact: Architectural constraints in third-party dependent organizations prioritize native functional residency over add-on solutions
+Domain: Enterprise Architecture / Integration Strategy / Procurement Requirements
+Context: The most critical architectural constraint is often "Functional Residency," meaning tools must be built with native accessibility support rather than relying on add-ons, as procurement processes reject solutions that cannot architecturally meet compliance standards
+
+Fact: Strategic shifts in sector organizations move from episodic project launches to continuous intensification of pre-existing strategic pillars
+Domain: Sector Transformation / Enterprise Strategy / Program Management
+Context: Strategic shifts in sector organizations often move from episodic project launches to continuous intensification of pre-existing pillars (such as scaling digital inclusion), requiring sales narratives to align with enduring transformational goals
+
+Fact: Vendor research on complex B2B entities requires verification of product names and specifications against actual portfolio structures
+Domain: Market Intelligence / Sales Research / Vendor Evaluation
+Context: Specific product names can often be hallucinations or conflations of technical acronyms, requiring verification against actual portfolio structures rather than relying on search snippets

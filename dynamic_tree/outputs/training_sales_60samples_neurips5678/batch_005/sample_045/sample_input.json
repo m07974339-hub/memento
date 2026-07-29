@@ -1,0 +1,58 @@
+{
+  "customer_company": "UD Group",
+  "seller_company": "Docusign",
+  "industry": "",
+  "products": [
+    "eSignature API"
+  ],
+  "story_url": "",
+  "published_date": "2016-07-05",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Docusign eSignature API solved the resource-intensive and compliance-challenged manual contract processes of UD Group's energy brokers because of its digital contract creation and signing capabilities, resulting in significant compliance improvements and faster processing.",
+      "Docusign eSignature API solved the challenge of manual and fragmented quote-to-contract workflows for UD Group because of its fully API-driven integration into their UD Platform, enabling brokers to automate quotes and contracts and send them digitally, resulting in being the first in their industry to offer end-to-end digital signing in the UK.",
+      "Docusign eSignature API solved the inefficiency of generating and managing contracts for UD Group's brokers because of its integration into the UD Platform CRM feature, enabling brokers to automate workflows, perform database lookups, and generate legal contracts electronically.",
+      "Docusign eSignature API solved the complexity of supplier adoption in the energy sector for UD Group because of its early integration and advocacy efforts, leading to adoption by 15 energy suppliers and the majority of the Third-Party Intermediary (TPI) market.",
+      "Docusign eSignature API solved the challenge of scaling and flexibility for UD Group because of its extensible and API-driven architecture, enabling UD Group to create custom workflows and white-labeled solutions for brokers."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Docusign eSignature API solved the resource-intensive and compliance-challenged manual contract processes of UD Group's energy brokers because of its digital contract creation and signing capabilities, resulting in significant compliance improvements and faster processing.",
+        "evidence": [
+          "Prior to integrating the Docusign API, UD Group\u2019s energy brokers would have to physically visit customers, or record their orders over the phone, both of which are very resource-intensive and fraught with compliance issues.",
+          "The big bonus with Docusign, per Paul Hodnett, founder of UD Group, came from a resource perspective on the supplier side, the significant improvement in compliance, and also the speed that TPIs can navigate between processes and contract status at the click of a button."
+        ]
+      },
+      {
+        "summary": "Docusign eSignature API solved the challenge of manual and fragmented quote-to-contract workflows for UD Group because of its fully API-driven integration into their UD Platform, enabling brokers to automate quotes and contracts and send them digitally, resulting in being the first in their industry to offer end-to-end digital signing in the UK.",
+        "evidence": [
+          "With just one developer, they first built an energy-specific CRM system which included their pricing, and then they integrated the Docusign API so that a broker could create a quote and get their contracts all signed digitally.",
+          "Because we built in the Docusign API, we can go from collecting the quote all the way to signing up the customer. And be first in our industry to do that."
+        ]
+      },
+      {
+        "summary": "Docusign eSignature API solved the inefficiency of generating and managing contracts for UD Group's brokers because of its integration into the UD Platform CRM feature, enabling brokers to automate workflows, perform database lookups, and generate legal contracts electronically.",
+        "evidence": [
+          "Performing database lookups and supplying field values to the Docusign eSignature API results in legal contracts being generated and sent electronically, such as the Contract Offer for the Supply of Electricity shown in Figure 6.",
+          "The UD Platform CRM feature is fully white-labeled for energy brokers. And, for those customers with Salesforce or Microsoft Dynamics, UD Group offers a plug-in. Again, this is possible because everything at UD Group is API-based."
+        ]
+      },
+      {
+        "summary": "Docusign eSignature API solved the complexity of supplier adoption in the energy sector for UD Group because of its early integration and advocacy efforts, leading to adoption by 15 energy suppliers and the majority of the Third-Party Intermediary (TPI) market.",
+        "evidence": [
+          "Part of the success of UD Group\u2019s technology solutions required that they encourage all the other suppliers to adopt Docusign as well.",
+          "This has now been adopted by the majority in the Third-Party Intermediary (TPI) market and 15 energy suppliers, including a number of 'the big six.'"
+        ]
+      },
+      {
+        "summary": "Docusign eSignature API solved the challenge of scaling and flexibility for UD Group because of its extensible and API-driven architecture, enabling UD Group to create custom workflows and white-labeled solutions for brokers.",
+        "evidence": [
+          "This is their aim and their philosophy: everything they build is API-driven. They even wrapped the Docusign SOAP API into their own API, effectively creating their own Software Development Kit (SDK).",
+          "Brokers can also create their own custom contract workflow from within the UD Platform CRM feature."
+        ]
+      }
+    ]
+  }
+}

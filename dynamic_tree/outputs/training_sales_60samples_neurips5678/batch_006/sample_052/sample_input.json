@@ -1,0 +1,42 @@
+{
+  "customer_company": "Wright Investments",
+  "seller_company": "Aggregate Industries",
+  "industry": "",
+  "products": [
+    "Lytacrete lightweight concrete"
+  ],
+  "story_url": "",
+  "published_date": "2018-01-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Lytacrete lightweight concrete solved the risk of overloading the existing structure of Wright Investments' high-rise project because of its lightweight composition using Lytag secondary aggregate, reducing the dead load by approximately 7620kN.",
+      "Lytacrete lightweight concrete solved the challenge of costly restructuring for Wright Investments because its lightweight properties eliminated the need for expensive re-structuring works, helping to keep the project on budget and schedule.",
+      "Lytacrete lightweight concrete enabled efficient space utilization in Wright Investments' high-rise project because its reduced weight allowed for smaller columns, beams, and slabs, making room for an additional floor."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Lytacrete lightweight concrete solved the risk of overloading the existing structure of Wright Investments' high-rise project because of its lightweight composition using Lytag secondary aggregate, reducing the dead load by approximately 7620kN.",
+        "evidence": [
+          "The challenge for Wright Investments was to include another floor without overloading the existing structure that was already in place \u2013 no easy feat.",
+          "Helping to revolutionise modern construction, Lytacrete concrete, which is formed using Lytag secondary aggregate, can be up to 50 per cent lighter than traditional comparable materials.",
+          "By using Lytacrete, Wright Investments will be able to reduce the dead load of the construction by approximately 7620kN over normal weight concrete whilst maintaining its structural integrity."
+        ]
+      },
+      {
+        "summary": "Lytacrete lightweight concrete solved the challenge of costly restructuring for Wright Investments because its lightweight properties eliminated the need for expensive re-structuring works, helping to keep the project on budget and schedule.",
+        "evidence": [
+          "Changing the original design plan mid-way through construction is common, but can present a series of challenges for the contractor.",
+          "The use of Lytacrete eliminated the need for expensive re-structuring works to support an additional floor, which most importantly helped keep the project to budget and schedule."
+        ]
+      },
+      {
+        "summary": "Lytacrete lightweight concrete enabled efficient space utilization in Wright Investments' high-rise project because its reduced weight allowed for smaller columns, beams, and slabs, making room for an additional floor.",
+        "evidence": [
+          "Crucially for the project, this has enabled reduced size columns, beams and slabs, allowing greater room the developers to add the additional required floor."
+        ]
+      }
+    ]
+  }
+}

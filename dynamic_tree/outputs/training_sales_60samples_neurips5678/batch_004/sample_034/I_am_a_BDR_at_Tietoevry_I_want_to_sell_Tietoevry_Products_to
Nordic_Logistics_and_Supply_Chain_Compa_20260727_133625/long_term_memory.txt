@@ -1,0 +1,111 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Apply "Elephant" triangulation methodology combining behavioral, internal, and persona data
+When to use: Any enterprise B2B prospecting scenario requiring comprehensive account intelligence
+Why it works: Single-source research creates incomplete picture; triangulating behavior (intent signals), internal strategy (earnings calls, job postings), and persona details (stakeholder profiles) connects the dots between what, why, and who, shortening sales cycles and increasing conversion
+
+Strategy: Map full stakeholder ecosystem across multiple departments before engagement
+When to use: Any enterprise B2B sale involving budget, technical implementation, or operational impact
+Why it works: Enterprise purchases require buy-in from 6-10 decision-makers; selling to only one role creates deal vulnerability if they leave or lack authority; multi-threading reduces risk of engagement failure
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: 57% of B2B buying process completes before rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement
+
+Fact: Modern high-consideration B2B purchases typically involve a "Buying Group" of 9 to 10 internal stakeholders working together
+Domain: B2B Buying Committee Dynamics / Europe Market Context
+Context: 2024 European B2B Buyer Experience Report and Buying Groups methodology analysis
+
+Fact: The buying champion holds 59% of purchasing power and typically makes 97% of their decision before the committee fully forms
+Domain: B2B Buying Committee Dynamics
+Context: ABM and sales research on stakeholder influence patterns
+
+Fact: Infrastructure information about private companies' technology stacks is rarely publicly available through general web search
+Domain: Prospecting and Intelligence Gathering
+Context: Failed search attempts to identify prospect technology infrastructure
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Vendor partnerships in industrial sectors often evolve from single-project implementations into multi-year managed service engagements encompassing broader infrastructure
+Domain: Enterprise Technology Services Contracts
+Context: Patterns in industrial sector vendor engagement evolution
+
+Fact: Structural friction in legacy modernization stems from interoperability gaps between critical systems and new digital platforms, not just outdated technology
+Domain: Enterprise System Modernization Challenges
+Context: IT infrastructure and digital transformation industry patterns
+
+I have learned that generic industry descriptors in search queries often mislead research targets, requiring verification against precise legal entity names to avoid investigating defunct organizations or unrelated companies with similar colloquial titles.
+
+I have learned that for large public corporations, specific internal governance structures and decision-making hierarchies are rarely documented in public reports, necessitating a reliance on industry-wide standards to infer the segmentation of authority between operational, technical, and financial leadership roles.
+
+I have learned that in regulated industries, mandatory regulatory shifts often create immediate, urgent infrastructure gaps that are more reliable indicators of vendor needs than explicit public procurement signals or tender announcements.
+
+I have learned that legacy system modernization challenges frequently stem from interoperability friction between outdated standards (like legacy EDI) and modern cloud-native protocols, requiring middleware or integration frameworks rather than simple application replacement.
+
+I have learned that advanced technical capabilities in B2B service firms are often delivered as customized managed service bundles dependent on specific consultant certifications rather than as off-the-shelf, publicly marketed SaaS products with standardized datasheets.
+
+I have learned that the absence of public case studies or named product pages for complex enterprise solutions often indicates a delivery model based on deep, bespoke integration with the client's existing infrastructure rather than a pre-packaged licensing model.
+
+I have learned that technical capabilities within service organizations can be validated indirectly by mapping specific employee skill sets and certifications in professional profiles rather than searching for non-existent product documentation.
+
+I have learned that effective sales narratives for complex infrastructure projects must bridge high-level regulatory mandates with specific technical mechanisms, positioning tools as the direct solution to compliance requirements rather than just operational improvements.
+
+I have learned that the value proposition for 24/7 operational environments should explicitly quantify downtime as a direct cause of supply chain paralysis, framing automation tools in terms of reducing Mean Time to Resolution (MTTR) during peak critical periods.
+
+I have learned that fragmented data silos caused by the mismatch between legacy logistics protocols and modern cloud architectures can be addressed by unified configuration management strategies that map real-time infrastructure states to a single source of truth.
+
+I have learned that sustainability and regulatory directives (like carbon tracking) can be leveraged as strategic entry points for technical solutions by demonstrating how audit trails and repeatable deployment processes directly support compliance and reporting goals.
+
+I have learned that when pitching talent-dependent service solutions, it is critical to explicitly frame the offering as a customized delivery framework to manage expectations regarding integration scope and to distinguish it from "black-box" software licensing.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Use Boolean operators and file-type constraints to filter out social media noise from technical searches
+When to use: When searching for specific infrastructure capabilities or tool stacks where generic terms return marketing/social profiles
+Why it works: General search queries returned primarily Instagram and LinkedIn profiles (Step 1) rather than technical documentation; applying constraints like `site:*.github.com` or `filetype:pdf` prioritizes authoritative technical sources over social metadata.
+
+Strategy: Diversify search sources beyond general web indexers when researching regional markets with fragmented data
+When to use: Investigating business intelligence, registries, or compliance data in non-major markets (e.g., Nordic, DACH) where data silos exist
+Why it works: Global indexers failed to surface relevant Nordic business registries (Step 2 & 3); local domain-specific searches (e.g., `.se`, `.fi`) or specialized industry directories often exist outside the general web index.
+
+## Declarative Cache Updates
+Fact: Regional business intelligence data is frequently siloed within national registries rather than available through global aggregators
+Domain: B2B Market Intelligence
+Source context: Multiple failed search attempts for 'Nordic business registry' and 'Company data API' yielded no usable cards from global engines.
+
+Fact: General web search engines prioritize high-traffic social profiles and marketing pages over technical implementation documentation
+Domain: Information Retrieval / Prospecting
+Source context: Search results for 'modern BDR sales research workflows' were dominated by Instagram and LinkedIn profiles rather than technical case studies or vendor documentation.

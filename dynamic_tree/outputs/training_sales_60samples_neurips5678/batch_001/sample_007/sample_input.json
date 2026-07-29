@@ -1,0 +1,66 @@
+{
+  "customer_company": "StarRez",
+  "seller_company": "Docusign",
+  "industry": "",
+  "products": [
+    "eSignature API"
+  ],
+  "story_url": "",
+  "published_date": "2020-01-08",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The Docusign eSignature API solved the difficulty of securely signing housing agreements for StarRez because of its configurable integration with the StarRez platform, enabling streamlined workflows and document signing automation.",
+      "The Docusign eSignature API solved StarRez's challenge of adapting to COVID-19 disruptions because of its ability to enable rapid creation of new forms and processes for emergency planning, helping institutions manage orderly evacuations and collect critical resident information.",
+      "The Docusign eSignature API solved StarRez's need for greater flexibility in document workflows because of its ability to configure merge fields with SQL statements, allowing custom logic to be applied to data before populating templates.",
+      "The Docusign eSignature API solved the need for real-time contract status updates for StarRez customers because of its API call capabilities that query Docusign for updated contract statuses, improving visibility and document management.",
+      "The Docusign eSignature API solved StarRez's challenge of scaling document signing for diverse customer requirements because of its high configurability, allowing institutions to tailor workflows and seamlessly integrate Docusign templates.",
+      "The Docusign eSignature API solved StarRez's limitations in payment processing during agreement signing because of its potential integration with Docusign Payments, enabling simultaneous deposit collection and contract signing."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The Docusign eSignature API solved the difficulty of securely signing housing agreements for StarRez because of its configurable integration with the StarRez platform, enabling streamlined workflows and document signing automation.",
+        "evidence": [
+          "StarRez Quickly Adapts its Residential Management Platform to Enable Secure eSignatures Using the Docusign eSignature API.",
+          "The StarRez portal is a flexible design that lets customers add widgets (including a Docusign Signature widget) onto a design surface and configure workflows."
+        ]
+      },
+      {
+        "summary": "The Docusign eSignature API solved StarRez's challenge of adapting to COVID-19 disruptions because of its ability to enable rapid creation of new forms and processes for emergency planning, helping institutions manage orderly evacuations and collect critical resident information.",
+        "evidence": [
+          "Using the technology and Docusign integration StarRez had already built, they immediately pivoted to determine how they could help customers with the unprecedented challenges they faced due to COVID-19.",
+          "StarRez dubbed this effort the Emergency Planning Solution, which transformed their platform from being a housing application to a way to collect information from residents that student housing providers can use to make fast and accurate decisions."
+        ]
+      },
+      {
+        "summary": "The Docusign eSignature API solved StarRez's need for greater flexibility in document workflows because of its ability to configure merge fields with SQL statements, allowing custom logic to be applied to data before populating templates.",
+        "evidence": [
+          "The merge fields can be specified as any valid SQL statement.",
+          "The power of allowing SQL is that fields can be concatenated, looked up, or have other logic applied before the value is sent to the Docusign template."
+        ]
+      },
+      {
+        "summary": "The Docusign eSignature API solved the need for real-time contract status updates for StarRez customers because of its API call capabilities that query Docusign for updated contract statuses, improving visibility and document management.",
+        "evidence": [
+          "The StarRez database stores copies of the signed contracts and the status of all contracts; so, using an API call, the platform queries Docusign for updated contract status when the student logs into the platform.",
+          "This enables them to manage their own Docusign templates and billing while configuring their accounts and document workflow within the StarRez platform."
+        ]
+      },
+      {
+        "summary": "The Docusign eSignature API solved StarRez's challenge of scaling document signing for diverse customer requirements because of its high configurability, allowing institutions to tailor workflows and seamlessly integrate Docusign templates.",
+        "evidence": [
+          "The key to StarRez\u2019s flexibility and success is largely due to a high degree of configurability.",
+          "Incorporating eSignatures into a customer\u2019s workflow begins with configuring StarRez\u2019s Docusign Signature widget, which calls the Docusign eSignature API."
+        ]
+      },
+      {
+        "summary": "The Docusign eSignature API solved StarRez's limitations in payment processing during agreement signing because of its potential integration with Docusign Payments, enabling simultaneous deposit collection and contract signing.",
+        "evidence": [
+          "StarRez is evaluating Docusign Payments, which will enable them to collect the deposit payment at the same time as the contract is signed.",
+          "Currently, StarRez uses a payment gateway to process funds transfer, but it is not directly tied to the agreement signing process."
+        ]
+      }
+    ]
+  }
+}

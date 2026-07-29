@@ -1,0 +1,43 @@
+{
+  "customer_company": "Chevron",
+  "seller_company": "Worley",
+  "industry": "",
+  "products": [
+    "Engineering, procurement, construction management (EPCM) services"
+  ],
+  "story_url": "",
+  "published_date": "2021-02-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Worley's EPCM services solved the safety risks and operational inefficiencies of Chevron's hydrofluoric acid alkylation unit because of its modularization approach, minimizing site construction near hazardous areas, resulting in safer operations and no shutdowns during installation.",
+      "Worley's EPCM services solved the problem of extensive rework risks in Chevron's retrofit project because of the high-quality engineering and fabrication of 135 modules, resulting in a weld repair rate of just 0.6%.",
+      "Worley's EPCM services solved the challenge of retrofitting Chevron's existing hydrofluoric acid alkylation unit into the first-ever ISOALKY alkylation unit because of its customized design approach and collaboration with Chevron\u2019s project and scientific teams, resulting in the successful commissioning of the world\u2019s first ISOALKY process unit."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Worley's EPCM services solved the safety risks and operational inefficiencies of Chevron's hydrofluoric acid alkylation unit because of its modularization approach, minimizing site construction near hazardous areas, resulting in safer operations and no shutdowns during installation.",
+        "evidence": [
+          "Hydrofluoric acid alkylation sites require a lot of additional personal protective equipment. As a result, we needed to minimize site construction in and near the existing operating unit, and preferably take it offsite.",
+          "We installed a huge modular pipe rack and lowered it on top of the existing main rack into supports that we had built. It was a very complex operation, all done safely with no shutdown to operations."
+        ]
+      },
+      {
+        "summary": "Worley's EPCM services solved the problem of extensive rework risks in Chevron's retrofit project because of the high-quality engineering and fabrication of 135 modules, resulting in a weld repair rate of just 0.6%.",
+        "evidence": [
+          "The construction teams reduced rework risk mitigation from the schedule based on the high quality of the work in engineering and modules fabrication.",
+          "0.6% weld repair rate in fabrication."
+        ]
+      },
+      {
+        "summary": "Worley's EPCM services solved the challenge of retrofitting Chevron's existing hydrofluoric acid alkylation unit into the first-ever ISOALKY alkylation unit because of its customized design approach and collaboration with Chevron\u2019s project and scientific teams, resulting in the successful commissioning of the world\u2019s first ISOALKY process unit.",
+        "evidence": [
+          "We worked with Chevron to convert the existing hydrofluoric acid alkylation unit into the first-ever ISOALKY alkylation unit. Our scope included pre-FEED, FEED and EPCM and we supported during commissioning and start-up of the unit.",
+          "Being a first-of-its-kind retrofit, it required a \u2018one team approach\u2019 with integrated thinking and close collaboration.",
+          "Commissioning and start-up of the world\u2019s first ISOALKY process unit was announced in April 2021."
+        ]
+      }
+    ]
+  }
+}

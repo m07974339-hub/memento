@@ -1,0 +1,20 @@
+- [SCRAPE] Limit scraping retries to two attempts per URL.
+- [SCRAPE] Treat PDFs as low-priority sources for text extraction.
+- [SCRAPE] If scraping returns timeout errors, treat the URL as inaccessible and select a new one.
+- [SCRAPE] Avoid scraping PDFs unless the snippet explicitly indicates relevant text content is present.
+- [URL] Avoid re-scraping the same URL unless content is incomplete.
+- [URL] Prioritize HTML pages over PDFs for initial content extraction.
+- [URL] If scraping fails on a promising snippet, try a different URL from the same result set.
+- [URL] If a scrape returns empty content, immediately select a different URL from the result set.
+- [URL] Verify document titles and snippets for relevance before scraping.
+- [URL] Prioritize official domains for entity-specific data.
+- [QUERY] Formulate queries using concise natural language and avoid keyword stuffing.
+- [QUERY] Verify entity existence and public documentation before assuming vendor partnerships.
+- [QUERY] Exclude future years from queries unless explicitly searching for planned events.
+- [QUERY] Pivot to industry benchmarks when specific internal metrics are not indexed.
+- [QUERY] Avoid over-quoting common terms or long phrases.
+- [QUERY] If specific product names yield no results, pivot to product categories or parent company offerings.
+- [QUERY] Avoid assuming specific vendor partnerships or procurement details without public evidence.
+- [QUERY] If a search returns zero results after two attempts with different phrasing, consider the information unavailable.
+- [QUERY] Verify acronyms and internal codes against public documentation before searching.
+- [QUERY] Avoid specific dates in queries unless the event is publicly confirmed.

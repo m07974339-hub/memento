@@ -1,0 +1,20 @@
+{
+  "I am a BDR at Trane Technologies. I want to sell Trane Technologies Products to\nFife Creamery. How should I pitch Thermo King Frigoblock FK25RL unit, Thermo King V-800 MAX Spectrum diesel-free refrigeration systems to Fife Creamery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Fife Creamery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core technical specifications, operational constraints, and unique capabilities of the Thermo King Frigoblock FK25RL refrigeration unit?",
+    "What are the core technical specifications, operational constraints, and unique capabilities of the Thermo King V-800 MAX Spectrum diesel-free refrigeration system?",
+    "What refrigeration equipment or incumbent providers are currently utilized by Fife Creamery for their logistics fleet?",
+    "What strategic goals, sustainability mandates, or operational pain points are currently influencing Fife Creamery's procurement strategy?",
+    "What timing indicators, contract expirations, or regulatory deadlines are driving refrigeration asset replacement decisions at Fife Creamery?",
+    "Is Fife Creamery a verified business entity, and what are its company size, location, fleet size, and primary distribution regions?",
+    "What is the correct product line name for Trane Technologies' diesel-free electric refrigeration units currently available for medium-duty commercial vehicles?",
+    "What are the actual correct model numbers and specifications for Trane Technologies/Thermo King refrigeration units compatible with the Thermo King Frigoblock series?",
+    "What are the common refrigeration pain points and cost pressures for US creamery, dairy, and specialty food distribution companies with fleets of 10-100 vehicles?",
+    "What sustainability mandates or regulations in the US dairy/food transportation sector drive refrigeration equipment replacement or upgrade decisions?",
+    "What Trane Technologies or Thermo King customer case studies exist in the food distribution or dairy industry with quantified ROI or operational metrics?",
+    "What are the typical lifecycle costs, fuel savings, and uptime guarantees for diesel-free electric refrigeration units compared to traditional diesel-powered units in food distribution?",
+    "What are the incumbent Thermo King, Carrier, or other major competitors currently serving small-to-medium dairy and specialty food distribution companies in the Pacific Northwest?",
+    "Does Fife Creamery exist under alternative spellings, parent companies, or subsidiary names in US business registries (Dun & Bradstreet, Bloomberg, Crunchbase, state business filings)?",
+    "What are the actual commercially available Trane Technologies/Thermo King diesel-free electric refrigeration units for medium-duty trucks as of 2024-2025, including correct model numbers and specifications?",
+    "What are the correct Thermo King refrigeration unit series names and model numbers currently sold in North America for dairy and food distribution trucks?"
+  ]
+}

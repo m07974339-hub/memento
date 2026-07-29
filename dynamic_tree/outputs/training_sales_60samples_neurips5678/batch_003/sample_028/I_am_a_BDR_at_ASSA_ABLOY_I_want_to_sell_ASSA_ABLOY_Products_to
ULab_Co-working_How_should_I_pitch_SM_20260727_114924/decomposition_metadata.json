@@ -1,0 +1,10 @@
+{
+  "I am a BDR at ASSA ABLOY. I want to sell ASSA ABLOY Products to\nULab Co-working. How should I pitch SMARTair\u00ae Wireless Online access control system to ULab Co-working?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to ULab Co-working or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": {
+    "depth": 0,
+    "prompt_mode": "shared_standard",
+    "child_budget": 5,
+    "raw_child_count": 5,
+    "kept_child_count": 5,
+    "budget_truncated": false
+  }
+}

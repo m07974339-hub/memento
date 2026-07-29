@@ -1,0 +1,1099 @@
+Scoring 6 combination(s): methods=['react_rerank', 'react_qr_rerank'] judges=['qwen', 'gpt5mini', 'gpt4omini']
+
+
+======================================================================
+  SCORING: method=react_rerank  judge=qwen
+======================================================================
+Loaded 119 samples for react_rerank
+  (54 samples have empty predictions → auto-scored as 0)
+[QwenManager] Created shared backend pool with 2 instance(s): http://pluto-prod-anon-neurips-8-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1, http://pluto-prod-anon-neurips-meme-3rvqe4-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | strategy=least_inflight
+  sample_044: avg_score=0.00
+  sample_009: avg_score=0.00
+  sample_042: avg_score=0.00
+  sample_041: avg_score=0.00
+  sample_024: avg_score=0.00
+  sample_020: avg_score=0.00
+  sample_032: avg_score=0.00
+  sample_036: avg_score=0.00
+  sample_004: avg_score=0.00
+  sample_014: avg_score=0.00
+  sample_047: avg_score=0.00
+  sample_017: avg_score=0.00
+  sample_011: avg_score=0.00
+  sample_037: avg_score=0.00
+  sample_046: avg_score=0.00
+  sample_001: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_002: avg_score=0.00
+  sample_019: avg_score=0.00
+  sample_045: avg_score=0.00
+  sample_018: avg_score=0.00
+  sample_005: avg_score=2.00
+  sample_035: avg_score=0.00
+  sample_040: avg_score=0.00
+  sample_039: avg_score=2.00
+  sample_054: avg_score=0.00
+  sample_003: avg_score=1.00
+  sample_056: avg_score=0.00
+  sample_057: avg_score=0.00
+  sample_023: avg_score=0.88
+  sample_015: avg_score=0.00
+  sample_008: avg_score=1.00
+  sample_038: avg_score=2.00
+  sample_062: avg_score=0.00
+  sample_063: avg_score=0.00
+  sample_043: avg_score=1.40
+  sample_065: avg_score=0.00
+  sample_066: avg_score=0.00
+  sample_067: avg_score=0.00
+  sample_068: avg_score=0.00
+  sample_016: avg_score=1.60
+  sample_031: avg_score=1.80
+  sample_071: avg_score=0.00
+  sample_072: avg_score=0.00
+  sample_013: avg_score=1.33
+  sample_074: avg_score=0.00
+  sample_075: avg_score=0.00
+  sample_076: avg_score=0.00
+  sample_006: avg_score=3.60
+  sample_078: avg_score=0.00
+  sample_033: avg_score=3.86
+  sample_080: avg_score=0.00
+  sample_012: avg_score=1.00
+  sample_048: avg_score=3.00
+  sample_022: avg_score=0.38
+  sample_007: avg_score=3.50
+  sample_025: avg_score=1.80
+  sample_086: avg_score=0.00
+  sample_049: avg_score=1.25
+  sample_088: avg_score=0.00
+  sample_089: avg_score=0.00
+  sample_090: avg_score=0.00
+  sample_091: avg_score=0.00
+  sample_092: avg_score=0.00
+  sample_029: avg_score=1.00
+  sample_094: avg_score=0.00
+  sample_095: avg_score=0.00
+  sample_010: avg_score=3.00
+  sample_097: avg_score=0.00
+  sample_000: avg_score=2.67
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+  sample_058: avg_score=0.00
+  sample_034: avg_score=0.20
+  sample_103: avg_score=0.00
+  sample_026: avg_score=2.00
+  sample_105: avg_score=0.00
+  sample_106: avg_score=0.00
+  sample_027: avg_score=0.83
+  sample_050: avg_score=0.50
+  sample_021: avg_score=1.00
+  sample_052: avg_score=1.00
+  sample_111: avg_score=0.00
+  sample_112: avg_score=0.00
+  sample_028: avg_score=1.50
+  sample_114: avg_score=0.00
+  sample_053: avg_score=0.00
+  sample_070: avg_score=0.00
+  sample_059: avg_score=0.00
+  sample_055: avg_score=0.20
+  sample_104: avg_score=0.00
+  sample_051: avg_score=2.33
+  sample_096: avg_score=0.00
+  sample_069: avg_score=0.25
+  sample_093: avg_score=1.00
+  sample_060: avg_score=2.00
+  sample_081: avg_score=2.00
+  sample_061: avg_score=1.60
+  sample_084: avg_score=0.50
+  sample_116: avg_score=0.00
+  sample_082: avg_score=1.60
+  sample_101: avg_score=2.25
+  sample_079: avg_score=4.00
+  sample_077: avg_score=5.00
+  sample_113: avg_score=1.60
+  sample_085: avg_score=3.20
+  sample_117: avg_score=1.00
+  sample_107: avg_score=2.50
+  sample_098: avg_score=3.20
+  sample_083: avg_score=1.20
+  sample_108: avg_score=1.33
+  sample_115: avg_score=0.60
+  sample_064: avg_score=2.83
+  sample_087: avg_score=2.50
+  sample_110: avg_score=0.60
+  sample_109: avg_score=1.60
+  sample_073: avg_score=1.80
+  sample_118: avg_score=1.60
+  sample_102: avg_score=0.33
+
+======================================================================
+  DONE: react_rerank × qwen
+  Scored: 119/119 | Errors: 0 | Empty: 54
+  Avg score: 0.8044 | Avg coverage: 0.1609
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_rerank_qwen_scores.json
+======================================================================
+
+
+======================================================================
+  SCORING: method=react_rerank  judge=gpt5mini
+======================================================================
+Loaded 119 samples for react_rerank
+  (54 samples have empty predictions → auto-scored as 0)
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_044: avg_score=0.00
+
+
+  sample_045: avg_score=0.00
+  sample_019: avg_score=0.00
+  sample_009: avg_score=0.00[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_018: avg_score=0.00
+
+  sample_002: avg_score=0.00
+  sample_001: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_020: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+  sample_004: avg_score=0.00
+  sample_014: avg_score=0.00
+  sample_024: avg_score=0.00
+  sample_011: avg_score=0.00
+  sample_037: avg_score=0.00
+  sample_017: avg_score=0.00
+  sample_041: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_036: avg_score=0.00
+  sample_042: avg_score=0.00
+  sample_047: avg_score=0.00
+  sample_032: avg_score=0.00
+  sample_046: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+
+  sample_015: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_027: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_012: avg_score=0.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_007: avg_score=3.00
+  sample_054: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_003: avg_score=1.25
+  sample_056: avg_score=0.00
+  sample_057: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_000: avg_score=2.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_050: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_034: avg_score=1.20
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_013: avg_score=0.67
+  sample_062: avg_score=0.00
+  sample_063: avg_score=0.00
+  sample_022: avg_score=0.50
+  sample_065: avg_score=0.00
+  sample_066: avg_score=0.00
+  sample_067: avg_score=0.00
+  sample_068: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_043: avg_score=0.80
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_023: avg_score=0.50
+  sample_071: avg_score=0.00
+  sample_072: avg_score=0.00
+  sample_006: avg_score=3.00
+  sample_074: avg_score=0.00
+  sample_075: avg_score=0.00
+  sample_076: avg_score=0.00
+  sample_005: avg_score=1.67
+  sample_078: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+  sample_040: avg_score=1.00
+  sample_080: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_021: avg_score=1.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_031: avg_score=1.40
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_026: avg_score=1.80
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_008: avg_score=1.17
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_048: avg_score=2.33
+  sample_086: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_016: avg_score=1.40
+  sample_088: avg_score=0.00
+  sample_089: avg_score=0.00
+  sample_090: avg_score=0.00
+  sample_091: avg_score=0.00
+  sample_092: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_049: avg_score=1.25
+  sample_094: avg_score=0.00
+  sample_095: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_025: avg_score=1.80
+  sample_097: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_035: avg_score=0.00
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_028: avg_score=0.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_059: avg_score=0.00
+  sample_103: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_039: avg_score=2.33
+  sample_105: avg_score=0.00
+  sample_106: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_038: avg_score=1.83
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_052: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_051: avg_score=2.17
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_070: avg_score=0.00
+  sample_111: avg_score=0.00
+  sample_112: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_083: avg_score=1.40
+  sample_114: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_084: avg_score=0.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_082: avg_score=0.60
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_010: avg_score=1.50
+  sample_073: avg_score=0.80
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_058: avg_score=0.00
+  sample_087: avg_score=1.75
+  sample_069: avg_score=0.50
+  sample_079: avg_score=2.75
+  sample_064: avg_score=2.67
+  sample_060: avg_score=1.60
+  sample_093: avg_score=0.75
+  sample_077: avg_score=4.75
+  sample_104: avg_score=0.00
+  sample_096: avg_score=0.00
+  sample_102: avg_score=1.00
+  sample_033: avg_score=2.86
+  sample_055: avg_score=0.00
+  sample_085: avg_score=2.80
+  sample_110: avg_score=0.60
+  sample_098: avg_score=2.40
+  sample_107: avg_score=2.25
+  sample_029: avg_score=0.40
+  sample_061: avg_score=0.80
+  sample_108: avg_score=1.67
+  sample_053: avg_score=0.00
+  sample_113: avg_score=1.60
+  sample_117: avg_score=0.67
+  sample_118: avg_score=1.20
+  sample_116: avg_score=0.00
+  sample_101: avg_score=1.75
+  sample_081: avg_score=1.33
+  sample_115: avg_score=0.40
+  sample_109: avg_score=2.00
+
+======================================================================
+  DONE: react_rerank × gpt5mini
+  Scored: 119/119 | Errors: 0 | Empty: 54
+  Avg score: 0.6809 | Avg coverage: 0.1362
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_rerank_gpt5mini_scores.json
+======================================================================
+
+
+======================================================================
+  SCORING: method=react_rerank  judge=gpt4omini
+======================================================================
+Loaded 119 samples for react_rerank
+  (54 samples have empty predictions → auto-scored as 0)
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env  sample_020: avg_score=0.00
+
+  sample_024: avg_score=0.00
+  sample_019: avg_score=0.00
+  sample_017: avg_score=0.00
+  sample_041: avg_score=0.00
+  sample_011: avg_score=0.00
+  sample_044: avg_score=0.00
+  sample_001: avg_score=0.00
+  sample_037: avg_score=0.00
+  sample_036: avg_score=0.00
+  sample_002: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_018: avg_score=0.00
+  sample_004: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_047: avg_score=0.00
+
+  sample_046: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_042: avg_score=0.00
+  sample_009: avg_score=0.00
+  sample_032: avg_score=0.00
+  sample_014: avg_score=0.00
+  sample_045: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_015: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_022: avg_score=4.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_043: avg_score=0.60
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_000: avg_score=3.00
+  sample_054: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_029: avg_score=0.00
+  sample_056: avg_score=0.00
+  sample_057: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_039: avg_score=3.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_035: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_028: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_050: avg_score=0.67
+  sample_062: avg_score=0.00
+  sample_063: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_005: avg_score=2.00
+  sample_065: avg_score=0.00
+  sample_066: avg_score=0.00
+  sample_067: avg_score=0.00
+  sample_068: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_003: avg_score=1.75
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_049: avg_score=1.75
+  sample_071: avg_score=0.00
+  sample_072: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_025: avg_score=2.60
+  sample_074: avg_score=0.00
+  sample_075: avg_score=0.00
+  sample_076: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_012: avg_score=0.67
+  sample_078: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_040: avg_score=0.00
+  sample_080: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_007: avg_score=4.25
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_031: avg_score=0.80
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_026: avg_score=2.80
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_010: avg_score=1.75
+  sample_008: avg_score=0.67
+  sample_086: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+  sample_021: avg_score=1.17
+  sample_088: avg_score=0.00
+  sample_089: avg_score=0.00
+  sample_090: avg_score=0.00
+  sample_091: avg_score=0.00
+  sample_092: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_027: avg_score=0.00
+  sample_094: avg_score=0.00
+  sample_095: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_006: avg_score=4.20
+  sample_097: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_016: avg_score=1.80
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_034: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_048: avg_score=3.33
+  sample_103: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_038: avg_score=2.50
+  sample_105: avg_score=0.00
+  sample_106: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_058: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_013: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_023: avg_score=0.12
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_052: avg_score=0.80
+  sample_111: avg_score=0.00
+  sample_112: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_059: avg_score=0.00
+  sample_114: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_033: avg_score=2.29
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_069: avg_score=0.25
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_081: avg_score=1.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_053: avg_score=0.00
+  sample_079: avg_score=3.25
+  sample_073: avg_score=1.20
+  sample_087: avg_score=0.75
+  sample_102: avg_score=2.00
+  sample_061: avg_score=1.40
+  sample_082: avg_score=0.20
+  sample_096: avg_score=0.00
+  sample_055: avg_score=0.00
+  sample_083: avg_score=0.80
+  sample_101: avg_score=2.00
+  sample_093: avg_score=0.75
+  sample_104: avg_score=0.00
+  sample_098: avg_score=3.00
+  sample_084: avg_score=1.00
+  sample_077: avg_score=4.75
+  sample_107: avg_score=2.00
+  sample_110: avg_score=0.00
+  sample_108: avg_score=2.33
+  sample_070: avg_score=0.00
+  sample_117: avg_score=0.00
+  sample_085: avg_score=2.60
+  sample_109: avg_score=1.60
+  sample_060: avg_score=2.20
+  sample_115: avg_score=0.40
+  sample_064: avg_score=2.33
+  sample_116: avg_score=0.00
+  sample_118: avg_score=0.40
+  sample_113: avg_score=2.60
+  sample_051: avg_score=2.67
+
+======================================================================
+  DONE: react_rerank × gpt4omini
+  Scored: 119/119 | Errors: 0 | Empty: 54
+  Avg score: 0.7591 | Avg coverage: 0.1518
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_rerank_gpt4omini_scores.json
+======================================================================
+
+
+======================================================================
+  SCORING: method=react_qr_rerank  judge=qwen
+======================================================================
+Traceback (most recent call last):
+  File "/home/colligo/webasasignal/dynamic_tree/judge/score_rerank_baseline.py", line 152, in <module>
+    main()
+  File "/home/colligo/webasasignal/dynamic_tree/judge/score_rerank_baseline.py", line 142, in main
+    sam.score_method_with_judge(
+  File "/home/colligo/webasasignal/dynamic_tree/judge/score_all_methods.py", line 335, in score_method_with_judge
+    samples = load_samples(method, max_samples)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colligo/webasasignal/dynamic_tree/judge/score_rerank_baseline.py", line 72, in _load_samples_with_extras
+    return sam.load_baseline_samples(EXTRA_METHODS[method], max_samples)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/colligo/webasasignal/dynamic_tree/judge/score_all_methods.py", line 209, in load_baseline_samples
+    pitch_points = item.get("prediction", {}).get("pitch_points", [])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+Scoring 6 combination(s): methods=['react_rerank', 'react_qr_rerank'] judges=['qwen', 'gpt5mini', 'gpt4omini']
+
+[SKIP] react_rerank × qwen — output already exists at /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_rerank_qwen_scores.json
+[SKIP] react_rerank × gpt5mini — output already exists at /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_rerank_gpt5mini_scores.json
+[SKIP] react_rerank × gpt4omini — output already exists at /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_rerank_gpt4omini_scores.json
+
+======================================================================
+  SCORING: method=react_qr_rerank  judge=qwen
+======================================================================
+Loaded 119 samples for react_qr_rerank
+  (48 samples have empty predictions → auto-scored as 0)
+[QwenManager] Created shared backend pool with 2 instance(s): http://pluto-prod-anon-neurips-8-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1, http://pluto-prod-anon-neurips-meme-3rvqe4-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | strategy=least_inflight
+  sample_017: avg_score=0.00
+  sample_022: avg_score=0.00
+  sample_014: avg_score=0.00
+  sample_042: avg_score=0.00
+  sample_004: avg_score=0.00
+  sample_043: avg_score=0.00
+  sample_005: avg_score=0.00
+  sample_029: avg_score=0.00
+  sample_034: avg_score=0.00
+  sample_041: avg_score=0.00
+  sample_046: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_033: avg_score=0.00
+  sample_035: avg_score=0.00
+  sample_023: avg_score=0.00
+  sample_008: avg_score=0.00
+  sample_032: avg_score=0.00
+  sample_003: avg_score=0.00
+  sample_010: avg_score=0.00
+  sample_020: avg_score=1.00
+  sample_049: avg_score=0.00
+  sample_026: avg_score=1.80
+  sample_002: avg_score=1.60
+  sample_036: avg_score=2.20
+  sample_053: avg_score=0.00
+  sample_054: avg_score=0.00
+  sample_055: avg_score=0.00
+  sample_056: avg_score=0.00
+  sample_057: avg_score=0.00
+  sample_015: avg_score=2.33
+  sample_059: avg_score=0.00
+  sample_011: avg_score=1.75
+  sample_001: avg_score=1.40
+  sample_062: avg_score=0.00
+  sample_007: avg_score=3.00
+  sample_024: avg_score=0.83
+  sample_065: avg_score=0.00
+  sample_039: avg_score=3.00
+  sample_000: avg_score=2.00
+  sample_068: avg_score=0.00
+  sample_009: avg_score=1.33
+  sample_070: avg_score=0.00
+  sample_071: avg_score=0.00
+  sample_072: avg_score=0.00
+  sample_047: avg_score=2.25
+  sample_025: avg_score=0.40
+  sample_075: avg_score=0.00
+  sample_027: avg_score=3.17
+  sample_031: avg_score=2.20
+  sample_078: avg_score=0.00
+  sample_016: avg_score=1.40
+  sample_038: avg_score=1.33
+  sample_040: avg_score=0.00
+  sample_012: avg_score=0.83
+  sample_019: avg_score=3.00
+  sample_084: avg_score=0.00
+  sample_085: avg_score=0.00
+  sample_086: avg_score=0.00
+  sample_037: avg_score=3.20
+  sample_021: avg_score=1.33
+  sample_089: avg_score=0.00
+  sample_090: avg_score=0.00
+  sample_091: avg_score=0.00
+  sample_092: avg_score=0.00
+  sample_045: avg_score=1.60
+  sample_044: avg_score=0.17
+  sample_095: avg_score=0.00
+  sample_066: avg_score=0.00
+  sample_006: avg_score=2.40
+  sample_013: avg_score=1.33
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+  sample_101: avg_score=0.00
+  sample_028: avg_score=2.00
+  sample_103: avg_score=0.00
+  sample_063: avg_score=0.00
+  sample_058: avg_score=5.00
+  sample_061: avg_score=1.20
+  sample_051: avg_score=1.67
+  sample_018: avg_score=0.00
+  sample_052: avg_score=1.20
+  sample_110: avg_score=0.00
+  sample_111: avg_score=0.00
+  sample_081: avg_score=2.00
+  sample_064: avg_score=0.00
+  sample_048: avg_score=2.33
+  sample_115: avg_score=0.00
+  sample_074: avg_score=0.33
+  sample_050: avg_score=0.83
+  sample_102: avg_score=3.33
+  sample_097: avg_score=2.29
+  sample_082: avg_score=1.00
+  sample_077: avg_score=2.75
+  sample_076: avg_score=1.00
+  sample_073: avg_score=0.80
+  sample_083: avg_score=1.80
+  sample_107: avg_score=1.00
+  sample_096: avg_score=2.40
+  sample_094: avg_score=1.67
+  sample_079: avg_score=2.25
+  sample_088: avg_score=2.20
+  sample_093: avg_score=0.75
+  sample_080: avg_score=1.33
+  sample_087: avg_score=2.00
+  sample_106: avg_score=2.00
+  sample_105: avg_score=2.00
+  sample_069: avg_score=2.50
+  sample_067: avg_score=2.00
+  sample_098: avg_score=1.60
+  sample_060: avg_score=1.80
+  sample_117: avg_score=2.00
+  sample_104: avg_score=0.75
+  sample_118: avg_score=0.60
+  sample_109: avg_score=1.60
+  sample_113: avg_score=4.40
+  sample_114: avg_score=2.50
+  sample_116: avg_score=1.20
+  sample_112: avg_score=4.25
+  sample_108: avg_score=2.33
+
+======================================================================
+  DONE: react_qr_rerank × qwen
+  Scored: 119/119 | Errors: 0 | Empty: 48
+  Avg score: 1.0213 | Avg coverage: 0.2043
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_qr_rerank_qwen_scores.json
+======================================================================
+
+
+======================================================================
+  SCORING: method=react_qr_rerank  judge=gpt5mini
+======================================================================
+Loaded 119 samples for react_qr_rerank
+  (48 samples have empty predictions → auto-scored as 0)
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_033: avg_score=0.00
+  sample_043: avg_score=0.00
+  sample_034: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env  sample_023: avg_score=0.00
+  sample_042: avg_score=0.00
+  sample_004: avg_score=0.00
+  sample_017: avg_score=0.00
+  sample_003: avg_score=0.00
+  sample_022: avg_score=0.00
+
+  sample_032: avg_score=0.00
+  sample_008: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_035: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env  sample_046: avg_score=0.00
+  sample_041: avg_score=0.00
+  sample_029: avg_score=0.00
+
+  sample_005: avg_score=0.00
+  sample_014: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+  sample_010: avg_score=0.00
+  sample_001: avg_score=0.40
+  sample_049: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env  sample_025: avg_score=0.40
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_002: avg_score=1.20
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_018: avg_score=0.20
+  sample_053: avg_score=0.00
+  sample_054: avg_score=0.00
+  sample_055: avg_score=0.00
+  sample_056: avg_score=0.00
+  sample_057: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_028: avg_score=0.75
+  sample_059: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_044: avg_score=0.17
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_037: avg_score=3.20
+  sample_062: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_007: avg_score=2.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_000: avg_score=1.67
+  sample_065: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_016: avg_score=0.40
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_026: avg_score=1.40
+  sample_068: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_020: avg_score=0.50
+  sample_070: avg_score=0.00
+  sample_071: avg_score=0.00
+  sample_072: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_012: avg_score=0.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_009: avg_score=0.67
+  sample_075: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_021: avg_score=1.17
+  sample_019: avg_score=3.33
+  sample_078: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_024: avg_score=0.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_015: avg_score=1.33
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_047: avg_score=1.75
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_039: avg_score=2.33
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_038: avg_score=1.33
+  sample_084: avg_score=0.00
+  sample_085: avg_score=0.00
+  sample_086: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_036: avg_score=1.60
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_040: avg_score=1.67
+  sample_089: avg_score=0.00
+  sample_090: avg_score=0.00
+  sample_091: avg_score=0.00
+  sample_092: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_027: avg_score=2.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_051: avg_score=1.00
+  sample_095: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_006: avg_score=2.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_050: avg_score=0.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_067: avg_score=0.75
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+  sample_101: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_031: avg_score=1.80
+  sample_103: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_064: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_063: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_052: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_073: avg_score=0.40
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_066: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_080: avg_score=1.00
+  sample_110: avg_score=0.00
+  sample_111: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_013: avg_score=0.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_061: avg_score=1.20
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_011: avg_score=1.50
+  sample_115: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_077: avg_score=1.50
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_058: avg_score=4.00
+  sample_045: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-5-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_069: avg_score=2.00
+  sample_087: avg_score=1.50
+  sample_048: avg_score=1.83
+  sample_082: avg_score=0.60
+  sample_081: avg_score=1.33
+  sample_060: avg_score=0.80
+  sample_083: avg_score=1.40
+  sample_102: avg_score=2.67
+  sample_088: avg_score=2.60
+  sample_076: avg_score=1.00
+  sample_104: avg_score=0.00
+  sample_074: avg_score=0.33
+  sample_079: avg_score=2.00
+  sample_107: avg_score=0.75
+  sample_105: avg_score=1.00
+  sample_093: avg_score=0.75
+  sample_117: avg_score=1.00
+  sample_108: avg_score=1.67
+  sample_109: avg_score=1.00
+  sample_094: avg_score=1.17
+  sample_097: avg_score=1.43
+  sample_118: avg_score=0.00
+  sample_096: avg_score=1.80
+  sample_112: avg_score=4.50
+  sample_114: avg_score=2.25
+  sample_106: avg_score=2.00
+  sample_098: avg_score=1.60
+  sample_113: avg_score=3.60
+  sample_116: avg_score=0.60
+
+======================================================================
+  DONE: react_qr_rerank × gpt5mini
+  Scored: 119/119 | Errors: 0 | Empty: 48
+  Avg score: 0.7826 | Avg coverage: 0.1565
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_qr_rerank_gpt5mini_scores.json
+======================================================================
+
+
+======================================================================
+  SCORING: method=react_qr_rerank  judge=gpt4omini
+======================================================================
+Loaded 119 samples for react_qr_rerank
+  (48 samples have empty predictions → auto-scored as 0)
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_014: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env  sample_004: avg_score=0.00
+  sample_041: avg_score=0.00
+  sample_005: avg_score=0.00
+  sample_042: avg_score=0.00
+  sample_029: avg_score=0.00
+  sample_008: avg_score=0.00
+
+  sample_033: avg_score=0.00
+  sample_032: avg_score=0.00[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+  sample_043: avg_score=0.00
+  sample_030: avg_score=0.00
+  sample_017: avg_score=0.00
+  sample_035: avg_score=0.00
+  sample_023: avg_score=0.00
+  sample_022: avg_score=0.00
+  sample_034: avg_score=0.00
+  sample_003: avg_score=0.00
+  sample_046: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+
+
+  sample_024: avg_score=4.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_015: avg_score=2.00
+  sample_049: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_011: avg_score=1.75
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_019: avg_score=3.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_025: avg_score=0.40
+  sample_053: avg_score=0.00
+  sample_054: avg_score=0.00
+  sample_055: avg_score=0.00
+  sample_056: avg_score=0.00
+  sample_057: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_040: avg_score=0.00
+  sample_059: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_018: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_044: avg_score=0.00
+  sample_062: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_036: avg_score=1.80
+  sample_001: avg_score=0.60
+  sample_065: avg_score=0.00
+  sample_012: avg_score=0.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_037: avg_score=3.20
+  sample_068: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_045: avg_score=2.20
+  sample_070: avg_score=0.00
+  sample_071: avg_score=0.00
+  sample_072: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_038: avg_score=1.17
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_007: avg_score=2.25
+  sample_075: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_006: avg_score=2.20
+  sample_009: avg_score=1.33
+  sample_078: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_010: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_020: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_013: avg_score=0.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_028: avg_score=2.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_002: avg_score=0.80
+  sample_084: avg_score=0.00
+  sample_085: avg_score=0.00
+  sample_086: avg_score=0.00
+  sample_039: avg_score=3.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_021: avg_score=1.17
+  sample_089: avg_score=0.00
+  sample_090: avg_score=0.00
+  sample_091: avg_score=0.00
+  sample_092: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_047: avg_score=2.75
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_016: avg_score=0.40
+  sample_095: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_027: avg_score=2.33
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_000: avg_score=1.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_026: avg_score=1.80
+  sample_099: avg_score=0.00
+  sample_100: avg_score=0.00
+  sample_101: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_058: avg_score=4.00
+  sample_103: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_048: avg_score=2.33
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_074: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_080: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_079: avg_score=1.75
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_076: avg_score=1.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_031: avg_score=0.80
+  sample_110: avg_score=0.00
+  sample_111: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_077: avg_score=1.25
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_081: avg_score=1.67
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_066: avg_score=0.00
+  sample_115: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_069: avg_score=3.75
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_050: avg_score=0.83
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_073: avg_score=0.00
+[LLMClient] Azure OpenAI | endpoint=https://account-qualification-a-resource.cognitiveservices.azure.com/ | model=gpt-4o-mini | deployment=gpt-5.4-mini | env_file=/home/colligo/webasasignal/dynamic_tree/judge/.env
+  sample_064: avg_score=0.00
+  sample_083: avg_score=1.60
+  sample_051: avg_score=1.17
+  sample_060: avg_score=1.20
+  sample_082: avg_score=0.00
+  sample_067: avg_score=1.75
+  sample_061: avg_score=2.00
+  sample_063: avg_score=0.00
+  sample_093: avg_score=1.00
+  sample_104: avg_score=0.00
+  sample_106: avg_score=2.50
+  sample_102: avg_score=3.00
+  sample_096: avg_score=2.40
+  sample_105: avg_score=1.00
+  sample_094: avg_score=2.67
+  sample_108: avg_score=2.00
+  sample_052: avg_score=1.00
+  sample_098: avg_score=3.20
+  sample_116: avg_score=0.60
+  sample_112: avg_score=4.00
+  sample_087: avg_score=0.25
+  sample_117: avg_score=0.67
+  sample_107: avg_score=0.75
+  sample_118: avg_score=0.80
+  sample_097: avg_score=1.57
+  sample_114: avg_score=2.25
+  sample_109: avg_score=0.80
+  sample_113: avg_score=3.80
+  sample_088: avg_score=2.60
+
+======================================================================
+  DONE: react_qr_rerank × gpt4omini
+  Scored: 119/119 | Errors: 0 | Empty: 48
+  Avg score: 0.9057 | Avg coverage: 0.1811
+  Saved to: /home/colligo/webasasignal/dynamic_tree/judge/eval_results/react_qr_rerank_gpt4omini_scores.json
+======================================================================
+

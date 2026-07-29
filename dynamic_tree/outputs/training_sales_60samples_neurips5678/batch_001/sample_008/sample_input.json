@@ -1,0 +1,66 @@
+{
+  "customer_company": "China Merchants Bank, China Minsheng Bank",
+  "seller_company": "Huawei",
+  "industry": "",
+  "products": [
+    "FusionInsight Real-Time Decision Engine, Big Data Joint Innovation Lab"
+  ],
+  "story_url": "",
+  "published_date": "2022-06-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Huawei FusionInsight Real-Time Decision Engine solved the slow credit approval process of China Merchants Bank because of its automation capabilities and real-time intelligent anti-fraud system, resulting in instant credit approvals, halving high-risk cases, saving CNY100 million in losses, and increasing processing capacity ten-fold.",
+      "Huawei FusionInsight Real-Time Decision Engine solved the inefficiency in data processing of the Credit Card Center at China Minsheng Bank because of its machine learning and AI technologies, resulting in faster algorithm iteration (30% improvement) and enabling over 400 million intelligent services per year.",
+      "Huawei FusionInsight Real-Time Decision Engine solved the challenge of complex customer data analysis for China Minsheng Bank because of its graph database technology, enabling retrieval of eight types of inter-related data for 17 million customers in just five minutes.",
+      "Huawei's Big Data Joint Innovation Lab solved the high cost and inefficiency of model development for China Minsheng Bank because of its one-stop model development and training platform, resulting in 30% faster algorithm iteration and improved risk management.",
+      "Huawei's expertise in customer-centric solutions solved the issue of poor customer experience for Ping An Bank because of its Lingxi intelligent service system, resulting in a Net Promoter Score (NPS) increase from 32% in 2019 to 40% in 2020.",
+      "Huawei's solutions solved the real-time customer feedback analysis challenge for China Merchants Bank because of its 'Wind Chime' system, enabling the bank to modernize 20 systems, deploy 30,000 touchpoints, and establish 1300 customer experience indicators."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Huawei FusionInsight Real-Time Decision Engine solved the slow credit approval process of China Merchants Bank because of its automation capabilities and real-time intelligent anti-fraud system, resulting in instant credit approvals, halving high-risk cases, saving CNY100 million in losses, and increasing processing capacity ten-fold.",
+        "evidence": [
+          "China Merchants Bank uses the Huawei FusionInsight Real-Time Decision Engine to automate its credit approval process. A process that used to take about a week is now nearly instant.",
+          "The engine also supports a real-time intelligent anti-fraud system. This has halved the number of high-risk cases, saved CNY100 million in losses, and increased the processing capacity ten-fold."
+        ]
+      },
+      {
+        "summary": "Huawei FusionInsight Real-Time Decision Engine solved the inefficiency in data processing of the Credit Card Center at China Minsheng Bank because of its machine learning and AI technologies, resulting in faster algorithm iteration (30% improvement) and enabling over 400 million intelligent services per year.",
+        "evidence": [
+          "The lab uses machine learning and AI technologies to unleash the value of data and facilitate innovation.",
+          "The lab can intelligently identify and analyze customer feedback and respond by delivering over 400 million intelligent services per year.",
+          "Data teams use the platform to iterate algorithms 30% faster."
+        ]
+      },
+      {
+        "summary": "Huawei FusionInsight Real-Time Decision Engine solved the challenge of complex customer data analysis for China Minsheng Bank because of its graph database technology, enabling retrieval of eight types of inter-related data for 17 million customers in just five minutes.",
+        "evidence": [
+          "China Minsheng Bank now uses a graph database, which takes just five minutes to obtain eight types of inter-related data about 17 million customers."
+        ]
+      },
+      {
+        "summary": "Huawei's Big Data Joint Innovation Lab solved the high cost and inefficiency of model development for China Minsheng Bank because of its one-stop model development and training platform, resulting in 30% faster algorithm iteration and improved risk management.",
+        "evidence": [
+          "The lab has also built a one-stop model development and training platform. Data teams use the platform to iterate algorithms 30% faster.",
+          "Its main goals include improving customer experience, increasing marketing conversion rates, enhancing risk management, and reducing management costs."
+        ]
+      },
+      {
+        "summary": "Huawei's expertise in customer-centric solutions solved the issue of poor customer experience for Ping An Bank because of its Lingxi intelligent service system, resulting in a Net Promoter Score (NPS) increase from 32% in 2019 to 40% in 2020.",
+        "evidence": [
+          "Ping An Bank uses the Lingxi intelligent service system to predict customers' service requirements in real time.",
+          "This innovative credit card service model has significantly improved customer experience. With it, the bank's net promoter score (NPS) has increased from 32% in 2019 to 40% in 2020."
+        ]
+      },
+      {
+        "summary": "Huawei's solutions solved the real-time customer feedback analysis challenge for China Merchants Bank because of its 'Wind Chime' system, enabling the bank to modernize 20 systems, deploy 30,000 touchpoints, and establish 1300 customer experience indicators.",
+        "evidence": [
+          "China Merchants Bank (CMB) has created a 'wind chime' system to analyze customer experience data in real time.",
+          "The bank has deployed more than 30,000 touchpoints along the customer journey, modernized over 20 systems, and established more than 1300 customer experience indicators to detect and respond to customer feedback in real time."
+        ]
+      }
+    ]
+  }
+}

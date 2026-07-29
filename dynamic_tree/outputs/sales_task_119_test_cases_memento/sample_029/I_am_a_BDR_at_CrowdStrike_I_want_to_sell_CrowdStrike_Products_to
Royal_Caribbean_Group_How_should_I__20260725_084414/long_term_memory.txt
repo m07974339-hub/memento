@@ -1,0 +1,123 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+Strategy: Prioritize practitioner-facing sources and operational artifacts
+When to use: When seeking actionable methodologies, operational frameworks, or sales intelligence
+Why it works: Academic papers and marketing content often lack implementation details; practitioner sources contain battle-tested tactics
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: In highly regulated industries, the evaluation criteria for Economic Buyers often shift to "Audit-Ready reporting capabilities"
+Domain: Enterprise Security / Value Proposition Design
+Context: Making regulatory compliance a primary dealbreaker
+
+I have learned that assessing a platform's architectural dependency on continuous connectivity is critical when evaluating solutions for disconnected or latency-prone environments, as 100% cloud-native designs with zero on-premise controller support create inherent blind spots for isolated assets like air-gapped OT systems.
+
+I have learned that distinguishing between generic vulnerability lists and those that are actually exploitable in the specific runtime context is essential for addressing alert fatigue, as focusing on reachability and context allows teams to prioritize resource exhaustion on critical code rather than wasting effort on non-critical legacy artifacts.
+
+I have learned that high-volume threat environments require AI-driven enrichment that correlates findings with specific adversary behaviors to effectively manage the noise generated by state actors and reduce false positives in complex portfolios.
+
+I have learned that regulatory pressure in specific regions (e.g., maritime zones) often converges with global compliance mandates (e.g., SEC, GDPR) to create a "perfect storm" where security strategies must simultaneously address digital risk, physical security, and brand reputation to avoid material business consequences.
+
+I have learned that stakeholder analysis must explicitly map the hierarchy between Economic Buyers (who control capital and strategic direction) and Technical Decision Makers (who hold veto power), as well as identifying specialized roles (e.g., physical security heads) who may hold influence in hybrid operational contexts.
+
+I have learned that aligning security capabilities with the customer's non-security strategic pillars (such as sustainability, carbon reduction, or financial EPS targets) creates a more compelling value proposition than discussing technical security features in isolation.
+
+I have learned that "Safety & Security" narratives in hybrid physical-digital enterprises must extend beyond data privacy to include the protection of physical operations and guest experience, ensuring that digital security measures directly support the organization's core operational promises.
+
+I have learned that the absence of public information regarding contract expirations or breach events does not indicate a lack of need; rather, it requires sales strategies to pivot toward implicit triggers like regulatory reporting cycles, fiscal year-end deadlines, and internal digital transformation modernization programs.
+
+I have learned that the specific absence of public case studies in a niche industry (like maritime cruise lines) for a major technology platform is a significant gap that must be acknowledged, forcing reliance on broader industry analogues or internal technical proofs rather than customer testimonials.
+
+I have learned that in highly dynamic, multi-brand enterprises, the primary barriers to adoption are often implementation speed and integration friction rather than feature sets or cost, as the need to maintain uniform tooling across disparate brands makes Developer Experience and "out-of-the-box" velocity critical decision drivers.
+
+I have learned that the lack of public documentation regarding a customer's specific security stack forces the researcher to treat the competitive landscape as a "black box," necessitating a narrative strategy based on the customer's future digital transformation goals rather than attempts to displace specific known incumbent vendors.
+
+I have learned that a major security incident caused by a third-party vendor's update (supply chain failure) provides a more potent narrative hook for application security than a traditional data breach, as it reframes the security solution as a necessity for business continuity and update resilience rather than just a defensive shield.
+
+I have learned that the "absence of evidence" regarding past breaches in high-profile organizations should be leveraged as a strategic opportunity to pitch proactive risk mitigation, framing the lack of public incidents as a potential "silent risk" rather than a proven success.
+
+I have learned that in fast-paced industries, the primary pain point for ASPM selection is often the introduction of CI/CD bottlenecks, meaning that solutions must demonstrate the ability to automate risk assessment without adding manual gates that disrupt delivery velocity.
+
+I have learned that the procurement lifecycle for enterprise security platforms in complex environments often involves extended evaluation and authorization phases, where cross-functional buy-in from both operational (DevOps) and governance (GRC) teams is required to validate technical and compliance fit.
+
+I have learned that the lack of verifiable public compliance certifications for an enterprise does not imply a lack of maturity; instead, it suggests a "silent compliance" scenario where maturity is implied by regulatory exposure and internal audits, requiring sales narratives to focus on the generation of audit-ready evidence rather than the existence of public badges.
+
+I have learned that assuming native integration between product modules and standard development tools is a significant risk, as public documentation often conflates host management capabilities with application security workflows, necessitating verification of specific API or orchestration connectivity before promising seamless deployment.
+
+I have learned that the distinction between managing host assets and managing application code vulnerabilities is often blurred in public product descriptions, meaning that technical evaluations must explicitly separate these domains to avoid implementation friction regarding ticketing and workflow automation.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Utilize organizational hiring data (job descriptions) as a primary proxy for mapping prospect technology stacks when official marketing or case studies lack specificity.
+When to use: When constructing prospect profiles where vendor partnership pages or customer lists are generic, public, or unavailable.
+Why it works: Job postings list functional requirements (e.g., "Savvy with Clay, Apollo"), providing direct evidence of operational tool adoption, whereas vendor marketing often highlights features rather than actual client implementation.
+
+Strategy: Cross-reference vendor marketing claims with practitioner job postings to validate actual tool adoption over claimed capabilities.
+When to use: When verifying if a target prospect uses specific niche tools or platforms mentioned by vendor sales teams.
+Why it works: Recruitment ads require specific skill sets to attract talent, revealing the "ground truth" of the stack, while vendor content focuses on "Best of" lists that may not reflect specific client configurations.
+
+## Declarative Cache Updates
+Fact: B2B sales research methodologies are typically treated as proprietary intellectual property, whereas specific tool names are commoditized marketing assets.
+Domain: Sales Intelligence Market Dynamics
+Source context: Exploration search results showed abundant tool names (ZoomInfo, Clay, Apollo) but zero promising results for detailed research workflows or strategies.
+
+Fact: Enterprise sales technology architectures favor modular integration of specialized vendors (data, enrichment, engagement) over single-vendor monolithic solutions.
+Domain: Sales Technology Infrastructure
+Source context: Consistent grouping of distinct tools (ZoomInfo, Clay, Apollo, Outreach) across multiple search snippets and job descriptions indicated a multi-vendor stack approach.

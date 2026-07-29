@@ -1,0 +1,52 @@
+{
+  "customer_company": "Aria Property Group",
+  "seller_company": "Origin Energy",
+  "industry": "",
+  "products": [
+    "Origin 360 EV, Dynamic Load Management System (LMS), Centralised Energy Service (CES)"
+  ],
+  "story_url": "",
+  "published_date": "2023-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Origin 360 EV solved the challenge of providing EV charging infrastructure in high-density residential buildings for Aria Property Group because of its comprehensive design and installation services, resulting in an EV-ready building with 66 installed chargers and 300+ EV-ready parking spaces.",
+      "Dynamic Load Management System (LMS) solved the issue of energy distribution and demand management in EV charging for Aria Property Group by enabling real-time monitoring and intelligent power redistribution, ensuring optimal energy efficiency for 188 apartments and EVs.",
+      "Centralised Energy Service (CES) solved the need for integrated energy management in Aria\u2019s Upper House because of its ability to manage the embedded network, maximising energy efficiency and scalability for future EV adoption.",
+      "Origin 360 EV smart charging app solved the need for convenience and transparency in EV charging for Aria\u2019s residents by enabling monitoring, notifications, and direct billing integration."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Origin 360 EV solved the challenge of providing EV charging infrastructure in high-density residential buildings for Aria Property Group because of its comprehensive design and installation services, resulting in an EV-ready building with 66 installed chargers and 300+ EV-ready parking spaces.",
+        "evidence": [
+          "Aria sought the expertise of Origin to future-proof their high-density residential building, ready for the electric vehicle (EV) transition.",
+          "The Origin 360 EV team designed and installed a comprehensive EV charging solution for Aria\u2019s Upper House building.",
+          "Installation of backbone charging infrastructure and 66 EV chargers for owners that opted in. In addition, all 300+ parking spaces are EV-ready for future residents when they decide to invest in an EV charger."
+        ]
+      },
+      {
+        "summary": "Dynamic Load Management System (LMS) solved the issue of energy distribution and demand management in EV charging for Aria Property Group by enabling real-time monitoring and intelligent power redistribution, ensuring optimal energy efficiency for 188 apartments and EVs.",
+        "evidence": [
+          "Origin\u2019s Dynamic Load Management System (LMS) is key for managing the power needs for high-density buildings with EV charging.",
+          "It prioritises power for all 188 apartments and the building\u2019s general requirements while balancing EV charging demands.",
+          "The dynamic LMS allows real-time monitoring of energy consumption, directing surplus power to EV charging when overall demand is low. Additionally, it intelligently redistributes power among charging EVs, redirecting power from fully charged vehicles to those still charging, optimising energy efficiency."
+        ]
+      },
+      {
+        "summary": "Centralised Energy Service (CES) solved the need for integrated energy management in Aria\u2019s Upper House because of its ability to manage the embedded network, maximising energy efficiency and scalability for future EV adoption.",
+        "evidence": [
+          "The Centralised Energy Service (CES) team at Origin played a crucial role in the installation and management of the embedded network, ensuring that the development maximises the benefits of their centralised energy services.",
+          "Upper House is now EV ready, equipped with an innovative EV charging infrastructure that accommodates current and future owners who choose to adopt electric vehicles."
+        ]
+      },
+      {
+        "summary": "Origin 360 EV smart charging app solved the need for convenience and transparency in EV charging for Aria\u2019s residents by enabling monitoring, notifications, and direct billing integration.",
+        "evidence": [
+          "Each time a resident charges their vehicle, the cost is billed back to their apartment\u2019s electricity bill as a separate line item.",
+          "The Origin 360 EV smart charging app or RFID card enable access. The app will monitor charging and notify the tenant when the EV is fully charged."
+        ]
+      }
+    ]
+  }
+}

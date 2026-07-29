@@ -1,0 +1,44 @@
+{
+  "customer_company": "ACCIONA",
+  "seller_company": "Atlas Copco",
+  "industry": "",
+  "products": [
+    "ZBP energy storage system"
+  ],
+  "story_url": "",
+  "published_date": "2023-05-29",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The Atlas Copco ZBP energy storage system solved the excessive fuel consumption and high operational costs of ACCIONA because of its hybrid solution capability that covers low loads with Lithium-ion batteries, freeing the generator from undesirable conditions, resulting in a reduction of generator operating hours by up to 80%.",
+      "The Atlas Copco ZBP energy storage system solved the environmental impact of ACCIONA\u2019s construction site because of its hybrid solution capability that reduces fuel consumption and CO2 emissions, resulting in the avoidance of approximately 15 tons of CO2 emissions annually.",
+      "The Atlas Copco ZBP energy storage system solved the noise and emission sensitivity of metropolitan construction sites because of its high-density Lithium-ion batteries and hybrid setup, resulting in reduced noise and improved operational efficiency."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The Atlas Copco ZBP energy storage system solved the excessive fuel consumption and high operational costs of ACCIONA because of its hybrid solution capability that covers low loads with Lithium-ion batteries, freeing the generator from undesirable conditions, resulting in a reduction of generator operating hours by up to 80%.",
+        "evidence": [
+          "Having a variable load profile, with the crane\u2019s high current spikes and low loads, the power generator needed to work 24 hours a day, five days a week, and most of the time out of its optimal operational range. This resulted in excessive fuel consumption, which also impacted costs, additional CO2 and noise emissions, and a higher risk of malfunction and unexpected failure \u2015 since the generator\u2019s engine was operating under very demanding conditions.",
+          "The ZBP energy storage system is used to cover the low loads, freeing the generator from working in undesirable conditions. As the working day begins and the power demand increases, the generator starts delivering power while the batteries are recharged. When the crane is turned on and power demand peaks, the charged batteries are used to complement the generator\u2019s supply to efficiently power the electric motor.",
+          "Additionally, since the generator\u2019s running hours are reduced from over 50 hours per week to less than 10 hours per week, and it is always working within the optimal operational range, the diesel-driven unit is better protected, and its overhaul and maintenance requirements are minimized."
+        ]
+      },
+      {
+        "summary": "The Atlas Copco ZBP energy storage system solved the environmental impact of ACCIONA\u2019s construction site because of its hybrid solution capability that reduces fuel consumption and CO2 emissions, resulting in the avoidance of approximately 15 tons of CO2 emissions annually.",
+        "evidence": [
+          "This resulted in excessive fuel consumption, which also impacted costs, additional CO2 and noise emissions, and a higher risk of malfunction and unexpected failure \u2015 since the generator\u2019s engine was operating under very demanding conditions.",
+          "Based on the results obtained during the three months that the Atlas Copco ZBP energy storage system has been in use, ACCIONA estimates savings of 5,000 litres of fuel per year to power the crane.",
+          "In this case, the emission of approximately 15 tons of CO2 into the atmosphere each year will be avoided."
+        ]
+      },
+      {
+        "summary": "The Atlas Copco ZBP energy storage system solved the noise and emission sensitivity of metropolitan construction sites because of its high-density Lithium-ion batteries and hybrid setup, resulting in reduced noise and improved operational efficiency.",
+        "evidence": [
+          "The energy storage system benefits from long-life, low maintenance, and high-density Lithium-ion (Li-on) batteries. When set up in a hybrid solution with a diesel-driven generator, the systems have proven to be ideal for companies operating in low-emission and noise-sensitive applications like metropolitan construction.",
+          "As a result, ACCIONA was able to increase its productivity levels onsite while limiting the environmental impact, dramatically reducing daily fuel consumption, CO2 emissions and noise."
+        ]
+      }
+    ]
+  }
+}

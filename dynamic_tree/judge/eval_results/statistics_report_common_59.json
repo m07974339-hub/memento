@@ -1,0 +1,416 @@
+{
+  "input_dir": "/home/colligo/webasasignal/dynamic_tree/judge/eval_results",
+  "confidence_intervals": {
+    "memento_qwen": {
+      "method": "memento",
+      "judge": "qwen",
+      "score": {
+        "mean": 2.384677966101695,
+        "std": 1.0872353651963877,
+        "ci_lower": 2.1103,
+        "ci_upper": 2.6552,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.47693220338983044,
+        "std": 0.2174655632196525,
+        "ci_lower": 0.4221,
+        "ci_upper": 0.531,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "memento_gpt5mini": {
+      "method": "memento",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 1.9238983050847458,
+        "std": 0.8858999456020795,
+        "ci_lower": 1.6964,
+        "ci_upper": 2.1421,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.38474576271186434,
+        "std": 0.17718357840351276,
+        "ci_lower": 0.3393,
+        "ci_upper": 0.4284,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "memento_gpt4omini": {
+      "method": "memento",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 2.4831864406779656,
+        "std": 1.2589792591561582,
+        "ci_lower": 2.1606,
+        "ci_upper": 2.7966,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.4966440677966101,
+        "std": 0.25180327315063766,
+        "ci_lower": 0.4322,
+        "ci_upper": 0.5593,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "react_qwen": {
+      "method": "react",
+      "judge": "qwen",
+      "score": {
+        "mean": 1.4538644067796611,
+        "std": 0.8887327564189189,
+        "ci_lower": 1.2305,
+        "ci_upper": 1.683,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.2907627118644068,
+        "std": 0.17775722876644393,
+        "ci_lower": 0.2461,
+        "ci_upper": 0.3366,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "react_gpt5mini": {
+      "method": "react",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 1.12664406779661,
+        "std": 0.7272135474135424,
+        "ci_lower": 0.95,
+        "ci_upper": 1.3139,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.22533898305084746,
+        "std": 0.14540960104068112,
+        "ci_lower": 0.19,
+        "ci_upper": 0.2628,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "react_gpt4omini": {
+      "method": "react",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 1.281813559322034,
+        "std": 1.0173232537259707,
+        "ci_lower": 1.0325,
+        "ci_upper": 1.5474,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.2563559322033898,
+        "std": 0.20345403299465073,
+        "ci_lower": 0.2065,
+        "ci_upper": 0.3095,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "react_qr_qwen": {
+      "method": "react_qr",
+      "judge": "qwen",
+      "score": {
+        "mean": 1.6971525423728815,
+        "std": 0.966584919892771,
+        "ci_lower": 1.4553,
+        "ci_upper": 1.9488,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.339457627118644,
+        "std": 0.1933209161520257,
+        "ci_lower": 0.2911,
+        "ci_upper": 0.3898,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "react_qr_gpt5mini": {
+      "method": "react_qr",
+      "judge": "gpt5mini",
+      "score": {
+        "mean": 1.4072372881355932,
+        "std": 0.8539679057803424,
+        "ci_lower": 1.2025,
+        "ci_upper": 1.6354,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.2814406779661016,
+        "std": 0.17078462653764068,
+        "ci_lower": 0.2405,
+        "ci_upper": 0.3271,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    },
+    "react_qr_gpt4omini": {
+      "method": "react_qr",
+      "judge": "gpt4omini",
+      "score": {
+        "mean": 1.5050677966101695,
+        "std": 1.0397410132502787,
+        "ci_lower": 1.2485,
+        "ci_upper": 1.7719,
+        "ci_level": 0.95,
+        "n": 59
+      },
+      "coverage": {
+        "mean": 0.301,
+        "std": 0.20794594788400977,
+        "ci_lower": 0.2497,
+        "ci_upper": 0.3544,
+        "ci_level": 0.95,
+        "n": 59
+      }
+    }
+  },
+  "paired_tests": {
+    "memento_vs_react_qwen": {
+      "pair": "MEMENTO vs React",
+      "n_paired": 59,
+      "mean_diff": 0.9308,
+      "std_diff": 1.2044,
+      "cohens_d": 0.7729,
+      "wilcoxon_statistic": 211.5,
+      "wilcoxon_p_value": 2.8536326344572187e-06,
+      "ttest_statistic": 5.9365,
+      "ttest_p_value": 1.7339676802782403e-07,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "qwen"
+    },
+    "memento_vs_react_gpt5mini": {
+      "pair": "MEMENTO vs React",
+      "n_paired": 59,
+      "mean_diff": 0.7973,
+      "std_diff": 0.9863,
+      "cohens_d": 0.8083,
+      "wilcoxon_statistic": 166.5,
+      "wilcoxon_p_value": 1.1553439749539844e-06,
+      "ttest_statistic": 6.209,
+      "ttest_p_value": 6.149753282520306e-08,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt5mini"
+    },
+    "memento_vs_react_gpt4omini": {
+      "pair": "MEMENTO vs React",
+      "n_paired": 59,
+      "mean_diff": 1.2014,
+      "std_diff": 1.4516,
+      "cohens_d": 0.8276,
+      "wilcoxon_statistic": 212.5,
+      "wilcoxon_p_value": 1.0576788039509952e-06,
+      "ttest_statistic": 6.3569,
+      "ttest_p_value": 3.491905649702309e-08,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt4omini"
+    },
+    "react_qr_vs_react_qwen": {
+      "pair": "React + QR vs React",
+      "n_paired": 59,
+      "mean_diff": 0.2433,
+      "std_diff": 1.2324,
+      "cohens_d": 0.1974,
+      "wilcoxon_statistic": 439.5,
+      "wilcoxon_p_value": 0.08519111695482189,
+      "ttest_statistic": 1.5163,
+      "ttest_p_value": 0.1348785158067643,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "qwen"
+    },
+    "react_qr_vs_react_gpt5mini": {
+      "pair": "React + QR vs React",
+      "n_paired": 59,
+      "mean_diff": 0.2806,
+      "std_diff": 0.9741,
+      "cohens_d": 0.2881,
+      "wilcoxon_statistic": 410.5,
+      "wilcoxon_p_value": 0.017880905125089608,
+      "ttest_statistic": 2.2126,
+      "ttest_p_value": 0.030872494288869026,
+      "wilcoxon_significance": "*",
+      "ttest_significance": "*",
+      "judge": "gpt5mini"
+    },
+    "react_qr_vs_react_gpt4omini": {
+      "pair": "React + QR vs React",
+      "n_paired": 59,
+      "mean_diff": 0.2233,
+      "std_diff": 1.122,
+      "cohens_d": 0.199,
+      "wilcoxon_statistic": 421.0,
+      "wilcoxon_p_value": 0.08654039674650468,
+      "ttest_statistic": 1.5283,
+      "ttest_p_value": 0.13186721612092217,
+      "wilcoxon_significance": "n.s.",
+      "ttest_significance": "n.s.",
+      "judge": "gpt4omini"
+    },
+    "memento_vs_react_qr_qwen": {
+      "pair": "MEMENTO vs React + QR",
+      "n_paired": 59,
+      "mean_diff": 0.6875,
+      "std_diff": 1.3794,
+      "cohens_d": 0.4984,
+      "wilcoxon_statistic": 378.5,
+      "wilcoxon_p_value": 0.000370674775211603,
+      "ttest_statistic": 3.8284,
+      "ttest_p_value": 0.00031864582294191253,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "qwen"
+    },
+    "memento_vs_react_qr_gpt5mini": {
+      "pair": "MEMENTO vs React + QR",
+      "n_paired": 59,
+      "mean_diff": 0.5167,
+      "std_diff": 1.0849,
+      "cohens_d": 0.4762,
+      "wilcoxon_statistic": 293.5,
+      "wilcoxon_p_value": 0.0008947854838725279,
+      "ttest_statistic": 3.658,
+      "ttest_p_value": 0.000549764543387285,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt5mini"
+    },
+    "memento_vs_react_qr_gpt4omini": {
+      "pair": "MEMENTO vs React + QR",
+      "n_paired": 59,
+      "mean_diff": 0.9781,
+      "std_diff": 1.5264,
+      "cohens_d": 0.6408,
+      "wilcoxon_statistic": 331.5,
+      "wilcoxon_p_value": 2.922826040971109e-05,
+      "ttest_statistic": 4.9219,
+      "ttest_p_value": 7.448270242866158e-06,
+      "wilcoxon_significance": "***",
+      "ttest_significance": "***",
+      "judge": "gpt4omini"
+    }
+  },
+  "summary_table": [
+    {
+      "method": "MEMENTO",
+      "judge": "Qwen (Local)",
+      "avg_score": 2.385,
+      "score_ci_lower": 2.1103,
+      "score_ci_upper": 2.6552,
+      "avg_coverage": 0.477,
+      "coverage_ci_lower": 0.4221,
+      "coverage_ci_upper": 0.531,
+      "n": 59
+    },
+    {
+      "method": "MEMENTO",
+      "judge": "GPT-5-mini",
+      "avg_score": 1.924,
+      "score_ci_lower": 1.6964,
+      "score_ci_upper": 2.1421,
+      "avg_coverage": 0.385,
+      "coverage_ci_lower": 0.3393,
+      "coverage_ci_upper": 0.4284,
+      "n": 59
+    },
+    {
+      "method": "MEMENTO",
+      "judge": "GPT-4o-mini",
+      "avg_score": 2.483,
+      "score_ci_lower": 2.1606,
+      "score_ci_upper": 2.7966,
+      "avg_coverage": 0.497,
+      "coverage_ci_lower": 0.4322,
+      "coverage_ci_upper": 0.5593,
+      "n": 59
+    },
+    {
+      "method": "React",
+      "judge": "Qwen (Local)",
+      "avg_score": 1.454,
+      "score_ci_lower": 1.2305,
+      "score_ci_upper": 1.683,
+      "avg_coverage": 0.291,
+      "coverage_ci_lower": 0.2461,
+      "coverage_ci_upper": 0.3366,
+      "n": 59
+    },
+    {
+      "method": "React",
+      "judge": "GPT-5-mini",
+      "avg_score": 1.127,
+      "score_ci_lower": 0.95,
+      "score_ci_upper": 1.3139,
+      "avg_coverage": 0.225,
+      "coverage_ci_lower": 0.19,
+      "coverage_ci_upper": 0.2628,
+      "n": 59
+    },
+    {
+      "method": "React",
+      "judge": "GPT-4o-mini",
+      "avg_score": 1.282,
+      "score_ci_lower": 1.0325,
+      "score_ci_upper": 1.5474,
+      "avg_coverage": 0.256,
+      "coverage_ci_lower": 0.2065,
+      "coverage_ci_upper": 0.3095,
+      "n": 59
+    },
+    {
+      "method": "React + QR",
+      "judge": "Qwen (Local)",
+      "avg_score": 1.697,
+      "score_ci_lower": 1.4553,
+      "score_ci_upper": 1.9488,
+      "avg_coverage": 0.339,
+      "coverage_ci_lower": 0.2911,
+      "coverage_ci_upper": 0.3898,
+      "n": 59
+    },
+    {
+      "method": "React + QR",
+      "judge": "GPT-5-mini",
+      "avg_score": 1.407,
+      "score_ci_lower": 1.2025,
+      "score_ci_upper": 1.6354,
+      "avg_coverage": 0.281,
+      "coverage_ci_lower": 0.2405,
+      "coverage_ci_upper": 0.3271,
+      "n": 59
+    },
+    {
+      "method": "React + QR",
+      "judge": "GPT-4o-mini",
+      "avg_score": 1.505,
+      "score_ci_lower": 1.2485,
+      "score_ci_upper": 1.7719,
+      "avg_coverage": 0.301,
+      "coverage_ci_lower": 0.2497,
+      "coverage_ci_upper": 0.3544,
+      "n": 59
+    }
+  ],
+  "markdown_table": "| Method | Judge | Avg Score | 95% CI | Coverage | 95% CI | n |\n|--------|-------|-----------|--------|----------|--------|---|\n| MEMENTO | Qwen (Local) | 2.385 | [2.110, 2.655] | 0.477 | [0.422, 0.531] | 59 |\n| MEMENTO | GPT-5-mini | 1.924 | [1.696, 2.142] | 0.385 | [0.339, 0.428] | 59 |\n| MEMENTO | GPT-4o-mini | 2.483 | [2.161, 2.797] | 0.497 | [0.432, 0.559] | 59 |\n| React | Qwen (Local) | 1.454 | [1.230, 1.683] | 0.291 | [0.246, 0.337] | 59 |\n| React | GPT-5-mini | 1.127 | [0.950, 1.314] | 0.225 | [0.190, 0.263] | 59 |\n| React | GPT-4o-mini | 1.282 | [1.032, 1.547] | 0.256 | [0.206, 0.309] | 59 |\n| React + QR | Qwen (Local) | 1.697 | [1.455, 1.949] | 0.339 | [0.291, 0.390] | 59 |\n| React + QR | GPT-5-mini | 1.407 | [1.202, 1.635] | 0.281 | [0.240, 0.327] | 59 |\n| React + QR | GPT-4o-mini | 1.505 | [1.248, 1.772] | 0.301 | [0.250, 0.354] | 59 |\n\n### Paired Tests (Wilcoxon Signed-Rank)\n| Pair | Judge | \u0394 Mean | Cohen's d | p-value | Sig |\n|------|-------|--------|-----------|---------|-----|\n| MEMENTO vs React | Qwen (Local) | +0.9308 | 0.773 | 0.0000 | *** |\n| MEMENTO vs React | GPT-5-mini | +0.7973 | 0.808 | 0.0000 | *** |\n| MEMENTO vs React | GPT-4o-mini | +1.2014 | 0.828 | 0.0000 | *** |\n| React + QR vs React | Qwen (Local) | +0.2433 | 0.197 | 0.0852 | n.s. |\n| React + QR vs React | GPT-5-mini | +0.2806 | 0.288 | 0.0179 | * |\n| React + QR vs React | GPT-4o-mini | +0.2233 | 0.199 | 0.0865 | n.s. |\n| MEMENTO vs React + QR | Qwen (Local) | +0.6875 | 0.498 | 0.0004 | *** |\n| MEMENTO vs React + QR | GPT-5-mini | +0.5167 | 0.476 | 0.0009 | *** |\n| MEMENTO vs React + QR | GPT-4o-mini | +0.9781 | 0.641 | 0.0000 | *** |",
+  "latex_table": "\\begin{table}[h]\n\\centering\n\\caption{LLM Judge Evaluation Results (0--5 Likert Scale)}\n\\label{tab:eval_results}\n\\begin{tabular}{llccc}\n\\toprule\nMethod & Judge & Avg Score & 95\\% CI & Coverage \\\\\n\\midrule\n  MEMENTO & Qwen (Local) & 2.385 & [2.110, 2.655] & 0.477 \\\\\n  MEMENTO & GPT-5-mini & 1.924 & [1.696, 2.142] & 0.385 \\\\\n  MEMENTO & GPT-4o-mini & 2.483 & [2.161, 2.797] & 0.497 \\\\\n  React & Qwen (Local) & 1.454 & [1.230, 1.683] & 0.291 \\\\\n  React & GPT-5-mini & 1.127 & [0.950, 1.314] & 0.225 \\\\\n  React & GPT-4o-mini & 1.282 & [1.032, 1.547] & 0.256 \\\\\n  React + QR & Qwen (Local) & 1.697 & [1.455, 1.949] & 0.339 \\\\\n  React + QR & GPT-5-mini & 1.407 & [1.202, 1.635] & 0.281 \\\\\n  React + QR & GPT-4o-mini & 1.505 & [1.248, 1.772] & 0.301 \\\\\n\\bottomrule\n\\end{tabular}\n\\end{table}\n\n\\begin{table}[h]\n\\centering\n\\caption{Paired Significance Tests (Wilcoxon Signed-Rank)}\n\\label{tab:paired_tests}\n\\begin{tabular}{llcccc}\n\\toprule\nPair & Judge & $\\Delta$ Mean & Cohen's $d$ & $p$-value & Sig. \\\\\n\\midrule\n  MEMENTO vs React & Qwen (Local) & +0.9308 & 0.773 & 0.0000 & *** \\\\\n  MEMENTO vs React & GPT-5-mini & +0.7973 & 0.808 & 0.0000 & *** \\\\\n  MEMENTO vs React & GPT-4o-mini & +1.2014 & 0.828 & 0.0000 & *** \\\\\n  React + QR vs React & Qwen (Local) & +0.2433 & 0.197 & 0.0852 & n.s. \\\\\n  React + QR vs React & GPT-5-mini & +0.2806 & 0.288 & 0.0179 & * \\\\\n  React + QR vs React & GPT-4o-mini & +0.2233 & 0.199 & 0.0865 & n.s. \\\\\n  MEMENTO vs React + QR & Qwen (Local) & +0.6875 & 0.498 & 0.0004 & *** \\\\\n  MEMENTO vs React + QR & GPT-5-mini & +0.5167 & 0.476 & 0.0009 & *** \\\\\n  MEMENTO vs React + QR & GPT-4o-mini & +0.9781 & 0.641 & 0.0000 & *** \\\\\n\\bottomrule\n\\end{tabular}\n\\end{table}"
+}

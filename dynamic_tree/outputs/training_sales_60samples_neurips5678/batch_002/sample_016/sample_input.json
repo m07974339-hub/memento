@@ -1,0 +1,71 @@
+{
+  "customer_company": "SunRice (Ricegrowers Ltd)",
+  "seller_company": "Palo Alto Networks",
+  "industry": "",
+  "products": [
+    "Palo\u202fAlto\u202fNetworks\u2019 Next\u2011Generation Security Platform, PA-3020, PA-200, Threat Prevention, URL Filtering with PAN-DB, WildFire, GlobalProtect"
+  ],
+  "story_url": "",
+  "published_date": "2015-08-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Palo Alto Networks' PA-200 solved the issue of unreliable performance testing of security platforms for SunRice because of its ability to achieve its rated performance, providing a higher-than-expected throughput.",
+      "Palo Alto Networks\u2019 Next-Generation Security Platform solved the need for a comprehensive security solution for SunRice because of its capability to consolidate multiple security functions into one platform, resulting in cost savings of over AU$100K in three years.",
+      "Palo Alto Networks\u2019 Threat Prevention and WildFire solved the risk of undetected malware attacks for SunRice because of their ability to stop both known and zero-day threats, ensuring comprehensive protection against evolving threats.",
+      "Palo Alto Networks' URL Filtering with PAN-DB solved the high cost of maintaining an in-house security service for SunRice because of its ability to replace the in-house solution, saving tens of thousands of dollars annually.",
+      "Palo Alto Networks\u2019 virtual router functionality solved the issue of network congestion for SunRice because of its ability to segment the network, increasing bandwidth and improving security.",
+      "Palo Alto Networks GlobalProtect solved the difficulty of remote worker VPN login issues for SunRice because of its pre-authentication capability based on security certificates, simplifying the login process.",
+      "Palo Alto Networks' reporting functionality solved the time-intensive process of compliance audits for SunRice because of its ability to streamline compliance reporting, reducing the workload for the IT team."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Palo Alto Networks' PA-200 solved the issue of unreliable performance testing of security platforms for SunRice because of its ability to achieve its rated performance, providing a higher-than-expected throughput.",
+        "evidence": [
+          "Comparing performance test data on the contenders, he discovered that only the Palo Alto Networks Next-Generation Security Platform achieved its rated performance.",
+          "The PA-200 actually tested out at slightly higher than its 100 megabit rating."
+        ]
+      },
+      {
+        "summary": "Palo Alto Networks\u2019 Next-Generation Security Platform solved the need for a comprehensive security solution for SunRice because of its capability to consolidate multiple security functions into one platform, resulting in cost savings of over AU$100K in three years.",
+        "evidence": [
+          "I realized that this isn\u2019t just a firewall, it\u2019s a complete security platform that can do everything we need \u2013 and do it very, very well.",
+          "SunRice retired a number of other security appliances such as VPN connectivity by consolidating their functions onto the Palo Alto Networks platform, which will reduce the company\u2019s outlays for maintenance and support contracts.",
+          "All told, we estimate that the Palo Alto Networks platform will save us more than AU$100K over three years, easily more than paying for itself."
+        ]
+      },
+      {
+        "summary": "Palo Alto Networks\u2019 Threat Prevention and WildFire solved the risk of undetected malware attacks for SunRice because of their ability to stop both known and zero-day threats, ensuring comprehensive protection against evolving threats.",
+        "evidence": [
+          "Threat Prevention stops known threat vectors and WildFire identifies zero-day malware, which is critical for stopping threats that continue to change their signatures.",
+          "The combination of Threat Prevention and WildFire gives us an effective one-two punch against threats."
+        ]
+      },
+      {
+        "summary": "Palo Alto Networks' URL Filtering with PAN-DB solved the high cost of maintaining an in-house security service for SunRice because of its ability to replace the in-house solution, saving tens of thousands of dollars annually.",
+        "evidence": [
+          "URL Filtering replaced an in house security service that had cost SunRice tens of thousands of dollars per year to maintain."
+        ]
+      },
+      {
+        "summary": "Palo Alto Networks\u2019 virtual router functionality solved the issue of network congestion for SunRice because of its ability to segment the network, increasing bandwidth and improving security.",
+        "evidence": [
+          "The virtual router functionality in the Palo Alto Networks platform allows SunRice to segment the network, which provides additional security and increases bandwidth by reducing network congestion."
+        ]
+      },
+      {
+        "summary": "Palo Alto Networks GlobalProtect solved the difficulty of remote worker VPN login issues for SunRice because of its pre-authentication capability based on security certificates, simplifying the login process.",
+        "evidence": [
+          "GlobalProtect will pre-authenticate users based on the computer\u2019s security certificate and simplifies the login process considerably."
+        ]
+      },
+      {
+        "summary": "Palo Alto Networks' reporting functionality solved the time-intensive process of compliance audits for SunRice because of its ability to streamline compliance reporting, reducing the workload for the IT team.",
+        "evidence": [
+          "The reporting functionality of the Palo Alto Networks platform streamlines compliance and reduces the time that Sessions\u2019 team spends on audits."
+        ]
+      }
+    ]
+  }
+}

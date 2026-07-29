@@ -1,0 +1,123 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Interpret absence of public case studies as likely NDA governance rather than absence of contract success
+When to use: Prospecting large enterprise clients in highly regulated sectors where public disclosures are restricted
+Why it works: Competitive sectors intentionally obscure vendor stacks to protect intellectual property; lack of public info is a feature of the market, not a lack of capability
+
+Strategy: Require client-tied ROI data rather than portfolio averages before asserting value in value propositions
+When to use: Drafting pitch decks or outreach where specific cost-saving or speed claims are central to the argument
+Why it works: Generic metrics are often internal assertions that lack external validation, reducing credibility with skeptical enterprise buyers
+
+Strategy: Shift research focus from RFPs/capacity expansion signals to project awards and integration contracts in critical infrastructure sectors
+When to use: Researching regulated or critical infrastructure companies where permits and tenders are not publicly disclosed due to the nature of retrofit work
+Why it works: Work is often retrofitted rather than new construction, meaning standard digital intent signals like permits are absent even when major contracts are active; project awards become the primary valid intent signal
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: In data-sensitive markets, regulatory sovereignty laws often dictate technology architecture choices more than vendor technical capability
+Domain: Enterprise Technology Procurement Strategy
+Context: Analysis of vendor claims and regulatory constraints in international tech landscapes
+
+Fact: Modern high-consideration B2B purchases typically involve a "Buying Group" of 9 to 10 internal stakeholders working together
+Domain: B2B Buying Committee Dynamics / Europe Market Context
+Context: 2024 European B2B Buyer Experience Report and Buying Groups methodology analysis
+
+Fact: Technology procurement authority in regulated sectors is typically split between technical leadership (strategy) and financial leadership (CapEx approval)
+Domain: Regulated Industry Procurement Governance
+Context: Patterns of dual authority in technology decision-making hierarchies
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Vendor partnerships in industrial sectors often evolve from single-project implementations into multi-year managed service engagements encompassing broader infrastructure
+Domain: Enterprise Technology Services Contracts
+Context: Patterns in industrial sector vendor engagement evolution
+
+I have learned that when researching private franchise units, the distinction between mandatory corporate-mandated systems and autonomous local "ancillary" tool purchasing is a critical governance factor that dictates the scope of any proposed solution.
+
+I have learned that "hybrid" business models combining on-site and mobile delivery create unique operational friction points regarding asset tracking and logistics that generic CRM solutions often fail to address without significant customization.
+
+I have learned that in early-stage business phases (under three years), technology adoption typically follows a pattern of "Validation & Foundation" relying on fragmented, low-cost SaaS tools, whereas mature businesses shift toward "Evolution & Scale" seeking integrated ecosystems with predictive analytics.
+
+I have learned that industry-standard competitive landscapes in tech-saturated regions often include high-quality low-cost or free alternatives (such as public charter schools with STEM focus) that reframe the value proposition from "access to technology" to "differentiation in curriculum or convenience."
+
+I have learned that entry-level CRM tiers often lack native functionality for complex, recurring scheduling and parent portals, forcing organizations to rely on a hybrid architecture of core CRM plus third-party add-ons to cover operational gaps.
+
+I have learned that revenue models in youth enrichment franchises are heavily impacted by seasonality and fixed cost floors (such as mandatory minimum royalties), creating specific cash flow vulnerabilities that standard forecasting tools in low-tier software cannot effectively manage.
+
+I have learned that the absence of public negative reviews or case studies regarding specific operational pain points does not confirm a lack of friction, but rather suggests that systemic issues are managed internally or are inferred from broader industry trends rather than explicit public complaints.
+
+I have learned that small franchise operations often face a "dual-model complexity" where the choice between a mobile model (low overhead, logistical friction) and a storefront model (high overhead, programming freedom) dictates entirely different technology requirements and staffing strategies.
+
+I have learned that the value proposition of entry-level software must be carefully scoped to distinguish between basic automation (like email syncing) and advanced predictive capabilities (like enrollment forecasting), as the latter is often reserved for significantly higher-tier enterprise solutions.
+
+I have learned that procurement authority in franchise models is frequently decentralized for local operational tools, with spending thresholds often defined by self-regulated budget percentages of revenue rather than rigid corporate approval workflows.
+
+I have learned that technology stack maturity in the education sector often requires an "API-first" architecture that unifies booking, payment processing, and CRM data, as disconnected systems create data silos that prevent effective retention and win-back campaigns.
+
+I have learned that the "AI value" of entry-level products is often limited to contact management and basic workflows, while industry-specific predictive modeling requires specialized cloud platforms that go beyond standard small business editions.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Evaluate search result domain authority and content type (e.g., social forums vs. specialized platforms) to determine data reliability before incorporating findings into research
+When to use: When conducting initial web searches for B2B prospect intelligence where general search engines may return community discussions rather than verified industry data
+Why it works: Lower-quality sources like Facebook groups or Quora often contain anecdotal advice; specialized platforms (e.g., Clearbit, Salesloft) provide validated behavioral data essential for accurate prospect profiling
+
+Strategy: Incorporate industry-standard sales frameworks into communications to align with enterprise stakeholder expectations
+When to use: When engaging with B2B prospects that use formalized sales methodologies, particularly in SaaS or regulated industries
+Why it works: Using recognized terminology (e.g., MEDDPICC) signals professional competence and allows prospects to map the interaction to their internal processes faster
+
+Strategy: Shift from manual web searching to utilizing AI-integrated prospecting tools for real-time insights and reduced administrative overhead
+When to use: When time spent on prospecting is critical and deep, real-time customer research is needed without extensive manual digging
+Why it works: Modern tools (e.g., Agentforce AI) automate data ingestion and insight generation, allowing reps to focus on relationship building rather than information gathering
+
+## Declarative Cache Updates
+Fact: B2B sales prospects typically require 10 to 17 contact attempts before engaging with a sales message
+Domain: Sales Cadence and Persistence
+Source context: Search result snippet identifying contact frequency requirements before prospect attention is paid
+
+Fact: Sales representatives dedicate approximately two-thirds of their work hours to prospecting and non-selling activities
+Domain: Sales Operations Efficiency
+Source context: Industry observation regarding time allocation in modern sales roles
+
+Fact: Behavioral intent signals are derived from user actions relative to specific products or solutions, rather than static demographic profiles
+Domain: Intent Data and Prospecting Signals
+Source context: Definition of behavioral intent data in B2B context found in search results
+
+Fact: MEDDPICC is widely recognized as the standardized methodology for SaaS sales development processes
+Domain: SaaS Sales Methodology
+Source context: Community notes identifying MEDDPICC as the standard for SaaS sales development

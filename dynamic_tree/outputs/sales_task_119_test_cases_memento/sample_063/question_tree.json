@@ -1,0 +1,29 @@
+{
+  "I am a BDR at Daikin. I want to sell Daikin Products to\nDESCO. How should I pitch Rooftop Series, Sky Air DX heat pumps to DESCO?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DESCO or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the verified company facts, industry sector, and operational scale of DESCO including their current HVAC systems and incumbent providers?",
+    "What are the core technical capabilities, specifications, and compliance certifications of the Daikin Rooftop Series and Sky Air DX heat pumps products?",
+    "Who are the key decision-makers and stakeholder hierarchies at DESCO who evaluate HVAC procurement including Economic Buyers and Technical Decision Makers?",
+    "What timing indicators, trigger events, or procurement cycles exist at DESCO related to HVAC infrastructure or facility management?",
+    "What quantified operational metrics, ROI evidence, or customer case studies exist for Daikin Rooftop Series and Sky Air DX heat pumps in similar enterprise environments?",
+    "What is the exact current naming and product line status of Daikin's commercial rooftop HVAC systems in the Asia-Pacific region, and are 'Rooftop Series' and 'Sky Air DX' correct product names or should I reference alternative product series?",
+    "What HVAC incumbent providers and competitors (Trane, Carrier, York, Daikin) currently serve Bangladesh power utilities and major Dhaka commercial facilities?",
+    "What specific operational HVAC challenges do Dhaka power utilities face including peak load management, power stability issues, and facility temperature control requirements?",
+    "What are the verified Daikin Bangladesh partnerships, authorized dealers, service centers, and local technical support infrastructure for commercial HVAC installations?",
+    "What Bangladesh national energy efficiency regulations, building codes, or sustainability mandates create HVAC procurement drivers for power utility companies?",
+    "What procurement pathways does DESCO Dhaka use for HVAC system purchases including tender processes, minimum thresholds, and typical approval timelines?",
+    "What are the typical energy consumption patterns and electricity costs for Dhaka commercial buildings that would make HVAC efficiency investments economically attractive?",
+    "What climate-specific HVAC performance requirements exist for Dhaka, Bangladesh including monsoon season humidity control and extreme summer temperature resilience?",
+    "What is the official Daikin commercial HVAC product portfolio available for sale in Bangladesh market as of 2024-2025, including correct model names for rooftop and VRF systems?",
+    "What are DESCO Dhaka's current HVAC system installations including model numbers, installation dates, and expected replacement cycles based on procurement records or facility management reports?",
+    "Which HVAC competitor brands (Carrier, Trane, York, Gree, etc.) have won DESCO tenders or facilities projects between 2020-2024 according to Bangladesh public procurement database or DESCO annual reports?",
+    "What verified energy savings and ROI case studies exist for Daikin commercial HVAC systems installed at Bangladesh power utilities, industrial facilities, or government buildings between 2020-2024?",
+    "What is the DESCO HVAC procurement decision timeline from RFP issuance to contract award including typical approval duration and budget approval cycles for facility management equipment?",
+    "What specific cooling capacity and efficiency requirements does DESCO specify in their HVAC tender documents or facility standards based on available Bangladesh Energy Efficiency Program documentation?",
+    "What is the current market share and installation base of Daikin versus competitors in Bangladesh commercial and industrial HVAC sector based on industry association reports or local distributor data?",
+    "What specific pain points or complaints exist about DESCO's current HVAC systems based on employee feedback, media reports, or third-party facility assessments?",
+    "What after-sales service and maintenance expectations does DESCO typically require from HVAC vendors based on their standard tender terms and vendor evaluation criteria?",
+    "What budget allocation and spending patterns does DESCO have for facility HVAC upgrades based on their annual procurement plans or public financial statements?",
+    "What alternative Daikin product names and models should be referenced when pitching commercial HVAC to Bangladesh utility companies instead of the incorrect 'Rooftop Series' and 'Sky Air DX' nomenclature?",
+    "What verified installation and service track record does Premier Engineering Limited (Daikin's Bangladesh distributor) have with DESCO or similar power utility companies in Bangladesh?"
+  ]
+}

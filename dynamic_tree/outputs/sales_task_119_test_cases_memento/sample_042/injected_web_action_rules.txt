@@ -1,0 +1,20 @@
+- [SCRAPE] Stop searching after multiple distinct failed attempts.
+- [SCRAPE] Verify scraped content contains required data points.
+- [SCRAPE] Reformulate query if zero URLs are scraped.
+- [SCRAPE] If search results return URLs but scraping yields 0 URLs, assume a tool limitation and pivot to broader queries.
+- [URL] Verify snippet relevance before scraping.
+- [URL] Verify PDF content relevance via snippet preview before selecting for scraping.
+- [URL] Exclude social media and PDFs from scrape targets unless snippets confirm text content availability.
+- [URL] Prioritize local sources for non-English entities.
+- [URL] Exclude social media and generic marketing pages from scrape targets.
+- [URL] Prioritize HTML pages over PDFs when snippets do not explicitly confirm text content availability.
+- [QUERY] Verify entity existence before searching for specific features.
+- [QUERY] Prioritize official documentation domains.
+- [QUERY] Avoid combining excessive constraints in a single query.
+- [QUERY] Disambiguate acronyms using full entity names.
+- [QUERY] Filter by document type to exclude marketing content.
+- [QUERY] Prioritize local language queries for non-English entities.
+- [QUERY] Verify entity existence using bare entity name queries before adding specific attributes.
+- [QUERY] If searching for internal processes yields no results, pivot to industry benchmarks or public disclosures.
+- [QUERY] Avoid assuming specific partner names or product models in queries without prior verification.
+- [QUERY] Prioritize broader category searches over specific model numbers when nomenclature is uncertain.

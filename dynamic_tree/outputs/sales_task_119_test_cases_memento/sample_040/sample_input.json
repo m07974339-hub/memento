@@ -1,0 +1,64 @@
+{
+  "customer_company": "The Grand Ginza",
+  "seller_company": "Yamaha",
+  "industry": "",
+  "products": [
+    "MGP16X mixer, Q2031B graphic equalizer, PX3 power amplifier, MA2120 power amplifier, XMV8140 power amplifier, NEXO DTD-I output processing, VXC4 speaker, VXC6 speaker, NEXO PS8 speaker"
+  ],
+  "story_url": "",
+  "published_date": "2017-05-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The Yamaha MGP16X mixer solved the issue of usability challenges for The Grand Ginza because of its simple 16-channel analog design, which ensures that any staff member or guest engineer could use it immediately, minimizing the possibility of human error.",
+      "The Yamaha MGP16X mixer solved the issue of troubleshooting delays during events at The Grand Ginza because of its analog mixer design, which allows for quick and easy resolution of problems on the spot.",
+      "The Yamaha VXC6 and VXC4 speakers solved the problem of cumbersome installation and safety risks at The Grand Ginza because of their snap-in spring and screw design, which ensures quick and safe attachment.",
+      "The Yamaha VXC series speakers solved the issue of maintaining aesthetic design harmony at The Grand Ginza because of their reserved and unobtrusive visual design.",
+      "The Yamaha PX3 and XMV8140 power amplifiers solved the need for efficient and high-output sound reinforcement across multiple spaces at The Grand Ginza because of their intelligent processing and multi-channel Class-D efficiency.",
+      "The NEXO DTD-I output processing solved the need for flexible and high-quality digital-to-analog conversion for background music at The Grand Ginza because of its ability to convert digital signals via LAN and back to analog seamlessly."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The Yamaha MGP16X mixer solved the issue of usability challenges for The Grand Ginza because of its simple 16-channel analog design, which ensures that any staff member or guest engineer could use it immediately, minimizing the possibility of human error.",
+        "evidence": [
+          "Independent PA systems have to be provided in each restaurant. Since the operator might be a staff member or guest engineer, depending on what\u2019s happening at the time, we decided on simple systems based around 16 channel analog MGP16X mixers that anyone could use immediately.",
+          "We also used the same basic setup in each space to maximize ease of use and minimize the possibility of human error."
+        ]
+      },
+      {
+        "summary": "The Yamaha MGP16X mixer solved the issue of troubleshooting delays during events at The Grand Ginza because of its analog mixer design, which allows for quick and easy resolution of problems on the spot.",
+        "evidence": [
+          "If a problem arises, it must be resolved as quickly as possible on the spot. We felt than analog mixers would be easier to deal with for whoever is on the scene at the time."
+        ]
+      },
+      {
+        "summary": "The Yamaha VXC6 and VXC4 speakers solved the problem of cumbersome installation and safety risks at The Grand Ginza because of their snap-in spring and screw design, which ensures quick and safe attachment.",
+        "evidence": [
+          "When fitting the ceiling speakers they are temporarily held in place by snap-in springs before final attachment with screws. The larger the speaker, the more convenient this becomes.",
+          "Ease of installation and safety has been well thought out. No special attachments are required to connect the wires, for example. The wire ring simply snaps into place."
+        ]
+      },
+      {
+        "summary": "The Yamaha VXC series speakers solved the issue of maintaining aesthetic design harmony at The Grand Ginza because of their reserved and unobtrusive visual design.",
+        "evidence": [
+          "When considering speakers for a store or commercial space, you normally don\u2019t want them to stand out. Audio equipment that is too prominent can have a negative effect on the overall interior design and atmosphere.",
+          "The VXC speakers are quite reserved, and therefore ideal for this type of application."
+        ]
+      },
+      {
+        "summary": "The Yamaha PX3 and XMV8140 power amplifiers solved the need for efficient and high-output sound reinforcement across multiple spaces at The Grand Ginza because of their intelligent processing and multi-channel Class-D efficiency.",
+        "evidence": [
+          "XMV Series multi-channel power amplifiers combine Class-D efficiency with features designed specifically to benefit commercial installation sound systems.",
+          "The versatile PX series power amplifiers lineup combines intelligent processing with high output power to meet the requirements of a vast range of sound reinforcement environments."
+        ]
+      },
+      {
+        "summary": "The NEXO DTD-I output processing solved the need for flexible and high-quality digital-to-analog conversion for background music at The Grand Ginza because of its ability to convert digital signals via LAN and back to analog seamlessly.",
+        "evidence": [
+          "For convenience, background music for the facility is converted to digital signals via an AD converter, transferred via LAN, and then converted back to analog via DA converters."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "sample_idx": 41,
+  "seller": "YIZUMI-HPM",
+  "customer": "Walker Die Casting",
+  "products": [
+    "HPM II-4500-A"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2018-07-08",
+  "end_date": "2018-07-08",
+  "status": "success",
+  "answer": "[\n  \"Walker Die Casting leverages a confirmed 4,500-ton HPM capacity installed in 2017 to produce 100-125lb structural aluminum components for Allison Transmission, and the HPM II-4500-A offers a modern, servo-hydraulic upgrade path to restore peak cycle efficiency and energy performance to this legacy heavy-tonnage asset.\",\n  \"Having demonstrated a deep strategic commitment to HPM technology by acquiring their record-breaking 4,500-ton unit, Walker Die Casting is positioned to maximize equipment longevity and ROI through the HPM II-4500-A's advanced, US-manufactured reliability and direct access to Yizumi-HPM's specialized parts inventory.\",\n  \"In the high-precision automotive transmission sector served by Walker Die Casting, the HPM II-4500-A delivers tighter clamping tolerances and reduced flash rates compared to aging equipment, directly addressing the critical need to minimize scrap on large-format parts to protect high-margin contract profitability.\",\n  \"With the die-casting industry facing intense pressure for energy efficiency, the HPM II-4500-A's variable frequency drive (VFD) hydraulic system offers a rapid energy cost reduction strategy that can quickly offset its capital cost while ensuring Walker Die Casting meets evolving sustainability mandates.\",\n  \"The HPM II-4500-A features rapid die-change automation and smart factory integration capabilities that solve the operational bottleneck of long changeover times, allowing Walker Die Casting to increase throughput flexibility for diverse Allison Transmission and Tier-1 OEM orders without sacrificing stability.\"\n]",
+  "critique": {
+    "is_correct": true,
+    "is_sufficient": true,
+    "explanation": "The answer provides exactly 5 pitch points in the required JSON array format. Each pitch point addresses a distinct value proposition (upgrade efficiency, equipment longevity, quality/scrap reduction, energy efficiency, throughput flexibility) without repetition. The response incorporates specific facts about Walker Die Casting (4,500-ton capacity, Allison Transmission contracts, 2017 installation) and connects each pitch to HPM II-4500-A benefits with embedded reasoning, meeting all specified requirements despite the embedded reasoning approach due to JSON format constraints."
+  },
+  "error": null,
+  "duration_seconds": 5263.412272,
+  "injected_sizes": {
+    "craft": 5663,
+    "domain": 0,
+    "craft_sparse": false,
+    "web_rules": 1741,
+    "decomp_rules": 581
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 5130.969991,
+    "total_llm_calls": 355,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 240,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 54,
+      "answer_synthesis": 0,
+      "critique": 19,
+      "scratchpad_update": 11,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 7,
+      "memory": 4,
+      "child_qa": 3
+    },
+    "memory_searches": {
+      "total": 7,
+      "useful_hits": 4,
+      "memory_to_web_attribution": 4
+    },
+    "num_search_queries": 185,
+    "num_urls_scraped_total": 35,
+    "google_result_urls": {
+      "total_seen": 564,
+      "unique_normalized": 378,
+      "repeated_normalized": 186
+    },
+    "scraped_urls": {
+      "total_visited": 30,
+      "unique_normalized": 17,
+      "repeated_normalized": 13
+    },
+    "questions_answered": {
+      "total": 25,
+      "from_scratchpad": 0,
+      "from_child_context": 3,
+      "using_web_search": 25
+    },
+    "avg_agent_steps_per_question": 8.28,
+    "questions_with_metadata": 26,
+    "scratchpad_chars": 42929,
+    "breadth": 19,
+    "tree_nodes": 25,
+    "reflection_actions": 16
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 54,
+      "critique": 19,
+      "scratchpad_update": 11,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 240,
+      "memory_recall": 7,
+      "citation_posthoc": 13,
+      "reflection": 2,
+      "long_term_extraction": 1,
+      "exploration": 6,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 355,
+    "total_search_queries": 185,
+    "total_urls_scraped": 35
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What specific die-cast product applications, markets, and material specifications does Walker Die Casting currently produce that determine their technical equipment requirements?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the detailed scope, cost, and specifications of Walker Die Casting's 2015-2017 capital equipment project that may indicate their current capacity constraints?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What die-casting equipment vendors and brands does Walker Die Casting actively use or consider in addition to HPM, and what are their current contract relationships?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the detailed technical specifications, tonnage capacity, clamping force, and control systems of the HPM II series die-casting machines for pitch preparation?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the specific relationship and contract history between Walker Die Casting and HPM/Yizumi, including the documented 2015-2017 project that HPM leadership cited as proof of recovery?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What regulatory, sustainability, and industry compliance pressures (emissions, energy efficiency, recycling) affect Walker Die Casting's die casting operations and equipment upgrade needs?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific aluminum or zinc die-cast components and end-use applications does Walker Die Casting supply to customers like Ford, Chrysler, Stellantis, or other automotive OEMs and their tier-one suppliers?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the key operational performance metrics that Walker Die Casting prioritizes for their die-casting operations including cycle time targets, energy consumption per unit, maintenance frequency, and yield rates?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific maintenance challenges, downtime patterns, or equipment reliability issues with Walker Die Casting's existing HPM machinery in their Lewisburg, Tennessee facility?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the detailed environmental compliance requirements and emissions standards that Walker Die Casting must meet under Tennessee EPA regulations including 40 CFR Part 63 Subpart RRR for hazardous air pollutants?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the known pain points, operational bottlenecks, or production challenges that Walker Die Casting has faced in recent years that would drive equipment replacement decisions?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the typical ROI expectations, budget considerations, and payback period requirements for Walker Die Casting when evaluating heavy equipment purchases in the $2-5 million range?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific material grades, alloy types (aluminum, magnesium, zinc), and quality standards that Walker Die Casting requires for their die-casting operations to meet customer specifications?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific capacity expansion needs, production growth projections, or new customer contracts that Walker Die Casting is planning for 2024-2026 that would require additional die-casting equipment?",
+      "parent": "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What are the core technical specifications, capabilities, and value propositions of the YIZUMI-HPM HPM II-4500-A product?",
+      "sub_questions": [
+        "What are the documented technical specifications for HPM II series machines in the 4,000-5,000 ton range including clamping force, platen size, shot capacity, and injection pressure?",
+        "What value propositions and competitive advantages does Yizumi-HPM position for their HPM II series machines compared to competitor brands like Buhler, Rixson, or Fiac?",
+        "What are the specific control system features, automation capabilities, and energy efficiency technologies integrated into HPM II series die-casting machines that provide operational benefits?",
+        "What are the documented uptime rates, maintenance intervals, and service support offerings for HPM II series machines that provide total cost of ownership benefits?"
+      ]
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What is the specific relationship and contract history between Walker Die Casting and HPM/Yizumi, including the documented 2015-2017 project that HPM leadership cited as proof of recovery?",
+      "sub_questions": [
+        "What specific HPM machines (tonnage, model year, configuration) were installed at Walker Die Casting during the 2015-2017 project that HPM leadership referenced?",
+        "What was the specific scope of work for the 2015-2017 Walker-HPM project including installation timeline, commissioning, and training requirements?"
+      ]
+    }
+  ],
+  "new_learnings": "I have learned that verifying the current operational status and legal entity structure of a prospect is a critical first step to prevent wasting research effort on defunct companies, historical acquisitions, or ambiguous organizational names.\n\nI have learned that capital equipment replacement strategies should segment assets by age to predict replacement windows, focusing outreach on facilities where the installed base is nearing the 12\u201336 month window before budget approval processes begin.\n\nI have learned that effective engagement in capital equipment sales requires pairing commercial research with technical engineering profiles, as technical validation of process metrics like cycle time and waste reduction is often more influential than generic value propositions.\n\nI have learned that in private or family-owned entities, CapEx approval authority often consolidates under Plant Managers, Finance Directors, and Operations VPs rather than following traditional facility manager titles, requiring a functional mapping of decision-makers rather than a title-based hierarchy.\n\nI have learned that public digital intent signals, such as environmental permit applications, hiring postings for specific roles, and regulatory filings, serve as reliable early indicators of capacity expansion and procurement intent in sectors where formal RFPs are not publicly disclosed.\n\nI have learned that distinguishing between the OEM manufacturer (who builds the machine) and the end-user operator (who uses it) is essential, as their capital expenditure drivers, maintenance strategies, and technical requirements differ significantly.\n\nI have learned that manual verification of career portals and internal project teams is often necessary to identify genuine intent signals in private companies, as automated search indexation frequently misses embedded technical capacity gaps hidden in generic job descriptions.\n\nI have learned that operational constraints and regulatory compliance (such as specific emission standards) are often the primary \"Jobs-to-Be-Done\" drivers for capital investment, creating more specific and actionable value propositions than generic efficiency needs.\n\nI have learned that in regulated manufacturing sectors like automotive, compliance documentation and traceability standards function as mandatory procurement gates rather than competitive differentiators, meaning vendors must prove adherence before technical features are even considered.\n\nI have learned that heavy equipment replacement cycles typically follow distinct timelines where physical structures last 20\u201340 years while automation and control systems are replaced on 8\u201310 year cycles, creating separate opportunity windows for different technology types.\n\nI have learned that in B2B industrial buying committees, the champion influence holds disproportionate power (often around 59%) compared to the total number of decision-makers (averaging 9\u201310), meaning identifying and empowering the right internal advocate is more critical than mapping every stakeholder.\n\nI have learned that industrial sales cycles for complex machinery average 3\u20139 months and require extensive technical validation, necessitating long-term prospecting strategies that anticipate these timelines rather than expecting immediate conversion.\n\nI have learned that industrial buyers expect ROI modeling tools to be highly configurable, often requiring the ability to customize economic validation parameters within 5\u201315 minutes during the initial sales engagement to maintain credibility.\n\nI have learned that vendor agnosticism is common among mid-sized manufacturing firms, and proprietary control strategies or legacy integrations can create significant barriers that require overcoming with evidence of superior service or customization rather than just product specs.\n\nI have learned that specific nomenclature in industrial search results can be a trap, where legacy brand names or model series suffixes are misused in public records to describe unrelated products or different machine generations, requiring deep technical verification to avoid data errors.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\n\nStrategy: Iterate through multiple query variations when initial searches return only service pitches\nWhen to use: Industrial prospecting research where search results predominantly contain vendor marketing materials rather than methodology content\nWhy it works: In this exploration, 4+ different search queries were needed before finding practitioner-level sources (Reddit communities, sales playbooks); different phrasings like \"methodology,\" \"framework,\" \"playbook,\" and \"techniques\" surface different result types\n\nStrategy: Distinguish between content marketing/service descriptions and actual research methodology when evaluating sources\nWhen to use: Any industrial sales research where search results include company service pages, lead generation platforms, and sales intelligence vendors\nWhy it works: This exploration revealed that sources like SalesLeads Inc, JMS Elite, and UpLead were describing their services, not teaching research methodology; verifying actual methodology content requires checking for frameworks, processes, and actionable steps rather than service pitches\n\nStrategy: Account for PDF and technical document limitations when scraping research sources\nWhen to use: Research involving industry reports, sales playbooks, or technical documentation that may be in PDF or structured document formats\nWhy it works: Multiple scraped results (HubSpot playbook, McKinsey compendium) showed snippets but returned no actual content, indicating automated scraping may not access document body text effectively; manual verification or different source types may be needed\n\nStrategy: Use practitioner communities and informal sources when formal industry methodologies are scarce\nWhen to use: Industrial research where structured frameworks and published methodologies are rare or proprietary\nWhy it works: Reddit r/sales thread provided more actionable prospecting guidance than formal industry publications; practitioner-shared playbooks often contain unpolished but practical methods not found in vendor materials\n\n## Declarative Cache Updates\n\nFact: Commercial industrial data vendors prioritize selling access to their data over teaching research methodology\nDomain: Industrial Sales Intelligence Market Structure\nContext: Search results consistently showed service pitches from lead generation platforms rather than methodological frameworks\n\nFact: Industrial prospecting methodology often exists in informal practitioner communities rather than formal industry publications\nDomain: Industrial Sales Knowledge Distribution\nContext: Practitioner-shared content on Reddit and informal sales communities provided more actionable research guidance than vendor-published whitepapers\n\nFact: PDF and structured document sources frequently return only metadata or title fragments when scraped automatically\nDomain: Industrial Research Data Accessibility\nContext: Multiple documents referenced as having content (24-page playbook, 78-page compendium) returned no extractable information through automated scraping",
+  "question_tree": {
+    "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What is the current operational status, legal entity information, and business profile of Walker Die Casting as a die casting facility?",
+      "What is Walker Die Casting's existing die casting equipment installed base and what is the approximate age or age range of their current HPM or other machinery?",
+      "What are Walker Die Casting's current manufacturing production volumes, operational constraints, and technical requirements that create replacement or upgrade needs?",
+      "What are the core technical specifications, capabilities, and value propositions of the YIZUMI-HPM HPM II-4500-A product?",
+      "Who are the key CapEx approval authorities and decision-makers at Walker Die Casting for heavy equipment purchases including facility, operational, or finance roles?",
+      "What specific die-cast product applications, markets, and material specifications does Walker Die Casting currently produce that determine their technical equipment requirements?",
+      "What is the detailed scope, cost, and specifications of Walker Die Casting's 2015-2017 capital equipment project that may indicate their current capacity constraints?",
+      "What die-casting equipment vendors and brands does Walker Die Casting actively use or consider in addition to HPM, and what are their current contract relationships?",
+      "What are the detailed technical specifications, tonnage capacity, clamping force, and control systems of the HPM II series die-casting machines for pitch preparation?",
+      "What is the specific relationship and contract history between Walker Die Casting and HPM/Yizumi, including the documented 2015-2017 project that HPM leadership cited as proof of recovery?",
+      "What regulatory, sustainability, and industry compliance pressures (emissions, energy efficiency, recycling) affect Walker Die Casting's die casting operations and equipment upgrade needs?",
+      "What specific aluminum or zinc die-cast components and end-use applications does Walker Die Casting supply to customers like Ford, Chrysler, Stellantis, or other automotive OEMs and their tier-one suppliers?",
+      "What are the key operational performance metrics that Walker Die Casting prioritizes for their die-casting operations including cycle time targets, energy consumption per unit, maintenance frequency, and yield rates?",
+      "What are the specific maintenance challenges, downtime patterns, or equipment reliability issues with Walker Die Casting's existing HPM machinery in their Lewisburg, Tennessee facility?",
+      "What are the detailed environmental compliance requirements and emissions standards that Walker Die Casting must meet under Tennessee EPA regulations including 40 CFR Part 63 Subpart RRR for hazardous air pollutants?",
+      "What are the known pain points, operational bottlenecks, or production challenges that Walker Die Casting has faced in recent years that would drive equipment replacement decisions?",
+      "What are the typical ROI expectations, budget considerations, and payback period requirements for Walker Die Casting when evaluating heavy equipment purchases in the $2-5 million range?",
+      "What are the specific material grades, alloy types (aluminum, magnesium, zinc), and quality standards that Walker Die Casting requires for their die-casting operations to meet customer specifications?",
+      "What are the specific capacity expansion needs, production growth projections, or new customer contracts that Walker Die Casting is planning for 2024-2026 that would require additional die-casting equipment?"
+    ],
+    "What are the core technical specifications, capabilities, and value propositions of the YIZUMI-HPM HPM II-4500-A product?": [
+      "What are the documented technical specifications for HPM II series machines in the 4,000-5,000 ton range including clamping force, platen size, shot capacity, and injection pressure?",
+      "What value propositions and competitive advantages does Yizumi-HPM position for their HPM II series machines compared to competitor brands like Buhler, Rixson, or Fiac?",
+      "What are the specific control system features, automation capabilities, and energy efficiency technologies integrated into HPM II series die-casting machines that provide operational benefits?",
+      "What are the documented uptime rates, maintenance intervals, and service support offerings for HPM II series machines that provide total cost of ownership benefits?"
+    ],
+    "What is the specific relationship and contract history between Walker Die Casting and HPM/Yizumi, including the documented 2015-2017 project that HPM leadership cited as proof of recovery?": [
+      "What specific HPM machines (tonnage, model year, configuration) were installed at Walker Die Casting during the 2015-2017 project that HPM leadership referenced?",
+      "What was the specific scope of work for the 2015-2017 Walker-HPM project including installation timeline, commissioning, and training requirements?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [],
+    "product_information": {
+      "HPM II-4500-A": []
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/training_sales_60samples_neurips5678/batch_005/sample_041/I_am_a_BDR_at_YIZUMI-HPM_I_want_to_sell_YIZUMI-HPM_Products_to\nWalker_Die_Casting_How_should_I_pitch_20260727_151002",
+  "failure_nodes": [
+    {
+      "question": "What is the current operational status, legal entity information, and business profile of Walker Die Casting as a die casting facility?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the aggregated search results and scraped data, here is the current operational status, legal entity information, and business profile of walker die casting:\n\n### **1. operational status**\n* "
+    },
+    {
+      "question": "What are Walker Die Casting's current manufacturing production volumes, operational constraints, and technical requirements that create replacement or upgrade needs?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the research conducted, specific current production volumes (e.g., exact tons per year or unit counts for 2023-2024) and detailed operational constraints (e.g., specific bottleneck machinery "
+    },
+    {
+      "question": "What was the specific scope of work for the 2015-2017 Walker-HPM project including installation timeline, commissioning, and training requirements?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the search results provided and an analysis of public records, **there is no verifiable information available** regarding a specific project named the \"walker-hpm\" with a scope of work, insta"
+    }
+  ]
+}

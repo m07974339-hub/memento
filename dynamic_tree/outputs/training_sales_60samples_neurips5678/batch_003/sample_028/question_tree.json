@@ -1,0 +1,31 @@
+{
+  "I am a BDR at ASSA ABLOY. I want to sell ASSA ABLOY Products to\nULab Co-working. How should I pitch SMARTair\u00ae Wireless Online access control system to ULab Co-working?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to ULab Co-working or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What is the current operational status, number of physical locations, member capacity, and business model of ULab Co-working?",
+    "What are the core capabilities, features, installation requirements, and specific value propositions of the SMARTair\u00ae Wireless Online access control system offered by ASSA ABLOY?",
+    "What are the typical access control pain points and operational challenges faced by co-working spaces regarding member management, security, and facility operations?",
+    "What compliance requirements or regulatory standards apply to access control systems in co-working or commercial office facilities?",
+    "What procurement criteria do co-working space decision-makers (CEO, Facilities Manager, Operations Director) typically use when evaluating access control system vendors?",
+    "Is ULab Co-working a real operating business? If not, what are the correct alternative names, parent companies, or similar co-working spaces in Bangladesh or Southeast Asia that might match this target for the pitch?",
+    "What specific technology stack and existing access control systems are commonly deployed by co-working spaces in Southeast Asia or Bangladesh, and what are their integration limitations?",
+    "What specific budget ranges, contract terms, and approval timelines do co-working space operators in Southeast Asia typically allocate for facility security upgrades?",
+    "What are the membership turnover rates and day-pass guest management challenges specific to co-working spaces that create recurring access control pain points?",
+    "Does the University of Liberal Arts Bangladesh (ULAB) operate any co-working facilities, innovation labs, or business incubators that might be the actual target for the SMARTair\u00ae Wireless Online pitch?",
+    "What is the specific installation timeline and disruption level for deploying SMARTair\u00ae Wireless Online in an existing co-working space, and what evidence exists for minimal-downtime implementations?",
+    "Which specific co-working management software platforms (e.g., Nexudus, Kisi, Nexudus, DeskOS) does SMARTair\u00ae Wireless Online integrate with, and what are the documented integration limitations or benefits?",
+    "What are documented case studies, customer testimonials, or ROI metrics demonstrating SMARTair\u00ae Wireless Online deployment success in co-working or flexible workspace environments?",
+    "What access control vendors currently dominate the co-working space market in Bangladesh and Southeast Asia, and what are their key strengths or weaknesses compared to SMARTair\u00ae?",
+    "What are the specific compliance requirements for access control systems in Bangladesh and Southeast Asia that differ from Western standards, and how does SMARTair\u00ae Wireless Online meet these requirements?",
+    "What are the typical pricing models (per door, per user, subscription) for SMARTair\u00ae Wireless Online in the Southeast Asia region, and how does this compare to key competitors like Salto, Kisi, and Brivo?"
+  ],
+  "What procurement criteria do co-working space decision-makers (CEO, Facilities Manager, Operations Director) typically use when evaluating access control system vendors?": [
+    "What specific weighted evaluation criteria (security features, cost, integration capability, vendor support, scalability) do co-working space operators prioritize when selecting access control vendors?",
+    "What role does total cost of ownership (CapEx vs. OpEx) play in co-working space decision-makers' final vendor selection for access control systems?",
+    "What references, case studies, or proof-of-concept requirements do co-working space leaders typically request from security vendors before approval?",
+    "What are the typical approval chain and decision-makers (Facility Manager, Operations Director, CEO, CFO) for facility security upgrades in co-working spaces in Bangladesh and Southeast Asia?"
+  ],
+  "What are the typical access control pain points and operational challenges faced by co-working spaces regarding member management, security, and facility operations?": [
+    "What specific manual processes and inefficiencies in key management and access provisioning cause the most operational friction for co-working space staff daily?",
+    "What are the documented security incidents, breaches, or member complaints specifically related to access control failures in co-working spaces that demonstrate measurable business impact?",
+    "How do co-working spaces currently handle temporary member access, guest entry, and member revocation, and what are the associated time and labor costs?"
+  ]
+}

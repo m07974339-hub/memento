@@ -1,0 +1,54 @@
+{
+  "customer_company": "University of Adelaide",
+  "seller_company": "Palo Alto Networks",
+  "industry": "",
+  "products": [
+    "PA-5000 series next-generation firewalls (NGFWs)"
+  ],
+  "story_url": "",
+  "published_date": "2023-10-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The PA-5000 series next-generation firewalls (NGFWs) solved the inability to identify and control network traffic by users at the University of Adelaide because of its User-ID management and granular application awareness, resulting in improved security, reduced administration time, and seamless performance across 8,000 simultaneous device interactions.",
+      "The PA-5000 series NGFWs solved the challenge of maintaining high network performance while proactively managing security for the University of Adelaide because of its ability to dynamically manage applications and enforce policies, resulting in no reported issues during migration and improved user experience.",
+      "The PA-5000 series NGFWs solved the inability to manage and secure applications dynamically across a highly customized research environment at the University of Adelaide because of its application awareness capabilities, enabling proactive policy enforcement and zero-day threat alerts.",
+      "The PA-5000 series NGFWs solved the challenge of managing increasing BYOD and diverse application usage at the University of Adelaide because of its dynamic application signature updates, resulting in better productivity and user satisfaction."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The PA-5000 series next-generation firewalls (NGFWs) solved the inability to identify and control network traffic by users at the University of Adelaide because of its User-ID management and granular application awareness, resulting in improved security, reduced administration time, and seamless performance across 8,000 simultaneous device interactions.",
+        "evidence": [
+          "The University\u2019s existing network security system was cumbersome and could not scale to let IT staff know which users were accessing which applications.",
+          "The PA-5000 Series provides granular visibility of threats and better control of Internet applications, with capabilities to isolate and protect data through security policies that are based on the user or group identity from within Active Directory.",
+          "The Palo Alto Networks NGFWs lets us maintain performance across the network. It really raises the bar. The security element of the network used to be a choke point."
+        ]
+      },
+      {
+        "summary": "The PA-5000 series NGFWs solved the challenge of maintaining high network performance while proactively managing security for the University of Adelaide because of its ability to dynamically manage applications and enforce policies, resulting in no reported issues during migration and improved user experience.",
+        "evidence": [
+          "It was considered vital that any change or upgrade to the security policy did not slow down the performance of the network, particularly around research.",
+          "Since the cut-over we have had no issues reported from the various departments. We tested all applications with the faculties and commercial affiliates post implementation, and they understood what we were trying to achieve. It has been one of the easiest migrations we have ever completed.",
+          "From the users\u2019 perspective, the situation has improved too because the security team no longer has to turn off key security features to ensure the network remains fast, which is a key factor in balancing security enablement with network performance."
+        ]
+      },
+      {
+        "summary": "The PA-5000 series NGFWs solved the inability to manage and secure applications dynamically across a highly customized research environment at the University of Adelaide because of its application awareness capabilities, enabling proactive policy enforcement and zero-day threat alerts.",
+        "evidence": [
+          "The University\u2019s research focus means it is a highly customised application environment, which often involves researchers writing their own code and protocols.",
+          "The security team now works proactively with the research teams and builds a policy which the NGFW enforces.",
+          "The applications awareness of the Palo Alto Networks solution also supports the growth of applications and bring-your-own-device (BYOD) by the students and non-research staff."
+        ]
+      },
+      {
+        "summary": "The PA-5000 series NGFWs solved the challenge of managing increasing BYOD and diverse application usage at the University of Adelaide because of its dynamic application signature updates, resulting in better productivity and user satisfaction.",
+        "evidence": [
+          "The University facilitates and manages more than 900 applications on the network and that is growing as more and more people use BYOD.",
+          "The Science Faculty provides its first year students with iPads and has been doing that for three years.",
+          "The really good thing about the dynamic way the NGFW operates is that it automatically knows when the applications change their signatures."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Yamaha]
+- Operates the ADECIA professional conferencing audio solution as an intelligent, all-in-one system designed to bridge traditional conference room audio with modern hybrid collaboration needs.
+- Utilizes the RM-CR Remote Conference Processor as the central signal processing hub for the ADECIA ecosystem.
+- Employs Dante network audio standards to transmit both audio and control signals over a single network cable.
+- Provides Power over Ethernet (PoE) capabilities for both the RM-CR processor and RM-CG microphones when paired with compatible network switches.
+- Features automatic device recognition to detect and route audio for attached devices without manual configuration.
+- Supports daisy-chaining of microphones (e.g., YVC-1000 UC) to reduce cabling, with support for up to 5 microphones in a chain for specific models.
+- Integrates hardware-based AI (Deep Neural Network) in the RM-CR processor for adaptive background noise reduction (v3.0+).
+- Includes an Auto Tuning feature with a web-based Auto Setup Wizard to automatically measure room acoustics and optimize EQ/delays.
+- Offers an Auto Mixer with Gain-Sharing and Gate modes for automatic input level balancing.
+- Provides Voice Lift Technology to amplify speaker voices for remote participants or distant listeners, with Auto Design & Setup tools in firmware v3.0+.
+- Deploys the RM-CG Ceiling Array Microphone with beamforming technology that requires zero-config installation upon setup.
+- Enables multi-beam tracking on the RM-CG to detect and track up to 4 simultaneous voices simultaneously.
+- Supports a 'Divide/Combine Room Wizard' to configure up to four separate rooms and manage audio routing instantly.
+- Offers OS-agnostic cross-platform compatibility supporting Windows, macOS, iOS, and Android.
+- Integrates with major conferencing platforms including Zoom, Microsoft Teams, and WebEx.
+- Provides control interfaces via ProVisionaire Touch/Control for custom tablet panels without specialized programming.
+- Supports third-party integration via UDP/TCP protocols and interoperability with other Yamaha Pro Audio gear (e.g., MRX series).
+- Secures the network using Radius Server and MAC Authentication via compatible switches.
+- Deprecates SIP telephony functionality in Firmware v3.0 and later.
+- Supports rack mounting and under-table mounting for the RM-CR processor.

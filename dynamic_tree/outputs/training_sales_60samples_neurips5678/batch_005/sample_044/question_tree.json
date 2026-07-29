@@ -1,0 +1,35 @@
+{
+  "I am a BDR at Worley. I want to sell Worley Products to\nChevron. How should I pitch Engineering, procurement, construction management (EPCM) services to Chevron?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chevron or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the specific core capabilities and distinct value propositions of Worley's Engineering, Procurement, and Construction Management (EPCM) services?",
+    "What current strategic priorities, budgeting cycles, or capital expenditure planning constraints define Chevron's requirements for EPCM services?",
+    "What recent project awards, permits, or hiring data serve as evidence of Chevron's immediate procurement intent for engineering or construction management?",
+    "Which specific roles or departments at Chevron hold the primary functional authority for approving EPCM service contracts and CapEx?",
+    "What specific operational challenges or structural frictions at Chevron are best addressed by Worley's Engineering, Procurement, and Construction Management (EPCM) services?",
+    "What is the historical or current working relationship between Worley and Chevron, including any past EPCM contracts, project deliverables, or discontinued engagements?",
+    "What is Chevron's announced project pipeline for 2024-2027 in terms of upstream, downstream, and new energies projects that require EPCM services?",
+    "What are Worley's specific capabilities and case studies in delivering EPCM services for Chevron-like energy transition or renewable energy projects?",
+    "Which EPCM firms currently hold active contracts with Chevron, and what specific project scopes have they been awarded?",
+    "What are Worley's proven differentiators or competitive advantages that could position them against current Chevron EPCM incumbents like Hatch or Wood?",
+    "What specific quantified performance metrics or success stories can Worley share when delivering EPCM services on large-scale energy projects valued over $1 billion?",
+    "What specific Worley case studies demonstrate success in EPCM delivery for upstream oil and gas companies with similar operational scale and complexity to Chevron?",
+    "What digital or technological capabilities does Worley offer in EPCM services (such as digital twins, AI-enabled project controls, or automated procurement) that differentiate from traditional EPCM providers?",
+    "In which geographic regions or project types does Worley have the strongest established presence that could benefit Chevron's current operational footprint and upcoming projects?"
+  ],
+  "What current strategic priorities, budgeting cycles, or capital expenditure planning constraints define Chevron's requirements for EPCM services?": [
+    "What specific energy transition or low-carbon projects is Chevron prioritizing in their 2024-2025 capital allocation strategy?",
+    "What is Chevron's spending timeline and CapEx release schedule for major engineering projects in 2024-2026?",
+    "What are Chevron's publicly stated goals and KPIs for EPCM service procurement including cost reduction, project timeline improvements, or quality standards?"
+  ],
+  "What specific operational challenges or structural frictions at Chevron are best addressed by Worley's Engineering, Procurement, and Construction Management (EPCM) services?": [
+    "What project delivery delays, cost overruns, or operational inefficiencies has Chevron publicly acknowledged or faced in recent years?",
+    "What EPCM service gaps exist in Chevron's current project portfolio where they might seek alternative or supplementary providers?"
+  ],
+  "What is the historical or current working relationship between Worley and Chevron, including any past EPCM contracts, project deliverables, or discontinued engagements?": [
+    "What specific projects, if any, has Worley completed for Chevron in Australia, North America, or other regions within the past 5 years?",
+    "Has Worley provided any subsidiary services, consulting, or specialized engineering work to Chevron that was not a full EPCM contract?"
+  ],
+  "What are Worley's proven differentiators or competitive advantages that could position them against current Chevron EPCM incumbents like Hatch or Wood?": [
+    "What specific industry awards, certifications, or third-party validations does Worley hold that demonstrate EPCM excellence?",
+    "What is Worley's typical pricing model and commercial flexibility for EPCM engagements compared to industry benchmarks?"
+  ]
+}

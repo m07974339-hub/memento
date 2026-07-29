@@ -1,0 +1,59 @@
+{
+  "customer_company": "Careem",
+  "seller_company": "Oracle",
+  "industry": "",
+  "products": [
+    "Oracle Integration, Oracle Cloud Infrastructure (OCI) Document Understanding, Oracle Autonomous Transaction Processing, Oracle APEX"
+  ],
+  "story_url": "",
+  "published_date": "2024-09-13",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Oracle Integration solved the issue of slow and time-consuming manual invoice processing at Careem because of its automation capabilities that detect new invoices and trigger processing, resulting in a 70% reduction in invoice processing time and saving over 332 hours monthly.",
+      "OCI Document Understanding solved the issue of manual data extraction errors at Careem because of its AI-powered data extraction capabilities that accurately extract key invoice details like supplier name and invoice amount, significantly reducing errors while enhancing compliance.",
+      "Oracle Autonomous Transaction Processing solved the inefficiency of managing extracted invoice data at Careem because of its ability to securely and efficiently store structured data for processing and retrieval.",
+      "Oracle APEX solved the challenge of centralized data review and invoice approval at Careem because of its low-code dashboard that allows users to review extracted data and approve invoices seamlessly.",
+      "Oracle\u2019s suite of AI-powered automation tools solved Careem\u2019s scalability bottleneck because of their seamless integration and process automation, enabling Careem to handle 37% more invoice volume without additional staff."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Oracle Integration solved the issue of slow and time-consuming manual invoice processing at Careem because of its automation capabilities that detect new invoices and trigger processing, resulting in a 70% reduction in invoice processing time and saving over 332 hours monthly.",
+        "evidence": [
+          "The process involved delivery center staff uploading invoices to Google Drive, and offshore teams extracting data, matching invoices to Goods Receipt Notes (GRN), and entering data in their operational systems. But this manual process was time consuming. Three minutes per invoice meant 475 hours of manual work monthly.",
+          "Oracle Integration detects new invoices and initiates processing.",
+          "The adoption of an AI-powered invoice automation solution has transformed Careem Groceries\u2019 operations, cutting invoice processing time by 70%\u2014from 3 minutes to under 1 minute\u2014and freeing over 332 hours monthly."
+        ]
+      },
+      {
+        "summary": "OCI Document Understanding solved the issue of manual data extraction errors at Careem because of its AI-powered data extraction capabilities that accurately extract key invoice details like supplier name and invoice amount, significantly reducing errors while enhancing compliance.",
+        "evidence": [
+          "Manual entry led to mismatches, compliance gaps, and inefficiencies.",
+          "OCI Document Understanding extracts key invoice details, including supplier name, purchase order number, invoice amount, tax details.",
+          "By eliminating manual data entry and automating GRN matching, the solution has significantly reduced errors while enhancing accuracy and compliance."
+        ]
+      },
+      {
+        "summary": "Oracle Autonomous Transaction Processing solved the inefficiency of managing extracted invoice data at Careem because of its ability to securely and efficiently store structured data for processing and retrieval.",
+        "evidence": [
+          "Oracle Integration stores structured invoice data in Oracle Autonomous Database (ATP) for secure and efficient processing and retrieval."
+        ]
+      },
+      {
+        "summary": "Oracle APEX solved the challenge of centralized data review and invoice approval at Careem because of its low-code dashboard that allows users to review extracted data and approve invoices seamlessly.",
+        "evidence": [
+          "Users review extracted data in a centralized dashboard.",
+          "A simple Create Invoice button enables seamless approval and entry into the Fusion ERP system through Oracle Integration."
+        ]
+      },
+      {
+        "summary": "Oracle\u2019s suite of AI-powered automation tools solved Careem\u2019s scalability bottleneck because of their seamless integration and process automation, enabling Careem to handle 37% more invoice volume without additional staff.",
+        "evidence": [
+          "To scale efficiently, Careem sought automation to enhance accuracy and streamline operations.",
+          "With the ability to handle more than 10,000 invoices per month and scale 37% more volume without additional staff, Careem has unlocked new levels of efficiency."
+        ]
+      }
+    ]
+  }
+}

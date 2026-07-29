@@ -1,0 +1,42 @@
+{
+  "customer_company": "William Hill",
+  "seller_company": "Computacenter",
+  "industry": "",
+  "products": [
+    "VMware Cloud on AWS"
+  ],
+  "story_url": "",
+  "published_date": "2020-03-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "VMware Cloud on AWS solved William Hill's challenge of migrating all in-scope applications and services to the cloud within an eighteen-month timeframe because of Computacenter's independent advice, coordination with multiple cloud providers, and implementation expertise, resulting in early cost reductions and improved business agility.",
+      "VMware Cloud on AWS improved William Hill's IT estate visibility and workload mobility because of its scalable and predictable cost structure, enabling better planning for future cloud expansion.",
+      "VMware Cloud on AWS supported William Hill's business agility because of Computacenter's coordination of training for William Hill's key stakeholders."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "VMware Cloud on AWS solved William Hill's challenge of migrating all in-scope applications and services to the cloud within an eighteen-month timeframe because of Computacenter's independent advice, coordination with multiple cloud providers, and implementation expertise, resulting in early cost reductions and improved business agility.",
+        "evidence": [
+          "They were faced with the challenge of moving all their in-scope applications and services to the cloud. They would not be able to achieve their eighteen-month migration time-frame without the use of multiple cloud providers.",
+          "Computacenter provided independent advice and support on how best to proceed with the migration, harnessing their experience of many successful projects.",
+          "William Hill saw cost reductions early in the project, with the VMware tool Cloud Health demonstrating where those savings were."
+        ]
+      },
+      {
+        "summary": "VMware Cloud on AWS improved William Hill's IT estate visibility and workload mobility because of its scalable and predictable cost structure, enabling better planning for future cloud expansion.",
+        "evidence": [
+          "Elsewhere, visibility of William Hill\u2019s IT estate is much improved, as is workload mobility, while the new scalable and predictable cost structure is enabling their management to better plan for future cloud expansion."
+        ]
+      },
+      {
+        "summary": "VMware Cloud on AWS supported William Hill's business agility because of Computacenter's coordination of training for William Hill's key stakeholders.",
+        "evidence": [
+          "Computacenter also co-ordinated the training requirements for William Hill's key stakeholders.",
+          "The training is delivering benefit particularly in terms of demonstrating how the new solution supports business agility."
+        ]
+      }
+    ]
+  }
+}

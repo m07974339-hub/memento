@@ -1,0 +1,27 @@
+{
+  "I am a BDR at Bread Financial. I want to sell Bread Financial Products to\nRoofnest. How should I pitch Bread Pay\u00ae 0% APR financing to Roofnest?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Roofnest or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the specific merchant eligibility criteria, transaction limits, and value proposition features of the Bread Pay\u00ae 0% APR financing product for D2C outdoor retailers?",
+    "What is the current operational status, product price range, and average order value profile of Roofnest to confirm financial product compatibility?",
+    "What specific customer pain points or checkout friction signals exist in the sales funnel of Roofnest that the Bread Pay\u00ae solution could mitigate?",
+    "Which functional roles or decision-makers at Roofnest hold authority for evaluating and approving new fintech integrations or financing partners?",
+    "What competitive or industry benchmarks exist regarding conversion lift or customer lifetime value improvements from implementing the Bread Pay\u00ae 0% APR financing solution in the outdoor recreation sector?",
+    "What specific e-commerce platform, payment gateway, and checkout infrastructure does Roofnest currently use on its website that Bread Pay\u00ae would need to integrate with?",
+    "What customer reviews or testimonials specifically mention Roofnest product pricing as a purchase barrier or express desire for more flexible payment options?",
+    "What merchant fee structure, transaction costs, and revenue share terms does Bread Pay\u00ae offer D2C merchants in the high-ticket outdoor gear category?",
+    "What are Roofnest's publicly stated business priorities, growth initiatives, or stated customer value propositions on their corporate website or social media?",
+    "What alternative financing or payment options (besides credit cards) does Roofnest currently offer customers at checkout, if any?",
+    "What is the average order value (AOV) reported by Roofnest or comparable D2C rooftop tent retailers in the outdoor recreation sector?",
+    "What are the specific merchant onboarding requirements, setup timeline, and integration timeline for Bread Pay\u00ae with Shopify, WooCommerce, or other common e-commerce platforms?",
+    "Which other rooftop tent or overlanding gear brands currently use Bread Pay\u00ae, Affirm, Klarna, or Shop Pay Installments at checkout?",
+    "What is the typical credit approval time and customer checkout experience time reduction for Bread Pay\u00ae compared to traditional credit cards in D2C retail?",
+    "What specific support resources, training, or dedicated account management does Bread Financial provide to D2C merchants implementing BNPL financing?",
+    "What percentage of consumers in the outdoor recreation market report that BNPL availability influences their purchase decision?",
+    "What are Roofnest's current shipping and logistics costs, and do they offer free shipping thresholds that might affect customer purchase behavior at high price points?",
+    "What return and warranty policies does Roofnest offer, and how do BNPL financing options typically handle returns or disputes in the outdoor equipment category?"
+  ],
+  "What is the current operational status, product price range, and average order value profile of Roofnest to confirm financial product compatibility?": [
+    "What is the specific retail price range for Roofnest's top-selling product lines (e.g., Car Roof Tent, Truck Tent, Roof Rack System) as listed on their official website?",
+    "What is Roofnest's stated or inferred customer demographic profile based on product pricing, marketing channels, and social media engagement (e.g., income level, geographic distribution, age)?",
+    "What evidence exists of Roofnest implementing seasonal promotions or financing-related messaging that indicates awareness of price sensitivity among their customer base?"
+  ]
+}

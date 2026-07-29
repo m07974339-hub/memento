@@ -1,0 +1,131 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems)
+Why it works: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Distinguish between OEM producer and end-user operator when mapping target value propositions
+When to use: When researching capital equipment companies that build machinery for other industries
+Why it works: Manufacturers (producers) and facility operators have distinct CapEx drivers, maintenance strategies, and technical requirements; conflating these leads to misaligned value propositions
+
+Strategy: Prioritize manual verification of specific career portals over automated search indexation for private company intent signals
+When to use: Sourcing procurement intelligence in private entities where external data indexation is limited or generic
+Why it works: Intent signals in private companies are often hidden in internal project teams or embedded in generic job descriptions that automated scrapers miss; direct manual verification reveals actual technical capacity gaps
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+## Declarative Knowledge
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Context: Research on heavy machinery and electronics obsolescence patterns
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Industrial buyers expect ROI modeling tools to be configurable within 5-15 minutes during initial engagement
+Domain: Industrial Sales Economics
+Context: Industrial sales economics findings on economic validation expectations
+
+Fact: B2B buying committees in industrial sectors average 9-10 decision-makers with champion influence holding 59% of purchasing power
+Domain: B2B Industrial Sales Dynamics
+Context: Modern industrial procurement and stakeholder mapping findings
+
+Fact: Industrial sales cycles average 3-9 months with complex technical validation requirements
+Domain: B2B Industrial Sales Process
+Context: Heavy equipment and automation sales research findings
+
+Fact: Private manufacturing entities with family leadership structures often concentrate facility/CapEx decision authority in operational or finance roles rather than designated facility titles
+Domain: B2B Manufacturing Stakeholder Mapping
+Context: Leadership structure patterns in family-owned manufacturing research
+
+Fact: In regulated manufacturing sectors (automotive, aerospace), compliance documentation and traceability standards are mandatory procurement gates rather than differentiators
+Domain: B2B Manufacturing Compliance Requirements
+Context: Procurement workflow patterns in regulated manufacturing industries
+
+Fact: Vendor agnosticism is common in mid-sized manufacturing firms; proprietary control strategies may block standard ecosystem assumptions
+Domain: Industrial Automation Market Dynamics
+Context: Industrial procurement and technology ecosystem research
+
+I have learned that verifying the current operational status and legal entity structure of a prospect is a critical first step to prevent wasting research effort on defunct companies, historical acquisitions, or ambiguous organizational names.
+
+I have learned that capital equipment replacement strategies should segment assets by age to predict replacement windows, focusing outreach on facilities where the installed base is nearing the 12–36 month window before budget approval processes begin.
+
+I have learned that effective engagement in capital equipment sales requires pairing commercial research with technical engineering profiles, as technical validation of process metrics like cycle time and waste reduction is often more influential than generic value propositions.
+
+I have learned that in private or family-owned entities, CapEx approval authority often consolidates under Plant Managers, Finance Directors, and Operations VPs rather than following traditional facility manager titles, requiring a functional mapping of decision-makers rather than a title-based hierarchy.
+
+I have learned that public digital intent signals, such as environmental permit applications, hiring postings for specific roles, and regulatory filings, serve as reliable early indicators of capacity expansion and procurement intent in sectors where formal RFPs are not publicly disclosed.
+
+I have learned that distinguishing between the OEM manufacturer (who builds the machine) and the end-user operator (who uses it) is essential, as their capital expenditure drivers, maintenance strategies, and technical requirements differ significantly.
+
+I have learned that manual verification of career portals and internal project teams is often necessary to identify genuine intent signals in private companies, as automated search indexation frequently misses embedded technical capacity gaps hidden in generic job descriptions.
+
+I have learned that operational constraints and regulatory compliance (such as specific emission standards) are often the primary "Jobs-to-Be-Done" drivers for capital investment, creating more specific and actionable value propositions than generic efficiency needs.
+
+I have learned that in regulated manufacturing sectors like automotive, compliance documentation and traceability standards function as mandatory procurement gates rather than competitive differentiators, meaning vendors must prove adherence before technical features are even considered.
+
+I have learned that heavy equipment replacement cycles typically follow distinct timelines where physical structures last 20–40 years while automation and control systems are replaced on 8–10 year cycles, creating separate opportunity windows for different technology types.
+
+I have learned that in B2B industrial buying committees, the champion influence holds disproportionate power (often around 59%) compared to the total number of decision-makers (averaging 9–10), meaning identifying and empowering the right internal advocate is more critical than mapping every stakeholder.
+
+I have learned that industrial sales cycles for complex machinery average 3–9 months and require extensive technical validation, necessitating long-term prospecting strategies that anticipate these timelines rather than expecting immediate conversion.
+
+I have learned that industrial buyers expect ROI modeling tools to be highly configurable, often requiring the ability to customize economic validation parameters within 5–15 minutes during the initial sales engagement to maintain credibility.
+
+I have learned that vendor agnosticism is common among mid-sized manufacturing firms, and proprietary control strategies or legacy integrations can create significant barriers that require overcoming with evidence of superior service or customization rather than just product specs.
+
+I have learned that specific nomenclature in industrial search results can be a trap, where legacy brand names or model series suffixes are misused in public records to describe unrelated products or different machine generations, requiring deep technical verification to avoid data errors.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Iterate through multiple query variations when initial searches return only service pitches
+When to use: Industrial prospecting research where search results predominantly contain vendor marketing materials rather than methodology content
+Why it works: In this exploration, 4+ different search queries were needed before finding practitioner-level sources (Reddit communities, sales playbooks); different phrasings like "methodology," "framework," "playbook," and "techniques" surface different result types
+
+Strategy: Distinguish between content marketing/service descriptions and actual research methodology when evaluating sources
+When to use: Any industrial sales research where search results include company service pages, lead generation platforms, and sales intelligence vendors
+Why it works: This exploration revealed that sources like SalesLeads Inc, JMS Elite, and UpLead were describing their services, not teaching research methodology; verifying actual methodology content requires checking for frameworks, processes, and actionable steps rather than service pitches
+
+Strategy: Account for PDF and technical document limitations when scraping research sources
+When to use: Research involving industry reports, sales playbooks, or technical documentation that may be in PDF or structured document formats
+Why it works: Multiple scraped results (HubSpot playbook, McKinsey compendium) showed snippets but returned no actual content, indicating automated scraping may not access document body text effectively; manual verification or different source types may be needed
+
+Strategy: Use practitioner communities and informal sources when formal industry methodologies are scarce
+When to use: Industrial research where structured frameworks and published methodologies are rare or proprietary
+Why it works: Reddit r/sales thread provided more actionable prospecting guidance than formal industry publications; practitioner-shared playbooks often contain unpolished but practical methods not found in vendor materials
+
+## Declarative Cache Updates
+
+Fact: Commercial industrial data vendors prioritize selling access to their data over teaching research methodology
+Domain: Industrial Sales Intelligence Market Structure
+Context: Search results consistently showed service pitches from lead generation platforms rather than methodological frameworks
+
+Fact: Industrial prospecting methodology often exists in informal practitioner communities rather than formal industry publications
+Domain: Industrial Sales Knowledge Distribution
+Context: Practitioner-shared content on Reddit and informal sales communities provided more actionable research guidance than vendor-published whitepapers
+
+Fact: PDF and structured document sources frequently return only metadata or title fragments when scraped automatically
+Domain: Industrial Research Data Accessibility
+Context: Multiple documents referenced as having content (24-page playbook, 78-page compendium) returned no extractable information through automated scraping

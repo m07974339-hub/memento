@@ -1,0 +1,31 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Salesforce]
+- Operates a unified 'Revenue Cloud' ecosystem that integrates Sales Cloud, CPQ, Billing, and B2B Commerce to manage the end-to-end Quote-to-Cash lifecycle.
+- Provides 'Health Cloud' as an industry-specific extension that offers a specialized data model for Healthcare Providers (HCPs), Hospitals, and Key Accounts to support complex stakeholder mapping.
+- Offers 'Advanced Territory Management' as a native Enterprise Edition feature that enables dynamic, rule-based territory assignment based on account attributes rather than just geography.
+- Delivers 'Collaborative Forecasting' with AI-powered Einstein insights for opportunity scoring and next-best-action recommendations to predict deal win probability.
+- Supports 'Account-Based Product Pricing' and 'Contract Price Books' within B2B Commerce to automatically apply negotiated rates and volume discounts based on buyer login.
+- Enables 'PunchOut (cXML/OCI)' and 'EDI' integrations to allow buyers to shop from their internal procurement systems (e.g., SAP Ariba, Coupa) and sync orders back to the supplier's ERP.
+- Provides 'Sales Cloud' native capabilities for Parent/Child Account hierarchies, allowing visualization of enterprise structures up to 2,000 child accounts.
+- Offers 'Opportunity Teams' and 'Revenue Splitting' to facilitate collaboration among multiple stakeholders (e.g., sales reps, pre-sales engineers) on complex B2B deals.
+- Maintains 'SOC2 Type II' and 'HIPAA' compliance readiness, including the ability to sign Business Associate Agreements (BAAs) for handling Protected Health Information (ePHI).
+- Supports 'Contracted Pricing' via CPQ to enforce GPO rates, tiered volume discounts, and block pricing with overage rates automatically during the quoting process.
+- B2B Commerce serves as the storefront layer while complex pricing logic (tiered, volume, negotiated) is primarily managed via Salesforce CPQ integration.
+- The platform utilizes 'Composite Product' and 'Child Product' objects to manage complex manufacturing assemblies and component hierarchies.
+- Salesforce B2B Commerce integrates with 'Salesforce CPQ' to enable guided selling, 3D visualization, and rule-based configuration of complex industrial products.
+- The platform supports 'Content Assets' and 'Content Slots' to dynamically display technical datasheets, PDFs, and safety data sheets (SDS) on product detail pages.
+- Salesforce provides 'MuleSoft Commerce Accelerators' with pre-built connectors for major ERPs including SAP S/4HANA, Oracle, NetSuite, and Microsoft Dynamics 365.
+- The platform supports 'PunchOut (cXML/OCI)' and 'EDI' integrations to allow buyers to shop from internal procurement systems like SAP Ariba and Coupa.
+- Salesforce B2B Commerce leverages 'Customer-Specific Price Books' to serve negotiated contract rates and tiered discounts based on the logged-in account.
+- The ecosystem includes 'Order Management System (OMS)' integration to provide real-time inventory visibility, order status tracking, and shipping details.
+- The platform supports 'Saved Lists' and 'One-Click Reorder' features to streamline repeat purchasing of standard industrial parts.
+- Salesforce B2B Commerce pricing is often structured as a percentage of Gross Merchandise Value (GMV) or forecasted sales volume rather than a flat per-user fee.
+- Salesforce Starter (formerly Essentials) is a cloud-based CRM solution specifically designed for small businesses with up to 10 users.
+- The platform provides a unified view of customer data, integrating sales, service, and marketing functions without requiring complex enterprise configurations.
+- Salesforce Starter includes native email integration with Gmail and Outlook to automatically log interactions and ensure no leads are lost.
+- The solution supports mobile access via iOS and Android apps, enabling field sales and operations teams to manage data remotely.
+- Salesforce offers a self-service implementation model for Starter, allowing non-technical users to set up and configure the system without external consultants.
+- The platform includes basic workflow automation capabilities (Flows) to automate routine tasks like welcome emails and follow-up reminders.
+- Salesforce Starter is priced on a per-user, per-month subscription model, typically around $25/user/month, making it accessible for small franchise budgets.
+- The ecosystem supports the 'Lead-to-Cash' lifecycle, enabling small businesses to track prospects from initial inquiry through to signed contracts.
+- Salesforce provides a 'Single Pane of Glass' for small business owners to visualize sales pipelines and revenue forecasts without complex reporting setups.

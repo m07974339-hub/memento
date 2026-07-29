@@ -1,0 +1,26 @@
+{
+  "base_rules": [
+    "Each root child must be self-contained and understandable in isolation.",
+    "I should explicitly name the product, entity, and evidence target inside each question whenever relevant.",
+    "I should avoid pronouns or phrases like \"this solution\", \"this stack\", or \"this platform\" unless the reference is completely unambiguous inside the question itself.",
+    "If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior."
+  ],
+  "candidate_rules": [],
+  "full_rule_bank": [
+    "Each root child must be self-contained and understandable in isolation.",
+    "I should explicitly name the product, entity, and evidence target inside each question whenever relevant.",
+    "I should avoid pronouns or phrases like \"this solution\", \"this stack\", or \"this platform\" unless the reference is completely unambiguous inside the question itself.",
+    "If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior."
+  ],
+  "selected_candidate_rule_indices": [],
+  "selected_candidate_rules": [],
+  "selected_rules": [
+    "Each root child must be self-contained and understandable in isolation.",
+    "I should explicitly name the product, entity, and evidence target inside each question whenever relevant.",
+    "I should avoid pronouns or phrases like \"this solution\", \"this stack\", or \"this platform\" unless the reference is completely unambiguous inside the question itself.",
+    "If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior."
+  ],
+  "selected_rules_text": "- Each root child must be self-contained and understandable in isolation.\n- I should explicitly name the product, entity, and evidence target inside each question whenever relevant.\n- I should avoid pronouns or phrases like \"this solution\", \"this stack\", or \"this platform\" unless the reference is completely unambiguous inside the question itself.\n- If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior.",
+  "selection_reason": "",
+  "selection_status": "no_candidate_rules"
+}

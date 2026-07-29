@@ -1,0 +1,467 @@
+[QwenManager] Created shared backend pool with 1 instance(s): http://localhost:8000/v1 | strategy=least_inflight
+
+======================================================================
+  ReAct + Reranking Baseline Execution
+======================================================================
+  Dataset       : data/ground_truth_as_train_set_minus_6_months_remaining_119_seed42_complement.json
+  Output        : baselines/outputs/react_rerank_baseline_sales_task_119_samples/all_results.json
+  Workers       : 5 | Max Steps: 25
+  Rerank top-k  : 5 (from 10 fetched per search)
+  LLM           : http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Model: Qwen/Qwen3.5-35B-A3B
+  Search        : http://pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8002/search
+======================================================================
+
+[QwenManager] Created shared backend pool with 1 instance(s): http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | strategy=least_inflight
+Loaded 119 total samples. Running 119 (start_idx=0).
+ReAct+Rerank Baseline:   0%|          | 0/119 [00:00<?, ?it/s][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:   1%|          | 1/119 [04:38<9:07:55, 278.61s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:   2%|▏         | 2/119 [05:39<4:54:02, 150.79s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+ReAct+Rerank Baseline:   3%|▎         | 3/119 [06:10<3:05:21, 95.87s/it] ReAct+Rerank Baseline:   3%|▎         | 4/119 [07:00<2:29:24, 77.95s/it]ReAct+Rerank Baseline:   4%|▍         | 5/119 [07:20<1:48:25, 57.07s/it][!] Websearch content fetch timed out
+ReAct+Rerank Baseline:   5%|▌         | 6/119 [08:18<1:47:35, 57.13s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:   6%|▌         | 7/119 [08:33<1:21:00, 43.40s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:   7%|▋         | 8/119 [10:48<2:14:13, 72.55s/it][QwenManager] Created shared backend pool with 1 instance(s): http://localhost:8000/v1 | strategy=least_inflight
+
+======================================================================
+  ReAct + Reranking Baseline Execution
+======================================================================
+  Dataset       : data/ground_truth_as_train_set_minus_6_months_remaining_119_seed42_complement.json
+  Output        : baselines/outputs/react_rerank_baseline_sales_task_119_samples/all_results.json
+  Workers       : 5 | Max Steps: 25
+  Rerank top-k  : 5 (from 10 fetched per search)
+  LLM           : http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Model: Qwen/Qwen3.5-35B-A3B
+  Search        : http://pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8002/search
+======================================================================
+
+[QwenManager] Created shared backend pool with 1 instance(s): http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | strategy=least_inflight
+Loaded 119 total samples. Running 119 (start_idx=0).
+ReAct+Rerank Baseline:   0%|          | 0/119 [00:00<?, ?it/s][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:   1%|          | 1/119 [04:17<8:25:26, 257.00s/it]ReAct+Rerank Baseline:   2%|▏         | 2/119 [04:54<4:09:36, 128.00s/it]ReAct+Rerank Baseline:   3%|▎         | 3/119 [05:18<2:35:07, 80.24s/it] ReAct+Rerank Baseline:   3%|▎         | 4/119 [05:25<1:38:49, 51.56s/it]ReAct+Rerank Baseline:   4%|▍         | 5/119 [06:02<1:28:01, 46.33s/it]ReAct+Rerank Baseline:   5%|▌         | 6/119 [06:42<1:22:52, 44.01s/it]ReAct+Rerank Baseline:   6%|▌         | 7/119 [06:55<1:03:04, 33.79s/it]ReAct+Rerank Baseline:   7%|▋         | 8/119 [07:13<53:20, 28.83s/it]  ReAct+Rerank Baseline:   8%|▊         | 9/119 [07:34<48:38, 26.53s/it]ReAct+Rerank Baseline:   8%|▊         | 10/119 [07:42<37:58, 20.90s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:   9%|▉         | 11/119 [08:27<50:47, 28.22s/it]ReAct+Rerank Baseline:  10%|█         | 12/119 [08:39<41:12, 23.11s/it]ReAct+Rerank Baseline:  11%|█         | 13/119 [09:38<1:00:01, 33.98s/it][!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  12%|█▏        | 14/119 [11:16<1:33:36, 53.49s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  13%|█▎        | 15/119 [12:41<1:49:03, 62.92s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  13%|█▎        | 16/119 [13:37<1:44:14, 60.72s/it]ReAct+Rerank Baseline:  14%|█▍        | 17/119 [13:57<1:22:46, 48.69s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  15%|█▌        | 18/119 [15:14<1:36:16, 57.19s/it]ReAct+Rerank Baseline:  16%|█▌        | 19/119 [18:43<2:51:03, 102.64s/it]ReAct+Rerank Baseline:  17%|█▋        | 20/119 [18:58<2:06:12, 76.49s/it] ReAct+Rerank Baseline:  18%|█▊        | 21/119 [19:04<1:30:08, 55.19s/it]ReAct+Rerank Baseline:  18%|█▊        | 22/119 [21:28<2:12:19, 81.85s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  19%|█▉        | 23/119 [23:24<2:27:24, 92.13s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  20%|██        | 24/119 [26:24<3:07:46, 118.59s/it]ReAct+Rerank Baseline:  21%|██        | 25/119 [26:35<2:15:08, 86.26s/it] [!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  22%|██▏       | 26/119 [28:35<2:29:20, 96.35s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  23%|██▎       | 27/119 [31:03<2:51:24, 111.79s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  24%|██▎       | 28/119 [33:10<2:56:43, 116.52s/it]ReAct+Rerank Baseline:  24%|██▍       | 29/119 [33:33<2:12:40, 88.45s/it] [!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  25%|██▌       | 30/119 [34:43<2:02:53, 82.85s/it]ReAct+Rerank Baseline:  26%|██▌       | 31/119 [34:55<1:30:25, 61.66s/it]ReAct+Rerank Baseline:  27%|██▋       | 32/119 [35:25<1:15:15, 51.90s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  28%|██▊       | 33/119 [36:54<1:30:29, 63.13s/it]ReAct+Rerank Baseline:  29%|██▊       | 34/119 [37:08<1:08:24, 48.29s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  29%|██▉       | 35/119 [37:43<1:02:05, 44.36s/it][!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  30%|███       | 36/119 [38:51<1:11:22, 51.59s/it]ReAct+Rerank Baseline:  31%|███       | 37/119 [39:07<55:56, 40.94s/it]  ReAct+Rerank Baseline:  32%|███▏      | 38/119 [40:05<1:02:03, 45.96s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  33%|███▎      | 39/119 [41:35<1:18:45, 59.07s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  34%|███▎      | 40/119 [42:19<1:11:49, 54.55s/it]ReAct+Rerank Baseline:  34%|███▍      | 41/119 [43:36<1:19:56, 61.50s/it]ReAct+Rerank Baseline:  35%|███▌      | 42/119 [43:41<56:59, 44.41s/it]  ReAct+Rerank Baseline:  36%|███▌      | 43/119 [44:05<48:31, 38.31s/it][!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  37%|███▋      | 44/119 [44:52<51:02, 40.83s/it]ReAct+Rerank Baseline:  38%|███▊      | 45/119 [44:59<38:01, 30.84s/it]ReAct+Rerank Baseline:  39%|███▊      | 46/119 [46:27<58:19, 47.94s/it]ReAct+Rerank Baseline:  39%|███▉      | 47/119 [46:41<45:19, 37.78s/it]ReAct+Rerank Baseline:  40%|████      | 48/119 [46:49<34:13, 28.93s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  41%|████      | 49/119 [48:10<51:54, 44.50s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  42%|████▏     | 50/119 [49:03<54:08, 47.08s/it][!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  43%|████▎     | 51/119 [49:15<41:11, 36.34s/it]ReAct+Rerank Baseline:  44%|████▎     | 52/119 [49:45<38:38, 34.61s/it]ReAct+Rerank Baseline:  45%|████▍     | 53/119 [50:05<33:20, 30.31s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  45%|████▌     | 54/119 [51:13<45:03, 41.60s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  46%|████▌     | 55/119 [52:27<54:39, 51.24s/it]ReAct+Rerank Baseline:  47%|████▋     | 56/119 [53:47<1:02:56, 59.95s/it]ReAct+Rerank Baseline:  48%|████▊     | 57/119 [54:06<49:05, 47.52s/it]  ReAct+Rerank Baseline:  49%|████▊     | 58/119 [54:17<37:18, 36.69s/it]ReAct+Rerank Baseline:  50%|████▉     | 59/119 [54:27<28:30, 28.51s/it]ReAct+Rerank Baseline:  50%|█████     | 60/119 [54:27<19:43, 20.07s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  51%|█████▏    | 61/119 [56:13<44:12, 45.74s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  52%|█████▏    | 62/119 [58:31<1:09:42, 73.37s/it][!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  53%|█████▎    | 63/119 [1:00:33<1:22:17, 88.18s/it]ReAct+Rerank Baseline:  54%|█████▍    | 64/119 [1:00:37<57:43, 62.97s/it]  [!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  55%|█████▍    | 65/119 [1:01:51<59:35, 66.21s/it][!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  55%|█████▌    | 66/119 [1:02:24<49:40, 56.23s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  56%|█████▋    | 67/119 [1:04:15<1:02:48, 72.48s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  57%|█████▋    | 68/119 [1:05:06<56:20, 66.29s/it]  [!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  58%|█████▊    | 69/119 [1:06:52<1:05:11, 78.22s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  59%|█████▉    | 70/119 [1:09:02<1:16:30, 93.69s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  60%|█████▉    | 71/119 [1:10:03<1:06:59, 83.74s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  61%|██████    | 72/119 [1:10:32<52:44, 67.34s/it]  [!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  61%|██████▏   | 73/119 [1:12:31<1:03:38, 83.01s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  62%|██████▏   | 74/119 [1:12:45<46:36, 62.15s/it]  [!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  63%|██████▎   | 75/119 [1:13:46<45:20, 61.83s/it]ReAct+Rerank Baseline:  64%|██████▍   | 76/119 [1:14:15<37:19, 52.09s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  65%|██████▍   | 77/119 [1:14:29<28:28, 40.68s/it][!] Websearch content fetch timed out
+[!] Direct scrape error for https://im-mining.com/2018/05/07/worleyparsons-rsa-gives-rev: HTTPSConnectionPool(host='im-mining.com', port=443): Read timed out. (read timeout=15)
+[!] Direct scrape failed for https://im-mining.com/2018/05/07/worleyparsons-rsa-gives-review-recent-wafi-golpu-jv-feasibility-study-update/: HTTPSConnectionPool(host='im-mining.com', port=443): Read timed out. (read timeout=15)
+[!] Websearch content fetch timed out
+[!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  66%|██████▌   | 78/119 [1:15:34<32:41, 47.85s/it][!] Direct scrape error for https://im-mining.com/2018/05/07/worleyparsons-rsa-gives-rev: HTTPSConnectionPool(host='im-mining.com', port=443): Read timed out. (read timeout=15)
+ReAct+Rerank Baseline:  66%|██████▋   | 79/119 [1:15:51<25:48, 38.72s/it][!] Direct scrape failed for https://im-mining.com/2018/05/07/worleyparsons-rsa-gives-review-recent-wafi-golpu-jv-feasibility-study-update/#:~:text=Wafi%2DGolpu%20is%20a%20joint%20venture,of%20the%20city%20of%20Lae.: HTTPSConnectionPool(host='im-mining.com', port=443): Read timed out. (read timeout=15)
+[!] Direct scrape error for https://www.lcci.org.pg/wp-content/uploads/2013/12/20-Decemb: HTTPSConnectionPool(host='www.lcci.org.pg', port=443): Max retries exceeded with url: /wp-content/uploads/2013/12/20-December-2013.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lcci.org.pg', port=443) at 0x7f8bc284fd50>, 'Connection to www.lcci.org.pg timed out. (connect timeout=15)'))
+[!] Direct scrape failed for https://www.lcci.org.pg/wp-content/uploads/2013/12/20-December-2013.pdf: HTTPSConnectionPool(host='www.lcci.org.pg', port=443): Max retries exceeded with url: /wp-content/uploads/2013/12/20-December-2013.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lcci.org.pg', port=443) at 0x7f8bbb71ae10>, 'Connection to www.lcci.org.pg timed out. (connect timeout=15)'))
+ReAct+Rerank Baseline:  67%|██████▋   | 80/119 [1:17:38<38:25, 59.11s/it]ReAct+Rerank Baseline:  68%|██████▊   | 81/119 [1:18:11<32:24, 51.17s/it]ReAct+Rerank Baseline:  69%|██████▉   | 82/119 [1:19:16<34:09, 55.39s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  70%|██████▉   | 83/119 [1:19:35<26:45, 44.60s/it]ReAct+Rerank Baseline:  71%|███████   | 84/119 [1:22:04<44:11, 75.76s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  71%|███████▏  | 85/119 [1:23:23<43:30, 76.77s/it]ReAct+Rerank Baseline:  72%|███████▏  | 86/119 [1:23:38<32:01, 58.24s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  73%|███████▎  | 87/119 [1:25:06<35:45, 67.06s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  74%|███████▍  | 88/119 [1:26:38<38:34, 74.67s/it]ReAct+Rerank Baseline:  75%|███████▍  | 89/119 [1:28:27<42:30, 85.00s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Direct scrape error for https://e.huawei.com/en/case-studies/leading-new-ict/2020/se: 403 Client Error: Forbidden for url: https://e.huawei.com/en/case-studies/leading-new-ict/2020/selfnet-e-v
+ReAct+Rerank Baseline:  76%|███████▌  | 90/119 [1:30:17<44:41, 92.48s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  76%|███████▋  | 91/119 [1:33:16<55:12, 118.29s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  77%|███████▋  | 92/119 [1:33:59<43:10, 95.93s/it] [!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  78%|███████▊  | 93/119 [1:34:23<32:11, 74.30s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  79%|███████▉  | 94/119 [1:36:20<36:13, 86.94s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  80%|███████▉  | 95/119 [1:36:39<26:38, 66.61s/it]ReAct+Rerank Baseline:  81%|████████  | 96/119 [1:36:48<18:53, 49.28s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  82%|████████▏ | 97/119 [1:37:24<16:39, 45.45s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  82%|████████▏ | 98/119 [1:37:37<12:31, 35.80s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  83%|████████▎ | 99/119 [1:42:25<37:03, 111.19s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  84%|████████▍ | 100/119 [1:43:03<28:19, 89.46s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  85%|████████▍ | 101/119 [1:43:37<21:51, 72.88s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  86%|████████▌ | 102/119 [1:44:34<19:17, 68.10s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  87%|████████▋ | 103/119 [1:44:49<13:54, 52.18s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  87%|████████▋ | 104/119 [1:47:36<21:37, 86.48s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  88%|████████▊ | 105/119 [1:47:57<15:37, 66.94s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  89%|████████▉ | 106/119 [1:48:17<11:27, 52.86s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch content fetch timed out
+[!] Websearch content fetch timed out
+/home/colligo/webasasignal/dynamic_tree/utils.py:271: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(response.text, 'html.parser')
+ReAct+Rerank Baseline:  90%|████████▉ | 107/119 [1:54:15<28:50, 144.20s/it]ReAct+Rerank Baseline:  91%|█████████ | 108/119 [1:54:16<18:33, 101.20s/it]ReAct+Rerank Baseline:  92%|█████████▏| 109/119 [1:54:24<12:13, 73.31s/it] ReAct+Rerank Baseline:  92%|█████████▏| 110/119 [1:54:33<08:06, 54.11s/it]ReAct+Rerank Baseline:  93%|█████████▎| 111/119 [1:54:39<05:16, 39.57s/it]ReAct+Rerank Baseline:  94%|█████████▍| 112/119 [1:55:09<04:18, 36.88s/it][!] Qwen call error | call_id=1818 attempt=1/2 url=http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (430767 tokens) is longer than the model's context length (262144 tokens).", 'type': 'BadR
+[!] Websearch content fetch timed out
+[!] Qwen call error | call_id=1818 attempt=2/2 url=http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (430767 tokens) is longer than the model's context length (262144 tokens).", 'type': 'BadR
+[X] All retries exhausted for call_id=1818
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  95%|█████████▍| 113/119 [1:55:33<03:18, 33.05s/it]ReAct+Rerank Baseline:  96%|█████████▌| 114/119 [1:56:02<02:38, 31.62s/it][!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+ReAct+Rerank Baseline:  97%|█████████▋| 115/119 [1:56:47<02:23, 35.85s/it][!] Websearch error: HTTPConnectionPool(host='pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local', port=8002): Read timed out. (read timeout=30.0)
+ReAct+Rerank Baseline:  97%|█████████▋| 116/119 [1:57:44<02:06, 42.21s/it]ReAct+Rerank Baseline:  98%|█████████▊| 117/119 [1:58:29<01:25, 42.79s/it]ReAct+Rerank Baseline:  99%|█████████▉| 118/119 [1:59:23<00:46, 46.24s/it]ReAct+Rerank Baseline: 100%|██████████| 119/119 [2:00:41<00:00, 55.93s/it]ReAct+Rerank Baseline: 100%|██████████| 119/119 [2:00:41<00:00, 60.86s/it]
+
+======================================================================
+  REACT + RERANKING BASELINE COMPLETE
+======================================================================
+  Total Processed  : 119
+  Succeeded        : 117 (98.3%)
+  Failed           : 2
+  SEARCH_WEB calls : 1177 (avg 9.9/sample)
+  Rerank calls     : 1177 (avg 9.9/sample)
+  SCRAPE calls     : 137 (avg 1.2/sample)
+  Total Duration   : 7242.0s (avg 60.9s/sample)
+  Results saved to : baselines/outputs/react_rerank_baseline_sales_task_119_samples/all_results.json
+

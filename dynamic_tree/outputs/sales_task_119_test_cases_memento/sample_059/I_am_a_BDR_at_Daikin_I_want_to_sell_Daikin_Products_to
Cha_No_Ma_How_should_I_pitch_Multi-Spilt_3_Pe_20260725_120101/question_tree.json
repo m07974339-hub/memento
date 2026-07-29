@@ -1,0 +1,27 @@
+{
+  "I am a BDR at Daikin. I want to sell Daikin Products to\nCha No Ma. How should I pitch Multi-Spilt (3 Perfera indoor units), Air Purifier MC55W, IAQ Sensor to Cha No Ma?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Cha No Ma or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What is Cha No Ma's business profile, industry sector, and operational context?",
+    "What are Cha No Ma's current HVAC system type and indoor air quality challenges?",
+    "What are the core capabilities and technical specifications of the Daikin Perfera Multi-Split system with 3 indoor units?",
+    "What are the core capabilities and technical specifications of the Daikin Air Purifier MC55W?",
+    "What are the core capabilities and integration features of the Daikin IAQ Sensor for indoor air quality monitoring?",
+    "What are specific operational details (location, size, capacity, owner/operator) of Cha No Ma tea house/caf\u00e9 businesses that would make them Daikin customers?",
+    "What are the complete technical specifications and integration capabilities of the Daikin Air Purifier MC55W including CADR ratings, filter types, and smart connectivity features?",
+    "What specific IAQ metrics does the Daikin IAQ Sensor monitor and report, and what control actions can it automate or trigger with other Daikin systems?",
+    "What are the typical HVAC replacement cycles and budget ranges for small hospitality venues (tea houses, caf\u00e9s, restaurants) in Japan?",
+    "Who are the typical decision-makers and influencers for HVAC/Air Quality purchases at small tea houses and caf\u00e9s, and what criteria do they prioritize?",
+    "What are the specific budget ranges in JPY for HVAC upgrades in small independent tea houses in Japan?",
+    "Are there Japanese government grants or energy efficiency subsidies for small hospitality businesses installing HVAC systems?",
+    "What are the common timing indicators that trigger HVAC upgrades for small hospitality businesses in Japan?"
+  ],
+  "What is Cha No Ma's business profile, industry sector, and operational context?": [
+    "Are there specific physical locations in Japan or other Asian markets that operate under the 'Cha No Ma' brand that can be identified?",
+    "What is the typical customer profile, foot traffic, and revenue model for Cha No Ma style tea houses?",
+    "What regulatory or compliance requirements apply to indoor air quality for food and beverage establishments in Japan?"
+  ],
+  "What are the core capabilities and technical specifications of the Daikin Air Purifier MC55W?": [
+    "What room size is the Daikin MC55W designed for and what is its airflow performance in cubic meters per hour?",
+    "What certification and standards (AHAM, Energy Star, etc.) does the Daikin MC55W meet?",
+    "What is the estimated operating cost and filter replacement schedule for the Daikin MC55W?"
+  ]
+}

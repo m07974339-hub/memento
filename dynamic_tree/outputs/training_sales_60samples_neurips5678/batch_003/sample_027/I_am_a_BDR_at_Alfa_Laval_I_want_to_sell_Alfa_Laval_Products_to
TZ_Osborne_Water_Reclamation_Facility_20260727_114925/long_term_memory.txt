@@ -1,0 +1,141 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems)
+Why it works: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between different types of sustainability commitments (e.g., green electricity vs. energy efficiency)
+When to use: When building value propositions around environmental/energy-related pain points
+Why it works: A company can claim sustainability leadership in fleet management while having no facility-level efficiency strategy; conflating these creates misaligned messaging
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+## Declarative Knowledge
+
+Fact: Municipal wastewater infrastructure upgrades are frequently driven by regulatory pressure from emerging contaminants, physical constraints, and hydraulic instability
+Domain: Wastewater Treatment / Technology Adoption Drivers
+Context: Search iterations on municipal water infrastructure decision factors
+
+Fact: Design-Build procurement model common in municipal infrastructure means equipment vendors often appear as subcontractors to engineering firms
+Domain: Municipal Procurement / Vendor Discovery
+Context: Search results on government procurement frameworks
+
+Fact: Transitioning to membrane treatment technology requires shifting operator skill profiles from mechanical maintenance to high-skill technical proficiency
+Domain: Wastewater Operations / Human Capital
+Context: Learning about operational skill transitions in membrane technology adoption
+
+Fact: Total cost of ownership for membrane systems involves distinct trade-offs: higher capital expenditure and energy consumption are offset by land savings
+Domain: Industrial Capital Budgeting / Value Assessment
+Context: Analysis of membrane system economic drivers
+
+Fact: Maintenance intervals and failure thresholds for membrane systems are defined by rigorous operational metrics dictating batch-based replacement strategy
+Domain: Wastewater Equipment Maintenance / Lifecycle Management
+Context: Technical specifications and maintenance protocols
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Operational intent signals (permits, hiring) precede formal procurement announcements in capital-intensive sectors
+Domain: Industrial Procurement Intelligence
+Context: Digital and behavioral intent signals in prospecting
+
+Fact: Industrial buyers expect ROI modeling tools to be configurable within 5–15 minutes during initial engagement
+Domain: Industrial Sales Economics
+Context: Economic and ROI Analysis findings
+
+I have learned that research queries involving specific facility names often conflate the names of different entities, such as confusing a utility facility name with an engineering firm's name, requiring a critical verification step to distinguish between the asset owner and the design contractor before mapping procurement targets.
+
+I have learned that in municipal utility sectors, the most critical procurement signals are frequently obscured from public view because decisions are made through Design-Build contracts or framework agreements where engineering firms are hired first, meaning researchers must prioritize searching for job postings and engineering firm work scopes over waiting for public equipment tenders.
+
+I have learned that when specific facility-level data is absent from general search results, the financial decision-making authority often shifts from the facility operator to system-wide leadership or specialized regulatory committees, necessitating a research strategy that maps to board minutes and regulatory compliance officers rather than plant managers.
+
+I have learned that the existence of a "general" or "hallucinated" product model name in search results often indicates a conflation of brand series with specific generational designations, requiring a re-examination of manufacturer naming conventions and technical spec sheets to identify the actual flagship models driving current market adoption.
+
+I have learned that in highly regulated industries, the absence of publicly indexed Capital Improvement Plans or specific project budgets does not indicate a lack of planning, but rather that these documents are housed in non-indexed administrative portals or board agendas, requiring a shift to direct domain-specific document searches for financial approval records.
+
+I have learned that operational justification for equipment upgrades is often derived from the interaction between legacy system limitations and recent capital investments elsewhere in the same system, where new infrastructure (like a dryer building) creates a specific dependency on upstream dewatering performance to maximize the return on the recent investment.
+
+I have learned that when searching for case study data in specific geographic regions, publicly available documentation may lag behind actual deployment or conflate legacy equipment upgrades with new technology installations, meaning researchers must treat generic industry metrics as theoretical projections rather than confirmed local performance data.
+
+I have learned that procurement structures in special-purpose utility districts are often completely distinct from their host city or county governments, requiring researchers to identify separate vendor registration portals and procurement divisions rather than assuming a unified centralized government purchasing system.
+
+I have learned that competitive landscape analysis can be invalidated if a specific large-scale expansion project has already finalized its core equipment contract via a construction partner, shifting the sales opportunity from a primary capital installation to secondary O&M services or future phase expansions.
+
+I have learned that research findings regarding facility targets can shift dynamically as new information clarifies jurisdictional boundaries or operational hierarchies, such as realizing a facility is federally owned or binational rather than municipal, which fundamentally alters the decision-making authority and procurement timeline.
+
+I have learned that in the absence of facility-specific maintenance logs or asset age data, researchers can rely on general industry-standard lifecycle metrics (such as operating hour thresholds for bearing replacement) to forecast replacement windows, while explicitly acknowledging the limitation that these are modeled estimates rather than confirmed facility facts.
+
+I have learned that operational blind spots regarding specific facility names may indicate that the asset is an internal component (like a pump station) or a legacy name no longer in public use, requiring researchers to map the function to its current official designation to uncover relevant procurement signals.
+
+I have learned that the primary drivers for equipment conversion (e.g., from belt presses to centrifuges) are often rooted in specific regulatory compliance needs for emerging contaminants, where the technical capability to reduce centrate turbidity becomes a critical "Jobs-to-Be-Done" rather than just a desire for energy efficiency.
+
+I have learned that successful capital equipment sales strategies in regulated environments must differentiate between "proven" ROI based on local case studies (which may not exist) and theoretical ROI derived from industry benchmarks, as the latter is often the only available evidence for facilities with no public operational metrics.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Shift from public RFP/tender hunting to indirect intent signals (job postings, permits, engineering firm scopes) when procurement paths are Design-Build or framework-based
+When to use: Municipal utility, regulated infrastructure, or capital-intensive industries where formal tenders are obscured or delayed by construction partnerships
+Why it works: Engineering firms hired first in Design-Build models mean equipment procurement appears as a subcontract layer; job postings for new capabilities and permit filings often surface 6-18 months before formal equipment solicitations
+
+Strategy: Verify facility entity ownership versus design contractor designation before mapping procurement targets
+When to use: When facility names in search results may conflate asset owners with engineering firms or operating authorities
+Why it works: Municipal research frequently conflates design-build contractors with equipment owners; false entity mapping leads to contacting the wrong decision-maker layer entirely
+
+Strategy: Map functional authority over CapEx decisions rather than relying on facility-level titles alone
+When to use: When searching for decision-makers in utility/district facilities where operational choices may route to system-wide leadership or regulatory committees
+Why it works: Facility operators often lack independent capital approval authority; system-wide boards, financial officers, or compliance committees control infrastructure investment decisions
+
+Strategy: Target the 12-36 month replacement window based on industry-standard asset lifecycle metrics when facility maintenance logs are unavailable
+When to use: Capital equipment prospecting where specific installed equipment age data is confidential or non-public
+Why it works: Heavy industrial assets follow predictable lifecycle patterns; industry-standard operational hour thresholds and failure rates provide reliable proxy data for replacement probability forecasting
+
+Strategy: Prioritize regulatory/compliance drivers over efficiency metrics when building value propositions for municipal facilities
+When to use: Selling to water/wastewater utilities where emerging contaminants and regulatory pressure are primary upgrade justifications
+Why it works: Municipal capital decisions are often compliance-driven rather than cost-driven; regulatory blind spots create non-optional spending windows that efficiency messaging cannot address
+
+## Declarative Cache Updates
+
+Fact: Municipal wastewater infrastructure upgrades are frequently driven by regulatory pressure from emerging contaminants, physical constraints, and hydraulic instability
+Domain: Wastewater Treatment Technology Adoption Drivers
+Context: Research on municipal water facility decision factors
+
+Fact: Design-Build procurement model common in municipal infrastructure means equipment vendors often appear as subcontractors to engineering firms, not direct bidders
+Domain: Municipal Procurement Structures
+Context: Understanding public works procurement frameworks
+
+Fact: Special-purpose utility districts often have procurement structures completely distinct from their host city or county governments
+Domain: Municipal Governance / Procurement Jurisdiction
+Context: Learning about utility district operational hierarchies
+
+Fact: Capital improvement plans for municipal facilities are often housed in non-indexed administrative portals or board agendas rather than general web search
+Domain: Municipal Budgeting / Capital Planning
+Context: Publicly available documentation limitations for government entities
+
+Fact: Competitive landscape analysis can be invalidated if a specific expansion project has already finalized its core equipment contract via a construction partner
+Domain: Capital Equipment Sales Strategy
+Context: Understanding how main contractor contracts can preclude direct vendor opportunity

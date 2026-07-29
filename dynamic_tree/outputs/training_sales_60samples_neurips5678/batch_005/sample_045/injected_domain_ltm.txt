@@ -1,0 +1,41 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Docusign]
+- Positions itself as an Intelligent Agreement Management platform covering the entire agreement lifecycle from preparation to data analysis.
+- Offers a 'Signature Appliance' for on-premises, air-gapped solutions in highly regulated industries.
+- Maintains a library of 400+ pre-built integrations with major enterprise platforms including Salesforce, Microsoft 365, SAP, Oracle, and Workday.
+- Guarantees 99.99% platform uptime with no scheduled maintenance downtime.
+- Supports operations in over 180 countries and territories with multi-device responsiveness including offline queuing capabilities.
+- Provides 'Authoritative Copy (eOriginal)' support for negotiable instruments like leases.
+- Offers 'PowerForms' for on-demand, self-service document generation with minimal coding requirements.
+- Supports bulk actions for sending documents to large recipient lists simultaneously and performing bulk voiding or correcting.
+- Integrates with third-party systems for government-issued ID verification and European eID analysis.
+- Includes built-in compliance checks for OFAC (Specially Designated Nationals List) and age verification.
+- Supports OAuth 2.0 Authorization Code Grant Flow and JWT (JSON Web Token) Grant Flow for authentication.
+- Provides native SDKs for C#, Java, Node.js, Python, PHP, and Ruby.
+- Offers a Model Context Protocol (MCP) server in open beta for AI assistant integration.
+- Features a Workflow Builder API, Agreement Manager API, Web Forms API, and Connected Fields API.
+- Supports Embedded Signing via Hosted Views to keep signers within the application interface.
+- Enables bulk operations for handling large workloads via API v2.1 and later.
+- Supports payment collection integration with providers like Stripe, PayPal, and Braintree within the signing ceremony.
+- Provides a sandbox environment, Postman collections, API Explorer, and pre-configured Launchers for onboarding.
+
+[Product Information: eSignature API]
+- Supports Identity Verification protocols including Knowledge-Based Authentication (KBA), SMS, and ID verification.
+- Generates immutable audit trails capturing signer names, IP addresses, timestamps, and action history.
+- Allows binary uploads for large files and extensive document sets.
+- Supports CRUD operations for envelope objects, recipients, and documents.
+- Enables real-time workflow triggering via webhooks upon events like 'document signed' or 'envelope voided'.
+- Supports server-to-server authentication via JWT for scenarios without human user interaction.
+- Facilitates mobile-first transactions with offline/online capabilities for field workers.
+- Supports the creation of third-party extension apps within the DocuSign environment.
+
+[Product Information: eSignature]
+- Utilizes AES 256-bit encryption for documents at rest and in transit with Industry-standard Public Key Infrastructure (PKI).
+- Generates legally binding, tamper-evident audit trails detailing IP addresses, timestamps, signer identity, and action history.
+- Supports regulatory compliance standards including ISO27001, SOC 1 & 2 Type 2, PCI DSS, FedRAMP Moderate, HIPAA, 21 CFR Part 11, and eIDAS.
+- Enables Multi-Factor Authentication (MFA) via email, SMS, phone verification, and Knowledge-Based Authentication (KBA).
+- Features Single Sign-On (SSO) integration with existing identity providers for centralized authentication.
+- Provides automated retention policies for document purging or archiving after specified periods.
+- Allows for custom branding of email and web signing experiences with corporate logos and colors.
+- Supports complex workflow routing including serial, parallel, and mixed sequences.
+- Offers real-time reporting and data export capabilities for tracking transaction velocity and bottlenecks.

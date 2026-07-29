@@ -1,0 +1,147 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+Strategy: Distinguish between manufacturer direct content and partner ecosystem content
+When to use: When researching vendor partnerships, channel capabilities, or deployment intelligence
+Why it works: Manufacturer content focuses on product marketing while partner content focuses on implementation realities
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: The most potent competitive narrative against incumbents is to act as the "orchestrator" that connects them
+Domain: Enterprise Sales / Competitive Positioning
+Context: Emphasizing "Speed-to-Revenue" and "Zero Defect" governance models that pure software vendors cannot natively manage
+
+I have learned that in complex enterprise ecosystems, proprietary product names mentioned in public searches are frequently misattributions, discontinued pilots, or custom tender bundles rather than standalone market offerings, requiring researchers to verify the underlying service-delivery model (consulting vs. software) to avoid basing strategies on hallucinated products.
+
+I have learned that legal entity rebranding and corporate restructuring often create a disconnect between public historical data and current compliance obligations, necessitating a strict verification of the specific legal license holder and subsidiary relationships to ensure accurate stakeholder mapping and contract targeting.
+
+I have learned that in highly regulated industries, operational security failures that result in regulatory sanctions often stem from internal application logic errors and data integrity flaws rather than external threats, shifting the priority of security investment from perimeter defense to rigorous automated testing of financial modeling and reporting tools.
+
+I have learned that regulatory frameworks like DORA create a direct financial linkage between cyber incidents and capital charges, transforming security from a traditional cost center into a capital optimization tool that drives top-down board accountability and forces investment in specific governance architectures like Zero Trust.
+
+I have learned that regulatory bodies in financial sectors often have distinct, non-overlapping roles where one authority dictates technical application security standards while another enforces security through the lens of consumer protection, meaning compliance strategies must address the specific technical mandates of the primary technical regulator to satisfy both.
+
+I have learned that public corporate disclosures and sustainability reports frequently omit granular technical details regarding specific security toolchains or regulatory implementation roadmaps, framing these critical technical gaps under broader strategic narratives like "Digital Trust" or "Cyber Resilience" rather than explicit compliance terminology.
+
+I have learned that the absence of public case studies for a specific vendor in a target region is often a result of strict Non-Disclosure Agreements, sub-contracting arrangements, or the timeline of recent regulatory deadlines rather than a lack of capability, requiring researchers to seek private validation rather than relying solely on public web footprint.
+
+I have learned that corporate strategic partnerships announced publicly often focus on customer experience and channel modernization, with the underlying security and DevSecOps transformations serving as unmarked operational enablers that are invisible in high-level marketing narratives but critical to the technical execution.
+
+I have learned that digital transformation initiatives in banking frequently involve replacing manual, error-prone workflows (like Excel-based pricing) with automated, web-based engines to fix specific data integrity and logic errors, indicating that the most urgent security needs are often driven by the need to validate internal business logic rather than just defend against external attacks.
+
+I have learned that precise regulatory deadlines and the specific granular rules found in Regulatory Technical Standards (RTS) are often the only source of concrete metrics for implementation timelines, as the main regulation text provides high-level mandates while the RTS defines the specific technical actions and timeframes (e.g., 4-hour reporting windows).
+
+I have learned that the distinction between "Critical" and "Important" entity classifications under new regulations can create significant legal uncertainty regarding mandatory testing requirements, forcing researchers to treat public classification data as a variable rather than a fixed fact until official registers confirm the status.
+
+I have learned that enterprise security architectures often lack a single public vendor list due to the modular nature of modern stacks and the prevalence of proprietary or legacy systems, requiring researchers to infer tooling based on recruitment keywords, methodology names, and infrastructure partners rather than direct vendor declarations.
+
+I have learned that the most effective value proposition for a service-based partner in the security domain is to position themselves as an orchestrator of third-party tools and methodologies rather than claiming to sell a unified proprietary platform, as this aligns with the reality of how complex financial institutions integrate diverse technologies.
+
+I have learned that regulatory sanctions for capital calculation failures indicate a fundamental breakdown in the application logic used for risk reporting, suggesting that the primary pain point is not general vulnerability management but the need for automated validation of business logic within financial modeling applications.
+
+I have learned that in multi-brand banking groups, the parent entity typically holds the central license and procurement authority, meaning that effective sales targeting requires identifying the specific legal entity responsible for the license rather than the individual retail brands that consumers recognize.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Search specifically for practitioner-level content (blogs, guides, frameworks) rather than academic papers for sales intelligence research
+When to use: When researching enterprise sales methodologies, prospecting workflows, or BDR strategies
+Why it works: Academic and marketing content yielded no actionable insights; practitioner sources (Clay, Salesforce, LinkedIn sales blogs) contained specific workflows, metrics, and frameworks that could be directly applied
+
+Strategy: Use multi-cycle exploration with iterative refinement before scraping results
+When to use: When researching complex enterprise topics or sales strategies where first-pass results are generic
+Why it works: Three search iterations were needed to progress from academic content to practitioner frameworks; pattern recognition across iterations improved outcome quality
+
+Strategy: Apply trigger-based prospecting frameworks (7 triggers like new hires, team growth, product launches) to identify timing opportunities
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Automated workflows detecting organizational changes demonstrated 5x response rate improvement vs. manual outreach
+
+Strategy: Distinguish between AI-generated creative content vs. static data insertion when using AI in prospecting
+When to use: When personalizing outreach at scale using AI tools
+Why it works: AI generating full emails causes hallucinations; using AI only for variable hooks while scraping static data improved both accuracy and personalization
+
+Strategy: Validate that product/service names found in public searches are actual market offerings, not discontinued pilots or custom tender bundles
+When to use: When researching vendor products for partnership or competitive positioning
+Why it works: Common issue where proprietary names are misattributions; verification prevents basing strategies on hallucinated products
+
+## Declarative Cache Updates
+
+Fact: AI-generated personalized campaigns can achieve 5x improvement in response rates (13% vs 2.5%) compared to manual outreach
+Domain: B2B Sales / Outbound Prospecting
+Source context: Clay platform case studies on AI sales prospecting efficacy
+
+Fact: Enterprise B2B buying decisions require tailored narratives for at least three distinct stakeholder tiers (Economic, Technical, Operational Buyers)
+Domain: Enterprise Sales / Value Proposition Design
+Source context: Existing knowledge on decision-making unit structures in enterprise transformations
+
+Fact: Timing indicators for enterprise evaluations typically stem from structural changes (new C-suite appointments, maintenance contract expiration) 6–18 months before RFP issuance
+Domain: Enterprise Sales / Opportunity Identification
+Source context: Existing knowledge on trigger events and procurement cycles
+
+Fact: In highly regulated industries, operational failures from application logic errors create greater regulatory risk than external cyber threats
+Domain: Regulated Industries / Application Security
+Source context: Existing knowledge on DORA and financial regulatory sanctions
+
+Fact: Public enterprise case studies rarely disclose quantified ROI; metrics are typically reserved for private discussions with prospects
+Domain: Enterprise Marketing / Sales Intelligence
+Source context: Existing knowledge on compliance with confidentiality in enterprise sales
+
+Fact: The most effective competitive narrative against incumbents is positioning as orchestrator of third-party tools rather than claiming unified platform capability
+Domain: Enterprise Sales / Competitive Positioning
+Source context: Existing knowledge on enterprise architecture integration realities

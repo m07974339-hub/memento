@@ -1,0 +1,69 @@
+{
+  "customer_company": "GE Renewable Energy",
+  "seller_company": "Salesforce",
+  "industry": "",
+  "products": [
+    "B2B Commerce"
+  ],
+  "story_url": "",
+  "published_date": "2021-11-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Salesforce B2B Commerce solved the poor user experience and declining usage of GE Renewable Energy's Onshore Wind Parts digital commerce site because of its modern user interface and responsive design, resulting in a 35% growth in user base within six months.",
+      "Salesforce B2B Commerce solved the difficulty of finding parts and prices for GE Renewable Energy's customers because of its enhanced search capabilities and self-service features, resulting in increased engagement where most users access the site at least twice a week.",
+      "Salesforce B2B Commerce solved GE Renewable Energy's slow and clunky purchasing process because of its automation of order processing and integration with ERP and pricing systems, resulting in faster response times and improved operational efficiency.",
+      "Salesforce B2B Commerce solved GE Renewable Energy's challenge of prioritizing development features because of its MVP (minimum viable product) approach, allowing the team to focus on high-impact features and iterate based on customer feedback.",
+      "Salesforce B2B Commerce solved GE Renewable Energy's need for a customer-centric storefront by enabling iterative pilot testing with real customer feedback, resulting in a B2C-like experience with responsive design and mobile capabilities.",
+      "Salesforce B2B Commerce solved GE Renewable Energy's challenge of aligning business and technology stakeholders because of its collaborative implementation process, ensuring organizational buy-in and smooth deployment."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Salesforce B2B Commerce solved the poor user experience and declining usage of GE Renewable Energy's Onshore Wind Parts digital commerce site because of its modern user interface and responsive design, resulting in a 35% growth in user base within six months.",
+        "evidence": [
+          "Use of GE Renewable Energy\u2019s existing Onshore Wind Parts digital commerce site was declining. Shoppers trying to buy turbine parts were frustrated with the interface, inconsistent part naming, and slow load times.",
+          "GE Renewable Energy crafted and implemented a fully functioning, market competitive, and responsive B2B digital commerce solution with a modern user experience in just 10 weeks.",
+          "Since rolling out the new storefront, GE Renewable Energy has seen increased customer engagement, growing its user base by 35% in the last six months."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved the difficulty of finding parts and prices for GE Renewable Energy's customers because of its enhanced search capabilities and self-service features, resulting in increased engagement where most users access the site at least twice a week.",
+        "evidence": [
+          "Customers told GE that they wanted a simplified site where it was easy to find parts and prices and quickly complete their buying journey.",
+          "The new virtual storefront features self-service capabilities that allow customers to search by keyword and part number. They can simply enter the wind turbine model, and the results will show only parts relevant to that turbine.",
+          "Most users are accessing the site at least twice a week."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved GE Renewable Energy's slow and clunky purchasing process because of its automation of order processing and integration with ERP and pricing systems, resulting in faster response times and improved operational efficiency.",
+        "evidence": [
+          "Customers don\u2019t need to wait for a human being to process their orders, driving faster response and return to service.",
+          "The automation also frees up employees to focus on helping users find the right part and answering questions or providing additional details about a product."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved GE Renewable Energy's challenge of prioritizing development features because of its MVP (minimum viable product) approach, allowing the team to focus on high-impact features and iterate based on customer feedback.",
+        "evidence": [
+          "The MVP approach helped focus the team on the top features needed to build a superior site that met customer expectations.",
+          "It was critical for us to have customer voices heard throughout the process and to really ensure that we\u2019re keeping them as the North Star through this project.",
+          "The phased approach makes you pause and organize your thoughts and your priorities, create that MVP plan, execute that, and build on those successes."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved GE Renewable Energy's need for a customer-centric storefront by enabling iterative pilot testing with real customer feedback, resulting in a B2C-like experience with responsive design and mobile capabilities.",
+        "evidence": [
+          "GE used B2B Commerce to build a lightweight pilot program, with a refined front-end shopping experience but no back-end implementation. Customers could see and engage with the solution and give feedback about what the company was building.",
+          "Based on feedback from the pilot, GE and Deloitte Digital tweaked the storefront. The portal has responsive design and mobile capability, and presents a simplified typical B2C shopping experience."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved GE Renewable Energy's challenge of aligning business and technology stakeholders because of its collaborative implementation process, ensuring organizational buy-in and smooth deployment.",
+        "evidence": [
+          "The business team maintained constant contact with the organization\u2019s financial, business, and technical sides to earn their buy-in.",
+          "It was essential for our success that the business and technology teams were tightly aligned."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "I am a BDR at PTC. I want to sell PTC Products to\nStannah. How should I pitch Vuforia Engine, Creo, Windchill to Stannah?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Stannah or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the specific core capabilities and typical use cases of PTC Vuforia Engine for engineering and industrial operations?",
+    "What are the specific core capabilities and typical use cases of PTC Creo for engineering design and manufacturing workflows?",
+    "What are the specific core capabilities and typical use cases of PTC Windchill for product lifecycle management in the engineering sector?",
+    "What are Stannah's current business operations, product lines, and strategic challenges in the elevator and lift industry?",
+    "What are the stakeholder hierarchies and decision-making structures at Stannah for technology and engineering software purchases?",
+    "What is Stannah's current technology stack and incumbent providers for CAD, PLM, and industrial AR/VR solutions?",
+    "What are Stannah's stated strategic priorities for digital transformation in the 2023-2025 period based on their public communications and annual reports?",
+    "What recent organizational or business trigger events have occurred at Stannah in the last 12-24 months that could motivate technology procurement (e.g., new CEO appointments, maintenance contract expirations, regulatory changes)?",
+    "What specific operational challenges does Stannah face in elevator service, maintenance, and installation workflows that could be improved with AR or digital tools?",
+    "What integration requirements would PTC Vuforia, Creo, and Windchill need to meet to work with Stannah's existing facilities management, service management, or ERP systems?",
+    "What are the specific pain points Stannah faces in engineering change management, compliance documentation, or field technician efficiency during elevator installation and maintenance?",
+    "What sustainability, safety, and regulatory compliance initiatives is Stannah prioritizing that could benefit from PTC Creo's simulation and validation capabilities?",
+    "What are Stannah's stated commitments to workforce development, training, and skills gaps in their engineering and service technician organizations?",
+    "What competitive pressures and market trends are impacting Stannah's position in the UK and global elevator and lift maintenance market?",
+    "What PTC customer case studies or success stories exist for companies in elevator manufacturing, facilities management, or similar complex maintenance industries?",
+    "What are Stannah's service and maintenance contract volumes, renewal rates, or retention metrics that could be leveraged for AR-based field efficiency value propositions?",
+    "What digital transformation initiatives or smart building commitments have Stannah's main competitors (Otis, Schindler, KONE, Ascension) publicly announced in the elevator and lift industry?",
+    "What UK building safety regulations, BS 8000 series standards, or Lift Regulations 2016 compliance requirements specifically impact Stannah's elevator design and maintenance workflows?",
+    "Has Stannah made any public technology partnership announcements, RFI/RFP publications, or procurement contracts for software, AR, or digital tools in the last 24 months?",
+    "What PTC digital twin or simulation use cases exist for safety-critical infrastructure or mechanical systems like elevators that demonstrate regulatory validation benefits?"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "I am a BDR at CrowdStrike. I want to sell CrowdStrike Products to\nAddition Financial. How should I pitch Falcon\u00ae Complete Next-Gen MDR, Falcon\u00ae Identity Protection, Falcon\u00ae Next-Gen SIEM, Charlotte AI, Falcon Fusion workflows, Recon, Falcon\u00ae Exposure Management to Addition Financial?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Addition Financial or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the regulatory compliance requirements for Florida-based credit unions regarding cybersecurity and data protection, such as FFIEC, NCUA, or state banking regulations?",
+    "What are Addition Financial's company profile details including asset size, branch count, customer base, and primary financial services to understand their security infrastructure scale and risk exposure?",
+    "What are the core capabilities, specific use cases, and differentiating features of CrowdStrike Falcon Complete Next-Gen MDR, Falcon Identity Protection, Falcon Next-Gen SIEM, Charlotte AI, Falcon Fusion workflows, Recon, and Falcon Exposure Management?",
+    "What are the common threat patterns, attack vectors, and cybersecurity risks specific to regional financial institutions and credit unions in the current cybersecurity landscape?",
+    "What public intelligence signals such as job postings, technology partnerships, or recent security incidents indicate Addition Financial's current security technology stack and cybersecurity priorities?",
+    "Who are the key security decision-makers (CISO, CIO, CTO, VP of Technology) at Addition Financial and what are their backgrounds, tenure, and public statements on cybersecurity priorities?",
+    "What are recent cybersecurity breaches, incidents, or security-related news involving Florida credit unions between 2023-2024 that could create urgency for Addition Financial?",
+    "What are documented case studies of CrowdStrike deployments at similar-sized credit unions or regional financial institutions (1-5 billion in assets) and what ROI or outcomes were achieved?",
+    "What specific cybersecurity technology trends and spending forecasts are projected for Florida credit unions and regional financial institutions in 2024-2025?",
+    "What is the typical total cost of a data breach for financial institutions of Addition Financial's size, including direct losses, regulatory fines, and reputational damage?",
+    "How has the regulatory pressure on Florida financial institutions regarding cybersecurity reporting requirements changed in the past 12-24 months?",
+    "What specific budget allocations or technology spending initiatives has Addition Financial publicly disclosed for cybersecurity infrastructure modernization in 2023-2024?",
+    "What third-party security vendors, MSSPs, or cybersecurity services currently serve Addition Financial's operations based on job postings, vendor relationships, or technology disclosures?"
+  ],
+  "What are Addition Financial's company profile details including asset size, branch count, customer base, and primary financial services to understand their security infrastructure scale and risk exposure?": [
+    "What are Addition Financial's recent financial statements (2023-2024) showing year-over-year asset growth, digital banking adoption rates, and member base expansion that would indicate security infrastructure scaling needs?",
+    "What digital banking platforms, mobile apps, online loan origination systems, or fintech integrations has Addition Financial deployed or announced that would create specific cybersecurity attack surface requirements?"
+  ],
+  "What are the regulatory compliance requirements for Florida-based credit unions regarding cybersecurity and data protection, such as FFIEC, NCUA, or state banking regulations?": [
+    "What specific cybersecurity reporting deadlines and incident notification timeframes does the Florida Office of Financial Regulation require from credit unions, and what penalties apply for non-compliance?",
+    "What NCUA cybersecurity examination procedures were updated in 2023-2024 that directly impact credit union risk management program requirements and vendor evaluation criteria?"
+  ],
+  "What are the common threat patterns, attack vectors, and cybersecurity risks specific to regional financial institutions and credit unions in the current cybersecurity landscape?": [
+    "What are the top 3 most successful attack vectors against credit unions of Addition Financial's size (1-5 billion assets) in 2023-2024, including successful breach case studies with attribution and methods?",
+    "What specific credential theft and identity fraud patterns have targeted Florida-based financial institutions in the last 18 months, including attack methods and success rates?",
+    "What specific identity fraud and credential theft incidents involving Florida credit union members occurred in 2023-2024 that Addition Financial should be aware of based on regional threat patterns?"
+  ],
+  "What are documented case studies of CrowdStrike deployments at similar-sized credit unions or regional financial institutions (1-5 billion in assets) and what ROI or outcomes were achieved?": [
+    "What specific credit union or regional financial institution case studies does CrowdStrike's public marketing or customer reference library document with measurable security outcomes?"
+  ]
+}

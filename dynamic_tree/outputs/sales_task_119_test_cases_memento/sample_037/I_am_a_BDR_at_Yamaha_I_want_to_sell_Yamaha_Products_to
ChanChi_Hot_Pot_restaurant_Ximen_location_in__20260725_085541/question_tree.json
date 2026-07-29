@@ -1,0 +1,29 @@
+{
+  "I am a BDR at Yamaha. I want to sell Yamaha Products to\nChan\u2011Chi Hot Pot restaurant (Ximen location in Taipei, Taiwan). How should I pitch Yamaha speakers and amplifiers, VXS5 surface mount speakers, VXC series speakers, VXH series pendant speakers, PA2120 energy-saving power amplifiers, MG12X 12 channel compact mixer to Chan\u2011Chi Hot Pot restaurant (Ximen location in Taipei, Taiwan)?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chan\u2011Chi Hot Pot restaurant (Ximen location in Taipei, Taiwan) or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What audio system equipment and vendor providers does Chan\u2011Chi Hot Pot restaurant (Ximen location, Taipei, Taiwan) currently use or have installed?",
+    "What are the specific technical capabilities, specifications, and features of the Yamaha VXS5 surface mount speakers, VXC series speakers, VXH series pendant speakers, PA2120 energy-saving power amplifiers, and MG12X 12 channel compact mixer?",
+    "What are the typical audio quality requirements and customer experience pain points for hot pot restaurants operating in the Ximen district of Taipei, Taiwan?",
+    "What are the specific job titles and decision-making hierarchies at Chan\u2011Chi Hot Pot restaurant responsible for audio system purchases?",
+    "What are the current competitive audio system vendors, pricing, and value propositions for hospitality venues in the Taipei, Taiwan market?",
+    "What are the operational capacity, seating size, and typical acoustic challenges of restaurants in the Ximen district of Taipei, Taiwan?",
+    "What Yamaha audio systems are commonly installed in Taiwanese hospitality and restaurant venues?",
+    "What are the common decision triggers for audio system upgrades or replacements in Taipei restaurants?",
+    "What ROI metrics or operational benefits do Taipei restaurant owners cite for upgrading audio systems?",
+    "Who are the authorized Yamaha audio system distributors and partners in Taiwan that service restaurant venues?",
+    "What are the current Yamaha professional audio product lines available in Taiwan specifically designed for restaurant and hospitality venues, including speaker models like VXS, VXC, VXH, and amplifier series?",
+    "What are the typical pricing ranges and cost structures for Yamaha audio systems in Taiwan's restaurant sector?",
+    "What are the operational seating capacity, floor plans, and acoustic characteristics of hot pot restaurants in Ximen, Taipei based on public food and reservation platforms?",
+    "What customer reviews or feedback mention audio quality, noise levels, or music satisfaction at Chan\u2011Chi Hot Pot (Ximen location) from food review platforms or social media?",
+    "What service, installation support, and maintenance packages does Yamaha Music & Electronics Taiwan Co., Ltd. offer for restaurant venue audio system deployments?"
+  ],
+  "What are the specific technical capabilities, specifications, and features of the Yamaha VXS5 surface mount speakers, VXC series speakers, VXH series pendant speakers, PA2120 energy-saving power amplifiers, and MG12X 12 channel compact mixer?": [
+    "What are the complete specifications, power handling, coverage patterns, and deployment guidelines for the Yamaha VXS5 surface mount speakers?",
+    "What are the complete specifications, coverage area recommendations, and installation requirements for the Yamaha VXC series speakers?",
+    "What are the complete specifications, mounting options, and acoustic performance ratings for the Yamaha VXH series pendant speakers?",
+    "What are the complete specifications, efficiency ratings, and amplifier output capabilities for the Yamaha PA2120 energy-saving power amplifiers?"
+  ],
+  "What are the operational capacity, seating size, and typical acoustic challenges of restaurants in the Ximen district of Taipei, Taiwan?": [
+    "What is the typical seating capacity and floor area range for hot pot restaurants in Ximen district, Taipei based on food delivery platforms and reservation websites?",
+    "What are the typical acoustic challenges (noise levels, reverberation time, crowd density factors) in Ximen district hot pot restaurants based on customer reviews and industry studies?"
+  ]
+}

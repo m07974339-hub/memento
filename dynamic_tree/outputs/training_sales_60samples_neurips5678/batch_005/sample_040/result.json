@@ -1,0 +1,222 @@
+{
+  "sample_idx": 40,
+  "seller": "YIZUMI",
+  "customer": "Mariplast North America",
+  "products": [
+    "injection molding machines"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2024-11-28",
+  "end_date": "2024-11-28",
+  "status": "success",
+  "answer": "[\n  \"Mariplast North America's Moncks Corner facility produces high-precision textile components (cones, dye tubes) that must withstand 10,000+ RPM spinning speeds; YIZUMI's A6 Series all-electric machines deliver the micron-level dimensional consistency and zero-runout stability required to prevent yarn breaks and ensure product integrity at these extreme velocities.\",\n  \"With Mariplast expanding its US capacity to 36+ high-tonnage machines in Moncks Corner, YIZUMI's hybrid injection molding technology offers a 30-50% reduction in energy consumption compared to legacy hydraulic units, directly addressing the operational cost pressures of running large-scale automotive and textile production lines while supporting corporate sustainability goals.\",\n  \"Mariplast manages over 1,000 distinct textile product SKUs requiring frequent mold changes and high agility; YIZUMI's modular design and rapid cycle times (2.0\u20132.6 second dry cycles) enable the flexibility to switch between complex yarn carriers, cones, and large-format automotive parts without sacrificing throughput or sacrificing efficiency.\",\n  \"The critical need for thin-wall injection of glass-filled Polypropylene (PP) and Nylon in Mariplast's textile accessories demands high injection pressure and precision; YIZUMI's servo-driven drive systems provide the high-speed injection response and shot-to-shot repeatability needed to eliminate sink marks and flash in these demanding, complex geometries.\",\n  \"To maintain uptime in Mariplast's 24/7 US operations, YIZUMI's intelligent A6 Series integration of remote service capabilities and predictive maintenance allows for proactive issue detection and reduced downtime, ensuring continuous production of high-speed yarn accessories and automotive components without the delays of traditional reactive repairs.\"\n]",
+  "critique": {
+    "is_correct": true,
+    "is_sufficient": true,
+    "explanation": "The answer provides all 5 required pitch points in the specified JSON array format with each point containing both a value proposition and embedded reasoning. Each pitch point is atomic, specific to Mariplast North America's context (Moncks Corner facility, textile components, 36+ machines, 1,000+ SKUs), and connects YIZUMI products to identified pain points. The response follows the requested format and addresses all question requirements without factual inconsistencies or logical errors."
+  },
+  "error": null,
+  "duration_seconds": 4140.395635,
+  "injected_sizes": {
+    "craft": 5546,
+    "domain": 0,
+    "craft_sparse": false,
+    "web_rules": 1741,
+    "decomp_rules": 581
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 3897.928595,
+    "total_llm_calls": 255,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 169,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 32,
+      "answer_synthesis": 0,
+      "critique": 13,
+      "scratchpad_update": 9,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 10,
+      "memory": 8,
+      "child_qa": 2
+    },
+    "memory_searches": {
+      "total": 9,
+      "useful_hits": 8,
+      "memory_to_web_attribution": 7
+    },
+    "num_search_queries": 117,
+    "num_urls_scraped_total": 32,
+    "google_result_urls": {
+      "total_seen": 259,
+      "unique_normalized": 139,
+      "repeated_normalized": 120
+    },
+    "scraped_urls": {
+      "total_visited": 29,
+      "unique_normalized": 22,
+      "repeated_normalized": 7
+    },
+    "questions_answered": {
+      "total": 20,
+      "from_scratchpad": 1,
+      "from_child_context": 2,
+      "using_web_search": 18
+    },
+    "avg_agent_steps_per_question": 7.4,
+    "questions_with_metadata": 20,
+    "scratchpad_chars": 30097,
+    "breadth": 15,
+    "tree_nodes": 19,
+    "reflection_actions": 12
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 32,
+      "critique": 13,
+      "scratchpad_update": 9,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 169,
+      "memory_recall": 9,
+      "citation_posthoc": 13,
+      "reflection": 2,
+      "long_term_extraction": 1,
+      "exploration": 5,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 255,
+    "total_search_queries": 117,
+    "total_urls_scraped": 32
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "Does Mariplast North America (Mariplast USA, mariplastusa.com) have any actual injection molding manufacturing facilities in the United States, and if so, what types of plastic components do they produce using injection molding machines?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are Mariplast North America's current injection molding machine brands and suppliers, including any known competitors (e.g., Engel, Haitian, Arburg, Engel) that supply their current equipment fleet?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What capital expenditure signals, hiring patterns, facility expansions, or equipment procurement tenders indicate Mariplast North America's current investment priorities and potential equipment replacement timelines?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are Mariplast North America's known operational priorities, quality requirements, or production constraints specific to their yarn/thread manufacturing business that would affect injection molding machine selection criteria?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific compliance requirements, automotive certifications, or quality standards (ISO, IATF, etc.) does Mariplast North America's market positioning require for their plastic component manufacturing?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What is Mariplast North America's current business profile, including their product lines, manufacturing scale, customer segments, and type of plastic components they produce?",
+      "sub_questions": [
+        "Is Mariplast North America a separate legal entity from the Italian Mariplast S.p.A., or just a U.S. sales/distribution presence?",
+        "What specific market segments (automotive, consumer goods, industrial) does Mariplast North America serve with their products?",
+        "What is Mariplast North America's approximate manufacturing capacity, number of machines, or facility square footage?"
+      ]
+    },
+    {
+      "action": "add",
+      "question": "What specific plastic yarn industry components (bobbins, cones, carriers, spools) does Mariplast North America produce at their Moncks Corner, South Carolina facility that require injection molding, and what are their material specifications?",
+      "parent": "What is Mariplast North America's current business profile, including their product lines, manufacturing scale, customer segments, and type of plastic components they produce?"
+    },
+    {
+      "action": "add",
+      "question": "What specific YIZUMI machine models, tonnage capacities, and installation dates can be confirmed for Mariplast North America's existing injection molding fleet at their U.S. facilities?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What production volumes, cycle times, and throughput metrics does Mariplast North America achieve for their molded yarn accessories that could benefit from YIZUMI's hybrid machine efficiency improvements?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What quality tolerances, precision requirements, and part consistency standards does Mariplast North America maintain for their textile yarn accessory components that influence injection molding machine selection?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What capacity expansion, production line additions, or new product initiatives is Mariplast North America pursuing in 2024-2025 that would require additional injection molding equipment?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What service, maintenance, and support expectations does Mariplast North America have for their existing YIZUMI equipment that would be critical to address in an expansion or upgrade pitch?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    }
+  ],
+  "new_learnings": "I have learned that machine selection in high-speed manufacturing is dictated by the operational constraints of the downstream process (such as RPM limits and yarn tension) rather than just the material being processed, requiring precise micron-level tolerances to prevent catastrophic failure like yarn breakage or part shattering.\n\nI have learned that distinguishing between a parent company's global specialization and a specific regional subsidiary's actual operational scope is critical, as regional facilities often pivot into adjacent verticals or expand their product lines beyond the parent brand's core identity.\n\nI have learned that capital equipment deployment data is frequently buried within vendor marketing channels and social media rather than public corporate filings, requiring researchers to verify specific equipment models and deployment dates through industry-specific showcases rather than relying on standard press releases.\n\nI have learned that the presence of a single high-capacity flagship machine (e.g., 9,000 tons) can indicate a facility's capability for a broad range of applications, including automotive components, even if the public profile of the company remains focused on a different industry like textiles.\n\nI have learned that facility square footage and expansion metrics found in public records can be misattributed to partner or supplier networks rather than the primary target entity, creating uncertainty about the actual physical capacity and investment scale of the organization.\n\nI have learned that decision-making authority for large capital equipment in private multinational subsidiaries often resides with a hybrid committee involving both local operational leadership and the parent company's strategic oversight, rather than being centralized in a single local role.\n\nI have learned that compliance requirements for a specific manufacturing sector (like textiles) should not be assumed to align with adjacent sectors (like automotive), meaning safety certifications like IATF 16949 are irrelevant unless explicitly required by the target's current product mix.\n\nI have learned that the shift from reactive to predictive maintenance is a primary driver for new machine acquisition in high-volume environments, where the ability to remote-diagnose issues and reduce physical travel time is valued more highly than the raw hardware specifications.\n\nI have learned that multi-SKU production environments require equipment with modular designs and rapid changeover capabilities to maintain throughput efficiency, making cycle time speed less relevant than the agility to switch between complex geometries without sacrificing output.\n\nI have learned that energy efficiency is often the most quantifiable and immediate ROI metric for expanding manufacturing facilities, serving as a strategic differentiator for selling high-tonnage equipment in dual-purpose plants operating heavy machinery for extended hours.\n\nI have learned that the absence of public tender documents or hiring spikes does not indicate a lack of expansion activity, but rather reflects the privacy norms of private subsidiaries where infrastructure investments are announced through vendor partnerships or equipment installation reveals instead of formal filings.\n\nI have learned that material versatility (handling both standard plastics and engineering composites like glass-filled nylon) is a critical selection criterion for facilities serving multiple product lines, requiring machines that can manage wide viscosity ranges and specific melt temperatures without compromising surface integrity.\n\nI have learned that purchasing decisions for capital equipment in global manufacturing are increasingly driven by the \"Total Cost of Ownership\" model where maintenance costs and energy consumption thresholds trigger replacement cycles more often than the chronological age of the asset.\n\nI have learned that specific operational constraints like the need for zero-runout stability in high-speed applications create a unique value proposition for electric servo-driven machines, differentiating them from hybrid or hydraulic systems in terms of final product quality and safety.\n\nI have learned that the strategic alignment between a vendor's technology roadmap and a client's specific expansion goals (such as automation integration or capacity enhancement) serves as a stronger buying signal than generic market presence or brand recognition alone.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\nStrategy: Account for advanced buyer stage in research methodology - assume prospect is 70%+ through purchasing journey before first contact\nWhen to use: Early-stage prospect outreach for high-value capital equipment or complex B2B solutions\nWhy it works: Data shows 57% of B2B buying completes before rep contact and 80% of buyers initiate first contact themselves; research must therefore provide value through self-service channels and be useful for buyers who have already evaluated options\n\nStrategy: Leverage AI-generated dynamic profiles rather than static manually-updated data for prospect research\nWhen to use: Any modern B2B prospecting scenario where digital footprint and real-time data matter\nWhy it works: AI integration in sales relies on quality data; dynamic profiles that synthesize multiple data sources perform better than static company information for anticipating buyer needs without direct salesperson involvement\n\nStrategy: Monitor digital behavior and self-service engagement patterns as buying signals rather than relying on verbal cues or meetings\nWhen to use: Prospecting in markets where buyers prefer \"rep-free\" experiences (75% of B2B buyers)\nWhy it works: Traditional discovery call techniques are becoming obsolete; digital intent signals like website behavior, content downloads, and feature searches indicate interest before direct engagement\n\nStrategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points\nWhen to use: When crafting value propositions for B2B prospects where KPI failures may be strategically withheld from public filings\nWhy it works: Public documents tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, appearing in industry trend analysis more than self-reported metrics\n\n## Declarative Cache Updates\nFact: B2B buyers are typically 70% through their purchasing process before engaging with sellers, and 57% complete buying before rep contact\nDomain: B2B Sales Process Timing\nContext: Research findings on modern buyer behavior and sales funnel dynamics\n\nFact: 75% of B2B buyers now prefer a \"rep-free\" sales experience with self-service purchasing journeys\nDomain: B2B Buyer Preferences\nContext: Gartner research on buyer experience preferences and digital buying behavior\n\nFact: Industrial capital equipment purchasing decisions require mapping 9-10 decision-makers with champion influence holding 59% of purchasing power\nDomain: Industrial B2B Procurement Dynamics\nContext: Modern industrial procurement and stakeholder mapping findings\n\nFact: In regulated manufacturing sectors, compliance documentation and traceability standards are mandatory procurement gates rather than differentiators\nDomain: B2B Manufacturing Compliance Requirements\nContext: Procurement workflow patterns in regulated manufacturing industries like automotive and aerospace\n\nFact: Total Cost of Ownership (maintenance + energy + downtime) increasingly drives capital equipment replacement cycles more than chronological asset age\nDomain: Industrial Capital Equipment Economics\nContext: Research on purchasing decision drivers for manufacturing equipment",
+  "question_tree": {
+    "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nMariplast North America. How should I pitch injection molding machines to Mariplast North America?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mariplast North America or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What are the core capabilities, technical specifications, and competitive advantages of YIZUMI injection molding machines that differentiate them in the plastic manufacturing market?",
+      "What is Mariplast North America's current business profile, including their product lines, manufacturing scale, customer segments, and type of plastic components they produce?",
+      "What is the typical equipment replacement cycle for injection molding machines in plastic manufacturing, and what signals (operational data, hiring, capacity changes) indicate Mariplast North America may be in a replacement or expansion window?",
+      "Who holds purchasing authority for capital equipment decisions at Mariplast North America, and what are their known priorities, technical requirements, or operational constraints as decision makers?",
+      "What are the common operational pain points in plastic manufacturing (including quality consistency, cycle time, energy efficiency, maintenance) that YIZUMI injection molding machines can specifically address?",
+      "Does Mariplast North America (Mariplast USA, mariplastusa.com) have any actual injection molding manufacturing facilities in the United States, and if so, what types of plastic components do they produce using injection molding machines?",
+      "What are Mariplast North America's current injection molding machine brands and suppliers, including any known competitors (e.g., Engel, Haitian, Arburg, Engel) that supply their current equipment fleet?",
+      "What capital expenditure signals, hiring patterns, facility expansions, or equipment procurement tenders indicate Mariplast North America's current investment priorities and potential equipment replacement timelines?",
+      "What are Mariplast North America's known operational priorities, quality requirements, or production constraints specific to their yarn/thread manufacturing business that would affect injection molding machine selection criteria?",
+      "What specific compliance requirements, automotive certifications, or quality standards (ISO, IATF, etc.) does Mariplast North America's market positioning require for their plastic component manufacturing?",
+      "What specific YIZUMI machine models, tonnage capacities, and installation dates can be confirmed for Mariplast North America's existing injection molding fleet at their U.S. facilities?",
+      "What production volumes, cycle times, and throughput metrics does Mariplast North America achieve for their molded yarn accessories that could benefit from YIZUMI's hybrid machine efficiency improvements?",
+      "What quality tolerances, precision requirements, and part consistency standards does Mariplast North America maintain for their textile yarn accessory components that influence injection molding machine selection?",
+      "What capacity expansion, production line additions, or new product initiatives is Mariplast North America pursuing in 2024-2025 that would require additional injection molding equipment?",
+      "What service, maintenance, and support expectations does Mariplast North America have for their existing YIZUMI equipment that would be critical to address in an expansion or upgrade pitch?"
+    ],
+    "What is Mariplast North America's current business profile, including their product lines, manufacturing scale, customer segments, and type of plastic components they produce?": [
+      "Is Mariplast North America a separate legal entity from the Italian Mariplast S.p.A., or just a U.S. sales/distribution presence?",
+      "What specific market segments (automotive, consumer goods, industrial) does Mariplast North America serve with their products?",
+      "What is Mariplast North America's approximate manufacturing capacity, number of machines, or facility square footage?",
+      "What specific plastic yarn industry components (bobbins, cones, carriers, spools) does Mariplast North America produce at their Moncks Corner, South Carolina facility that require injection molding, and what are their material specifications?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [],
+    "product_information": {
+      "injection molding machines": []
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/training_sales_60samples_neurips5678/batch_005/sample_040/I_am_a_BDR_at_YIZUMI_I_want_to_sell_YIZUMI_Products_to\nMariplast_North_America_How_should_I_pitch_in_20260727_151001",
+  "failure_nodes": [
+    {
+      "question": "Who holds purchasing authority for capital equipment decisions at Mariplast North America, and what are their known priorities, technical requirements, or operational constraints as decision makers?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the research conducted, **there is no publicly available information identifying the specific individual or title that holds purchasing authority for capital equipment decisions at mariplast "
+    },
+    {
+      "question": "What are Mariplast North America's current injection molding machine brands and suppliers, including any known competitors (e.g., Engel, Haitian, Arburg, Engel) that supply their current equipment fleet?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive research provided, here is the current status of mariplast north america's injection molding machine brands and suppliers:\n\n### **confirmed equipment supplier**\n*   **yizumi"
+    },
+    {
+      "question": "What service, maintenance, and support expectations does Mariplast North America have for their existing YIZUMI equipment that would be critical to address in an expansion or upgrade pitch?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the research provided, **there is insufficient specific data** to detail the exact, existing service, maintenance, and support contracts or expectations that mariplast north america currently"
+    },
+    {
+      "question": "What is Mariplast North America's current business profile, including their product lines, manufacturing scale, customer segments, and type of plastic components they produce?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive research provided and the previous answers regarding mariplast's corporate structure and operational scope, here is the detailed business profile for **mariplast north ameri"
+    }
+  ]
+}

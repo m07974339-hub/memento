@@ -1,0 +1,19 @@
+{
+  "I am a BDR at Acteon. I want to sell Acteon Products to\nMott MacDonald. How should I pitch Laser scanning, Gauging to Mott MacDonald?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Mott MacDonald or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core technical specifications and operational capabilities of the Acteon Laser scanning and Gauging product suite?",
+    "What specific strategic infrastructure projects or digital transformation initiatives is Mott MacDonald currently executing that require laser scanning or gauging services?",
+    "Which specific stakeholder hierarchies and decision-making roles at Mott MacDonald influence procurement of asset management technologies?",
+    "What incumbent vendors or legacy systems does Mott MacDonald currently utilize for asset inspection and monitoring services?",
+    "What specific regulatory compliance deadlines or operational triggers related to asset integrity management does Mott MacDonald face that could motivate a technology upgrade?",
+    "What are the core service lines and target industries of Mott MacDonald where laser scanning and gauging technologies would be applicable to their consulting engagements?",
+    "What documented customer success stories or case studies exist for Acteon demonstrating ROI or value delivery to engineering consultancy or infrastructure firms?",
+    "What specific capabilities, market positioning, and service offerings does Pole Star Group provide for marine asset survey and inspection that could compete with Acteon's services?",
+    "What public sustainability commitments, carbon reduction targets, or digital transformation goals has Mott MacDonald publicly announced that could serve as strategic alignment hooks?",
+    "What operational pain points are commonly reported by engineering consultancies using legacy survey and inspection technologies in terms of efficiency, data quality, or project timeline impacts?",
+    "What is Mott MacDonald's procurement process and typical budget decision timeline for technology service providers in engineering consulting engagements?",
+    "How does Acteon's operational service model specifically help engineering consultancies like Mott MacDonald improve their client deliverables and win more projects?",
+    "What is the actual competitive differentiation between Acteon's services and Pole Star Group's capabilities in terms of cost, speed, and data quality for marine asset inspections?",
+    "What pricing models and engagement structures (time and materials vs fixed fee vs outcome-based) does Acteon use for similar engineering consultancy clients?",
+    "What technology integration capabilities does Acteon offer with Mott MacDonald's existing project management and digital delivery platforms?"
+  ]
+}

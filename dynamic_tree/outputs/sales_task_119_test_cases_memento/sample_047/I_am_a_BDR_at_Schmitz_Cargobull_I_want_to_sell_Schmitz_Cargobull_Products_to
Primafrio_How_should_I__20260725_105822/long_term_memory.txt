@@ -1,0 +1,117 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Prioritize quantified operational metrics alongside technical specifications
+When to use: When constructing research pipelines for sales strategies
+Why it works: Technical specs alone do not indicate market fit; pricing, implementation timelines, and ROI metrics are required to build credible financial cases
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: In highly specialized industrial niches, comparative technical benchmarks are frequently locked within tender documents
+Domain: Industrial Equipment / Procurement Intelligence
+Context: Researchers must infer capabilities from project outcomes rather than direct specification comparisons
+
+Fact: The Total Cost of Ownership for insulation in cold chain logistics is a dominant decision metric
+Domain: Industrial Equipment / Value Proposition Design
+Context: Higher upfront cost of non-combustible materials is justified by the elimination of secondary fire protection costs
+
+Fact: Regulatory shifts create immediate procurement necessities for materials with compliant Environmental Product Declarations
+Domain: Industrial Equipment / Regulatory Compliance
+Context: Forcing a re-evaluation of material selection based on embodied carbon rather than just thermal performance
+
+Fact: The "Core Solutions" business model involves a separation of value proposition from the final assembly
+Domain: Industrial Equipment / Business Model
+Context: The supplier's role is to provide the "critical heart" of the system while partnering with OEMs to handle assembly and liability
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+I have learned that when researching industrial products, it is critical to distinguish between the entity that manufactures the core assembly (like a trailer body) and the entity that supplies the critical subsystems (like refrigeration units), as assumptions about vertical integration can lead to significant errors in identifying the actual technology and supply chain partners.
+
+I have learned that in mature markets with regulatory complexity, procurement drivers often shift from pure efficiency metrics to compliance verification, where the ability to generate auditable data logs and meet the strictest regulatory standard (even if not required for all cargo) becomes the primary justification for fleet investment.
+
+I have learned that asset replacement cycles in developing markets or specific industrial sectors are frequently condition-based and significantly longer than those in regulated Western markets, meaning value propositions must pivot from "replacement" to "efficiency optimization" to extract revenue from aging assets that are kept in service through continuous patching and repair.
+
+I have learned that public technical documentation often suffers from nomenclature confusion where model numbers are misattributed to the wrong manufacturer, requiring researchers to verify entity boundaries (e.g., who actually manufactures the engine vs. the unit) to locate the correct, publicly available performance data rather than searching for non-existent specifications.
+
+I have learned that generic industry claims regarding fuel savings or maintenance intervals lack credibility in specific regional contexts unless they are contextualized against local variables such as fuel quality variations, ambient temperature extremes, and road conditions, which can drastically alter the realized ROI of a technology.
+
+I have learned that successful enterprise integration strategies must prioritize interoperability with the customer's existing, often heterogeneous, fleet management ecosystem (e.g., specific telematics platforms or fleet management systems) rather than assuming that proprietary hardware can function in isolation, as data silos are a primary operational risk.
+
+I have learned that in B2B sales cycles driven by private equity ownership, strategic mandates from parent companies (such as ESG targets or decarbonization roadmaps) often act as the primary decision triggers that override standard operational metrics, requiring value propositions to align with the financial owner's specific performance goals.
+
+I have learned that the absence of public case studies for a specific customer in a specific geography is a common data gap that must be addressed by identifying validated operational analogues in different regions while explicitly acknowledging the limitations of applying those metrics to the target market's unique constraints.
+
+I have learned that understanding the precise regulatory tripartite structure of a target market (e.g., safety, food safety, and pharmaceutical bodies) is essential for defining product specifications, as the procurement driver is often the need to standardize a fleet to meet the most stringent regulator's requirements to ensure universal operational versatility.
+
+I have learned that when a customer's procurement timeline indicates a recent bulk acquisition has already been executed, the sales opportunity shifts immediately from initial acquisition to sustainment, after-market services, and phased replenishment, requiring a strategic pivot in the research focus from new unit specs to lifecycle support capabilities.
+
+I have learned that quantitative ROI metrics (like percentage fuel savings or payback periods) derived from European or North American analogues are often unverified for emerging markets, necessitating a clear distinction in messaging between "projected engineering values" and "validated local performance data" to maintain credibility.
+
+I have learned that in industrial niches, specific hardware features (like variable speed control or modular compression) often solve operational pain points (like temperature stratification or partial load efficiency) that are not immediately obvious from standard technical specifications, requiring research to connect physical features directly to operational outcomes.
+
+I have learned that compliance with environmental regulations regarding refrigerants (such as the Kigali Amendment) creates a binary necessity for new hardware procurement, where the choice of low-GWP refrigerant blends becomes a non-negotiable constraint that dictates the available supplier pool and product selection.
+
+I have learned that driver ergonomics and safety features are not merely "nice-to-have" operational details but are critical efficiency factors that directly influence driver retention and operational continuity, serving as a viable entry point for justifying premium hardware costs in high-turnover environments.
+
+I have learned that the "Total Cost of Ownership" concept is frequently cited as a decision metric in industrial procurement but often lacks a standardized, publicly available definition or baseline, requiring researchers to either synthesize their own model from component costs or rely on vendor-specific proprietary calculators to build a credible financial case.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Validate search intent against result domains to avoid terminology collisions
+When to use: When searching for sales methodology or prospect intelligence in niche industrial verticals
+Why it works: Common terms like "Prospect Research" appear in government compliance and academic datasets (e.g., Cloud Product lists, NLP vocabularies) rather than just sales intelligence; domain filtering prevents wasting time on irrelevant sources.
+
+Strategy: Cross-reference "playbook" terminology with industry-specific verticals to identify knowledge gaps
+When to use: When generic sales methodology searches yield administrative or academic content instead of practitioner guides
+Why it works: General queries default to broad directories (e.g., Texas DIR, MIT wordlists) for industrial equipment, indicating that public documentation is insufficient and internal/trade resources are required.
+
+## Declarative Cache Updates
+Fact: Sales methodology documentation is significantly less accessible in industrial sectors compared to software/consumer markets
+Domain: Industrial Sales Information Architecture
+Source context: Generic search for "BDR prospect research methodology" returned government compliance spreadsheets and wordlists rather than sales guides.
+
+Fact: Terminology ambiguity exists between commercial intelligence and regulatory compliance contexts
+Domain: Search Query Construction / Information Retrieval
+Source context: "Prospect ResearchSoftware" appeared in Texas DIR government compliance results, confusing commercial intent with administrative inventory data.

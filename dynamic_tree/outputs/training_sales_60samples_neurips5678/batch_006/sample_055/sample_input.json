@@ -1,0 +1,42 @@
+{
+  "customer_company": "Arkema",
+  "seller_company": "Rockwell Automation",
+  "industry": "",
+  "products": [
+    "PlantPAx Process Automation System"
+  ],
+  "story_url": "",
+  "published_date": "2013-01-03",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "PlantPAx Process Automation System solved the availability and redundancy concerns of Arkema because of its server virtualization capabilities, resulting in improved system availability.",
+      "PlantPAx Process Automation System addressed safety concerns at Arkema because of its integrated capabilities that unify processes into one system, reducing complexity and improving overall safety.",
+      "PlantPAx Process Automation System reduced costs for Arkema because of its unified architecture that streamlined operations and eliminated inefficiencies."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "PlantPAx Process Automation System solved the availability and redundancy concerns of Arkema because of its server virtualization capabilities, resulting in improved system availability.",
+        "evidence": [
+          "One integrated, fully redundant system utilizes server virtualization to improve availability.",
+          "Chemical company migrates to PlantPAxTM process automation system."
+        ]
+      },
+      {
+        "summary": "PlantPAx Process Automation System addressed safety concerns at Arkema because of its integrated capabilities that unify processes into one system, reducing complexity and improving overall safety.",
+        "evidence": [
+          "One integrated, fully redundant system...",
+          "Chemical company migrates to PlantPAxTM process automation system."
+        ]
+      },
+      {
+        "summary": "PlantPAx Process Automation System reduced costs for Arkema because of its unified architecture that streamlined operations and eliminated inefficiencies.",
+        "evidence": [
+          "Arkema Addresses Safety Concerns and Cuts Costs.",
+          "One integrated, fully redundant system..."
+        ]
+      }
+    ]
+  }
+}

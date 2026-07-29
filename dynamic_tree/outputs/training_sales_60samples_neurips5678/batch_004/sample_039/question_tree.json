@@ -1,0 +1,30 @@
+{
+  "I am a BDR at Salesforce. I want to sell Salesforce Products to\nChambers Gasket & Manufacturing Co.. How should I pitch B2B Commerce to Chambers Gasket & Manufacturing Co.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chambers Gasket & Manufacturing Co. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the verified core capabilities and value propositions of Salesforce B2B Commerce that are relevant to industrial manufacturing and gasket production companies?",
+    "Is Chambers Gasket & Manufacturing Co. currently an actively operating company, and what is their current operational scope, size, and business model?",
+    "What operational pain points, legacy systems, or digital transformation challenges are common in the gasket and industrial manufacturing industry that B2B Commerce addresses?",
+    "Who are the likely decision-makers at Chambers Gasket & Manufacturing Co. who would have authority over B2B Commerce or technology procurement investments?",
+    "What observable buying signals or operational expansion indicators (such as hiring patterns, permits, or recent investments) exist for Chambers Gasket & Manufacturing Co. that suggest readiness for B2B Commerce solutions?",
+    "What e-commerce or online ordering infrastructure does Chambers Gasket & Manufacturing Co. currently use for B2B customer transactions?",
+    "What is the typical order value, frequency, and customer type profile for Chambers Gasket & Manufacturing Co.'s B2B sales?",
+    "What competitors or peer gasket/manufacturing companies have successfully implemented B2B Commerce platforms and what outcomes did they achieve?",
+    "What product catalog complexity does Chambers Gasket & Manufacturing Co. manage including SKU count, variants, and customization options?",
+    "What CRM or sales management systems is Chambers Gasket & Manufacturing Co. currently using for customer relationship management?",
+    "What are the current manual processes or friction points in Chambers Gasket & Manufacturing Co.'s order-to-cash workflow?",
+    "What quantifiable business outcomes (revenue growth, order efficiency gains, customer retention improvements) have gasket or industrial MRO companies reported after implementing Salesforce B2B Commerce or similar B2B e-commerce platforms?",
+    "What industry certifications and compliance standards (e.g., AS9100 for aerospace, IATF 16949 for automotive, ISO 9001) are typical for gasket manufacturers serving automotive and aerospace customers, and how do these affect their customer ordering and quality documentation requirements?",
+    "What B2B Commerce features specifically support custom product orders, draw-to-order manufacturing, and engineering change management that are relevant to Chambers Gasket's custom fabrication services?",
+    "What customer self-service capabilities (order tracking, reorder history, invoice access, account-specific pricing) does Salesforce B2B Commerce provide that would replace the manual ordering channels Chambers Gasket currently relies on?",
+    "What industry trends or market pressures (e.g., supply chain digitization mandates from major OEMs, e-commerce adoption rates in MRO sector, customer demand for self-service ordering) are driving gasket and sealing solution manufacturers toward B2B Commerce platforms?"
+  ],
+  "What are the verified core capabilities and value propositions of Salesforce B2B Commerce that are relevant to industrial manufacturing and gasket production companies?": [
+    "What specific product configuration and quoting capabilities does Salesforce B2B Commerce offer for complex industrial products like gaskets?",
+    "What integration capabilities does Salesforce B2B Commerce have for legacy ERP systems common in gasket manufacturing?",
+    "What industry-specific pricing models (customer-specific pricing, tiered pricing, volume pricing) does Salesforce B2B Commerce support for B2B customers?"
+  ],
+  "What operational pain points, legacy systems, or digital transformation challenges are common in the gasket and industrial manufacturing industry that B2B Commerce addresses?": [
+    "What specific pain points do custom gasket manufacturers face around customer design files, CAD file handling, and engineering data exchange during the order process?",
+    "What inventory visibility and real-time stock level challenges do gasket manufacturers encounter with their B2B customers when supplying from multiple product lines?",
+    "What recurring order management inefficiencies do industrial gasket suppliers experience with their existing manual or email-based ordering systems?"
+  ]
+}

@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Prioritize quantified operational metrics alongside technical specifications
+When to use: When constructing research pipelines for sales strategies
+Why it works: Technical specs alone do not indicate market fit; pricing, implementation timelines, and ROI metrics are required to build credible financial cases
+
+Strategy: Triangulate information when vendor documentation is truncated
+When to use: When gathering product specifications, partner program details, or implementation guidance
+Why it works: Vendor documentation snippets often cut off mid-thought; cross-reference with partner portals and customer-facing presentations
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Vendor documentation and partner ecosystem content serve fundamentally different information purposes
+Domain: Solution Research / Technical Intelligence
+Context: Manufacturers focus on product capabilities and roadmap while partners disclose implementation realities, success patterns, and customer-facing operational details
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture

@@ -1,0 +1,20 @@
+{
+  "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSandy Alexander. How should I pitch Salesforce Starter to Sandy Alexander?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Sandy Alexander or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What is the company name, industry sector, and current incumbent CRM providers used by Sandy Alexander's organization?",
+    "What are the specific operational pain points, strategic goals, or technology gaps identified at Sandy Alexander's company that Salesforce Starter could address?",
+    "What are the core capabilities, features, and unique differentiators of the Salesforce Starter product compared to competing CRM solutions?",
+    "What stakeholder roles (CEO, Leadership, Decision Makers) are involved in purchasing decisions at Sandy Alexander's company and what are their respective evaluation criteria?",
+    "What timing indicators, trigger events, or organizational changes at Sandy Alexander's company create an opportunity for a CRM solution evaluation?",
+    "What specific Salesforce training program, certification, or simulation case study features Sandy Alexander as a prospect persona?",
+    "What fictional company profile or industry is Sandy Alexander associated with in Salesforce training materials?",
+    "What standard or expected pain points for Sandy Alexander's fictional company are outlined in Salesforce training scenarios?",
+    "What incumbent CRM provider or legacy system does Sandy Alexander's fictional company use according to Salesforce training materials?",
+    "What are the key learning objectives or expected outcomes for pitching Salesforce Starter to Sandy Alexander in this training scenario?",
+    "What demographic or company size parameters are defined for Sandy Alexander's organization in Salesforce training content?",
+    "What specific CRM software or legacy system is Sandy Alexander's fictional company Ursa Major Solar currently using according to Salesforce training scenarios?",
+    "What specific operational challenges or pain points does Ursa Major Solar (Sandy Alexander's fictional company) face in Salesforce training scenarios that Salesforce Starter is designed to solve?",
+    "What specific Salesforce Starter features and capabilities are explicitly mapped to Ursa Major Solar's pain points in the official training materials?",
+    "What revenue growth, operational efficiency, or customer experience improvements does the Salesforce Starter training scenario expect Sandy Alexander's company to achieve post-implementation?",
+    "What specific pitch deliverable format, number of value propositions, and success metrics are required for completing the Sandy Alexander Salesforce Starter training scenario?"
+  ]
+}

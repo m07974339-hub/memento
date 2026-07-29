@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Apply "Elephant" triangulation methodology combining behavioral, internal, and persona data
+When to use: Any enterprise B2B prospecting scenario requiring comprehensive account intelligence
+Why it works: Single-source research creates incomplete picture; triangulating behavior (intent signals), internal strategy (earnings calls, job postings), and persona details (stakeholder profiles) connects the dots between what, why, and who, shortening sales cycles and increasing conversion
+
+Strategy: Map full stakeholder ecosystem across multiple departments before engagement
+When to use: Any enterprise B2B sale involving budget, technical implementation, or operational impact
+Why it works: Enterprise purchases require buy-in from 6-10 decision-makers; selling to only one role creates deal vulnerability if they leave or lack authority; multi-threading reduces risk of engagement failure
+
+Strategy: Align outreach content and timing to specific buying stages (Awareness, Solution, Proof, Confidence)
+When to use: When engaging prospects who are actively researching solutions but haven't requested a sales call
+Why it works: ~70% of the buyer journey occurs before vendor contact; matching content types (e.g., whitepapers for Awareness, case studies for Proof) to the prospect's research stage significantly improves conversion rates over generic outreach
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: 57% of B2B buying process completes before rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: "Xin Chuang" is a mandatory national policy driving state-owned enterprises to replace foreign core infrastructure with domestic suppliers
+Domain: Enterprise Technology Procurement Strategy in China
+Context: Sector-wide search constraints
+
+Fact: Large Chinese banks typically maintain a "dual-mode" IT architecture where legacy cores are preserved for stability while new data platforms serve as agile front-ends
+Domain: Enterprise System Architecture in Financial Institutions
+Context: General industry knowledge derived from failed direct case study searches
+
+Fact: State-owned financial institutions prioritize domestic technology supply chain security over global vendor brand recognition
+Domain: Vendor Selection Criteria in Chinese Banking
+Context: Search session outcomes
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Structural friction in legacy modernization stems from interoperability gaps between critical systems and new digital platforms, not just outdated technology
+Domain: Enterprise System Modernization Challenges
+Context: IT infrastructure and digital transformation industry patterns

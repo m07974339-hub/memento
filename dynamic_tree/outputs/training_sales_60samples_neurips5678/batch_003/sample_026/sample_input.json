@@ -1,0 +1,58 @@
+{
+  "customer_company": "American Public Transport Agency",
+  "seller_company": "Wipro",
+  "industry": "",
+  "products": [
+    "Oracle Cloud Infrastructure (OCI), Oracle PeopleSoft"
+  ],
+  "story_url": "",
+  "published_date": "2024-06-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Oracle Cloud Infrastructure (OCI) and Oracle PeopleSoft solved the challenge of outdated infrastructure and end-of-support systems for an American Public Transport Agency because of its ability to modernize operating systems, upgrade databases, and migrate applications to a cloud environment, resulting in a 20% improvement in performance.",
+      "Oracle Cloud Infrastructure (OCI) solved the issue of reliance on aging on-premises disaster recovery systems for an American Public Transport Agency because of its Disaster Recovery as-a-Service solution, resulting in enhanced business continuity and reduced dependence on traditional systems.",
+      "Oracle PeopleSoft Tools solved the inefficiency in HR and Finance processes for an American Public Transport Agency because of advanced features like Fluid UI, REST API support, and improved analytics, resulting in optimized processes and better decision-making.",
+      "Oracle Cloud Infrastructure (OCI) solved the high total cost of ownership (TCO) for an American Public Transport Agency because of its shift to an OPEX model, resulting in a 24% reduction in costs.",
+      "Oracle Cloud Infrastructure (OCI) solved the slow deployment of new Oracle application features for an American Public Transport Agency because of improved response times for refreshing and cloning environments, resulting in faster feature deployment."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Oracle Cloud Infrastructure (OCI) and Oracle PeopleSoft solved the challenge of outdated infrastructure and end-of-support systems for an American Public Transport Agency because of its ability to modernize operating systems, upgrade databases, and migrate applications to a cloud environment, resulting in a 20% improvement in performance.",
+        "evidence": [
+          "Wipro initiated the transformation by conducting a thorough assessment of the agency\u2019s infrastructure and strategic plans, uncovering legacy servers, outdated operating systems, and database versions approaching end-of-support.",
+          "The modernization of the operating system and database resulted in 20% improvement in performance."
+        ]
+      },
+      {
+        "summary": "Oracle Cloud Infrastructure (OCI) solved the issue of reliance on aging on-premises disaster recovery systems for an American Public Transport Agency because of its Disaster Recovery as-a-Service solution, resulting in enhanced business continuity and reduced dependence on traditional systems.",
+        "evidence": [
+          "To further strengthen business continuity, Wipro deployed its proprietary Disaster Recovery as-a-Service solution on OCI, significantly reducing reliance on traditional on-premises disaster recovery systems.",
+          "Wipro\u2019s expertise... ensures seamless connectivity with external systems, enabling enhanced scalability and operational agility."
+        ]
+      },
+      {
+        "summary": "Oracle PeopleSoft Tools solved the inefficiency in HR and Finance processes for an American Public Transport Agency because of advanced features like Fluid UI, REST API support, and improved analytics, resulting in optimized processes and better decision-making.",
+        "evidence": [
+          "Upgrades to PeopleSoft and PeopleTools introduced advanced features such as Fluid UI, REST API support, and improved analytics.",
+          "HR and Finance processes were optimized with smart templates and real-time validations."
+        ]
+      },
+      {
+        "summary": "Oracle Cloud Infrastructure (OCI) solved the high total cost of ownership (TCO) for an American Public Transport Agency because of its shift to an OPEX model, resulting in a 24% reduction in costs.",
+        "evidence": [
+          "The agency aimed to improve operational efficiency, enhance agility, and reduce total cost of ownership (TCO) by leveraging a modern, cloud-based platform.",
+          "The transition reduced total cost of ownership by moving to an OPEX model with 24% reduction in cost."
+        ]
+      },
+      {
+        "summary": "Oracle Cloud Infrastructure (OCI) solved the slow deployment of new Oracle application features for an American Public Transport Agency because of improved response times for refreshing and cloning environments, resulting in faster feature deployment.",
+        "evidence": [
+          "The response time for refreshing and cloning Oracle application environments was also improved, allowing for faster deployment of new features.",
+          "Wipro\u2019s upgrades streamlined HR, Finance, and analytics processes."
+        ]
+      }
+    ]
+  }
+}

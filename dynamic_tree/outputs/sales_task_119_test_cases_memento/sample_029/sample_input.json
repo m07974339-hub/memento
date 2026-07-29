@@ -1,0 +1,59 @@
+{
+  "customer_company": "Royal Caribbean Group",
+  "seller_company": "CrowdStrike",
+  "industry": "",
+  "products": [
+    "Falcon Application Security Posture Management (ASPM)"
+  ],
+  "story_url": "",
+  "published_date": "2022-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Falcon Application Security Posture Management (ASPM) solved the persistent inaccuracy of application mapping for Royal Caribbean because of its code-based discovery capabilities, resulting in a 407% increase in application service maps and significant cost savings.",
+      "Falcon ASPM solved the time-consuming nature of generating application maps for Royal Caribbean because of its automated mapping capabilities, reducing the time required from weeks or months to just minutes per map.",
+      "Falcon ASPM solved the reliance on expensive third-party consultants for application mapping at Royal Caribbean because of its automated and accurate mapping capabilities, resulting in significant cost savings.",
+      "Falcon ASPM solved the lack of visibility into application dependencies for Royal Caribbean because of its ability to uncover hidden connections through real-time code analysis, enabling better IT resource alignment and operational efficiency.",
+      "Falcon ASPM solved the problem of outdated and incomplete CMDB data for Royal Caribbean because of its seamless integration with ServiceNow and real-time architecture insights, enriching the CMDB with more reliable information."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Falcon Application Security Posture Management (ASPM) solved the persistent inaccuracy of application mapping for Royal Caribbean because of its code-based discovery capabilities, resulting in a 407% increase in application service maps and significant cost savings.",
+        "evidence": [
+          "McElroy\u2019s team faced persistent challenges in application discovery, dependency mapping, and maintaining an accurate configuration management database (CMDB).",
+          "Falcon ASPM\u2019s code-based discovery capabilities scan the code itself, yielding more accurate data than assumptions made by developers.",
+          "The company added 119 new business applications and generated an impressive 913 new application service maps, bringing the total to 414 business applications and 1,136 application service maps."
+        ]
+      },
+      {
+        "summary": "Falcon ASPM solved the time-consuming nature of generating application maps for Royal Caribbean because of its automated mapping capabilities, reducing the time required from weeks or months to just minutes per map.",
+        "evidence": [
+          "Mapping business applications to their underlying infrastructure \u2014 especially in cloud environments \u2014 was resource-intensive. We faced ongoing issues with outdated data and incomplete application maps.",
+          "Falcon ASPM reduced the time to generate application maps from weeks or months to just minutes per map."
+        ]
+      },
+      {
+        "summary": "Falcon ASPM solved the reliance on expensive third-party consultants for application mapping at Royal Caribbean because of its automated and accurate mapping capabilities, resulting in significant cost savings.",
+        "evidence": [
+          "To address these challenges, Royal Caribbean hired a third-party consulting firm. The cost was significant to generate just 60 application maps.",
+          "Falcon ASPM has saved us time and money. The cost savings are significant, and we can produce far more application maps in significantly less time."
+        ]
+      },
+      {
+        "summary": "Falcon ASPM solved the lack of visibility into application dependencies for Royal Caribbean because of its ability to uncover hidden connections through real-time code analysis, enabling better IT resource alignment and operational efficiency.",
+        "evidence": [
+          "Within just four hours of deploying Falcon ASPM, the solution generated a detailed application map for those applications, uncovering hidden connections and dependencies that had previously gone unnoticed.",
+          "By understanding application dependencies and configurations, the organization can better align its IT resources with business objectives, enhance operational efficiency, and drive innovation."
+        ]
+      },
+      {
+        "summary": "Falcon ASPM solved the problem of outdated and incomplete CMDB data for Royal Caribbean because of its seamless integration with ServiceNow and real-time architecture insights, enriching the CMDB with more reliable information.",
+        "evidence": [
+          "The company\u2019s CMDB, populated through ServiceNow\u2019s Discovery and Service Mapping tools, was often inaccurate and time-consuming.",
+          "The solution not only helped McElroy\u2019s team uncover hidden connections between applications, but IT also enabled seamless integration with ServiceNow, enriching the company\u2019s CMDB with more reliable and accurate data."
+        ]
+      }
+    ]
+  }
+}

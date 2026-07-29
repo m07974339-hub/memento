@@ -1,0 +1,83 @@
+{
+  "run_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/training_sales_60samples_neurips5678",
+  "test_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/sales_task_119_test_cases_memento",
+  "note": "batch-6 point is mildly circular (near-identical sibling memory generated the answers); the 1->6 trend is the signal.",
+  "per_checkpoint": {
+    "1": {
+      "n_samples_with_retrieval": 27,
+      "mean_precision_relevant": 0.304,
+      "mean_precision_used": 0.174,
+      "mean_facts_retrieved_per_sample": 4.2,
+      "total_facts_retrieved": 403
+    },
+    "2": {
+      "n_samples_with_retrieval": 53,
+      "mean_precision_relevant": 0.338,
+      "mean_precision_used": 0.166,
+      "mean_facts_retrieved_per_sample": 8.01,
+      "total_facts_retrieved": 769
+    },
+    "3": {
+      "n_samples_with_retrieval": 78,
+      "mean_precision_relevant": 0.375,
+      "mean_precision_used": 0.186,
+      "mean_facts_retrieved_per_sample": 11.41,
+      "total_facts_retrieved": 1095
+    },
+    "4": {
+      "n_samples_with_retrieval": 83,
+      "mean_precision_relevant": 0.38,
+      "mean_precision_used": 0.187,
+      "mean_facts_retrieved_per_sample": 15.68,
+      "total_facts_retrieved": 1505
+    },
+    "5": {
+      "n_samples_with_retrieval": 94,
+      "mean_precision_relevant": 0.395,
+      "mean_precision_used": 0.198,
+      "mean_facts_retrieved_per_sample": 19.14,
+      "total_facts_retrieved": 1837
+    },
+    "6": {
+      "n_samples_with_retrieval": 96,
+      "mean_precision_relevant": 0.408,
+      "mean_precision_used": 0.194,
+      "mean_facts_retrieved_per_sample": 23.28,
+      "total_facts_retrieved": 2235
+    }
+  },
+  "trends": {
+    "mean_precision_relevant": [
+      0.304,
+      0.338,
+      0.375,
+      0.38,
+      0.395,
+      0.408
+    ],
+    "mean_precision_used": [
+      0.174,
+      0.166,
+      0.186,
+      0.187,
+      0.198,
+      0.194
+    ],
+    "mean_facts_retrieved_per_sample": [
+      4.2,
+      8.01,
+      11.41,
+      15.68,
+      19.14,
+      23.28
+    ],
+    "n_samples_with_retrieval": [
+      27,
+      53,
+      78,
+      83,
+      94,
+      96
+    ]
+  }
+}

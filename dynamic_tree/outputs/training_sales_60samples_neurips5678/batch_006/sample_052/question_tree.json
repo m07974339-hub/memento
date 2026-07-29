@@ -1,0 +1,29 @@
+{
+  "I am a BDR at Aggregate Industries. I want to sell Aggregate Industries Products to\nWright Investments. How should I pitch Lytacrete lightweight concrete to Wright Investments?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Wright Investments or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core capabilities, specifications, and value propositions of Lytacrete lightweight concrete as a product from Aggregate Industries?",
+    "What type of construction or development projects does Wright Investments currently undertake or plan to undertake?",
+    "What is Wright Investments' organizational structure and who are the key decision-makers involved in material procurement and capital projects?",
+    "What specific pain points or operational constraints do Wright Investments face when sourcing building materials for their projects?",
+    "What evidence exists of Wright Investments adopting lightweight concrete solutions or facing structural constraints that require lightweight solutions in their past or current projects?",
+    "Which specific Wright Investments entity is based in the United Kingdom and actively engaged in construction or development projects, and what is their registered company number and operational status?",
+    "What is the complete range of Aggregate Industries lightweight concrete or aggregate products (including Lytag and alternatives) with their specific technical specifications, regional availability, and value propositions for UK construction projects?",
+    "What types of construction projects (residential, commercial, industrial, retrofit, high-rise) has Wright Investments completed or is actively pursuing in the UK based on permits, planning applications, and industry news?",
+    "What procurement channels and supplier networks do Wright Investments typically use for building materials in the UK construction sector, and do they have existing contracts with Aggregate Industries or competitors?",
+    "What specific housing developments, properties, or real estate assets does WRIGHT INVESTMENTS LIMITED (Company Number 00824009) currently own, manage, or develop across the United Kingdom?",
+    "What UK building regulations and compliance requirements for social and affordable housing (Section 251 of the Building Regulations, Part L, Part F) create specific material performance requirements that lightweight concrete like Lytag could address?",
+    "What documented case studies or supplier relationships does Aggregate Industries (Heidelberg Materials) have with UK housing associations, social housing providers, or affordable housing developers?",
+    "What organizational roles and departments at UK housing associations like Wright Investments typically hold authority for construction material procurement decisions, and what is the typical CapEx approval workflow?",
+    "What alternative lightweight aggregate suppliers (e.g., Leica, Argex, other expanded clay/shale products) compete in the UK social housing construction market, and which major UK housing associations have contracts with them?",
+    "What is the typical replacement cycle for building envelope materials in UK social housing stock, and what proportion of Wright Investments' property portfolio falls within replacement-worthy age ranges?"
+  ],
+  "What are the core capabilities, specifications, and value propositions of Lytacrete lightweight concrete as a product from Aggregate Industries?": [
+    "What is the correct product name for the expanded lightweight aggregate manufactured by Aggregate Industries (e.g., Lytag, Leelite, or other brand variants)?",
+    "What are the specific technical specifications of Aggregate Industries lightweight aggregate products including density, compressive strength, and thermal properties?",
+    "What documented performance benefits and ROI metrics exist for Aggregate Industries lightweight aggregate in UK construction projects?",
+    "Which geographic regions in the UK does Aggregate Industries supply lightweight aggregate products to and what are their logistics capabilities?"
+  ],
+  "What documented performance benefits and ROI metrics exist for Aggregate Industries lightweight aggregate in UK construction projects?": [
+    "What specific cost savings or time-to-complete metrics have been documented for UK construction projects that switched to Lytag lightweight aggregate compared to traditional concrete?",
+    "What energy efficiency improvements (thermal conductivity, insulation value) are specifically documented for Lytag-based construction in UK housing applications?"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "run_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/training_sales_60samples_neurips5678",
+  "per_batch": {
+    "1": {
+      "domain_added": {
+        "n": 325,
+        "n_missing": 0,
+        "quality": 4.077,
+        "relevance": 1.523,
+        "specificity": 1.615,
+        "soundness": 1.843,
+        "pct_noise": 0.102
+      },
+      "craft_added": {
+        "n": 191,
+        "n_missing": 0,
+        "quality": 4.518,
+        "relevance": 1.838,
+        "specificity": 1.717,
+        "soundness": 1.927,
+        "pct_noise": 0.042
+      },
+      "craft_removed": {
+        "n": 0
+      }
+    },
+    "2": {
+      "domain_added": {
+        "n": 291,
+        "n_missing": 0,
+        "quality": 3.907,
+        "relevance": 1.485,
+        "specificity": 1.56,
+        "soundness": 1.801,
+        "pct_noise": 0.131
+      },
+      "craft_added": {
+        "n": 78,
+        "n_missing": 0,
+        "quality": 4.885,
+        "relevance": 1.974,
+        "specificity": 1.936,
+        "soundness": 2.0,
+        "pct_noise": 0.013
+      },
+      "craft_removed": {
+        "n": 70,
+        "n_missing": 0,
+        "quality": 4.971,
+        "relevance": 2.0,
+        "specificity": 1.971,
+        "soundness": 2.0,
+        "pct_noise": 0.0
+      }
+    },
+    "3": {
+      "domain_added": {
+        "n": 390,
+        "n_missing": 0,
+        "quality": 3.997,
+        "relevance": 1.521,
+        "specificity": 1.577,
+        "soundness": 1.838,
+        "pct_noise": 0.126
+      },
+      "craft_added": {
+        "n": 75,
+        "n_missing": 0,
+        "quality": 4.947,
+        "relevance": 1.96,
+        "specificity": 1.973,
+        "soundness": 2.0,
+        "pct_noise": 0.0
+      },
+      "craft_removed": {
+        "n": 4,
+        "n_missing": 0,
+        "quality": 4.5,
+        "relevance": 1.75,
+        "specificity": 1.75,
+        "soundness": 1.75,
+        "pct_noise": 0.0
+      }
+    },
+    "4": {
+      "domain_added": {
+        "n": 290,
+        "n_missing": 0,
+        "quality": 4.355,
+        "relevance": 1.69,
+        "specificity": 1.755,
+        "soundness": 1.886,
+        "pct_noise": 0.079
+      },
+      "craft_added": {
+        "n": 66,
+        "n_missing": 0,
+        "quality": 4.939,
+        "relevance": 1.97,
+        "specificity": 1.97,
+        "soundness": 2.0,
+        "pct_noise": 0.0
+      },
+      "craft_removed": {
+        "n": 56,
+        "n_missing": 0,
+        "quality": 4.929,
+        "relevance": 1.964,
+        "specificity": 1.964,
+        "soundness": 1.982,
+        "pct_noise": 0.018
+      }
+    },
+    "5": {
+      "domain_added": {
+        "n": 245,
+        "n_missing": 0,
+        "quality": 4.192,
+        "relevance": 1.543,
+        "specificity": 1.706,
+        "soundness": 1.869,
+        "pct_noise": 0.098
+      },
+      "craft_added": {
+        "n": 224,
+        "n_missing": 0,
+        "quality": 4.902,
+        "relevance": 1.96,
+        "specificity": 1.933,
+        "soundness": 1.991,
+        "pct_noise": 0.0
+      },
+      "craft_removed": {
+        "n": 0
+      }
+    },
+    "6": {
+      "domain_added": {
+        "n": 262,
+        "n_missing": 0,
+        "quality": 4.107,
+        "relevance": 1.481,
+        "specificity": 1.687,
+        "soundness": 1.885,
+        "pct_noise": 0.115
+      },
+      "craft_added": {
+        "n": 37,
+        "n_missing": 0,
+        "quality": 5.0,
+        "relevance": 2.0,
+        "specificity": 2.0,
+        "soundness": 2.0,
+        "pct_noise": 0.0
+      },
+      "craft_removed": {
+        "n": 48,
+        "n_missing": 0,
+        "quality": 4.875,
+        "relevance": 1.958,
+        "specificity": 1.896,
+        "soundness": 1.979,
+        "pct_noise": 0.0
+      }
+    }
+  },
+  "counts": {},
+  "trends": {
+    "domain_added_quality": [
+      4.077,
+      3.907,
+      3.997,
+      4.355,
+      4.192,
+      4.107
+    ],
+    "domain_added_pct_noise": [
+      0.102,
+      0.131,
+      0.126,
+      0.079,
+      0.098,
+      0.115
+    ],
+    "craft_added_quality": [
+      4.518,
+      4.885,
+      4.947,
+      4.939,
+      4.902,
+      5.0
+    ],
+    "craft_removed_quality": [
+      null,
+      4.971,
+      4.5,
+      4.929,
+      null,
+      4.875
+    ],
+    "craft_added_pct_noise": [
+      0.042,
+      0.013,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "craft_removed_pct_noise": [
+      null,
+      0.0,
+      0.0,
+      0.018,
+      null,
+      0.0
+    ]
+  }
+}

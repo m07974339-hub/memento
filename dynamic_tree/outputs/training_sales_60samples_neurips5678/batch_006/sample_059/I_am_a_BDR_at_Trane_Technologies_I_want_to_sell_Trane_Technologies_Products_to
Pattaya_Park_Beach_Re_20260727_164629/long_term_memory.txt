@@ -1,0 +1,153 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Segment prospects by installed asset age and support horizon to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems) or firmware dependency
+Why it works: Existing equipment age and end-of-support dates are primary drivers of replacement probability; targeting the 12–36 month window or firmware obsolescence allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles or fragmented entities
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between different types of sustainability commitments (e.g., green electricity vs. energy efficiency)
+When to use: When building value propositions around environmental/energy-related pain points
+Why it works: A company can claim sustainability leadership in fleet management while having no facility-level efficiency strategy; conflating these creates misaligned messaging
+
+## Declarative Knowledge
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Context: Research on heavy machinery and electronics obsolescence patterns
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Smart building technology adoption in healthcare is driven by need for real-time equipment monitoring, predictive failure prevention, and energy efficiency optimization
+Domain: Healthcare Facility Infrastructure / Smart Building Technology
+Context: Healthcare building solutions research
+
+Fact: B2B buying committees in industrial sectors average 9-10 decision-makers with champion influence holding 59% of purchasing power
+Domain: B2B Industrial Sales Dynamics
+Context: Modern industrial procurement and stakeholder mapping findings
+
+Fact: Industrial buyers expect ROI modeling tools to be configurable within 5-15 minutes during initial engagement
+Domain: Industrial Sales Economics
+Context: Industrial sales economics findings on economic validation expectations
+
+Fact: Corporate sustainability goals in specialized sectors are often embedded in partner technologies and operational shifts rather than public ESG documents
+Domain: Corporate Sustainability Strategy
+Context: Observations of green transition claims in racing and logistics sectors
+
+Fact: The distinction between purchasing renewable energy and improving building envelope efficiency is meaningful to facility decision-makers
+Domain: Energy Efficiency vs. Green Energy Procurement
+Context: Research on corporate sustainability claim specificity
+
+Fact: In regulated sectors, security and compliance standards function as mandatory procurement gatekeepers rather than competitive differentiators
+Domain: Regulated Industry Procurement Requirements
+Context: Healthcare, government-adjacent, and critical infrastructure sector sales patterns
+
+I have learned that regulatory frameworks for specific facility types often rely on a hybrid system of health certifications and general environmental laws rather than a single consolidated statute, requiring researchers to map multiple legal categories (such as hygiene, air quality, and wastewater) to assess compliance obligations accurately.
+
+I have learned that relying on general facility descriptions or marketing data is insufficient for engineering risk assessments, as critical technical specifications (like filtration ratings and ventilation rates) are rarely public and must be explicitly verified to determine actual safety or operational risks.
+
+I have learned that industrial-grade air cleaning systems often integrate multiple sequential technologies (such as filtration, UV light, and catalytic oxidation), each serving a distinct mechanism (particle capture, biological neutralization, and chemical oxidation) that must be understood to evaluate the system's specific capability against different contaminant types.
+
+I have learned that business continuity assumptions must be constantly verified because booking platforms and third-party directories often contain significant data lags, caching outdated operational status, rates, or even existence claims that do not reflect the physical reality of the asset.
+
+I have learned that in large hospitality conglomerates, infrastructure procurement decisions are rarely centralized at the property level but instead flow through a rigid corporate hierarchy involving regional directors, engineering heads, and finance committees, meaning decision-making authority may shift based on asset status and capital expenditure thresholds.
+
+I have learned that a facility's defunct or closed status fundamentally nullifies active procurement priorities and decision-making hierarchies, rendering corporate CapEx frameworks and strategic mandates inapplicable unless a specific redevelopment or demolition project has been officially announced.
+
+I have learned that the competitive landscape for a specific hotel amenity profile (such as water parks or beachfront saunas) requires mapping not just to the subject property but to direct operational equivalents and modern successors that have replaced the original facility's unique features in the market.
+
+I have learned that naming confusion is a frequent source of research error in the hospitality sector, where brand rebranding, geographic renaming, and the existence of similarly named residential or commercial assets can lead to the conflation of distinct legal entities and properties.
+
+I have learned that even when specific client names are obscured or missing from public documentation, high-confidence reference cases can often be reconstructed by analyzing regional technology implementation trends, financial investment scales, and temporal alignment with industry-wide events like pandemics.
+
+I have learned that the absence of specific technical documentation or engineering manuals for legacy systems creates a critical dependency on proprietary data sources, forcing researchers to rely on general engineering standards that may not account for regional code variations or specific product constraints.
+
+I have learned that manager-reported pain points in regulated or high-pressure industries are rarely documented as direct quotes; instead, researchers must infer operational friction by cross-referencing macro-level industry data (such as environmental metrics or energy costs) with known regional technical challenges.
+
+I have learned that the legal structure of foreign hotel operations in certain jurisdictions is defined by a separation of land ownership and management rights, where local entities hold the asset title while international brands operate under management contracts, fundamentally altering the decision-making hierarchy and capital allocation responsibility.
+
+I have learned that green building certification pathways often require compliance with mandatory national energy conservation acts before third-party international or local sustainability certifications can be validly claimed, creating a specific legal baseline for any "green" marketing strategy.
+
+I have learned that search results for technical specifications in niche hospitality markets frequently contain false positives from unrelated industries or corrupted data, necessitating a rigorous verification process to distinguish between actual asset data and irrelevant artifacts.
+
+I have learned that hospitality developments often face specific structural nuances regarding "Shell and Core" construction, where evolving certification standards are being adapted to accommodate early-stage infrastructure decisions, indicating that sustainability planning begins earlier in the asset lifecycle than previously assumed.
+
+I have learned that capital equipment retrofits for complex systems are often not simple "drop-in" replacements but may require factory-integrated components or complex engineering modifications, particularly when upstream pre-conditions like filtration are mandatory for the downstream technology to function effectively.
+
+I have learned that CAPEX budgeting for hospitality infrastructure follows a strategic allocation framework based on a percentage of gross revenue (typically 4-5% for FF&E) rather than fixed dollar amounts, and that equipment replacement is usually staggered across a multi-year cycle rather than executed as a fleet-wide simultaneous upgrade.
+
+I have learned that technical sales pitches for complex systems must be atomized into specific, distinct arguments that directly address the unique environmental interactions of the specific site (such as humidity-pollutant interactions in water parks) rather than relying on generic value propositions about air quality or efficiency.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Use practitioner-level sales terminology rather than academic/marketing keywords when searching for prospecting methodologies
+When to use: Researching B2B sales frameworks in technical or industrial sectors where academic literature dominates search results
+Why it works: General search results return theoretical content from journals and old marketing posts; industry-specific terminology (e.g., "account research," "pain point discovery," "technical engineering profiles") surfaces practitioner frameworks used by actual sales teams
+
+Strategy: Verify prospect entity operational status through multiple independent sources before investing research effort
+When to use: Hospitality, tourism, and real estate sectors where properties frequently change ownership, close, rebrand, or operate under management contracts
+Why it works: Booking platforms and directories often cache outdated data; a property may appear active while physically closed or transferred to a different legal entity, nullifying procurement signals
+
+Strategy: Map decision-making authority through functional roles rather than traditional titles in hospitality infrastructure sales
+When to use: Selling capital equipment (HVAC, water systems, building automation) to hotel chains where CapEx approval flows through regional/engineering/finance committees
+Why it works: Facility decisions rarely rest with "Facility Manager" titles; authority is distributed across regional directors, engineering heads, and corporate finance teams based on asset value thresholds
+
+Strategy: Infer procurement urgency from infrastructure lifecycle and regulatory compliance trends when explicit RFPs are unavailable
+When to use: Regulated industries or sectors where tenders are confidential or procurement processes are internal
+Why it works: Structural friction (aging assets, compliance deadlines, technology obsolescence) drives hidden demand that must be reconstructed from industry-wide timelines and regional regulatory changes
+
+Strategy: Technical engagement requires understanding how different system technologies integrate before proposing solutions
+When to use: Selling complex industrial or facility systems where multiple technologies work in sequence (filtration, UV, oxidation, smart controls)
+Why it works: End-user effectiveness depends on upstream pre-conditions; a downstream technology may fail if upstream components don't meet specifications, requiring engineering-level conversation from the first touch
+
+## Declarative Cache Updates
+
+Fact: Hospitality FF&E (Furniture, Fixtures, and Equipment) capital expenditure is typically allocated as 4-5% of gross property revenue rather than fixed dollar amounts, with replacements staggered across multi-year cycles
+Domain: Hospitality Capital Budgeting
+Context: Research on hotel facility CAPEX allocation frameworks
+
+Fact: Hotel chain infrastructure procurement decisions are rarely centralized at the property level but flow through corporate hierarchies involving regional directors, engineering heads, and finance committees based on asset value and strategic importance
+Domain: Hospitality Organizational Structure
+Context: Observations of large hospitality conglomerate decision-making patterns
+
+Fact: Industrial-grade air cleaning systems often integrate multiple sequential technologies (filtration, UV light, catalytic oxidation) where each serves distinct mechanisms requiring upstream pre-conditions for downstream effectiveness
+Domain: Building Infrastructure Systems Engineering
+Context: Technical specifications for commercial air quality systems
+
+Fact: Hospitality regulatory compliance in many jurisdictions relies on hybrid systems of health certifications and general environmental laws rather than single consolidated statutes
+Domain: Hospitality Legal Frameworks
+Context: Regional compliance requirements across health, air quality, water safety, and environmental categories
+
+Fact: International hotel operations in certain jurisdictions separate land ownership from management rights, with local entities holding asset title while international brands operate under management contracts
+Domain: Hospitality Legal Structure
+Context: Cross-border hospitality asset management and ownership patterns
+
+Fact: Manager-reported pain points in regulated or high-pressure industries are rarely documented as direct quotes; researchers must infer operational friction by cross-referencing macro-level industry data with known regional technical challenges
+Domain: B2B Pain Point Discovery
+Context: Sales research methodology in industrial/hospitality sectors

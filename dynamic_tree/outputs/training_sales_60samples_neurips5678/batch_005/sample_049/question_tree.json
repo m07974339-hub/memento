@@ -1,0 +1,33 @@
+{
+  "I am a BDR at Yizumi. I want to sell Yizumi Products to\nTaizhou Zhongqi Die Casting Co., Ltd.. How should I pitch Yizumi H high end series die casting machines to Taizhou Zhongqi Die Casting Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Taizhou Zhongqi Die Casting Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core technical capabilities and differentiating specifications of Yizumi H high end series die casting machines relevant to production efficiency and quality?",
+    "What is the current operational status, equipment age, and production capacity of Taizhou Zhongqi Die Casting Co., Ltd.?",
+    "What specific operational pain points do die casting facilities face regarding equipment age, energy consumption, and production efficiency?",
+    "Who are the key decision-makers and what authority structure exists for CapEx equipment purchases at Taizhou Zhongqi Die Casting Co., Ltd.?",
+    "What operational signals (permits, hiring, expansion activities) indicate buying intent for capital equipment at Taizhou Zhongqi Die Casting Co., Ltd.?",
+    "Does Taizhou Zhongqi Die Casting Co., Ltd. exist under alternative English or Chinese name variations (\u53f0\u6d32\u4e2d\u5d0e\u538b\u94f8, Taizhou Zhongqi, Taizhou Zhongqi Co. Ltd, etc.) and what are any verified company registration details?",
+    "What product categories, industries, or casting materials does Taizhou Zhongqi Die Casting Co., Ltd. specialize in based on business registration, customer relationships, or industry listings?",
+    "Which Yizumi die casting machine series represents the 'high-end' positioning for Chinese market sales (DM Series, HPM series, HZ Series, or another model line) and what are the key differentiating specifications?",
+    "What are Chinese die casting industry benchmarks for energy consumption per kg of casting, defect rates, and cycle times that would serve as credible ROI comparison metrics?",
+    "Which major international or domestic die casting equipment suppliers are commonly used by Chinese die casting facilities as Yizumi competitors or replacements?",
+    "Are there any known environmental compliance requirements or carbon emission regulations in Taizhou, Zhejiang Province that would affect die casting equipment procurement decisions?",
+    "What are the largest or most established die casting companies operating in Taizhou, Zhejiang Province that could serve as legitimate target prospects for Yizumi die casting equipment?",
+    "What are the actual technical specifications and value propositions of Yizumi HPM series die casting machines (not H series) that would appeal to high-end die casting facilities in China?",
+    "What are the common equipment suppliers and brands currently used by die casting facilities in Zhejiang Province, China that would indicate Yizumi's competitive positioning?",
+    "What environmental and energy efficiency regulations specifically apply to die casting facilities in Zhejiang Province that would drive equipment upgrade decisions?",
+    "Are there any published case studies or success stories of Yizumi die casting machines deployed in Zhejiang Province or similar regions of China?",
+    "What are the typical capital equipment budget ranges for die casting facilities in Zhejiang Province considering their average production capacity and revenue scales?",
+    "What are the industry-standard lead times and post-sales service requirements for premium die casting machines in the Chinese market that Yizumi should highlight?",
+    "What are the most common pain points reported by Chinese die casting facility owners regarding equipment maintenance, downtime, and operational efficiency?",
+    "Are there any specific government incentives or subsidies in Zhejiang Province for upgrading to energy-efficient manufacturing equipment that could affect equipment purchasing decisions?",
+    "What are the key technical specifications (tonnage range, clamping force, injection speed, control systems) that define a 'high-end' die casting machine in the Chinese market?"
+  ],
+  "What is the current operational status, equipment age, and production capacity of Taizhou Zhongqi Die Casting Co., Ltd.?": [
+    "What are any business license, incorporation date, or registered capital details for Taizhou Zhongqi Die Casting Co., Ltd. that can confirm entity legitimacy?",
+    "What is the facility address, size, or location of Taizhou Zhongqi Die Casting Co., Ltd. based on business registration or directory listings?"
+  ],
+  "What are the core technical capabilities and differentiating specifications of Yizumi H high end series die casting machines relevant to production efficiency and quality?": [
+    "What is the official Chinese market nomenclature for Yizumi's premium die casting machine series and what do the model codes (e.g., DM-XXX, HZ-XXX) represent?",
+    "What real-world customer case studies or testimonials exist for Yizumi high-end die casting machines in Chinese manufacturing?"
+  ]
+}

@@ -1,0 +1,135 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Prioritize quantified operational metrics alongside technical specifications
+When to use: When constructing research pipelines for sales strategies
+Why it works: Technical specs alone do not indicate market fit; pricing, implementation timelines, and ROI metrics are required to build credible financial cases
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: In highly specialized industrial niches, comparative technical benchmarks are frequently locked within tender documents
+Domain: Industrial Equipment / Procurement Intelligence
+Context: Researchers must infer capabilities from project outcomes rather than direct specification comparisons
+
+I have learned that the absence of specific product performance data in public records often necessitates constructing value propositions around industry-wide benchmarks or proxy metrics rather than case-specific numbers.
+
+I have learned that technical integration in complex enterprise environments frequently requires specific intermediary hardware or protocol bridges, as native connectivity across different internal and external networks is often absent without dedicated gateways.
+
+I have learned that in highly regulated sectors, procurement decisions are often driven by mandatory compliance timelines and regulatory cliffs rather than standard market ROI calculations or pure efficiency gains.
+
+I have learned that financial penalties for non-compliance in regulated industries often manifest as market-driven valuation discounts and financing barriers (the "brown discount") rather than immediate statutory fines, making these financial risks more immediate than legal penalties.
+
+I have learned that the true gatekeepers of vendor selection in large multi-layered procurement chains are often specialized design or engineering firms rather than the asset owners or facility managers who ultimately sign the contracts.
+
+I have learned that public search queries for specific organizations can be easily confounded by homonyms or similar-sounding entities across different geographies, requiring strict localization and entity disambiguation during research.
+
+I have learned that in fragmented asset portfolios, maintenance and upgrade contracts are typically awarded at the property level by local facility managers rather than centrally by the corporate asset owner, making "one-size-fits-all" public vendor lists impossible to find.
+
+I have learned that regulatory mandates often shift the budget classification of technology upgrades from operational expenses (OpEx) to capital expenditures (CapEx) for compliance, requiring different funding structures like green bonds to lower the cost of capital.
+
+I have learned that the ability of a technical solution to generate auditable, standardized data is often as critical to the sale as the hardware itself, specifically for meeting high-level ESG reporting and portfolio-level compliance requirements.
+
+I have learned that specific government subsidy mechanisms often rely on strict pre-qualification steps and administrative timing windows, where failure to contact the correct operator before signing a contract can result in the total forfeiture of financial incentives.
+
+I have learned that in commercial real estate, the acquisition strategy has evolved to include strict valuation filters based on energy ratings, where assets failing specific thresholds are effectively "unfinanceable" or subject to massive discounting, creating a mandatory upgrade cycle.
+
+I have learned that regulatory timelines often consist of overlapping "cliff-edge" dates where different legal requirements (such as leasing bans vs. energy reduction targets) converge, creating a specific window of urgency for investment.
+
+I have learned that in B2B enterprise sales, the decision-making authority for technology selection is often decentralized to technical architects or design offices who define the tender specifications, rather than the final economic buyers who approve the budget.
+
+I have learned that successful enterprise value propositions must pivot from generic efficiency claims to specific risk mitigation narratives, particularly when addressing the financial consequences of regulatory non-compliance and stranded asset risks.
+
+I have learned that the competitive landscape in specialized industrial niches is often defined by "pre-qualification lists" maintained by engineering consultants, meaning market share is fluid and project-dependent rather than static or brand-dominated.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: When researching asset management firms, explicitly search for "facility manager" AND "capital expenditure" or "CAPEX" together to uncover budget authority pathways
+When to use: When mapping procurement decision authority for building systems/MEP equipment to real estate owners
+Why it works: Building system upgrades are classified differently for operational vs capital budgets, and each requires different approval chains; these terms combined reveal the actual funding decision points
+
+Strategy: Cross-reference ESG/energy retrofit reports and guides (like RMI) to identify regulatory trigger windows, even when direct corporate data is unavailable
+When to use: When researching timing catalysts for asset management portfolio upgrades
+Why it works: These industry reports often document the regulatory timelines and compliance cliffs that create investment urgency, even if specific company data is absent
+
+Strategy: For building systems research, prioritize identifying the facility management layer over the corporate investment layer in stakeholder mapping
+When to use: When researching fragmented real estate portfolios
+Why it works: Facility managers at individual properties often control implementation decisions while corporate investors control funding—both need to be identified for complete research
+
+Strategy: Use industry organization names (RMI, GRESB, LEED) as proxy sources for asset manager behavior patterns when direct company data is unavailable
+When to use: When specific corporate research is inaccessible
+Why it works: Asset managers participate in these standards collectively, revealing their operational priorities and compliance requirements
+
+## Declarative Cache Updates
+
+Fact: Building system upgrade decisions at asset management firms involve dual approval chains: corporate CAPEX allocation and local facility implementation, often at different organizational levels
+Domain: Real Estate Asset Management / Procurement
+Source context: Searched results from total facility management procurement and facility manager roles
+
+Fact: Energy efficiency upgrades for commercial real estate are increasingly driven by regulatory compliance timelines (ESG mandates, green lease requirements) rather than pure operational efficiency gains
+Domain: Commercial Real Estate / Building Systems Procurement
+Source context: RMI deep energy retrofit guidance showing investment fund manager and facility manager decision contexts
+
+Fact: For building systems in commercial real estate, the CAPEX classification (capital expenditure) requires different funding approval processes compared to OpEx (operational expenditure), affecting purchase authority and timing
+Domain: Real Estate Asset Management / Capital Planning
+Source context: Total facility management CAPEX procurement research
+
+Fact: Facility managers at individual properties often execute upgrade implementations while corporate investment managers control the capital budgets, creating a split decision authority model
+Domain: Commercial Real Estate / Procurement Decision-Making
+Source context: Facility manager CAPEX budget preparation and investment fund manager decision contexts

@@ -1,0 +1,36 @@
+{
+  "customer_company": "Costa Coffee",
+  "seller_company": "Computacenter",
+  "industry": "",
+  "products": [
+    "Kitchen Display Screens, Coffee-ordering app"
+  ],
+  "story_url": "",
+  "published_date": "2019-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Kitchen Display Screens and the Coffee-ordering app solved Costa Coffee's need for faster and more personalized customer service because of the integration of mobile pre-ordering and e-commerce system redirection, resulting in mobile ordering availability at over 500 stores and a marked increase in sales.",
+      "Kitchen Display Screens solved the inefficiency of manual order management in Costa Coffee stores because of its seamless integration with the coffee-ordering app and e-commerce system, allowing orders to be redirected directly to the kitchen displays."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Kitchen Display Screens and the Coffee-ordering app solved Costa Coffee's need for faster and more personalized customer service because of the integration of mobile pre-ordering and e-commerce system redirection, resulting in mobile ordering availability at over 500 stores and a marked increase in sales.",
+        "evidence": [
+          "Costa Coffee\u2019s overriding business objective is to be the world\u2019s number one coffee shop brand, and they want to achieve this with a personal touch.",
+          "A perfect fit with this vision was to enable customers to pre-order from the Costa Coffee app, with their order ready and waiting for them when they arrive in the store.",
+          "Mobile ordering is now available at over 500 Costa Coffee stores nationwide \u2013 a hundred more stores than originally targeted.",
+          "In delivering this new and cost-effective system, Costa Coffee has successfully achieved its customer-related objectives, whilst also bringing about a marked increase in sales."
+        ]
+      },
+      {
+        "summary": "Kitchen Display Screens solved the inefficiency of manual order management in Costa Coffee stores because of its seamless integration with the coffee-ordering app and e-commerce system, allowing orders to be redirected directly to the kitchen displays.",
+        "evidence": [
+          "The demonstration included a tailored version of Costa\u2019s coffee-ordering app with output displayed on multiple device types.",
+          "This is enabled by the app link to Costa Coffee's e-commerce system, which then re-directs orders to the new kitchen display screens."
+        ]
+      }
+    ]
+  }
+}

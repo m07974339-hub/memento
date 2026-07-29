@@ -1,0 +1,66 @@
+{
+  "customer_company": "Pittsburgh Steelers",
+  "seller_company": "Fortinet",
+  "industry": "",
+  "products": [
+    "FortiGate Next-Generation Firewalls (NGFWs), FortiAP access points, FortiSwitch Ethernet switches, FortiExtender wireless WAN gateways, FortiAnalyzer, FortiMonitor"
+  ],
+  "story_url": "",
+  "published_date": "2024-09-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "FortiGate Next-Generation Firewalls (NGFWs) solved the issue of securing all network traffic at the Pittsburgh Steelers' complex environment because of its seamless convergence of networking and security within the Fortinet Security Fabric.",
+      "FortiAP access points and FortiSwitch Ethernet switches solved the problem of providing fast, reliable, and secure connectivity for fans and staff at the Pittsburgh Steelers stadium because of their integration within the Fortinet Security Fabric, reducing complexity and preventing security gaps.",
+      "FortiAnalyzer solved the challenge of providing centralized control and visibility into the Steelers' network because of its seamless integration into the Fortinet Security Fabric.",
+      "FortiExtender wireless WAN gateways solved the issue of providing secure access to resources for mobile personnel because of its ability to extend secure WAN connectivity across remote users.",
+      "Fortinet Security Fabric, including FortiGate NGFWs, FortiAP, and FortiSwitch, solved the problem of protecting sensitive fan payment information and intellectual property because of its seamless integration and robust security features.",
+      "FortiMonitor enabled proactive operational monitoring of the Steelers' network because of its integration within the Fortinet Security Fabric, improving operational efficiency."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "FortiGate Next-Generation Firewalls (NGFWs) solved the issue of securing all network traffic at the Pittsburgh Steelers' complex environment because of its seamless convergence of networking and security within the Fortinet Security Fabric.",
+        "evidence": [
+          "We contend with all manner of threats across our complex environment, many of which are unique to being an NFL franchise. For example, we need to secure all network traffic within our stadium, which accommodates tens of thousands of fans and staff on game days.",
+          "The Fortinet Security Fabric is an incredibly powerful platform that allows us to converge networking and security seamlessly."
+        ]
+      },
+      {
+        "summary": "FortiAP access points and FortiSwitch Ethernet switches solved the problem of providing fast, reliable, and secure connectivity for fans and staff at the Pittsburgh Steelers stadium because of their integration within the Fortinet Security Fabric, reducing complexity and preventing security gaps.",
+        "evidence": [
+          "To support such a successful and popular franchise, the Steelers require cutting-edge technology to ensure everyone using their network, including fans, coaches, and the back office, has a fast, seamless, and secure experience.",
+          "This convergence is unique to Fortinet and helped us reduce complexity and prevent gaps in our approach that can arise when using separate networking and security solutions."
+        ]
+      },
+      {
+        "summary": "FortiAnalyzer solved the challenge of providing centralized control and visibility into the Steelers' network because of its seamless integration into the Fortinet Security Fabric.",
+        "evidence": [
+          "The Fabric also gives us centralized control and visibility across our entire environment, including all the new operational technology that\u2019s connecting to the internet and feeding into the larger network.",
+          "Because Fortinet solutions are built as a part of the Fortinet Security Fabric with the same operating system and management console, it\u2019s easy to add new solutions to address evolving needs."
+        ]
+      },
+      {
+        "summary": "FortiExtender wireless WAN gateways solved the issue of providing secure access to resources for mobile personnel because of its ability to extend secure WAN connectivity across remote users.",
+        "evidence": [
+          "A good portion of our season takes place on the road, so it\u2019s critical for personnel, whether it\u2019s a coach preparing for an away game or a scout reviewing stats for a potential recruit, to have secure access to privileged resources no matter where they are.",
+          "We\u2019re excited to continue our work with Fortinet to keep our security posture in excellent shape."
+        ]
+      },
+      {
+        "summary": "Fortinet Security Fabric, including FortiGate NGFWs, FortiAP, and FortiSwitch, solved the problem of protecting sensitive fan payment information and intellectual property because of its seamless integration and robust security features.",
+        "evidence": [
+          "Like many businesses and industries, our network contains highly competitive and sensitive information. Protecting our intellectual property is priority number one for me.",
+          "And fans can trust that their payment information is protected when they grab a jersey."
+        ]
+      },
+      {
+        "summary": "FortiMonitor enabled proactive operational monitoring of the Steelers' network because of its integration within the Fortinet Security Fabric, improving operational efficiency.",
+        "evidence": [
+          "What you see on the field and experience in the stadium is a result of all the back-end work of the team, business operations, and technology, including the Fortinet Security Fabric.",
+          "The Fabric also gives us centralized control and visibility across our entire environment, including all the new operational technology that\u2019s connecting to the internet and feeding into the larger network."
+        ]
+      }
+    ]
+  }
+}

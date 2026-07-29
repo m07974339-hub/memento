@@ -1,0 +1,154 @@
+{
+  "run_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/training_sales_60samples_neurips5678",
+  "web_action_rules": {
+    "per_batch": {
+      "1": {
+        "n_rules": 10,
+        "n_contradicted": 0,
+        "mean_support": 1.0,
+        "max_contradiction": 0,
+        "n_learned": 8
+      },
+      "2": {
+        "n_rules": 13,
+        "n_contradicted": 0,
+        "mean_support": 1.769,
+        "max_contradiction": 0,
+        "n_learned": 11
+      },
+      "3": {
+        "n_rules": 18,
+        "n_contradicted": 0,
+        "mean_support": 2.278,
+        "max_contradiction": 0,
+        "n_learned": 15
+      },
+      "4": {
+        "n_rules": 24,
+        "n_contradicted": 1,
+        "mean_support": 2.542,
+        "max_contradiction": 1,
+        "n_learned": 20
+      },
+      "5": {
+        "n_rules": 26,
+        "n_contradicted": 1,
+        "mean_support": 3.154,
+        "max_contradiction": 2,
+        "n_learned": 21
+      },
+      "6": {
+        "n_rules": 29,
+        "n_contradicted": 1,
+        "mean_support": 3.621,
+        "max_contradiction": 2,
+        "n_learned": 24
+      }
+    },
+    "batch1_rules": 10,
+    "batch1_surviving_to_batch6": 10,
+    "batch1_dropped": 0,
+    "trends": {
+      "n_rules": [
+        10,
+        13,
+        18,
+        24,
+        26,
+        29
+      ],
+      "mean_support": [
+        1.0,
+        1.769,
+        2.278,
+        2.542,
+        3.154,
+        3.621
+      ],
+      "n_contradicted": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "decomposition_rules": {
+    "per_batch": {
+      "1": {
+        "n_rules": 4,
+        "n_contradicted": 0,
+        "mean_support": 0.0,
+        "max_contradiction": 0,
+        "n_learned": 0
+      },
+      "2": {
+        "n_rules": 4,
+        "n_contradicted": 0,
+        "mean_support": 0.0,
+        "max_contradiction": 0,
+        "n_learned": 0
+      },
+      "3": {
+        "n_rules": 4,
+        "n_contradicted": 0,
+        "mean_support": 0.0,
+        "max_contradiction": 0,
+        "n_learned": 0
+      },
+      "4": {
+        "n_rules": 4,
+        "n_contradicted": 0,
+        "mean_support": 0.0,
+        "max_contradiction": 0,
+        "n_learned": 0
+      },
+      "5": {
+        "n_rules": 4,
+        "n_contradicted": 0,
+        "mean_support": 0.0,
+        "max_contradiction": 0,
+        "n_learned": 0
+      },
+      "6": {
+        "n_rules": 4,
+        "n_contradicted": 0,
+        "mean_support": 0.0,
+        "max_contradiction": 0,
+        "n_learned": 0
+      }
+    },
+    "batch1_rules": 4,
+    "batch1_surviving_to_batch6": 4,
+    "batch1_dropped": 0,
+    "trends": {
+      "n_rules": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "mean_support": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_contradicted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "summary": "Web-action rules grow 10->29 with mean support 1.0->3.621 (reinforced), <= 1 rule ever contradicted, and 10/10 original rules survive to batch 6 (0 dropped) \u2014 stable, no drift."
+}

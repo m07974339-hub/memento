@@ -1,0 +1,42 @@
+{
+  "customer_company": "Salzgitter AG",
+  "seller_company": "Computacenter",
+  "industry": "",
+  "products": [
+    "Microsoft 365"
+  ],
+  "story_url": "",
+  "published_date": "2021-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Microsoft 365 solved the challenge of enabling flexible communication and collaboration for Salzgitter AG employees because of its modern communication tools, resulting in 98% employee satisfaction with the Proof of Concept (PoC).",
+      "Microsoft 365 solved the issue of slow adaptation to software updates at Salzgitter AG because of the introduction of standard processes for Microsoft 365 Evergreen, enabling quick adjustments to regular developments.",
+      "Microsoft 365 addressed the need for employee training and adoption at Salzgitter AG because of Computacenter's tailored training materials and use case illustrations, improving ease of use."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Microsoft 365 solved the challenge of enabling flexible communication and collaboration for Salzgitter AG employees because of its modern communication tools, resulting in 98% employee satisfaction with the Proof of Concept (PoC).",
+        "evidence": [
+          "In the office and at the plant, Salzgitter AG is increasingly relying on connectivity and digitalisation. Thanks to new communication tools, employees can also work together and communicate with each other flexibly from their home offices.",
+          "As a result of our collaboration with Computacenter, we were able to achieve employee satisfaction of 98 per cent with the PoC, and this makes us all very optimistic for the future."
+        ]
+      },
+      {
+        "summary": "Microsoft 365 solved the issue of slow adaptation to software updates at Salzgitter AG because of the introduction of standard processes for Microsoft 365 Evergreen, enabling quick adjustments to regular developments.",
+        "evidence": [
+          "Since we've also introduced a series of standard processes, Salzgitter AG is in a position to react promptly to regular further developments of Microsoft 365 Evergreen and to adapt its own processes quickly.",
+          "The early involvement of the user help desk was also an important factor for user adoption."
+        ]
+      },
+      {
+        "summary": "Microsoft 365 addressed the need for employee training and adoption at Salzgitter AG because of Computacenter's tailored training materials and use case illustrations, improving ease of use.",
+        "evidence": [
+          "Computacenter has created a series of training materials that make it easier for employees to use the new Microsoft solutions and illustrate the added value with the help of use cases.",
+          "The early involvement of the user help desk was also an important factor for user adoption."
+        ]
+      }
+    ]
+  }
+}

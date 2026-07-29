@@ -1,0 +1,35 @@
+{
+  "I am a BDR at Novuna. I want to sell Novuna Products to\nTredz. How should I pitch retail finance solutions, Interest Free Credit, Buy Now Pay Later to Tredz?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Tredz or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the specific current operational characteristics, scale, and business goals of Tredz that indicate a need for retail finance solutions?",
+    "What are the core capabilities, integration requirements, and value proposition features of Novuna's Interest Free Credit and Buy Now Pay Later products?",
+    "Who are Tredz's current financial service providers or BNPL partners, and what specific limitations or gaps exist in their current arrangement?",
+    "What are the specific strategic priorities and decision-making criteria of Tredz's CEO or leadership team regarding financial partnerships and customer acquisition?",
+    "What industry trends, competitive triggers, or quantitative metrics support the business value of Buy Now Pay Later solutions for retailers similar to Tredz?",
+    "What recent funding rounds, acquisitions, or strategic announcements have been made by 308 Capital Partners portfolio companies including Tredz, Chain Reaction Cycles, and Wiggle in the last 12-18 months?",
+    "What specific payment-related job postings or technology roles has Tredz advertised in the past 6 months that indicate digital transformation or payments infrastructure priorities?",
+    "What customer reviews or complaints on third-party platforms mention Tredz checkout experience, payment flexibility, or financing limitations?",
+    "What UK regulatory filings or company registration updates exist for Tredz or its parent entities that disclose financial structure, funding rounds, or credit arrangements?",
+    "What case studies or success stories from Novuna's existing retail finance clients in the sports, outdoor, or active lifestyle retail sector can inform value proposition messaging?",
+    "What are the checkout page payment options currently displayed on Tredz's website including payment gateway partners and financing offers?",
+    "What industry reports or market analyses exist on UK sports and active lifestyle retail finance adoption rates and customer expectations for flexible payment options?",
+    "What competitive landscape analysis exists for Novuna against Klarna, Clearpay, and other BNPL providers in the UK retail finance market?",
+    "What are Novuna's comparative advantages over V12 Finance specifically for cycling and sports retail including approval rates, merchant fees, and customer conversion metrics from sports industry case studies?",
+    "What sports and outdoor retail case studies document the business outcomes (conversion lift, AOV increase, customer retention improvements) of switching from traditional bike financing to Novuna's interest-free credit products?"
+  ],
+  "What are the specific current operational characteristics, scale, and business goals of Tredz that indicate a need for retail finance solutions?": [
+    "What employee count and office expansion data for Tredz exists in job board archives or LinkedIn company pages?",
+    "What e-commerce technology platform stack does Tredz use based on website inspection tools and integrations?",
+    "What product category focus shifts or new brand launches has Tredz made in the past 24 months that could increase average order value requiring financing?"
+  ],
+  "What industry trends, competitive triggers, or quantitative metrics support the business value of Buy Now Pay Later solutions for retailers similar to Tredz?": [
+    "What are the adoption rates and transaction volumes for BNPL among UK online sports and active lifestyle retailers from 2023-2024 market research?",
+    "What is the average increase in conversion rates and average order value reported by UK sports retailers who implemented BNPL in the last 18 months?",
+    "What are the customer preference survey results regarding willingness to abandon carts due to payment friction in the UK sports retail sector?"
+  ],
+  "What are the core capabilities, integration requirements, and value proposition features of Novuna's Interest Free Credit and Buy Now Pay Later products?": [
+    "What are Novuna's stated minimum and maximum credit limit tiers and approval timeframes for their interest-free credit products?",
+    "What API integration capabilities and technical support frameworks does Novuna offer for e-commerce platform integration?",
+    "What compliance certifications and security standards does Novuna maintain for handling customer financial data including GDPR and PCI compliance?",
+    "What are the merchant fee structures and approval success rates for Novuna versus typical bike financing providers like V12 Finance that would impact Tredz's profit margins per financed transaction?"
+  ]
+}

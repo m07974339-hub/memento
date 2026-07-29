@@ -1,0 +1,21 @@
+{
+  "I am a BDR at Acteon. I want to sell Acteon Products to\nJersey Water. How should I pitch Laser scanning, Topographic survey, iSite to Jersey Water?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jersey Water or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are Jersey Water's current water infrastructure systems, digital transformation goals, and regulatory compliance requirements relevant to survey technology?",
+    "What incumbent providers or competitive partners does Jersey Water currently engage for laser scanning, topographic survey, and iSite-related services?",
+    "What specific decision-maker roles and stakeholder hierarchies exist within Jersey Water for survey technology procurement decisions?",
+    "What timing indicators or trigger events exist at Jersey Water (e.g., contract expirations, C-suite changes, regulatory deadlines) that would motivate survey technology procurement?",
+    "What integration requirements and interoperability needs do Acteon Laser scanning, Topographic survey, and iSite solutions have with Jersey Water's existing operational systems?",
+    "What is the current legal entity structure and official trading name of Jersey Water (Eau de Jersey), and what parent organizations or government bodies oversee it?",
+    "What regulatory compliance requirements under Jersey Crown Dependency law and UK water regulations apply to water utility companies for asset management and environmental compliance?",
+    "What recent or upcoming tender announcements exist on Jersey government procurement portals for water utility survey or infrastructure projects?",
+    "What digital transformation case studies or benchmark metrics exist for UK water utilities implementing laser scanning and iSite technology?",
+    "What specific operational pain points do UK water utilities face regarding asset documentation, compliance reporting, and leakage detection that laser scanning and iSite address?",
+    "What Acteon iSite platform capabilities differentiate it from competitors for water utility asset management and compliance documentation?",
+    "What government-mandated asset register requirements apply to Channel Islands water utilities that would drive survey technology procurement?",
+    "Which water utility clients in the UK or Channel Islands currently use Acteon iSite platform or laser scanning services, and what measurable outcomes or case studies are publicly documented?",
+    "What strategic plans, annual reports, or sustainability commitments has Eau de Jersey published that mention infrastructure investment priorities or digital transformation goals?",
+    "Does Acteon have any office presence, local partners, or existing client relationships in the UK Channel Islands (Jersey, Guernsey, Isle of Man) that could facilitate water utility sales?",
+    "Are there publicly documented infrastructure modernization projects or digital asset management initiatives for similar small island water utilities (Guernsey Water, Isle of Man Water) that could serve as benchmark case studies?",
+    "What publicly available data exists on Jersey Water/Eau de Jersey's infrastructure age, leakage rates, or asset condition metrics that would indicate operational pain points?"
+  ]
+}

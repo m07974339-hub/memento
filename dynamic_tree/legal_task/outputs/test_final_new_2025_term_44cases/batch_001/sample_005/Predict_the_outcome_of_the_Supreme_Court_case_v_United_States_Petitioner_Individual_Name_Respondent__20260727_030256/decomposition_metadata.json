@@ -1,0 +1,10 @@
+{
+  "Predict the outcome of the Supreme Court case 'v. United States'. Petitioner: [Individual Name]. Respondent: United States of America. Facts: In December 1995, [Individual Name] robbed a bank and was indicted in April 1996. He was convicted in August 1996 and sentenced to prison, along with an order to pay over $7,500 in restitution under the Victim and Witness Protection Act (VWPA). Following his release from prison in June 2022, having paid only about one-quarter of the original restitution amount, the Petitioner filed a motion arguing that enforcement of his restitution order was unlawful. He claimed that the applicable 20-year payment period under the VWPA had expired and that applying a longer restitution term and mandatory interest provision under the later-enacted Mandatory Victim Restitution Act (MVRA) violated the Ex Post Facto Clause.\n\nThe district court rejected the Petitioner's arguments and upheld the restitution order. The U.S. Court of Appeals for the Eighth Circuit affirmed the district court's decision. Legal Question: Is criminal restitution under the Mandatory Victim Restitution Act (MVRA) penal for purposes of the Ex Post Facto Clause? Who wins this case \u2014 the petitioner or respondent? State the winning party name explicitly and explain why.": {
+    "depth": 0,
+    "prompt_mode": "shared_standard",
+    "child_budget": 5,
+    "raw_child_count": 5,
+    "kept_child_count": 5,
+    "budget_truncated": false
+  }
+}

@@ -1,0 +1,28 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Palo Alto Networks]
+- Pioneered the Single-Pass Architecture for Next-Generation Firewalls, processing all traffic through a single flow of the CPU/Application Processor to improve performance.
+- Developed App-ID technology to identify over 6,000 applications regardless of port, protocol, or encryption.
+- Developed User-ID technology to correlate network traffic to specific users or groups by integrating with identity providers like AD, LDAP, and Radius.
+- Developed Content-ID technology for real-time inspection of threats, data loss prevention (DLP), and file blocking.
+- Operates WildFire, a cloud-based malware analysis engine that detects unknown threats and zero-day attacks by submitting samples for analysis.
+- Offers GlobalProtect for secure, scalable remote access and network extension for remote users and sites.
+- Provides Cortex Data Lake for centralized log management and analytics, supporting regional data sovereignty requirements.
+- Offers FIPS 140-2 validated cryptographic modules for compliance with federal and international encryption standards.
+- Supports Dynamic Sandboxing to analyze complex file formats (e.g., PDFs, video codecs, Adobe binaries) for zero-day threats.
+- The PA-5000 Series (including models like PA-5220, PA-5250, PA-5400, PA-5550) has reached End-of-Life (EOL) and End-of-Support (EOS) status, with no new sales or standard support available for 2024-2025.
+- Current high-throughput enterprise firewall offerings include the PA-3400, PA-4400, and PA-7000 Series, which replace the legacy PA-5000 line.
+
+[Product Information: PA-5000 Series next-generation firewalls]
+- The series includes legacy models such as PA-5050, PA-5150, PA-5250, PA-5350, PA-5400, PA-5550, and PA-5750, all of which are now End-of-Life.
+- The PA-5250 model (part of the 5200 sub-series) delivers up to 64 Gbps of encrypted and decrypted throughput.
+- The series utilizes dedicated ASICs (Application-Specific Integrated Circuits) for networking, security, and threat prevention to offload CPU processing.
+- Models in the series support SSL/TLS decryption at line rate using hardware acceleration.
+- The series supports concurrent session counts in the millions (e.g., PA-5220 supports 4-6 million concurrent connections).
+- The series supports 1RU rack-mountable chassis form factors with redundant, hot-swappable power supplies and intelligent cooling.
+- The series includes interface options such as 10GbE SFP+, 1GbE RJ-45, and optional modules for 40GbE or 100GbE.
+- The series integrates with WildFire for cloud-based malware analysis and Cortex XDR for unified security posture.
+- The series supports SD-WAN capabilities for overlay networking to securely connect remote sites and cloud environments.
+
+[Product Information: PA-5020 next-generation firewall]
+- The model designation 'PA-5020' does not exist in the Palo Alto Networks product lineup.
+- The model number is likely a confusion with the PA-5220, PA-5250, or PA-5550 models within the PA-5000 series.

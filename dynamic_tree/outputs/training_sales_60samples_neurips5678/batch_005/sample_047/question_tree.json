@@ -1,0 +1,32 @@
+{
+  "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What is the confirmed operational status, industry sector, and business model of the entity Snapology of Lehi?",
+    "What specific operational pain points and technology gaps are characteristic of the industry sector in which Snapology of Lehi operates?",
+    "What specific features, user limits, and functional scope are defined in the Salesforce Starter product documentation?",
+    "Who holds procurement authority and functional decision-making power for technology investments within the Snapology of Lehi organization?",
+    "How do the specific capabilities of Salesforce Starter address the operational pain points identified for the business model of Snapology of Lehi?",
+    "What is the exact Salesforce product naming convention and feature differentiation between Salesforce Starter, Salesforce Essentials, and entry-level offerings for small businesses in 2024?",
+    "What specific financial pressures, operational challenges, and growth goals do independent Snapology franchise owners typically face based on franchise disclosure documents and owner interviews?",
+    "What CRM or customer management technology solutions are commonly used by educational service franchises and after-school STEM programs in the Utah/Salt Lake City region?",
+    "What are the typical technology budgets and procurement patterns for education franchises with 1-5 locations operating in the $200,000-$500,000 annual revenue range?",
+    "What regional factors and competitive conditions specifically affect STEM education franchises operating in the Lehi Utah market?",
+    "What specific CRM and scheduling software solutions are actively marketed to and used by Snapology or similar LEGO-based education franchises across the United States?",
+    "What are the typical technology adoption timelines and budget ranges for new Snapology franchise owners during their first 12 months of operation?",
+    "What specific parent-facing pain points in student progress tracking and class communications are documented in Snapology franchisee forums or reviews?",
+    "What Salesforce Starter AI and automation features are specifically marketed to small businesses in the education or childcare service industry?",
+    "What are the common integration requirements that Snapology or similar franchise owners have between their CRM, payment processor, and website booking systems?"
+  ],
+  "What specific operational pain points and technology gaps are characteristic of the industry sector in which Snapology of Lehi operates?": [
+    "What specific operational pain points are documented for LEGO-based educational franchise owners in recruiting parents, managing class registrations, and tracking student progress?",
+    "What customer management and scheduling technology needs are most common among after-school education franchises with 3-10 weekly classes?",
+    "What is the typical technology stack maturity level for education franchises that have been operating for 3+ years versus new franchise launches?"
+  ],
+  "How do the specific capabilities of Salesforce Starter address the operational pain points identified for the business model of Snapology of Lehi?": [
+    "What specific Salesforce Starter features directly support customer management, class scheduling, and parent communication for education service businesses?",
+    "What ROI metrics and case studies exist for Salesforce Essentials/Starter implementations in education or franchise operations?",
+    "What implementation complexity and onboarding time can a solo franchise owner reasonably expect when adopting Salesforce Starter?"
+  ],
+  "Who holds procurement authority and functional decision-making power for technology investments within the Snapology of Lehi organization?": [
+    "What are the corporate approval requirements for Snapology franchisees to purchase technology tools above $500 per month?"
+  ]
+}

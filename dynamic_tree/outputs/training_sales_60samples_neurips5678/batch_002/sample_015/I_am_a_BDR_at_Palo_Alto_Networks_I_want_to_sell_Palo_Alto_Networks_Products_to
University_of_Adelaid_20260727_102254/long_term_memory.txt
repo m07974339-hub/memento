@@ -1,0 +1,127 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Searching for prospect intelligence on entities that are defunct, acquired, or misidentified wastes significant time; confirming the company is actively operating first is a critical gating step
+
+Strategy: Map the full buying committee composition and identify champion roles before initiating outreach
+When to use: When prospecting enterprise-level targets where multiple stakeholders influence the decision
+Why it works: Research indicates enterprise buying committees have grown in size and complexity; understanding the committee composition allows for tailored messaging to specific decision-makers rather than generic outreach
+
+Strategy: Distinguish "Not Interested" vs "Not Qualified" when handling objections or rejections
+When to use: Upon any prospect rejection, pushback, or clarification about fit
+Why it works: "Not Qualified" indicates research failure and a wrong audience; "Not Interested" may still represent future opportunity if addressed differently. This distinction prevents wasting effort on disqualified prospects while preserving relationships with uninterested but qualified ones
+
+Strategy: Conduct pre-outreach role verification before crafting any messaging
+When to use: Before creating any sales pitch, email, or outreach material for a target prospect
+Why it works: A pitch sent to a business owner assuming they're a hiring manager fails immediately. Verifying job title, function, and decision authority ensures messaging aligns with their actual needs and authority level
+
+Strategy: Apply a positioning exercise to create value propositions
+When to use: When building sales messaging or value propositions for any product/service
+Why it works: This framework prevents "me too" messaging and feature dumping by forcing specificity around actual competitive advantage and audience fit rather than company history
+
+Strategy: Derive messaging FROM positioning, not the other way around
+When to use: When developing sales scripts, emails, or pitch decks
+Why it works: Positioning is the strategic foundation; messaging is the tactical communication. Without clear positioning first, messaging becomes inconsistent, generic, and fails to resonate
+
+Strategy: Use industry-specific vulnerability patterns when direct prospect threat data is unavailable
+When to use: When specific threat intelligence for a prospect's sector is not publicly documented
+Why it works: Industry verticals share common threat patterns; leveraging sector-level patterns provides reasonable assumptions for sales positioning even without prospect-specific data
+
+Strategy: Validate product/model specificity before making technical sales claims
+When to use: When pitching specific hardware or legacy products to prospects
+Why it works: Outdated product documentation may reference non-existent model numbers or End-of-Life hardware that won't meet modern requirements; verifying current model validity prevents pitching ineffective solutions
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Buying committees have grown from 5.4 to 6.8 average participants over time
+Domain: B2B Sales Dynamics / Buying Committee Research
+Context: ABM research methodology guides
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: Technical sales for security hardware must account for product lifecycle status and End-of-Life considerations
+Domain: Enterprise Security Sales
+Context: Exploration revealed that legacy product series research requires validation against current support
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: 80% of B2B sales require an average of 5 follow-ups to convert, with campaigns having 4-7 follow-ups seeing 3x higher response rates
+Domain: Sales Outreach Methodology and Persistence Strategies
+Context: Cold email best practices
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Client security compliance depends on internal workflow configuration, not just vendor certifications
+Domain: Security and Risk Management
+Context: Observation that vendor certifications alone do not guarantee client security status
+
+I have learned that when researching specific organizations, one must first verify the entity's current operational status and distinguish between general sector data and the specific organization's actual situation to avoid misdirecting efforts based on mismatched or historical data.
+
+I have learned that in highly regulated industries, compliance mandates often function as mandatory prerequisites for engagement rather than as competitive differentiators, meaning sales strategies must address regulatory adherence before attempting to sell technical features.
+
+I have learned that the weakest link in organizational security ecosystems is frequently the human factor, particularly regarding non-technical staff and students, which necessitates security architectures that assume a breach is inevitable and focus on lateral movement prevention rather than just perimeter defense.
+
+I have learned that distinguishing between an organization's "production" operational environment and its "research" infrastructure is critical because these networks often have distinct security requirements, access controls, and risk profiles due to the sensitive nature of intellectual property versus general user data.
+
+I have learned that product lifecycle status, specifically End of Life (EOL) dates and software support cutoffs, is a critical constraint in enterprise hardware sales, as reliance on EOL equipment creates inherent risks of hardware failure without patches and legal barriers to purchasing new security subscriptions.
+
+I have learned that for legacy hardware systems, the absence of new security subscription purchases effectively strips the device of its "Next-Gen" protection capabilities, creating a security gap that cannot be filled without migrating to a supported platform.
+
+I have learned that organizational procurement for security infrastructure is often constrained by rigid fiscal cycles and public governance laws, requiring strategic alignment with specific budget windows and capital expenditure classifications rather than spontaneous purchasing.
+
+I have learned that when specific prospect threat intelligence is unavailable, leveraging industry-wide vulnerability patterns and sector-specific attack vectors provides a valid and necessary foundation for constructing risk-based value propositions.
+
+I have learned that product specifications, such as throughput and session capacity, often degrade significantly when advanced security features are enabled, and accurate architectural planning requires accounting for the specific performance hit between raw inspection and full threat prevention modes.
+
+I have learned that in large enterprise buying committees, the "champion" role holds a disproportionate amount of purchasing power, often driving the decision-making process well before the broader committee is fully engaged, making early identification of this role critical for success.
+
+I have learned that third-party maintenance (TPM) can serve as a viable, though risky, financial bridge for organizations facing EOL hardware, offering significant cost savings compared to OEM contracts while allowing time for migration planning.
+
+I have learned that accurate technical differentiation requires verifying specific model numbers and architecture generations, as naming conventions can change over time and relying on outdated or conflated model names can lead to pitching non-existent or unsupported hardware.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Refine search queries iteratively when initial results are irrelevant, pivoting to sector-specific government and policy documents
+When to use: When broad searches return commercial or unrelated content in highly regulated or public sectors
+Why it works: Government reports and strategy documents often contain authoritative sector data that commercial sources don't capture; in this session, searching for "cyber security strategy" and "infrastructure risk" led to usable government resources when industry searches failed
+
+Strategy: Distinguish between production and research network environments when researching university or R&D organizations
+When to use: When pitching security infrastructure to research-intensive institutions or academic settings
+Why it works: Universities operate multiple network zones with different risk profiles; research infrastructure requires different controls (IP protection, data sharing) than production/admin networks
+
+Strategy: Align security sales research with national or regional cybersecurity strategy documents
+When to use: When targeting public sector, government-funded institutions, or regions with strong cybersecurity mandates
+Why it works: Organizations must comply with national frameworks; understanding government strategy (like Australia's Cyber Security Strategy 2020) reveals compliance drivers and funding availability
+
+Strategy: Verify product model continuity and naming conventions before making technical claims
+When to use: When pitching legacy or established product lines (e.g., PA-5000 series) to enterprise customers
+Why it works: Product naming evolves over time; outdated documentation may reference End-of-Life hardware that lacks subscription support, making the pitch technically invalid
+
+## Declarative Cache Updates
+Fact: Australian universities operate under the Australian Government Cyber Security Strategy 2020, which includes $1.67 billion investment affecting IT procurement decisions
+Domain: Public Sector Cybersecurity Policy and Funding
+Source context: Government strategy documents discovered during research on higher education infrastructure
+
+Fact: Research-intensive universities maintain separate network infrastructures for research activities versus administrative/production operations, each with distinct security requirements
+Domain: Higher Education Technology Architecture
+Source context: Understanding of university IT complexity during procurement research
+
+Fact: Higher education cybersecurity threats center on research data protection, student device proliferation, and multi-departmental access management
+Domain: Higher Education Security Priorities
+Source context: Sector vulnerability patterns identified during Australian university research
+
+Fact: Australian public sector IT procurement follows rigid fiscal cycles and capital expenditure classifications tied to government governance laws
+Domain: Public Sector Procurement Constraints
+Source context: Discovery of funding cycle implications during university research

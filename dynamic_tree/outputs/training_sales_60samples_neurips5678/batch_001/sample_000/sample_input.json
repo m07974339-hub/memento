@@ -1,0 +1,49 @@
+{
+  "customer_company": "AXA",
+  "seller_company": "Accenture",
+  "industry": "",
+  "products": [
+    "Guidewire ClaimCenter, Amazon Web Services (AWS)"
+  ],
+  "story_url": "",
+  "published_date": "2022-03-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Guidewire ClaimCenter solved the inefficiencies of AXA's legacy claims systems because of its digital automation features, resulting in faster claims registration and settlement times.",
+      "Guidewire ClaimCenter and AWS solved AXA's scalability and cost transparency challenges because of the cloud migration to AWS, resulting in the ability to provision new computing environments in minutes.",
+      "Guidewire ClaimCenter solved AXA's slow claims processing because of its straight-through-processing (STP) capabilities, resulting in 20% of the full-claims volume being handled automatically and improved fraud detection and recovery rates by 2%.",
+      "Guidewire ClaimCenter solved AXA's delays in coverage and intervention confirmation because of its digital FNOL channel and automated processing, resulting in 90% of cases being confirmed within four hours and 40% confirmed instantly without handler intervention."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Guidewire ClaimCenter solved the inefficiencies of AXA's legacy claims systems because of its digital automation features, resulting in faster claims registration and settlement times.",
+        "evidence": [
+          "Yet strict regulations, security threats and the burden of legacy claims systems deter many providers from making the move.",
+          "Automated features and more than 100 intuitive application programming interfaces (APIs) in production have reduced claims registration and settlement times."
+        ]
+      },
+      {
+        "summary": "Guidewire ClaimCenter and AWS solved AXA's scalability and cost transparency challenges because of the cloud migration to AWS, resulting in the ability to provision new computing environments in minutes.",
+        "evidence": [
+          "The joint team migrated the system to Amazon Web Services (AWS), while adding new features and automated workflows to its capabilities.",
+          "Speed is also a critical benefit of the new digital solution\u2014AXA can provision new computing environments in just minutes."
+        ]
+      },
+      {
+        "summary": "Guidewire ClaimCenter solved AXA's slow claims processing because of its straight-through-processing (STP) capabilities, resulting in 20% of the full-claims volume being handled automatically and improved fraud detection and recovery rates by 2%.",
+        "evidence": [
+          "20% of the full-claims volume is now handled via straight-through-processing (STP), and the fraud detection rate and the recovery rate improved by 2%."
+        ]
+      },
+      {
+        "summary": "Guidewire ClaimCenter solved AXA's delays in coverage and intervention confirmation because of its digital FNOL channel and automated processing, resulting in 90% of cases being confirmed within four hours and 40% confirmed instantly without handler intervention.",
+        "evidence": [
+          "40% of all claims are now declared via the digital FNOL channel.",
+          "90% of cases for coverage and insurer intervention are confirmed within four hours, and 40% of those confirmations are issued instantly, with no handler intervention."
+        ]
+      }
+    ]
+  }
+}

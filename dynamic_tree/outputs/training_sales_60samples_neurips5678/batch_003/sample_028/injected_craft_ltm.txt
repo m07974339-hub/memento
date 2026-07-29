@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems)
+Why it works: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between different types of sustainability commitments (e.g., green electricity vs. energy efficiency)
+When to use: When building value propositions around environmental/energy-related pain points
+Why it works: A company can claim sustainability leadership in fleet management while having no facility-level efficiency strategy; conflating these creates misaligned messaging
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Technical sales for security hardware must account for product lifecycle status and End-of-Life considerations
+Domain: Enterprise Security Sales
+Context: Exploration revealed that legacy product series research requires validation against current support
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Facility decision-making in construction materials procurement typically involves operational leaders initiating decisions and financial leaders approving CapEx
+Domain: Construction Industry Buying Committee Structure
+Context: Analysis of construction materials procurement decision flows
+
+Fact: Regulatory transitions (stricter building codes) create opportunities for higher-performance product adoption as legacy buildings must upgrade to comply
+Domain: Regulatory Impact on Building Materials Market
+Context: Danish building code BR18 analysis and retrofit barrier identification

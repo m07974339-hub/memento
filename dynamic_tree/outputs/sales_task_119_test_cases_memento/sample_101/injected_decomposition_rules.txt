@@ -1,0 +1,6 @@
+- Each root child must be self-contained and understandable in isolation.
+- I should explicitly name the product, entity, and evidence target inside each question whenever relevant.
+- I should avoid pronouns or phrases like "this solution", "this stack", or "this platform" unless the reference is completely unambiguous inside the question itself.
+- If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior.
+- When a Value Proposition claims to solve a specific problem, pain point, or data quality issue, I must allocate a dedicated question to explicitly name that problem and search for evidence of the product's specific capability to resolve it. || WHY: Directly links product capability to the customer's stated pain.
+- When the target client is a public sector entity with complex regulatory mandates, I must allocate a dedicated question to explicitly query for specific regulatory sub-domains and their unique compliance/exception requirements. || WHY: Addresses public sector compliance complexity.

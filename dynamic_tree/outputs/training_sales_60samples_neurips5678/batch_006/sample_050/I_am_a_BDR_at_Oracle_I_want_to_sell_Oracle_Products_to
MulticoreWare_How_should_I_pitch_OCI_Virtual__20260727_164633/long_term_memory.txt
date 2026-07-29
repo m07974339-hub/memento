@@ -1,0 +1,101 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles or fragmented entities
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Interpret absence of public case studies as likely NDA governance rather than absence of contract success
+When to use: Prospecting large enterprise clients in highly regulated sectors where public disclosures are restricted
+Why it works: Competitive sectors intentionally obscure vendor stacks to protect intellectual property; lack of public info is a feature of the market, not a lack of capability
+
+Strategy: Verify the specific legal identity and financial capacity of subsidiary entities before assuming their digital maturity matches the parent conglomerate
+When to use: When prospecting targets where the operating company is a subsidiary of a larger group with distinct operational mandates
+Why it works: Operational scale and legal entity structures can be distinct from parent metrics; verifying the subsidiary's specific capacity prevents misalignment of solution scope and budget authority
+
+## Declarative Knowledge
+
+Fact: In data-sensitive markets, regulatory sovereignty laws often dictate technology architecture choices more than vendor technical capability
+Domain: Enterprise Technology Procurement Strategy
+Context: Analysis of vendor claims and regulatory constraints in international tech landscapes
+
+Fact: B2B vendor liability splits between providing infrastructure connectivity and the client assuming data governance and compliance logic
+Domain: Enterprise IT Liability and Compliance
+Context: Examination of vendor claims regarding compliance "shields" versus actual architectural responsibilities
+
+Fact: Modern high-consideration B2B purchases typically involve a "Buying Group" of 9 to 10 internal stakeholders working together
+Domain: B2B Buying Committee Dynamics / Europe Market Context
+Context: 2024 European B2B Buyer Experience Report and Buying Groups methodology analysis
+
+Fact: Technology procurement authority in regulated sectors is typically split between technical leadership (strategy) and financial leadership (CapEx approval)
+Domain: Regulated Industry Procurement Governance
+Context: Patterns of dual authority in technology decision-making hierarchies
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: Industrial Sales Process Timing
+Context: Buyer research behavior in high-consideration technology purchases
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Vendor partnerships in industrial sectors often evolve from single-project implementations into multi-year managed service engagements encompassing broader infrastructure
+Domain: Enterprise Technology Services Contracts
+Context: Patterns in industrial sector vendor engagement evolution
+
+Fact: Cloud data sovereignty in regulated jurisdictions requires manual configuration beyond default settings, including regional cloud selection and permission model alignment with local labor laws
+Domain: Cloud/Enterprise IT Governance
+Context: German and EU regulatory requirements affecting cloud deployment
+
+I have learned that verifying the specific legal identity and operational status of corporate entities is a critical prerequisite for any research effort, as search results often conflate parent companies, defunct subsidiaries, or impersonators, potentially leading to wasted resources on targets that do not exist or lack financial capacity.
+
+I have learned that the absence of direct public procurement signals, such as RFPs or construction permits, should not be interpreted as a lack of need, but rather as a signal to analyze indirect indicators like job postings for specialized roles or industry-wide regulatory shifts that force infrastructure upgrades internally.
+
+I have learned that inferring the true decision-making hierarchy requires mapping functional authority over specific budgets (like CapEx) rather than relying on public titles, as private organizations often consolidate approval power or obscure roles that are not publicly documented.
+
+I have learned that technical infrastructure choices in data-sensitive sectors are often dictated more by regulatory sovereignty laws (such as data residency and key management) than by raw vendor performance metrics, necessitating an architecture that separates encryption keys from data storage to maintain compliance.
+
+I have learned that the transition to new cloud architectures often involves a "Refactor" phase due to Instruction Set Architecture (ISA) incompatibilities, meaning organizations cannot simply "lift and shift" proprietary binaries and must account for the time and cost of recompiling code for different hardware bases.
+
+I have learned that the shift toward more efficient video codecs (like AV1 or VVC) creates a paradox where savings in bandwidth costs are offset by massive increases in server compute costs, requiring infrastructure strategies that specifically address high I/O throughput and specialized hardware acceleration to achieve a net positive ROI.
+
+I have learned that the lack of a public "Managed Service" for a specific workload does not indicate a lack of capability in the underlying infrastructure, but rather signals that organizations must build custom pipelines on top of raw compute and networking resources, which introduces a dependency on specialized engineering talent and internal orchestration tools.
+
+I have learned that in regulated or high-security environments, the distinction between "Shared" and "Dedicated" security controls (such as shared versus private hardware security modules) is a critical architectural decision that directly impacts the ability to prove compliance and protect intellectual property during audits.
+
+I have learned that performance benchmarking claims made by vendors often lack granular, side-by-side validation for specific complex workloads (like video encoding or AI training), creating a gap that must be filled by conducting proprietary proof-of-concept trials to verify real-world "cost per solution" metrics.
+
+I have learned that the operational friction of migrating to a new cloud provider often extends beyond technical compatibility to include licensing model incompatibilities and toolchain fragmentation, requiring a holistic assessment of the entire software supply chain before committing to a migration strategy.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Treat search engine failure for specific methodology terms as diagnostic intelligence indicating proprietary or gated content
+When to use: When public search yields zero results for established frameworks or tools (e.g., MEDDPICC, specific account mapping techniques)
+Why it works: Session data confirmed that searching for specific practitioner methodologies often returned no results, suggesting the content is held internally or in paid communities rather than absent, preventing wasted effort on exhaustive public queries.
+
+Strategy: Filter vendor marketing content for specific date-specific claims (e.g., "2024/2025") to avoid generic template material
+When to use: When scraping or evaluating web content for current methodology guidance or technical updates from vendors
+Why it works: Scraped results showed vendor content often contains generic templates with placeholder years, indicating a lack of genuine update or specific methodology depth, necessitating verification of date specificity.
+
+## Declarative Cache Updates
+(no updates)

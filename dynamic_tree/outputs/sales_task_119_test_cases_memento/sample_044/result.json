@@ -1,0 +1,230 @@
+{
+  "sample_idx": 44,
+  "seller": "Alfa Laval",
+  "customer": "Jackie O's Brewery",
+  "products": [
+    "Brew 250, ProCarb"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2021-01-15",
+  "end_date": "2021-01-15",
+  "status": "success",
+  "answer": "[\n  \"Jackie O's Brewery has publicly championed its 'Sustainably Crafted with Purpose' initiative and operates one of the region's first solar-powered breweries; by integrating Alfa Laval's hermetic Clarification skids (200 hL capacity) with heat recovery, you can directly support their goal of maximizing the efficiency of their existing solar infrastructure and reducing thermal energy waste from their pasteurization processes.\",\n  \"As a brewery recognized for flagship styles like the Hazy Imperial IPA 'Covert Reality' and complex barrel-aged stouts that demand delicate flavor preservation, Jackie O's requires a filtration system with <10 ppb oxygen pickup to prevent oxidation; Alfa Laval's hermetic separation technology guarantees a sealed processing environment that protects these volatile hop aromatics and complex fruit notes without the 'cooked' flavor risks associated with traditional pasteurization.\",\n  \"While traditional craft clarification and carbonation cycles can span 3 days for conditioning and settling, Alfa Laval's integrated ProCarb solution allows Jackie O's to achieve a full clarification-to-packaging turnaround in approximately 3 hours; this drastic reduction in time-to-market enables the brewery to accelerate production of their high-demand limited releases and increase overall asset utilization without adding new tank farm real estate.\",\n  \"Recognized as the 'King of Barrel-Aged Imperial Stouts' in Ohio, Jackie O's manages high-value inventory where product loss is financially critical; utilizing Alfa Laval's continuous disc stack discharge technology can recover an additional ~8% of sellable beer from yeast and hop solids, directly converting what was previously waste into revenue from their most premium product lines.\",\n  \"With confirmed distribution partnerships extending into Kentucky and Tennessee via Double Eagle and Cavalier Distributing, Jackie O's requires equipment that ensures consistent shelf stability across long-distance logistics; Alfa Laval's hermetic systems provide the biological and oxygen stability necessary to maintain the flavor profile of their Hazy IPAs and Sours throughout the extended supply chain, reducing returns and protecting the brand's reputation in secondary markets.\"\n]",
+  "critique": {
+    "is_correct": true,
+    "is_sufficient": true,
+    "explanation": "The answer provides exactly 5 distinct pitch points that meet all specified requirements. Each point is specific to Jackie O's Brewery (solar-powered operations, Hazy Imperial IPA 'Covert Reality', barrel-aged stouts reputation, Ohio market position, distribution partnerships) and connects Alfa Laval's products (hermetic clarification, ProCarb solution, disc stack technology) to concrete pain points (efficiency, flavor preservation, production speed, product recovery, shelf stability). Each pitch point is atomic with one clear value proposition and includes reasoning as required. The format matches the requested JSON array structure."
+  },
+  "error": null,
+  "duration_seconds": 7629.064944,
+  "injected_sizes": {
+    "craft": 5448,
+    "domain": 2275,
+    "craft_sparse": false,
+    "web_rules": 1615,
+    "decomp_rules": 1574
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 7212.743725,
+    "total_llm_calls": 343,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 237,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 47,
+      "answer_synthesis": 0,
+      "critique": 18,
+      "scratchpad_update": 11,
+      "reflection": 1
+    },
+    "direct_attribution": {
+      "total": 6,
+      "memory": 4,
+      "child_qa": 2
+    },
+    "memory_searches": {
+      "total": 7,
+      "useful_hits": 4,
+      "memory_to_web_attribution": 4
+    },
+    "num_search_queries": 170,
+    "num_urls_scraped_total": 34,
+    "google_result_urls": {
+      "total_seen": 675,
+      "unique_normalized": 444,
+      "repeated_normalized": 231
+    },
+    "scraped_urls": {
+      "total_visited": 34,
+      "unique_normalized": 23,
+      "repeated_normalized": 11
+    },
+    "questions_answered": {
+      "total": 25,
+      "from_scratchpad": 0,
+      "from_child_context": 2,
+      "using_web_search": 25
+    },
+    "avg_agent_steps_per_question": 8.16,
+    "questions_with_metadata": 26,
+    "scratchpad_chars": 39720,
+    "breadth": 17,
+    "tree_nodes": 25,
+    "reflection_actions": 13
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 47,
+      "critique": 18,
+      "scratchpad_update": 11,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 237,
+      "memory_recall": 7,
+      "citation_posthoc": 15,
+      "reflection": 1,
+      "long_term_extraction": 1,
+      "exploration": 4,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 343,
+    "total_search_queries": 170,
+    "total_urls_scraped": 34
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What specific expansion projects, equipment upgrades, or new facility openings has Jackie O's Brewery announced in 2024-2025 that would create opportunities for new brewing or filtration equipment?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the production capacity (barrels per year) and equipment setup (tanks, kettles, fermentation vessels) currently at Jackie O's Brewery's Athens GA production facility?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What sustainability initiatives, carbon reduction goals, or water conservation programs does Jackie O's Brewery publicly commit to that could align with Alfa Laval's efficiency technology?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific job titles and names of the operations director, brewery manager, or procurement decision makers currently employed at Jackie O's Brewery?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the typical maintenance intervals, cleaning protocols, and labor requirements for Jackie O's Brewery's current filtration and carbonation equipment?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific beer styles or product lines at Jackie O's Brewery require high-precision filtration or carbonation that would benefit from Alfa Laval technology?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the current water-to-beer ratios and energy consumption metrics at Jackie O's Brewery's production facility that Alfa Laval efficiency technology could improve?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What procurement decision timelines or budget cycles does Jackie O's Brewery typically follow for major brewing equipment purchases?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What regulatory compliance requirements (FDA, USDA, local health codes) does Jackie O's Brewery need to meet that could be addressed by Alfa Laval's hermetic filtration systems?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What customer complaints, product recalls, or quality inconsistencies have been publicly reported about Jackie O's Brewery products in the last 3 years?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What distribution channels and retail footprint does Jackie O's Brewery serve that would benefit from improved product consistency and shelf stability?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What trade shows, industry certifications, or brewing awards has Jackie O's Brewery recently won that indicate their focus on quality standards?",
+      "parent": "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What are the core capabilities and technical specifications of the Alfa Laval Brew 250 and ProCarb systems?",
+      "sub_questions": [
+        "What is the exact product line naming convention and model availability for Alfa Laval clarifiers in the 200-300 hL range that could serve craft breweries?",
+        "What specific centrifuge specifications (flow rate, clarity level, power consumption) does the Alfa Laval SCANDIBREW 250 or similar model offer?",
+        "What technical documentation, white papers, or case studies exist demonstrating Alfa Laval separation technology performance in craft brewery environments?",
+        "What maintenance requirements, service schedules, and uptime guarantees does Alfa Laval provide for the SCANDIBREW 250 clarifier system?",
+        "What compatibility and integration requirements does the Alfa Laval separation system have with existing tank farm layouts and piping infrastructure at small craft breweries?",
+        "What specific oxidation prevention, oxygen ingress protection, and hermetic sealing features are included in Alfa Laval's craft brewery separation equipment?",
+        "What water recovery rates and CIP (clean-in-place) cycle times are achieved with Alfa Laval clarifiers in comparative industry testing?",
+        "What capital expenditure, installation costs, and ROI payback periods are publicly documented or typical for Alfa Laval clarification systems in the 200-300 hL range?"
+      ]
+    }
+  ],
+  "new_learnings": "I have learned that in highly specialized industrial sectors, the specific nomenclature used by resellers or in search results often conflates distinct product families (such as clarifiers vs. skid systems), requiring researchers to verify official manufacturer portfolios to distinguish between standalone components and integrated process solutions.\n\nI have learned that when public data lacks specific operational metrics or pain points for a successful client, a viable sales narrative can be constructed by mapping verified industry-wide challenges (like cost pressures or efficiency losses) to the client's inferred needs, while explicitly avoiding claims of internal failures that cannot be verified.\n\nI have learned that manufacturer claims regarding energy savings or yield improvements are often proprietary and lack independent third-party benchmarking, necessitating that sales strategies rely on site-specific Total Cost of Ownership consultations rather than public benchmark data to validate ROI.\n\nI have learned that naming conventions for industrial equipment often refer to tank capacities or process ranges rather than model numbers, requiring researchers to map these ambiguous terms to actual technical specifications to avoid recommending grossly oversized or economically unviable systems.\n\nI have learned that in industries with strict regulatory compliance requirements, hermetic or enclosed system designs serve as a dual-value proposition by simultaneously addressing biological safety standards (like preventing pathogen entry) and operational efficiency metrics (like water recovery), creating a stronger business case than compliance alone.\n\nI have learned that sustainability marketing claims often contain a distinct gap between electrical energy generation (such as solar PV) and thermal energy requirements (such as mashing heat), creating a specific opportunity to introduce heat recovery technologies that complement existing renewable infrastructure.\n\nI have learned that for breweries or manufacturers producing complex product portfolios (such as Hazy IPAs or fruit-forward sours), the technical need for non-thermal sterile filtration is often driven by the specific chemistry of the product (volatile aromatics or live cultures) rather than general brand reputation, making flavor protection a more critical selling point than standard shelf-life extension.\n\nI have learned that the availability of current growth signals or capital expenditure triggers is often opaque in the public domain, requiring sales teams to distinguish between historical facility transitions and active 2024\u20132025 expansion plans to determine whether to pursue reactive or proactive outreach strategies.\n\nI have learned that in industrial procurement, the lack of public documentation regarding maintenance intervals or uptime guarantees often indicates that these metrics are customized variables tied to specific serial numbers and service contracts, necessitating direct engagement with the manufacturer rather than reliance on general industry standards.\n\nI have learned that distinct product configurations (such as clarification-only centrifuges vs. integrated clarification-and-carbonation skids) serve fundamentally different operational workflows, where the integration of steps can reduce batch times from days to hours, creating a value proposition centered on asset utilization rather than just throughput speed.\n\nI have learned that in regulated environments like food and beverage, the ability to demonstrate compliance with sanitary design standards (such as CIP capabilities and smooth-surface finishes) often serves as a primary qualification gate for vendors, even before technical performance metrics are evaluated.\n\nI have learned that decision-making structures for established mid-sized enterprises are often fluid and opaque regarding current titles and roles, requiring researchers to map historical leadership patterns and verify current organizational charts through direct outreach rather than relying on outdated public directories.\n\nI have learned that industry-standard maintenance protocols and labor intensity figures are highly variable based on product composition (e.g., high-protein vs. low-protein), meaning that general benchmarks must be treated as starting points for a pilot test rather than definitive operational requirements.\n\nI have learned that marketing materials for industrial solutions often lack standalone \"craft\" specific white papers, instead bundling technical data under broader \"beverage\" or \"food\" umbrellas, requiring researchers to search for specific unit process terms (like \"wort clarification\" or \"yeast recovery\") to find relevant case studies.\n\nI have learned that the distinction between fixed machine specifications and variable process metrics (such as yield or water recovery) is critical, as these outcomes depend heavily on feedstock characteristics and operational balance, meaning sales narratives must focus on optimization capabilities rather than guaranteed static percentages.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\n\nStrategy: Recognize information opacity patterns early and pivot search strategy when searches return \"no promising results\"\nWhen to use: When conducting research in highly specialized industrial B2B sectors\nWhy it works: Search systems often fail on proprietary/uncataloged content; recognizing this pattern prevents wasted cycles and redirects to trade publications, practitioner communities, and manufacturer direct sources\n\nStrategy: Apply quality gating to source substance before scraping or deep-dive analysis\nWhen to use: When initial search results lack actionable detail or evidence\nWhy it works: Industrial sector content frequently has truncated snippets; validating source depth prevents investing effort in unusable data\n\nStrategy: Target industry-specific terminology and trade publication sources rather than general search\nWhen to use: When researching industrial equipment niches with limited public documentation\nWhy it works: Information is clustered in sector forums, trade journals, and practitioner channels where general web search has poor coverage\n\nStrategy: Verify official manufacturer product portfolios when terminology is ambiguous\nWhen to use: When researching equipment that may have overlapping or conflated product families\nWhy it works: Nomenclature often conflates distinct product categories (skid systems vs. standalone centrifuges), requiring direct manufacturer verification\n\n## Declarative Cache Updates\n\nFact: Industrial equipment sales research is characterized by significant information opacity - detailed workflows and pricing are rarely indexed publicly\nDomain: Industrial Equipment / Sales Intelligence\nContext: Unlike B2B software where analyst reports are common, physical industrial equipment procurement data lives in proprietary channels and trade publications\n\nFact: Public case studies for industrial solutions rarely disclose quantified ROI or performance metrics\nDomain: Industrial Equipment / Sales Intelligence\nContext: Large enterprise success metrics are typically proprietary and reserved for private sales discussions, requiring narratives built on industry benchmarks rather than disclosed client numbers\n\nFact: Procurement timing triggers in industrial equipment often stem from regulatory deadlines rather than equipment obsolescence\nDomain: Industrial Equipment / Procurement Timing\nContext: Organizations maintain equipment past useful life until regulatory compliance or safety requirements mandate replacement\n\nFact: Manufacturing sector terminology often conflates distinct product families, requiring researchers to verify official model classifications\nDomain: Industrial Equipment / Product Classification\nContext: Tank capacities or process ranges may serve as naming conventions rather than model numbers, creating ambiguity between standalone components and integrated solutions\n\nFact: Sustainability claims in industrial equipment often distinguish between electrical and thermal energy requirements\nDomain: Industrial Equipment / Energy Management\nContext: Opportunities exist for solutions that address gaps in renewable infrastructure, particularly where thermal energy needs differ from electrical generation",
+  "question_tree": {
+    "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What are the core capabilities and technical specifications of the Alfa Laval Brew 250 and ProCarb systems?",
+      "What specific operational challenges or pain points are identified for Jackie O's Brewery regarding their brewing efficiency or product quality?",
+      "Which incumbent suppliers or competing technologies does Jackie O's Brewery currently utilize for filtration and carbonation?",
+      "What decision-making roles or stakeholders at Jackie O's Brewery are involved in equipment procurement for the brewing department?",
+      "What quantified performance metrics or industry benchmarks exist to support the value of Alfa Laval Brew 250 and ProCarb in craft brewery operations?",
+      "What specific expansion projects, equipment upgrades, or new facility openings has Jackie O's Brewery announced in 2024-2025 that would create opportunities for new brewing or filtration equipment?",
+      "What is the production capacity (barrels per year) and equipment setup (tanks, kettles, fermentation vessels) currently at Jackie O's Brewery's Athens GA production facility?",
+      "What sustainability initiatives, carbon reduction goals, or water conservation programs does Jackie O's Brewery publicly commit to that could align with Alfa Laval's efficiency technology?",
+      "What are the specific job titles and names of the operations director, brewery manager, or procurement decision makers currently employed at Jackie O's Brewery?",
+      "What are the typical maintenance intervals, cleaning protocols, and labor requirements for Jackie O's Brewery's current filtration and carbonation equipment?",
+      "What specific beer styles or product lines at Jackie O's Brewery require high-precision filtration or carbonation that would benefit from Alfa Laval technology?",
+      "What are the current water-to-beer ratios and energy consumption metrics at Jackie O's Brewery's production facility that Alfa Laval efficiency technology could improve?",
+      "What procurement decision timelines or budget cycles does Jackie O's Brewery typically follow for major brewing equipment purchases?",
+      "What regulatory compliance requirements (FDA, USDA, local health codes) does Jackie O's Brewery need to meet that could be addressed by Alfa Laval's hermetic filtration systems?",
+      "What customer complaints, product recalls, or quality inconsistencies have been publicly reported about Jackie O's Brewery products in the last 3 years?",
+      "What distribution channels and retail footprint does Jackie O's Brewery serve that would benefit from improved product consistency and shelf stability?",
+      "What trade shows, industry certifications, or brewing awards has Jackie O's Brewery recently won that indicate their focus on quality standards?"
+    ],
+    "What are the core capabilities and technical specifications of the Alfa Laval Brew 250 and ProCarb systems?": [
+      "What is the exact product line naming convention and model availability for Alfa Laval clarifiers in the 200-300 hL range that could serve craft breweries?",
+      "What specific centrifuge specifications (flow rate, clarity level, power consumption) does the Alfa Laval SCANDIBREW 250 or similar model offer?",
+      "What technical documentation, white papers, or case studies exist demonstrating Alfa Laval separation technology performance in craft brewery environments?",
+      "What maintenance requirements, service schedules, and uptime guarantees does Alfa Laval provide for the SCANDIBREW 250 clarifier system?",
+      "What compatibility and integration requirements does the Alfa Laval separation system have with existing tank farm layouts and piping infrastructure at small craft breweries?",
+      "What specific oxidation prevention, oxygen ingress protection, and hermetic sealing features are included in Alfa Laval's craft brewery separation equipment?",
+      "What water recovery rates and CIP (clean-in-place) cycle times are achieved with Alfa Laval clarifiers in comparative industry testing?",
+      "What capital expenditure, installation costs, and ROI payback periods are publicly documented or typical for Alfa Laval clarification systems in the 200-300 hL range?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [
+      "Alfa Laval"
+    ],
+    "product_information": {
+      "Brew 250, ProCarb": []
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/sales_task_119_test_cases_memento/sample_044/I_am_a_BDR_at_Alfa_Laval_I_want_to_sell_Alfa_Laval_Products_to\nJackie_Os_Brewery_How_should_I_pitch__20260725_105127",
+  "failure_nodes": [
+    {
+      "question": "What capital expenditure, installation costs, and ROI payback periods are publicly documented or typical for Alfa Laval clarification systems in the 200-300 hL range?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive research provided, here is a detailed breakdown regarding capital expenditure, installation costs, and roi payback periods for alfa laval clarification systems in the 200\u201330"
+    },
+    {
+      "question": "What is the production capacity (barrels per year) and equipment setup (tanks, kettles, fermentation vessels) currently at Jackie O's Brewery's Athens GA production facility?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the research provided, **there is no publicly available, current data detailing the specific production capacity (in barrels per year) or the complete equipment list (number of tanks, kettles"
+    }
+  ]
+}

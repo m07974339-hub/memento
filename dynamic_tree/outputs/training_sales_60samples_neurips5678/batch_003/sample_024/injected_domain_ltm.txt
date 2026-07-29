@@ -1,0 +1,71 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Palo Alto Networks]
+- Pioneered the Single-Pass Architecture for Next-Generation Firewalls, processing all traffic through a single flow of the CPU/Application Processor to improve performance.
+- Developed App-ID technology to identify over 6,000 applications regardless of port, protocol, or encryption.
+- Developed User-ID technology to correlate network traffic to specific users or groups by integrating with identity providers like AD, LDAP, and Radius.
+- Developed Content-ID technology for real-time inspection of threats, data loss prevention (DLP), and file blocking.
+- Operates WildFire, a cloud-based malware analysis engine that detects unknown threats and zero-day attacks by submitting samples for analysis.
+- Offers GlobalProtect for secure, scalable remote access and network extension for remote users and sites.
+- Provides Cortex Data Lake for centralized log management and analytics, supporting regional data sovereignty requirements.
+- Offers FIPS 140-2 validated cryptographic modules for compliance with federal and international encryption standards.
+- Supports Dynamic Sandboxing to analyze complex file formats (e.g., PDFs, video codecs, Adobe binaries) for zero-day threats.
+- The PA-5000 Series (including models like PA-5220, PA-5250, PA-5400, PA-5550) has reached End-of-Life (EOL) and End-of-Support (EOS) status, with no new sales or standard support available for 2024-2025.
+- Current high-throughput enterprise firewall offerings include the PA-3400, PA-4400, and PA-7000 Series, which replace the legacy PA-5000 line.
+- The PA-5000 series reached End of Sale around 2019.
+- Software support for the PA-5000 series ended on March 1, 2022, coinciding with the End of Life of PAN-OS 8.1.
+- Hardware support for the PA-5000 series concluded on January 31, 2024.
+- The PA-5000 series is no longer eligible for new security signature updates, bug fixes, or firmware upgrades.
+- New subscriptions for the PA-5000 series cannot be purchased after the hardware support cutoff.
+- Palo Alto Networks offers a case-by-case trade-in program for legacy PA-5000 hardware to facilitate migration to newer platforms.
+- The PA-5200 series serves as the current architectural successor to the legacy PA-5000 family.
+- The PA-5400 and PA-7000 series are recommended modern alternatives for organizations migrating from the PA-5000 series.
+- Offers a case-by-case trade-in program for legacy PA-5000 hardware to facilitate migration to newer platforms.
+
+[Product Information: PA-5000 Series next-generation firewalls]
+- The series includes legacy models such as PA-5050, PA-5150, PA-5250, PA-5350, PA-5400, PA-5550, and PA-5750, all of which are now End-of-Life.
+- The PA-5250 model (part of the 5200 sub-series) delivers up to 64 Gbps of encrypted and decrypted throughput.
+- The series utilizes dedicated ASICs (Application-Specific Integrated Circuits) for networking, security, and threat prevention to offload CPU processing.
+- Models in the series support SSL/TLS decryption at line rate using hardware acceleration.
+- The series supports concurrent session counts in the millions (e.g., PA-5220 supports 4-6 million concurrent connections).
+- The series supports 1RU rack-mountable chassis form factors with redundant, hot-swappable power supplies and intelligent cooling.
+- The series includes interface options such as 10GbE SFP+, 1GbE RJ-45, and optional modules for 40GbE or 100GbE.
+- The series integrates with WildFire for cloud-based malware analysis and Cortex XDR for unified security posture.
+- The series supports SD-WAN capabilities for overlay networking to securely connect remote sites and cloud environments.
+
+[Product Information: PA-5020 next-generation firewall]
+- The model designation 'PA-5020' does not exist in the Palo Alto Networks product lineup.
+- The model number is likely a confusion with the PA-5220, PA-5250, or PA-5550 models within the PA-5000 series.
+
+[Product Information: PA-5000 series next-generation firewalls (NGFWs)]
+- The series includes legacy models such as PA-5050, PA-5150, PA-5060, PA-5070, PA-5080, PA-5250, PA-5350, PA-5400, PA-5550, and PA-5750.
+- The PA-5000 series utilizes a Single-Pass Parallel Processing (SPP) architecture with two Field-Programmable Gate Arrays (FPGAs) and three multi-core security processors.
+- The PA-5050 model delivered approximately 10 Gbps of threat prevention throughput.
+- The PA-5150 model delivered approximately 20 Gbps of threat prevention throughput.
+- The PA-5060 model delivered approximately 25 Gbps of threat prevention throughput.
+- The PA-5080 model delivered approximately 40 Gbps of threat prevention throughput.
+- The PA-5050 supported approximately 3.0 million concurrent sessions.
+- The PA-5150 supported approximately 6.0 million concurrent sessions.
+- The PA-5060 supported approximately 7.0 million concurrent sessions.
+- The PA-5080 supported approximately 12.0 million concurrent sessions.
+- The series supports SSL/TLS decryption using hardware acceleration.
+- The series supports concurrent session counts in the millions.
+- The series supports 1RU rack-mountable chassis form factors with redundant, hot-swappable power supplies.
+- The series supports interface options including 10GbE SFP+, 1GbE RJ-45, and optional modules for 40GbE or 100GbE.
+- The series integrates with WildFire for cloud-based malware analysis.
+- The series integrates with Cortex XDR for unified security posture.
+- The series supports SD-WAN capabilities for overlay networking.
+- The PA-5220 model delivers 25 Gbps of threat prevention throughput.
+- The PA-5250 model delivers 30 Gbps of threat prevention throughput.
+- The PA-5260 model delivers 55 Gbps of threat prevention throughput.
+- The PA-5280 model delivers 80 Gbps of threat prevention throughput.
+- The PA-5220 supports approximately 6 million concurrent sessions.
+- The PA-5250 supports approximately 8 million concurrent sessions.
+- The PA-5260 supports approximately 12 million concurrent sessions.
+- The PA-5280 supports approximately 16 million concurrent sessions.
+- The PA-5200 series supports new connections per second (CPS) ranging from 250,000 to over 850,000 depending on the model.
+- The PA-5200 series supports decrypted sessions per second (DPS) ranging from 250,000 to over 500,000.
+- The PA-5200 series supports SSL throughput ranging from approximately 10 Gbps to 50 Gbps depending on the model.
+- The PA-5200 series identifies over 7,500 applications using App-ID technology.
+- The PA-5200 series supports Data Loss Prevention (DLP), DNS Security, and IoT/OT security policies.
+- The PA-5200 series supports PAN-OS versions 10.x and 11.x.
+- The PA-5200 series supports AI-driven threat prevention and improved cloud integration.

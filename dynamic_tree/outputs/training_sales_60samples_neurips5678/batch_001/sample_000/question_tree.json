@@ -1,0 +1,32 @@
+{
+  "I am a BDR at Accenture. I want to sell Accenture Products to\nAXA. How should I pitch Guidewire ClaimCenter, Amazon Web Services (AWS) to AXA?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to AXA or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What specific claims processing inefficiencies or operational challenges has AXA faced that align with the core capabilities of Guidewire ClaimCenter?",
+    "What cloud infrastructure scalability, security, or compliance requirements does AXA have that are addressed by Amazon Web Services (AWS)?",
+    "What implementation, integration, and managed services does Accenture provide to deploy Guidewire ClaimCenter and Amazon Web Services (AWS) solutions?",
+    "What industry benchmark metrics or return on investment evidence exists for Guidewire ClaimCenter and Amazon Web Services (AWS) implementations in the insurance industry?",
+    "What strategic digital transformation objectives or financial targets has AXA publicly announced that match the value propositions of Guidewire ClaimCenter and Amazon Web Services (AWS)?",
+    "What competitive insurance technology vendors (besides Accenture/Guidewire/AWS) are currently competing for AXA's claims processing and cloud infrastructure modernization opportunities?",
+    "What specific public statements, interviews, or strategy presentations have AXA Group CEO or C-level executives made about their digital transformation priorities and claims processing challenges in 2023-2024?",
+    "What specific implementation timelines, cost savings percentages, or efficiency gains has Accenture achieved for Guidewire ClaimCenter + AWS implementations at comparable European insurers?",
+    "What customer testimonials, case study metrics, or ROI data from similar-sized global insurers using Guidewire ClaimCenter on AWS infrastructure does Accenture have available?",
+    "What specific claims metrics (cycle time, straight-through processing rates, customer satisfaction scores) has AXA publicly reported or referenced in their ESG/digital transformation reports?",
+    "What other insurance companies have Accenture successfully migrated from legacy systems to Guidewire ClaimCenter on AWS that can serve as comparable reference customers?",
+    "What specific decision-makers or buying committee members at AXA Group are responsible for insurance technology modernization investments and what are their stated pain points?",
+    "What public strategic priorities and digital transformation spending has AXA announced in their 2023-2024 annual reports or investor presentations?",
+    "What specific insurance technology vendors or platforms has AXA already implemented or evaluated for claims processing in 2023-2024?",
+    "What Accenture service capabilities and team resources does Accenture have specifically for Guidewire ClaimCenter and AWS implementations in Europe?"
+  ],
+  "What specific claims processing inefficiencies or operational challenges has AXA faced that align with the core capabilities of Guidewire ClaimCenter?": [
+    "What specific completion details are missing from the AXA Belgium + Accenture + Guidewire case study regarding manual processing challenges, digitalization progress, and measurable outcomes achieved?",
+    "What other AXA subsidiaries (France, Germany, UK, other European markets) have implemented Guidewire ClaimCenter and what specific challenges did they face and resolve?",
+    "What specific measurable improvements (claims cycle time reduction, customer satisfaction gains, cost savings) were achieved by AXA Belgium after their Guidewire ClaimCenter implementation with Accenture?"
+  ],
+  "What specific implementation timelines, cost savings percentages, or efficiency gains has Accenture achieved for Guidewire ClaimCenter + AWS implementations at comparable European insurers?": [
+    "What concrete ROI data and timelines can Accenture share for insurance clients who migrated from legacy systems to Guidewire on AWS?",
+    "What benchmarks exist for insurance cloud migration projects in Europe that can be referenced for AXA?",
+    "What risk mitigation strategies and success factors does Accenture apply for Guidewire/AWS implementations?"
+  ],
+  "What specific decision-makers or buying committee members at AXA Group are responsible for insurance technology modernization investments and what are their stated pain points?": [
+    "What technology executives and digital transformation leaders does AXA currently employ?"
+  ]
+}

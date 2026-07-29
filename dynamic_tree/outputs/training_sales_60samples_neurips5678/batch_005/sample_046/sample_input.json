@@ -1,0 +1,46 @@
+{
+  "customer_company": "Ferring Pharmaceuticals",
+  "seller_company": "Rockwell Automation",
+  "industry": "",
+  "products": [
+    "Integrated manufacturing execution system (MES)"
+  ],
+  "story_url": "",
+  "published_date": "2015-01-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "FactoryTalk PharmaSuite solved the slow and error-prone paper-based batch record-keeping system of Ferring Pharmaceuticals because of its electronic batch record (eBR) application that enabled real-time process transparency and automated quality review, resulting in a 50% reduction in time in process and a 56% increase in batches produced.",
+      "FactoryTalk PharmaSuite solved the lengthy QA/QC qualification testing and review process of Ferring Pharmaceuticals because of its real-time data dashboards for process trends and deviations, enabling quality review during manufacturing rather than after, resulting in faster batch release.",
+      "FactoryTalk PharmaSuite solved the lack of integration between manufacturing and IT systems at Ferring Pharmaceuticals because of its ability to provide pervasive process data that integrates with laboratory information and enterprise systems, supporting compliance and competitive agility goals."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "FactoryTalk PharmaSuite solved the slow and error-prone paper-based batch record-keeping system of Ferring Pharmaceuticals because of its electronic batch record (eBR) application that enabled real-time process transparency and automated quality review, resulting in a 50% reduction in time in process and a 56% increase in batches produced.",
+        "evidence": [
+          "Ferring, like most biopharmaceutical companies of its age and legacy, supported its batch processing production cycle with a paper-based batch record-keeping system.",
+          "According to Repiton, paper-based systems are full of 'hitches,' and no matter how well-organized a paper-based system might be, it could never deliver the real-time process transparency Ferring needs to manage its supply chain effectively.",
+          "Repiton explains that Ferring understood that eBR was the key to process transparency. If one has process transparency, one can understand process trends in the same time frame and know immediately if there has been an excursion that might affect quality.",
+          "Time in process has been cut in half \u2014 a dramatic improvement and one of the primary goals of the whole endeavor.",
+          "Since the eBR/MES program began in 2010, the number of batches processed by the company has jumped from 7,000 to 11,000. That's a 56% leap in just five years with the same amount of staff."
+        ]
+      },
+      {
+        "summary": "FactoryTalk PharmaSuite solved the lengthy QA/QC qualification testing and review process of Ferring Pharmaceuticals because of its real-time data dashboards for process trends and deviations, enabling quality review during manufacturing rather than after, resulting in faster batch release.",
+        "evidence": [
+          "The challenge for Ferring was that all of its batch information was generated via paper-based methodologies, embedded in standard operating QC procedures that extended the time from batch manufacture to release to 44 days or more.",
+          "Armed with real-time process information, qualified personnel can conduct batch quality review during manufacturing rather than after and manage by exception: 'If nothing's wrong, then it is OK to press the button,' he says.",
+          "'An eBR solution is the GPS of manufacturing operations,' he says. 'It guides the user to the desired destination, finds the shortest trip, alerts one to dangers and provides feedback in real time.'"
+        ]
+      },
+      {
+        "summary": "FactoryTalk PharmaSuite solved the lack of integration between manufacturing and IT systems at Ferring Pharmaceuticals because of its ability to provide pervasive process data that integrates with laboratory information and enterprise systems, supporting compliance and competitive agility goals.",
+        "evidence": [
+          "With FactoryTalk implemented and pervasive process data available to key operations, Repiton says Ferring created a solid basis to integrate the system with its IT infrastructure, including laboratory information management and enterprise systems, to provide an MES that truly supports the organization's compliance and competitive agility goals.",
+          "Repiton concludes that Ferring is much better equipped to cope with the complexities associated with biopharmaceutical manufacturing and to proactively comply with demanding regulators around the world."
+        ]
+      }
+    ]
+  }
+}

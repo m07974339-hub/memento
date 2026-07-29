@@ -1,0 +1,68 @@
+{
+  "run_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/training_sales_60samples_neurips5678",
+  "note": "Full craft-store precision per checkpoint (B-analogue for procedural memory). Scores reused from Analysis A (cached). Near-ceiling judge -> low discrimination, but the point is %noise stays ~0 as the store churns/grows.",
+  "per_batch": {
+    "1": {
+      "n_blocks": 191,
+      "n_scored": 191,
+      "mean_quality": 4.33,
+      "pct_noise": 0.084
+    },
+    "2": {
+      "n_blocks": 199,
+      "n_scored": 199,
+      "mean_quality": 4.362,
+      "pct_noise": 0.075
+    },
+    "3": {
+      "n_blocks": 254,
+      "n_scored": 254,
+      "mean_quality": 4.531,
+      "pct_noise": 0.051
+    },
+    "4": {
+      "n_blocks": 265,
+      "n_scored": 265,
+      "mean_quality": 4.479,
+      "pct_noise": 0.06
+    },
+    "5": {
+      "n_blocks": 489,
+      "n_scored": 489,
+      "mean_quality": 4.622,
+      "pct_noise": 0.041
+    },
+    "6": {
+      "n_blocks": 473,
+      "n_scored": 473,
+      "mean_quality": 4.647,
+      "pct_noise": 0.036
+    }
+  },
+  "trends": {
+    "n_blocks": [
+      191,
+      199,
+      254,
+      265,
+      489,
+      473
+    ],
+    "mean_quality": [
+      4.33,
+      4.362,
+      4.531,
+      4.479,
+      4.622,
+      4.647
+    ],
+    "pct_noise": [
+      0.084,
+      0.075,
+      0.051,
+      0.06,
+      0.041,
+      0.036
+    ]
+  }
+}

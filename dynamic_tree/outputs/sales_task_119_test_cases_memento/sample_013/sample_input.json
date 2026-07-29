@@ -1,0 +1,66 @@
+{
+  "customer_company": "Joint Tactical Networking Center (JTNC)",
+  "seller_company": "Salesforce",
+  "industry": "",
+  "products": [
+    "Customer 360 Platform, Salesforce Platform, Experience Cloud, CRM Analytics"
+  ],
+  "story_url": "",
+  "published_date": "2024-02-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Salesforce Customer 360 Platform solved the challenge of collaboration across multiple departments for Army JTNC because of its ability to deliver secure, interoperable, and resilient tactical capabilities, resulting in the ability to support numerous Defense missions more efficiently.",
+      "Salesforce Experience Cloud solved Army JTNC's need for streamlined product discovery and collaboration because of its self-service portals enabling mission owners to browse, filter, and analyze products, resulting in faster and cheaper contract awards.",
+      "CRM Analytics solved Army JTNC's challenge of identifying trends in product usage and gaps in procurement processes because of its integrated reporting and predictive recommendations, resulting in targeted customer service and informed procurement decisions.",
+      "Salesforce Platform solved Army JTNC's need for automated workflows to streamline operations because of its ability to trigger 70 interconnected flows and subflows, resulting in improved engagement and reduced mission complexity.",
+      "Salesforce Shield solved Army JTNC's security concerns in platform usage because of its additional layer of security, enabling compliance with DoD cybersecurity requirements and support for sensitive missions.",
+      "Salesforce Customer 360 Platform solved the issue of small businesses lacking a marketing budget to showcase their offerings to Army JTNC because of its inclusionary online community portals, resulting in meeting small business mandates and fostering innovation."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Salesforce Customer 360 Platform solved the challenge of collaboration across multiple departments for Army JTNC because of its ability to deliver secure, interoperable, and resilient tactical capabilities, resulting in the ability to support numerous Defense missions more efficiently.",
+        "evidence": [
+          "The JTNC provides strategic guidance and technical support solutions for tactical communications/IT initiatives sponsored by the Military Departments, giving teams secure, interoperable, and resilient tactical capabilities \u2013 work that is often real-time in terms of demand requiring real-time perspective from subject matter experts.",
+          "Missions are measured in weeks, if not days, and so we needed to move just as fast."
+        ]
+      },
+      {
+        "summary": "Salesforce Experience Cloud solved Army JTNC's need for streamlined product discovery and collaboration because of its self-service portals enabling mission owners to browse, filter, and analyze products, resulting in faster and cheaper contract awards.",
+        "evidence": [
+          "Self-service: Mission owners can then log into the portal built on Experience Cloud, which pulls through the backend Service Cloud records and presents them in a retail-like webpage experience.",
+          "The government can also come in, during the pre-contract phase, and get the best fit products or services to carry out their mission by getting to contract award much faster and cheaper\u2014making for more agile acquisitions."
+        ]
+      },
+      {
+        "summary": "CRM Analytics solved Army JTNC's challenge of identifying trends in product usage and gaps in procurement processes because of its integrated reporting and predictive recommendations, resulting in targeted customer service and informed procurement decisions.",
+        "evidence": [
+          "Integrated reports and dashboards on CRM Analytics help the team spot trends like which products or services are used most often, in which scenarios, and more.",
+          "CRM Analytics extends this data-driven strategy further, which makes predictions and recommendations based on product or service patterns."
+        ]
+      },
+      {
+        "summary": "Salesforce Platform solved Army JTNC's need for automated workflows to streamline operations because of its ability to trigger 70 interconnected flows and subflows, resulting in improved engagement and reduced mission complexity.",
+        "evidence": [
+          "Automated workflow rules ('there are maybe 70 flows and subflows that all work together across this system,' said Batey) triggers emails to go out to industry partners when, say, a new RFP is announced.",
+          "70 flows, helping the team streamline operations and simplify mission complexity."
+        ]
+      },
+      {
+        "summary": "Salesforce Shield solved Army JTNC's security concerns in platform usage because of its additional layer of security, enabling compliance with DoD cybersecurity requirements and support for sensitive missions.",
+        "evidence": [
+          "Salesforce Shield provides an additional layer of security to the JCM.",
+          "JTNC\u2019s partnership is an investment in achieving higher levels of compliance for so many DoD missions at higher classification levels to support critical/sensitive mission support."
+        ]
+      },
+      {
+        "summary": "Salesforce Customer 360 Platform solved the issue of small businesses lacking a marketing budget to showcase their offerings to Army JTNC because of its inclusionary online community portals, resulting in meeting small business mandates and fostering innovation.",
+        "evidence": [
+          "If a smaller company is interested in getting their products in front of people but don\u2019t have the luxury of a marketing budget like bigger brands, they can get a JCM account, upload their product, and start collaborating.",
+          "This not only helps us meet small business mandates, but also drives competition and pushes everyone to be more innovative."
+        ]
+      }
+    ]
+  }
+}

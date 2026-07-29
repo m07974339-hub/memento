@@ -1,0 +1,272 @@
+[QwenManager] Created shared backend pool with 1 instance(s): http://localhost:8000/v1 | strategy=least_inflight
+
+======================================================================
+  ReAct + Query Rewriting Baseline Execution
+======================================================================
+  Dataset      : ../data/ground_truth_as_train_set_minus_6_months_remaining_119_seed42_complement.json
+  Output       : outputs/react_qr_baseline_sales_task_119_samples/all_results.json
+  Workers      : 2 | Max Steps: 25
+  Num Rewrites : 3 queries per SEARCH_WEB
+  Results/query: 5
+  LLM          : http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Model: Qwen/Qwen3.5-35B-A3B
+  Search       : http://localhost:8002/search
+======================================================================
+
+[QwenManager] Created shared backend pool with 1 instance(s): http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | strategy=least_inflight
+Loaded 119 total samples. Running 119 (start_idx=0).
+ReAct+QR Baseline:   0%|          | 0/119 [00:00<?, ?it/s]ReAct+QR Baseline:   1%|          | 1/119 [01:32<3:01:56, 92.52s/it][!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:   2%|▏         | 2/119 [02:47<2:40:12, 82.16s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:   3%|▎         | 3/119 [06:44<4:55:38, 152.92s/it]ReAct+QR Baseline:   3%|▎         | 4/119 [07:13<3:18:59, 103.83s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:   4%|▍         | 5/119 [09:39<3:46:39, 119.30s/it]ReAct+QR Baseline:   5%|▌         | 6/119 [10:17<2:52:14, 91.46s/it] ReAct+QR Baseline:   6%|▌         | 7/119 [11:03<2:23:11, 76.71s/it]ReAct+QR Baseline:   7%|▋         | 8/119 [11:48<2:02:58, 66.48s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:   8%|▊         | 9/119 [14:33<2:58:27, 97.34s/it]ReAct+QR Baseline:   8%|▊         | 10/119 [15:04<2:19:40, 76.89s/it][!] Websearch content fetch timed out
+[!] Websearch content fetch timed out
+ReAct+QR Baseline:   9%|▉         | 11/119 [18:51<3:40:51, 122.70s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+ReAct+QR Baseline:  10%|█         | 12/119 [21:31<3:59:02, 134.04s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  11%|█         | 13/119 [24:44<4:28:32, 152.00s/it]ReAct+QR Baseline:  12%|█▏        | 14/119 [26:46<4:10:12, 142.98s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  13%|█▎        | 15/119 [28:06<3:35:03, 124.07s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  13%|█▎        | 16/119 [30:02<3:28:27, 121.43s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+ReAct+QR Baseline:  14%|█▍        | 17/119 [33:33<4:12:30, 148.54s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  15%|█▌        | 18/119 [34:18<3:17:30, 117.33s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+
+[!] Websearch content fetch timed out
+ReAct+QR Baseline:  16%|█▌        | 19/119 [39:24<4:49:51, 173.91s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  17%|█▋        | 20/119 [41:28<4:22:16, 158.96s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  18%|█▊        | 21/119 [45:55<5:12:47, 191.51s/it]ReAct+QR Baseline:  18%|█▊        | 22/119 [49:26<5:19:13, 197.46s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  19%|█▉        | 23/119 [51:42<4:46:15, 178.91s/it]ReAct+QR Baseline:  20%|██        | 24/119 [52:05<3:29:10, 132.11s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  21%|██        | 25/119 [55:09<3:51:31, 147.79s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  22%|██▏       | 26/119 [56:19<3:12:47, 124.38s/it]ReAct+QR Baseline:  23%|██▎       | 27/119 [57:46<2:53:34, 113.20s/it][!] Direct scrape error for https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-c: 403 Client Error: Forbidden for url: https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/
+[!] Direct scrape failed for https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/: 403 Client Error: Forbidden for url: https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/
+[!] Direct scrape error for https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-c: 403 Client Error: Forbidden for url: https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/
+[!] Direct scrape failed for https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/: 403 Client Error: Forbidden for url: https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/
+[!] Direct scrape error for https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-c: 403 Client Error: Forbidden for url: https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/
+[!] Direct scrape failed for https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/: 403 Client Error: Forbidden for url: https://blog.equinix.com/blog/2018/02/13/optimizing-oracle-cloud-infrastructure-through-interconnection/
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  24%|██▎       | 28/119 [59:20<2:42:43, 107.29s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  24%|██▍       | 29/119 [1:03:22<3:41:33, 147.70s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  25%|██▌       | 30/119 [1:05:43<3:36:20, 145.85s/it]ReAct+QR Baseline:  26%|██▌       | 31/119 [1:05:50<2:32:37, 104.07s/it]ReAct+QR Baseline:  27%|██▋       | 32/119 [1:06:15<1:56:32, 80.37s/it] [!] Websearch content fetch timed out
+[!] Direct scrape error for https://www.theaustralian.com.au/business/technology/case-st: 403 Client Error: Forbidden for url: https://www.theaustralian.com.au/business/technology/case-study-nexon-finds-security-in-the-cloud/news-story/5f31921ab79c0394048a5705f3557cea
+[!] Direct scrape failed for https://www.theaustralian.com.au/business/technology/case-study-nexon-finds-security-in-the-cloud/news-story/5f31921ab79c0394048a5705f3557cea: 403 Client Error: Forbidden for url: https://www.theaustralian.com.au/business/technology/case-study-nexon-finds-security-in-the-cloud/news-story/5f31921ab79c0394048a5705f3557cea
+ReAct+QR Baseline:  28%|██▊       | 33/119 [1:08:58<2:30:42, 105.15s/it]ReAct+QR Baseline:  29%|██▊       | 34/119 [1:11:07<2:39:09, 112.34s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  29%|██▉       | 35/119 [1:12:21<2:21:07, 100.80s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+ReAct+QR Baseline:  30%|███       | 36/119 [1:12:41<1:45:50, 76.51s/it] [!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  31%|███       | 37/119 [1:15:24<2:20:00, 102.44s/it][!] Websearch content fetch timed out
+ReAct+QR Baseline:  32%|███▏      | 38/119 [1:17:23<2:25:17, 107.62s/it]ReAct+QR Baseline:  33%|███▎      | 39/119 [1:17:51<1:51:25, 83.57s/it] [!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  34%|███▎      | 40/119 [1:20:22<2:16:51, 103.94s/it]ReAct+QR Baseline:  34%|███▍      | 41/119 [1:22:20<2:20:33, 108.12s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  35%|███▌      | 42/119 [1:23:51<2:12:17, 103.09s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  36%|███▌      | 43/119 [1:26:03<2:21:26, 111.67s/it]ReAct+QR Baseline:  37%|███▋      | 44/119 [1:26:56<1:57:30, 94.01s/it] [!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+ReAct+QR Baseline:  38%|███▊      | 45/119 [1:29:57<2:28:14, 120.20s/it]ReAct+QR Baseline:  39%|███▊      | 46/119 [1:31:37<2:18:48, 114.09s/it]ReAct+QR Baseline:  39%|███▉      | 47/119 [1:32:29<1:54:24, 95.33s/it] ReAct+QR Baseline:  40%|████      | 48/119 [1:33:29<1:40:33, 84.98s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  41%|████      | 49/119 [1:35:39<1:54:37, 98.24s/it]ReAct+QR Baseline:  42%|████▏     | 50/119 [1:37:46<2:03:03, 107.00s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch content fetch timed out
+ReAct+QR Baseline:  43%|████▎     | 51/119 [1:40:17<2:16:01, 120.02s/it]ReAct+QR Baseline:  44%|████▎     | 52/119 [1:40:37<1:40:36, 90.10s/it] ReAct+QR Baseline:  45%|████▍     | 53/119 [1:41:06<1:19:09, 71.96s/it]ReAct+QR Baseline:  45%|████▌     | 54/119 [1:41:29<1:02:01, 57.25s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+ReAct+QR Baseline:  46%|████▌     | 55/119 [1:43:16<1:16:51, 72.06s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  47%|████▋     | 56/119 [1:45:07<1:27:50, 83.66s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  48%|████▊     | 57/119 [1:46:22<1:23:56, 81.24s/it]ReAct+QR Baseline:  49%|████▊     | 58/119 [1:47:36<1:20:17, 78.98s/it]ReAct+QR Baseline:  50%|████▉     | 59/119 [1:47:53<1:00:20, 60.34s/it][!] Websearch content fetch timed out
+[!] Websearch content fetch timed out
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch content fetch timed out
+ReAct+QR Baseline:  50%|█████     | 60/119 [1:50:40<1:30:52, 92.41s/it][!] Websearch content fetch timed out
+ReAct+QR Baseline:  51%|█████▏    | 61/119 [1:52:42<1:37:54, 101.28s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  52%|█████▏    | 62/119 [1:55:52<2:01:21, 127.74s/it][!] Qwen call error | call_id=1087 attempt=1/2 url=http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (995416 tokens) is longer than the model's context length (262144 tokens).", 'type': 'BadR
+[!] Qwen call error | call_id=1087 attempt=2/2 url=http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (995416 tokens) is longer than the model's context length (262144 tokens).", 'type': 'BadR
+[X] All retries exhausted for call_id=1087
+ReAct+QR Baseline:  53%|█████▎    | 63/119 [1:56:55<1:41:20, 108.58s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  54%|█████▍    | 64/119 [1:57:51<1:24:58, 92.69s/it] [!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  55%|█████▍    | 65/119 [2:00:38<1:43:20, 114.83s/it]ReAct+QR Baseline:  55%|█████▌    | 66/119 [2:02:04<1:33:56, 106.35s/it]ReAct+QR Baseline:  56%|█████▋    | 67/119 [2:02:12<1:06:29, 76.72s/it] ReAct+QR Baseline:  57%|█████▋    | 68/119 [2:04:15<1:17:02, 90.64s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  58%|█████▊    | 69/119 [2:05:01<1:04:23, 77.27s/it]ReAct+QR Baseline:  59%|█████▉    | 70/119 [2:06:22<1:03:56, 78.30s/it]ReAct+QR Baseline:  60%|█████▉    | 71/119 [2:09:59<1:36:05, 120.12s/it]ReAct+QR Baseline:  61%|██████    | 72/119 [2:11:48<1:31:19, 116.58s/it]ReAct+QR Baseline:  61%|██████▏   | 73/119 [2:16:08<2:02:28, 159.75s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  62%|██████▏   | 74/119 [2:20:36<2:24:10, 192.24s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  63%|██████▎   | 75/119 [2:23:42<2:19:35, 190.35s/it]ReAct+QR Baseline:  64%|██████▍   | 76/119 [2:26:14<2:08:10, 178.84s/it][!] Websearch content fetch timed out
+ReAct+QR Baseline:  65%|██████▍   | 77/119 [2:27:32<1:44:04, 148.68s/it]ReAct+QR Baseline:  66%|██████▌   | 78/119 [2:31:00<1:53:46, 166.49s/it]ReAct+QR Baseline:  66%|██████▋   | 79/119 [2:34:43<2:02:10, 183.27s/it]ReAct+QR Baseline:  67%|██████▋   | 80/119 [2:37:16<1:53:10, 174.11s/it][!] Websearch content fetch timed out
+ReAct+QR Baseline:  68%|██████▊   | 81/119 [2:40:27<1:53:27, 179.16s/it]ReAct+QR Baseline:  69%|██████▉   | 82/119 [2:43:39<1:52:59, 183.23s/it]ReAct+QR Baseline:  70%|██████▉   | 83/119 [2:46:14<1:44:43, 174.54s/it][!] Direct scrape error for https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K: 403 Client Error: Forbidden for url: https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1
+[!] Direct scrape failed for https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1: 403 Client Error: Forbidden for url: https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1
+[!] Direct scrape error for https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K: 403 Client Error: Forbidden for url: https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1
+[!] Direct scrape failed for https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1: 403 Client Error: Forbidden for url: https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1
+[!] Direct scrape error for https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K: 403 Client Error: Forbidden for url: https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1
+[!] Direct scrape failed for https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1: 403 Client Error: Forbidden for url: https://zenodo.org/records/13127401/files/AYDIN%20KONGRE%20K%C4%B0TABI.pdf?download=1
+ReAct+QR Baseline:  71%|███████   | 84/119 [2:47:59<1:29:40, 153.74s/it]ReAct+QR Baseline:  71%|███████▏  | 85/119 [2:49:45<1:19:03, 139.53s/it]ReAct+QR Baseline:  72%|███████▏  | 86/119 [2:49:54<55:09, 100.28s/it]  [!] Websearch content fetch timed out
+[!] Direct scrape error for https://resources.ironmountain.com/case-studies/a/a-plus-e-n: 429 Client Error: Too Many Requests for url: https://resources.ironmountain.com/case-studies/a/a-plus-e-networks
+[!] Direct scrape failed for https://resources.ironmountain.com/case-studies/a/a-plus-e-networks: 429 Client Error: Too Many Requests for url: https://resources.ironmountain.com/case-studies/a/a-plus-e-networks
+ReAct+QR Baseline:  73%|███████▎  | 87/119 [2:51:46<55:21, 103.79s/it]ReAct+QR Baseline:  74%|███████▍  | 88/119 [2:52:04<40:23, 78.16s/it] ReAct+QR Baseline:  75%|███████▍  | 89/119 [2:52:34<31:50, 63.67s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  76%|███████▌  | 90/119 [2:53:29<29:30, 61.06s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  76%|███████▋  | 91/119 [2:55:00<32:39, 70.00s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  77%|███████▋  | 92/119 [3:05:39<1:48:18, 240.67s/it][!] Direct scrape error for https://e.huawei.com/en/case-studies/leading-new-ict/2020/se: 403 Client Error: Forbidden for url: https://e.huawei.com/en/case-studies/leading-new-ict/2020/selfnet-e-v
+[!] Direct scrape failed for https://e.huawei.com/en/case-studies/leading-new-ict/2020/selfnet-e-v: 403 Client Error: Forbidden for url: https://e.huawei.com/en/case-studies/leading-new-ict/2020/selfnet-e-v
+[!] Direct scrape error for https://e.huawei.com/en/case-studies/leading-new-ict/2020/se: 403 Client Error: Forbidden for url: https://e.huawei.com/en/case-studies/leading-new-ict/2020/selfnet-e-v
+ReAct+QR Baseline:  78%|███████▊  | 93/119 [3:07:04<1:24:03, 193.99s/it]ReAct+QR Baseline:  79%|███████▉  | 94/119 [3:07:05<56:44, 136.19s/it]  ReAct+QR Baseline:  80%|███████▉  | 95/119 [3:08:08<45:38, 114.10s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  81%|████████  | 96/119 [3:10:59<50:22, 131.43s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  82%|████████▏ | 97/119 [3:11:51<39:26, 107.55s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  82%|████████▏ | 98/119 [3:13:59<39:47, 113.71s/it]ReAct+QR Baseline:  83%|████████▎ | 99/119 [3:15:37<36:15, 108.79s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+[!] Qwen call error | call_id=1732 attempt=1/2 url=http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (891489 tokens) is longer than the model's context length (262144 tokens).", 'type': 'BadR
+[!] Qwen call error | call_id=1732 attempt=2/2 url=http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (891489 tokens) is longer than the model's context length (262144 tokens).", 'type': 'BadR
+[X] All retries exhausted for call_id=1732
+ReAct+QR Baseline:  84%|████████▍ | 100/119 [3:18:08<38:28, 121.50s/it]ReAct+QR Baseline:  85%|████████▍ | 101/119 [3:20:26<37:57, 126.52s/it][!] Qwen call error | call_id=1755 attempt=1/2 url=http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (1024290 tokens) is longer than the model's context length (262144 tokens).", 'type': 'Bad
+[!] Qwen call error | call_id=1755 attempt=2/2 url=http://pluto-prod-anon-neurips-meme-ur7vcm-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1 | Error code: 400 - {'object': 'error', 'message': "The input (1024290 tokens) is longer than the model's context length (262144 tokens).", 'type': 'Bad
+[X] All retries exhausted for call_id=1755
+ReAct+QR Baseline:  86%|████████▌ | 102/119 [3:21:39<31:14, 110.29s/it]ReAct+QR Baseline:  87%|████████▋ | 103/119 [3:24:05<32:16, 121.06s/it]ReAct+QR Baseline:  87%|████████▋ | 104/119 [3:24:22<22:26, 89.79s/it] [!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+
+[!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  88%|████████▊ | 105/119 [3:25:40<20:10, 86.50s/it]ReAct+QR Baseline:  89%|████████▉ | 106/119 [3:26:49<17:35, 81.16s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  90%|████████▉ | 107/119 [3:28:17<16:36, 83.04s/it]ReAct+QR Baseline:  91%|█████████ | 108/119 [3:30:26<17:46, 96.93s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  92%|█████████▏| 109/119 [3:32:10<16:29, 98.99s/it]ReAct+QR Baseline:  92%|█████████▏| 110/119 [3:32:28<11:13, 74.82s/it]ReAct+QR Baseline:  93%|█████████▎| 111/119 [3:34:09<11:02, 82.80s/it]ReAct+QR Baseline:  94%|█████████▍| 112/119 [3:34:37<07:43, 66.23s/it]ReAct+QR Baseline:  95%|█████████▍| 113/119 [3:35:01<05:21, 53.51s/it]ReAct+QR Baseline:  96%|█████████▌| 114/119 [3:36:35<05:28, 65.63s/it]ReAct+QR Baseline:  97%|█████████▋| 115/119 [3:36:40<03:10, 47.54s/it]ReAct+QR Baseline:  97%|█████████▋| 116/119 [3:37:41<02:35, 51.68s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  98%|█████████▊| 117/119 [3:38:55<01:56, 58.13s/it][!] Websearch error: HTTPConnectionPool(host='localhost', port=8002): Read timed out. (read timeout=30.0)
+ReAct+QR Baseline:  99%|█████████▉| 118/119 [3:39:54<00:58, 58.42s/it]ReAct+QR Baseline: 100%|██████████| 119/119 [3:42:00<00:00, 78.80s/it]ReAct+QR Baseline: 100%|██████████| 119/119 [3:42:00<00:00, 111.94s/it]
+
+======================================================================
+  REACT + QUERY REWRITING BASELINE COMPLETE
+======================================================================
+  Total Processed  : 119
+  Succeeded        : 119 (100.0%)
+  Failed           : 0
+  SEARCH_WEB calls : 861 (avg 7.2/sample)
+  QR calls         : 861 (avg 7.2/sample)
+  SCRAPE calls     : 189 (avg 1.6/sample)
+  Total Duration   : 13320.6s (avg 111.9s/sample)
+  Results saved to : outputs/react_qr_baseline_sales_task_119_samples/all_results.json
+

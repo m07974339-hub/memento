@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems)
+Why it works: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+## Declarative Knowledge
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Operational intent signals (permits, hiring) precede formal procurement announcements in capital-intensive sectors
+Domain: Industrial Procurement Intelligence
+Context: Digital and behavioral intent signals in prospecting
+
+Fact: Industrial buyers expect ROI modeling tools to be configurable within 5–15 minutes during initial engagement
+Domain: Industrial Sales Economics
+Context: Economic and ROI Analysis findings
+
+Fact: Construction material procurement involves complex decision committees with growing complexity over time
+Domain: B2B Construction Industry Buying Dynamics
+Context: Building materials procurement research findings
+
+Fact: In regulated industries, explicit procurement signals are often confidential or restricted to private portals, making industry trend inference the primary proxy for demand identification
+Domain: B2B Sales Intelligence / Public Signal Reliability
+Context: Observations from telecom operator research where tender activity is private and internal triggers aren't publicly documented
+
+Fact: Heavy industrial digital transformation necessitates OT/IT convergence to manage real-time operational technology alongside traditional business processes
+Domain: Manufacturing/Industrial Technology Architecture
+Context: Research on steel industry digital transformation requirements
+
+Fact: Regulatory compliance frameworks for critical infrastructure impose mandatory vendor standards on security, supply chain, and incident reporting that shape procurement
+Domain: Industrial Cybersecurity Compliance
+Context: German KRITIS regulations and their impact on vendor qualification
+
+Fact: B2B buying cycles typically span 3-9 months with multiple stakeholders involved; decision influence grows more concentrated than committee size suggests
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings on purchase timeline and stakeholder concentration

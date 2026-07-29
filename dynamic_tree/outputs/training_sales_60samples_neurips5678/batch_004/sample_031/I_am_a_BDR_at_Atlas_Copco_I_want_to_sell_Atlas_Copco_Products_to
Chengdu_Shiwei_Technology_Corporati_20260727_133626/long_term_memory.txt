@@ -1,0 +1,135 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems)
+Why it works: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+Strategy: Adopt a "Buying Group" methodology rather than "Single MQL" qualification for enterprise accounts
+When to use: High-consideration B2B prospecting where complex deals require multiple stakeholders
+Why it works: Research indicates modern buying committees consist of 9-10 stakeholders; treating engagement as a collective group rather than an individual lead prevents "account blindness" and aligns with how high-consideration purchases are actually made
+
+Strategy: Align outreach content and timing to specific buying stages (Awareness, Solution, Proof, Confidence)
+When to use: When engaging prospects who are actively researching solutions but haven't requested a sales call
+Why it works: ~70% of the buyer journey occurs before vendor contact; matching content types (e.g., whitepapers for Awareness, case studies for Proof) to the prospect's research stage significantly improves conversion rates over generic outreach
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Operational intent signals (permits, hiring) precede formal procurement announcements in capital-intensive sectors
+Domain: Industrial Procurement Intelligence
+Context: Digital and behavioral intent signals in prospecting
+
+Fact: Industrial buyers expect ROI modeling tools to be configurable within 5–15 minutes during initial engagement
+Domain: Industrial Sales Economics
+Context: Economic and ROI Analysis findings
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: 86% of B2B buyers are willing to pay more for a great customer experience
+Domain: B2B Sales / Value Perception
+Context: Merkle analysis of customer experience and buyer willingness to pay
+
+Fact: Modern high-consideration B2B purchases typically involve a "Buying Group" of 9 to 10 internal stakeholders working together
+Domain: B2B Buying Committee Dynamics / Europe Market Context
+Context: 2024 European B2B Buyer Experience Report and Buying Groups methodology analysis
+
+I have learned that when researching specific product models in industrial markets, the absence of exact public datasheets often indicates a naming convention confusion (e.g., suffix variations like "ES" vs "AS") or a custom regional variant, necessitating the identification of the closest standard proxy model to establish accurate technical specifications.
+
+I have learned that verifying the existence of a Chinese business entity requires cross-referencing multiple transliterations and character sets, as search failures often stem from homophones, translation errors, or the entity operating under a trade name distinct from its legal registration.
+
+I have learned that internal procurement data and organizational charts for private Chinese companies are rarely public, meaning the identification of specific decision-makers often requires relying on structural archetypes of the sector (e.g., GM for signing, Technical Director for evaluation) while using paid registries only to confirm the Legal Representative.
+
+I have learned that a company's public business scope listed in registries (e.g., monitoring systems) may contradict assumptions about their need for heavy industrial equipment (e.g., power generation), revealing that inferred needs based on regional pain points can be mismatched if the company's core operations are not manufacturing or heavy industry.
+
+I have learned that regional power grid vulnerabilities (such as hydro-dependence in Sichuan) create specific operational needs for high-fidelity power conditioning (UPS, clean power) rather than just basic backup, driving demand for specialized technical solutions beyond standard generator capabilities.
+
+I have learned that regulatory compliance (such as CCC Certification and specific emission standards like China IV/V) acts as an absolute legal prerequisite for equipment installation and warranty validity, often overriding technical preferences in procurement decisions.
+
+I have learned that the absence of public case studies or reference customer lists for multinational equipment in a specific region is frequently due to the proprietary nature of critical infrastructure deployments, where data resides in internal sales databases rather than public marketing materials.
+
+I have learned that capital equipment procurement timelines vary significantly by organizational type (SME vs. MNC vs. SOE), with State-Owned Enterprises introducing additional compliance layers that extend the approval cycle by weeks or months compared to private entities.
+
+I have learned that for inland or landlocked regions, logistics costs and lead times must be explicitly calculated into the total cost of ownership and delivery schedules, as imported equipment incurs significant routing delays and surcharges not present in coastal markets.
+
+I have learned that financial viability for backup power solutions is driven strictly by downtime risk mitigation rather than fuel arbitrage, meaning the value proposition must be quantified against the specific cost of outage per hour to justify the capital expenditure.
+
+I have learned that specific technical maintenance intervals (e.g., 500-hour first service vs. 100-hour break-in) are critical differentiators in the Chinese market, where adherence to genuine fluid and filtration kits is mandatory to maintain warranty claims due to fuel quality variations.
+
+I have learned that identifying the "correct" buyer requires distinguishing between the end-user (who needs the equipment) and the component manufacturer (who might need the equipment for their own production), as a company named similarly might be a supplier of enclosures rather than an end-user of generators.
+
+I have learned that regulatory fast-tracking and subsidies for green energy projects can serve as a strategic lever to accelerate internal approvals, whereas standard projects face rigorous Environmental Impact Assessments that delay deployment.
+
+I have learned that the "Buying Group" for complex industrial equipment often includes stakeholders with non-obvious titles (such as Plant Managers or Regional CFOs) who hold veto power, requiring outreach strategies that address technical, financial, and compliance criteria simultaneously.
+
+I have learned that operational constraints like space ventilation requirements and acoustic limits (noise levels) dictate the physical feasibility of equipment installation, making these technical details essential for qualifying a prospect's readiness before engaging in sales discussions.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+[no updates]
+
+## Declarative Cache Updates
+Strategy: Verifying prospect entity existence and current operational status before investing research effort
+Domain: Prospecting Research Foundation
+Context: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+Domain: Capital Equipment Lifecycle Management
+Context: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+Domain: B2B Buying Committee Dynamics
+Context: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals are unavailable
+Domain: Industrial Procurement Intelligence
+Context: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends
+
+Strategy: Distinguish end-user from component manufacturer in company classification
+Domain: Industrial Market Segmentation
+Context: A company named similarly might be a supplier of enclosures rather than an end-user of generators, requiring verification of actual equipment consumption patterns
+
+Strategy: Apply regulatory compliance verification as a prerequisite gate in procurement assessment
+Domain: Industrial Sales Economics
+Context: Standards like CCC Certification and emission certifications act as absolute legal prerequisites for equipment installation and warranty validity, often overriding technical preferences
+
+Strategy: Calculate total cost of ownership including regional logistics for inland markets
+Domain: Industrial Logistics and Pricing
+Context: Imported equipment to landlocked regions incurs significant routing delays and surcharges not present in coastal markets, affecting feasibility and budget decisions
+
+Strategy: Quantify value propositions against specific downtime risk costs rather than fuel savings
+Domain: Industrial Sales Economics
+Context: Financial viability for backup power solutions is driven strictly by downtime risk mitigation, requiring outage cost-per-hour calculations to justify capital expenditure

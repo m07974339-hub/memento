@@ -1,0 +1,153 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Prioritize quantified operational metrics alongside technical specifications
+When to use: When constructing research pipelines for sales strategies
+Why it works: Technical specs alone do not indicate market fit; pricing, implementation timelines, and ROI metrics are required to build credible financial cases
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: In highly specialized industrial niches, comparative technical benchmarks are frequently locked within tender documents
+Domain: Industrial Equipment / Procurement Intelligence
+Context: Researchers must infer capabilities from project outcomes rather than direct specification comparisons
+
+Fact: The transition from legacy fleets to new assets is often triggered by regulatory deadlines rather than equipment obsolescence
+Domain: Industrial Equipment / Procurement Timing
+Context: Organizations maintain equipment past useful life until regulatory compliance requires replacement
+
+Fact: Sustainability in logistics procurement is increasingly driven by the "Energy Guardian" value proposition
+Domain: Industrial Equipment / Value Proposition Design
+Context: Framing permanent thermal stability as a financial safeguard against performance degradation and rising energy costs
+
+Fact: The "Three-Layer" narrative framework is essential for positioning an integrated offering as a distinct alternative
+Domain: Enterprise Sales / Value Proposition Design
+Context: Countering the "tool-only" limitation by providing a single accountability model
+
+I have learned that when researching industrial technology providers, it is critical to distinguish between a company's core branded product lines and its role as a system integrator that may utilize third-party components, as the latter often lacks a unified, standalone commercial portfolio under specific model names.
+
+I have learned that specific alphanumeric prefixes (such as "Z" series) used by major manufacturers are often strictly reserved for one core category (like pneumatic equipment) and can lead to significant research errors if incorrectly assumed to apply to entirely different categories like energy storage.
+
+I have learned that in highly regulated or specialized industrial sectors, public documentation regarding specific vendor deployments often contains significant gaps or conflation between temporary pilot programs, research phase visits, and confirmed commercial operational deployments.
+
+I have learned that decision-making authority for subsidiary terminal operators is frequently centralized at the parent group's corporate headquarters rather than residing locally at the site, necessitating a shift in research focus toward parent company sustainability and procurement departments.
+
+I have learned that the absence of named vendors for specific infrastructure upgrades (like energy management systems) is a common data gap in public sector reporting, requiring researchers to look beyond press releases to identify confirmed technology owners and verify through direct stakeholder inquiry.
+
+I have learned that sustainability mandates in port and industrial terminals often function as continuous strategic pressures rather than discrete, urgent regulatory deadlines, meaning procurement cycles are driven by phased roadmaps rather than "drop-dead" compliance dates.
+
+I have learned that product specifications for industrial equipment found in public search results often conflate general industry claims with specific, quantified operational metrics, requiring researchers to explicitly seek out customer case studies or technical datasheets to validate performance data like fuel reduction or ROI.
+
+I have learned that the availability of verifiable technical documentation (such as comparison eBooks or reference sheets) can serve as a proxy for product maturity, and the lack of such specific documents for a claimed product line is a strong indicator that the product is either non-existent or not commercially available as described.
+
+I have learned that "mobile" or "off-grid" industrial power solutions have distinct limitations compared to permanent, fixed infrastructure, particularly regarding maritime safety certifications and scale, which must be verified before assuming a portable solution is viable for permanent port integration.
+
+I have learned that in private joint ventures, granular capital expenditure data and specific budget roadmaps are often absent from public records, requiring researchers to infer investment priorities from operational announcements and strategic partnerships rather than financial tables.
+
+I have learned that the primary pathway for entering specialized port infrastructure markets for power solution providers is often through rental-based service models (Rental-as-a-Service) for pilot projects, rather than direct CapEx sales of large-scale storage assets.
+
+I have learned that when a manufacturer's product portfolio is described in functional categories rather than static model codes, researchers must expect a custom configuration workflow driven by engineering analysis rather than a simple catalog selection process.
+
+I have learned that regional regulatory environments (like the EU ETS or local nuclear phase-outs) create a strategic context for technology adoption but do not necessarily equate to immediate, verified deployment timelines for specific equipment at individual sites.
+
+I have learned that verifying the existence of specific product model numbers is a critical step in research validation, as confusion between legacy models, internal part numbers, and non-existent commercial products is a frequent source of hallucinated data.
+
+I have learned that the distinction between a company's role as a component supplier versus a system integrator significantly impacts the availability of market data, as integrators often bundle third-party technologies that lack standalone public case studies.
+
+I have learned that in the port and logistics sector, research findings regarding energy solutions often conflate hydrogen storage projects (like green hydrogen plants) with battery storage systems, requiring explicit differentiation between these two distinct technology paths.
+
+I have learned that the absence of named customer success stories in a specific sector for a major vendor's product line suggests a market gap or that the vendor's actual presence in that sector is limited to non-core applications like lighting or temporary power.
+
+I have learned that corporate sustainability reporting for industrial equipment is often integrated into annual financial reports rather than presented as standalone technical sustainability documents, requiring researchers to cite the correct source for ESG data.
+
+I have learned that the "Energy Guardian" value proposition—framing energy stability as a financial safeguard against volatility and performance degradation—is a critical narrative framework for securing buy-in in logistics procurement.
+
+I have learned that identifying specific stakeholder hierarchies (Economic, Technical, Operational buyers) is more predictive of sales success than broad industry analysis, as each tier requires a tailored narrative regarding revenue, interoperability, or stability.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Validate model prefixes against core product categories
+When to use: When researching specific model numbers for cross-category applicability
+Why it works: Alphanumeric prefixes are often strictly reserved for specific core categories, preventing research errors from assuming compatibility across product lines like energy storage
+
+Strategy: Assess deployment maturity by distinguishing pilots from commercial operations
+When to use: When evaluating a vendor's proven track record in a specific sector
+Why it works: Public documentation frequently conflates temporary pilot programs or research visits with confirmed commercial operational deployments
+
+Strategy: Use technical documentation availability as a product maturity proxy
+When to use: When evaluating the commercial readiness of a claimed product line
+Why it works: Lack of specific technical documentation (comparison eBooks, reference sheets) is a strong indicator that the product is non-existent or not commercially available as described
+
+Strategy: Infer investment priorities from operational announcements when CapEx data is absent
+When to use: When researching capital expenditure roadmaps in private joint ventures
+Why to works: Granular financial data is often absent from public records in private entities, requiring inference from operational announcements and strategic partnerships
+
+Strategy: Verify stakeholder authority structure across subsidiary-parent boundaries
+When to use: When mapping decision-making influence for site-specific infrastructure projects
+Why it works: Decision-making authority for terminal operators is frequently centralized at the parent group's corporate headquarters rather than residing locally at the site
+
+## Declarative Cache Updates
+
+Fact: Decision-making authority for subsidiary terminal operators is frequently centralized at the parent group's corporate headquarters
+Domain: Logistics Sector / Organizational Structure
+Source context: Research findings on subsidiary vs. parent company procurement dynamics
+
+Fact: Sustainability mandates in port and industrial terminals function as continuous strategic pressures rather than discrete deadlines
+Domain: Port Infrastructure / Procurement Timing
+Source context: Analysis of procurement cycles driven by phased roadmaps versus compliance dates
+
+Fact: Mobile or off-grid industrial power solutions have distinct maritime safety limitations compared to permanent infrastructure
+Domain: Energy Solutions / Maritime Safety
+Source context: Validation of portable versus fixed power viability for port integration
+
+Fact: Regional regulatory environments create strategic context for technology adoption without guaranteeing immediate deployment timelines
+Domain: Regulatory Compliance / Industrial Sales
+Source context: Evaluation of regional regulatory impacts on equipment timing and verification
+
+Fact: Public research in the port sector frequently conflates hydrogen storage projects with battery storage systems
+Domain: Energy Infrastructure / Market Intelligence
+Source context: Clarification required between distinct technology paths in sector research

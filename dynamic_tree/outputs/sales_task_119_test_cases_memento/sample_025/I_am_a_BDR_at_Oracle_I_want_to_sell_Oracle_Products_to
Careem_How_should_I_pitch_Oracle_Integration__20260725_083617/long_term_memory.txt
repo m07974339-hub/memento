@@ -1,0 +1,139 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Vendor documentation and partner ecosystem content serve fundamentally different information purposes
+Domain: Solution Research / Technical Intelligence
+Context: Manufacturers focus on product capabilities and roadmap while partners disclose implementation realities, success patterns, and customer-facing operational details
+
+I have learned that effective enterprise research requires distinguishing between publicly verified technical facts and industry inferences, as assuming specific tool usage based on general sector norms can lead to flawed displacement strategies.
+
+I have learned that sales narratives in regulated markets must prioritize sovereign compliance and data residency requirements over pure cost or performance metrics, as regulatory deadlines often serve as the primary trigger for infrastructure evaluation rather than contract expiration.
+
+I have learned that a customer's legacy internal tooling often exists as a distinct "Shadow IT" layer separate from their core public-facing infrastructure, creating a specific opportunity for low-code platforms to modernize operational dashboards without disrupting mission-critical real-time systems.
+
+I have learned that organizational acquisitions frequently centralize vendor decision-making at the parent company level, requiring the sales strategy to adapt from selling to a subsidiary's operational needs to aligning with the global parent's standardized technology governance.
+
+I have learned that multi-cloud environments often involve a strategic separation of concerns where one provider handles transactional workloads and another handles analytics, implying that competitive displacement strategies should focus on specific high-value workloads rather than attempting to replace an entire cloud ecosystem.
+
+I have learned that modern enterprise infrastructure is increasingly driven by edge computing and hybrid connectivity requirements, creating gaps where cloud-first providers struggle to support on-premise or vehicle-based AI models compared to hybrid solutions.
+
+I have learned that executive background in high-scale gaming or consumer electronics often establishes strict latency tolerances, making performance reliability a more critical selection criterion than cost savings for decision-makers with those specific histories.
+
+I have learned that successful integration of legacy enterprise systems (like ERP back-ends) with modern customer-facing applications often requires middleware or integration clouds to bridge data silos, rather than relying on direct native connections.
+
+I have learned that in enterprise research, the absence of public negative feedback regarding a current provider's performance should be interpreted as a strategic success rather than a lack of pain points, shifting the sales approach from crisis management to proactive optimization.
+
+I have learned that "Sovereign Cloud" partnerships with local telecom entities provide a unique narrative advantage in specific regions by offering a "National Champion" status that global hyperscalers cannot structurally replicate, which is critical for handling sensitive biometric and financial data.
+
+I have learned that timing for enterprise procurement is often dictated by external regulatory enforcement dates and fines rather than internal budget cycles, creating a narrow, high-pressure window for engagement.
+
+I have learned that low-code application platforms are best positioned to replace operational "Shadow IT" and manual reporting processes rather than core business logic engines, requiring a clear architectural boundary to justify their implementation.
+
+I have learned that verifying the actual database footprint is a prerequisite for proposing low-code platforms that rely on specific database integrations, as assuming a legacy database presence without evidence can lead to strategic misalignment.
+
+I have learned that enterprise success metrics for cloud architecture are often defined by operational resilience indicators like Mean Time To Detect (MTTD) and innovation velocity, rather than purely by cost reduction percentages.
+
+I have learned that in highly regulated industries, the risk of non-compliance fines creates a "hard deadline" that forces infrastructure re-evaluation, serving as a more reliable trigger for opportunity identification than general digital transformation goals.
+
+I have learned that understanding the distinction between marketing partnerships and core infrastructure usage is critical, as community presence or minor engineering hires do not necessarily indicate a strategic relationship with a specific cloud provider.
+
+I have learned that enterprise sales champions for operational tools are often mid-level leaders who require concrete evidence of time-to-market acceleration to justify proposals to economic buyers focused on broader strategic goals.
+
+I have learned that the "Everything App" strategy creates unique architectural demands for real-time AI and cross-vertical integration, requiring infrastructure that can support both massive scale and localized regulatory compliance simultaneously.
+
+I have learned that public technical documentation often lacks granular details on specific service implementations, necessitating a research approach that validates specific service names against general architectural assumptions before building a technical value proposition.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Verify snippet depth before scraping entire pages
+When to use: When initial search results appear promising but require deeper verification
+Why it works: Search snippets frequently overpromise content depth; verifying substance prevents wasted effort on unusable pages that appear relevant but lack actionable data
+
+Strategy: Accept that core BDR prospecting workflows are typically proprietary information
+When to use: When first searching for specific sales methodologies or account research templates
+Why it works: Enterprise sales processes are rarely published publicly; expecting to find detailed workflows may lead to prolonged ineffective searches rather than pivoting to alternative approaches
+
+Strategy: Use query diversification when standard searches fail
+When to use: After 2+ unsuccessful searches on the same topic area
+Why it works: Different search terms (e.g., "template" vs. "methodology" vs. "framework") surface different content types and increase probability of finding usable source material
+
+Strategy: Distinguish between marketing content and operational artifacts
+When to use: When evaluating whether to scrape a result for procedural knowledge
+Why it works: Sales enablement content often describes methodologies at a high level without providing actual templates, checklists, or qualification frameworks that practitioners use
+
+## Declarative Cache Updates
+
+Fact: Core BDR prospecting workflows and account research templates are typically proprietary enterprise assets rather than publicly shared knowledge
+Domain: Enterprise Sales / Sales Intelligence
+Context: Detailed prospect research methodologies and qualification frameworks are internal sales assets that companies protect as competitive advantages rather than publishing publicly
+
+Fact: Enterprise sales intelligence content is predominantly marketing-facing rather than operationally actionable
+Domain: Enterprise Sales / Research Methodology
+Context: Search results on BDR methodologies often describe value propositions or success claims without providing the actual tools, templates, or workflows that practitioners use
+
+Fact: Sales qualification frameworks like MEDDIC are widely discussed but rarely provided in operational detail publicly
+Domain: Enterprise Sales / Qualification Methodology
+Context: While methodology names are common knowledge, the actual questions, scoring systems, and implementation details are typically internal to individual organizations or sold as part of paid enablement tools

@@ -1,0 +1,52 @@
+{
+  "customer_company": "Vaillant Group",
+  "seller_company": "DXC Technology",
+  "industry": "",
+  "products": [
+    "DXC Platform XTM, DXC virtual private cloud, Salesforce CRM"
+  ],
+  "story_url": "",
+  "published_date": "2025-04-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "DXC virtual private cloud solved the challenge of scalability and flexibility in IT infrastructure at Vaillant Group because of its cloud computing capabilities, enabling the migration of server infrastructure and providing platform-as-a-service for SAP systems.",
+      "DXC Platform XTM solved the inefficiency in workplace function provisioning at Vaillant Group because of its automation capabilities, improving the user experience and harmonizing processes for backend implementations.",
+      "Salesforce CRM solved the issue of fragmented data and limited access to customer and device information at Vaillant Group because of its integration with IoT data, enabling installers to view heating system and user information in one place.",
+      "DXC Technology services solved the challenge of IT operational burden at Vaillant Group because of its reliable management of 'run-the-business' tasks, freeing up internal teams to focus on 'change-the-business' projects."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "DXC virtual private cloud solved the challenge of scalability and flexibility in IT infrastructure at Vaillant Group because of its cloud computing capabilities, enabling the migration of server infrastructure and providing platform-as-a-service for SAP systems.",
+        "evidence": [
+          "Cloud computing provides the necessary flexibility and scalability.",
+          "The server infrastructure was migrated to the DXC virtual private cloud.",
+          "For all SAP systems, DXC provides platform as a service."
+        ]
+      },
+      {
+        "summary": "DXC Platform XTM solved the inefficiency in workplace function provisioning at Vaillant Group because of its automation capabilities, improving the user experience and harmonizing processes for backend implementations.",
+        "evidence": [
+          "Improving the user experience was also a reason to have Vaillant Group\u2019s digital workplaces managed by DXC.",
+          "With the help of Platform X, the provision of workplace functions can be automated.",
+          "This uniform platform for infrastructure and application support lays the foundation for further projects at Vaillant Group."
+        ]
+      },
+      {
+        "summary": "Salesforce CRM solved the issue of fragmented data and limited access to customer and device information at Vaillant Group because of its integration with IoT data, enabling installers to view heating system and user information in one place.",
+        "evidence": [
+          "In the cloud, customer data from the CRM system can be combined with information from end devices.",
+          "Installers thus have all relevant information available at a glance \u2014 the data of heating systems as well as associated user information."
+        ]
+      },
+      {
+        "summary": "DXC Technology services solved the challenge of IT operational burden at Vaillant Group because of its reliable management of 'run-the-business' tasks, freeing up internal teams to focus on 'change-the-business' projects.",
+        "evidence": [
+          "To have the freedom to do that, a service provider has to take the run-the-business part off our hands.",
+          "DXC does this very reliably, which is why Vaillant Group has relied on its services for many years."
+        ]
+      }
+    ]
+  }
+}

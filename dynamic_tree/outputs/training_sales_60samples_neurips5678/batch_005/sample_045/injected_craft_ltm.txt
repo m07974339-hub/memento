@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Interpret absence of public case studies as likely NDA governance rather than absence of contract success
+When to use: Prospecting large enterprise clients in highly regulated sectors where public disclosures are restricted
+Why it works: Competitive sectors intentionally obscure vendor stacks to protect intellectual property; lack of public info is a feature of the market, not a lack of capability
+
+Strategy: Require client-tied ROI data rather than portfolio averages before asserting value in value propositions
+When to use: Drafting pitch decks or outreach where specific cost-saving or speed claims are central to the argument
+Why it works: Generic metrics are often internal assertions that lack external validation, reducing credibility with skeptical enterprise buyers
+
+Strategy: Treat absence of public data as potential strategic communication rather than data gap to be assumed
+When to use: When researching prospect sustainability claims, facility performance, or retrofit history
+Why it works: Companies may deliberately avoid publishing detailed facility performance data; inferring problems from absence can lead to inaccurate value propositions
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: In data-sensitive markets, regulatory sovereignty laws often dictate technology architecture choices more than vendor technical capability
+Domain: Enterprise Technology Procurement Strategy
+Context: Analysis of vendor claims and regulatory constraints in international tech landscapes
+
+Fact: Enterprise technology projects in the public sector typically involve formal buying groups of 9-10 stakeholders including legal, security, and financial roles
+Domain: B2B Buying Committee Dynamics / Public Sector
+Context: Existing declarative knowledge regarding complex public sector transactions and European Buyer Experience reports
+
+Fact: Regulatory constraints (e.g., GDPR, EU AI Act) create mandatory architectural requirements for "Human-in-the-Loop" mechanisms in public sector automation
+Domain: Regulatory Compliance and System Architecture
+Context: Existing declarative knowledge regarding legal mandates for high-risk AI systems in government
+
+Fact: Core friction points in public sector legacy modernization often stem from data interoperability and normalization rather than simple software outdatedness
+Domain: Enterprise System Modernization Challenges
+Context: Analysis of legacy infrastructure patterns in regulated sectors and tax administration workflows
+
+Fact: Authority in federal or decentralized government systems is often strictly segregated by jurisdiction and tax type, requiring vendors to navigate distinct legal entities
+Domain: Government Organizational Structure & Procurement
+Context: Existing declarative knowledge regarding fragmented tax administration structures in jurisdictions like Belgium
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context

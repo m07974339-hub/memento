@@ -1,0 +1,229 @@
+{
+  "sample_idx": 23,
+  "seller": "Acteon",
+  "customer": "PTSC Offshore Services JSC & Promor",
+  "products": [
+    "Mooring installation"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2020-08-01",
+  "end_date": "2020-08-01",
+  "status": "success",
+  "answer": "[\n\"PTSC Offshore Services JSC (PVD Offshore) currently manages the critical O&M for FSO PTSC Bien Dong 01 and the decommissioning of FSO Queensway; Acteon's GBS and InterMoor units offer a unique advantage by combining onshore preset mooring stack-ups with suction pile installation to drastically reduce offshore downtime for your recurring maintenance and asset life-extension projects, ensuring safety compliance during Vietnam's volatile typhoon season.\",\n\"Unlike competitors who rely on fragmented subsea contractors for each project phase, Acteon provides a single-integrated 'Turnkey' mooring solution (Design via InterMoor, Installation via GBS, and Intervention via Sonsub) that eliminates interface risks and coordination delays, a critical benefit for PTSC's complex deep-water SURF projects where schedule certainty is paramount.\",\n\"Acteon's specialized Suction Embedded Plate Anchors (SEPLA) are engineered specifically for the soft clay seabeds prevalent in the Cuu Long Basin, offering a faster, quieter, and more cost-effective installation alternative to driven piles, which directly addresses PTSC's need to minimize environmental impact and regulatory friction in Vietnam's sensitive offshore zones.\",\n\"While PTSC excels in onshore fabrication and inspection, Acteon provides the essential deep-water vessel fleet (DP3 AHTS and DSCV) and 2,800m+ depth capability that PTSC lacks, enabling the execution of heavy-lift mooring installations and complex stack-ups for future FSO/FPSO deployments without the need for you to mobilize third-party vessels.\",\n\"For the critical decommissioning phase of legacy assets like FSO Queensway and O&M of Bien Dong 01, Acteon's Sonsub division offers specialized ROV-based grapple and chaser systems to safely retrieve and handle aging mooring chains, mitigating the high operational risk of equipment failure that can plague standard cutting operations in Vietnam's congested deep-water fields.\"\n]",
+  "critique": {
+    "is_correct": null,
+    "is_sufficient": null,
+    "explanation": "Forced final synthesis after max_steps using accumulated observations."
+  },
+  "error": null,
+  "duration_seconds": 6149.180571,
+  "injected_sizes": {
+    "craft": 5884,
+    "domain": 755,
+    "craft_sparse": false,
+    "web_rules": 1095,
+    "decomp_rules": 581
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 5843.338635,
+    "total_llm_calls": 295,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 199,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 39,
+      "answer_synthesis": 0,
+      "critique": 20,
+      "scratchpad_update": 10,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 11,
+      "memory": 8,
+      "child_qa": 3
+    },
+    "memory_searches": {
+      "total": 11,
+      "useful_hits": 8,
+      "memory_to_web_attribution": 8
+    },
+    "num_search_queries": 155,
+    "num_urls_scraped_total": 17,
+    "google_result_urls": {
+      "total_seen": 428,
+      "unique_normalized": 307,
+      "repeated_normalized": 121
+    },
+    "scraped_urls": {
+      "total_visited": 14,
+      "unique_normalized": 12,
+      "repeated_normalized": 2
+    },
+    "questions_answered": {
+      "total": 21,
+      "from_scratchpad": 0,
+      "from_child_context": 3,
+      "using_web_search": 21
+    },
+    "avg_agent_steps_per_question": 8.1,
+    "questions_with_metadata": 21,
+    "scratchpad_chars": 41999,
+    "breadth": 16,
+    "tree_nodes": 20,
+    "reflection_actions": 13
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 39,
+      "critique": 20,
+      "scratchpad_update": 10,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 199,
+      "memory_recall": 11,
+      "citation_posthoc": 6,
+      "reflection": 2,
+      "long_term_extraction": 1,
+      "exploration": 5,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 295,
+    "total_search_queries": 155,
+    "total_urls_scraped": 17
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What is the correct legal entity, corporate structure, and offshore operations portfolio of Promor in the context of Vietnamese offshore services?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific Acteon subsidiary brands or product lines provide mooring installation services in the Vietnam and Asia-Pacific region?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific offshore mooring installation projects currently in progress or awarded to PTSC Offshore Services JSC in Vietnam?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What Vietnamese maritime regulatory authority governs offshore mooring installation requirements and what certifications are mandatory for foreign vendors?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What executive-level decision-makers and procurement committees at PTSC Offshore Services JSC are responsible for offshore mooring equipment purchases?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What competitors or incumbent service providers currently hold mooring installation contracts with PTSC Offshore Services JSC and Promor?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What is the current operational status, existing fleet, and project portfolio of PTSC Offshore Services JSC?",
+      "sub_questions": [
+        "What specific vessel types and capabilities does PTSC Offshore Services JSC (PVD Offshore) fleet include for mooring installation and subsea services?",
+        "What maintenance and repair contracts has PTSC Offshore Services JSC fulfilled in the last 24 months related to offshore mooring systems?"
+      ]
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What are the core capabilities, specifications, and value propositions of Acteon's mooring installation products and services?",
+      "sub_questions": [
+        "What specific Acteon subsidiary brands (e.g., GBS, Sonsub, etc.) provide offshore mooring installation services and what are their technical capabilities?",
+        "What are the specific Acteon mooring installation product specifications and service offerings relevant to FPSO/FSO operations in Southeast Asia?"
+      ]
+    },
+    {
+      "action": "add",
+      "question": "What is the correct corporate identity, legal status, and operational scope of any company named 'Promor' operating in the Vietnamese offshore services or maritime industry?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific mooring installation capability gaps or service needs does PTSC Offshore Services JSC (PVD Offshore) face given they do not own mooring vessel fleets?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are Acteon/InterMoor's documented competitive advantages and differentiators against incumbent mooring service providers in the Vietnam and Southeast Asia region?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the key market trends and projected growth drivers for offshore mooring installation services in Vietnam's oil and gas sector over the next 3-5 years?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific regulatory changes, compliance requirements, or infrastructure initiatives in Vietnam are driving increased demand for offshore mooring installation services?",
+      "parent": "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    }
+  ],
+  "new_learnings": "I have learned that when researching procurement intent in regulated or state-owned industries, one must distinguish between the operational arm performing the work and the commercial arm handling procurement, as these are often legally distinct entities with separate decision-making hierarchies that require different targeting strategies.\n\nI have learned that in offshore and maritime sectors, a company's operational identity (e.g., whether they are an asset owner, a prime contractor, or an onshore service enabler) fundamentally dictates their business model, forcing them to rely on complex subcontractor networks rather than owning the physical assets required for heavy installation.\n\nI have learned that regulatory constraints and environmental conditions, such as mandatory typhoon suspensions or fragmented port logistics, can be leveraged as the primary justification for premium service methodologies like onshore pre-assembly, as these methods directly solve high-cost downtime risks that general efficiency improvements cannot address.\n\nI have learned that in complex industrial acquisitions, brand legacies often persist in search results due to acquired intellectual property or historical operations, requiring researchers to verify current corporate structures against recent M&A activity to avoid conflating legacy capabilities with current service offerings.\n\nI have learned that in markets with high local content requirements but limited technical infrastructure, the prevailing business model shifts from direct competition to Joint Ventures between international specialists and local energy giants, creating a specific dependency on foreign technology transfer and local logistical navigation.\n\nI have learned that the \"Preset Installation\" or onshore pre-assembly strategy serves as a critical differentiator in volatile regions not merely for efficiency, but as a mandatory risk mitigation tactic against regulatory weather windows and supply chain fragmentation, directly impacting project schedule certainty.\n\nI have learned that in capital-intensive offshore sectors, the lack of public contract data or tender announcements does not indicate a lack of activity; rather, it often signals internal group-level execution or O&M contracts that are managed under broader parent company engineering umbrellas rather than as standalone public awards.\n\nI have learned that identifying the correct procurement authority in state-owned enterprises requires mapping functional roles (Technical, Operational, Financial, Strategic) rather than relying on standard job titles, as capital equipment approval flows through a multi-layered hierarchy where specific functional experts validate specifications before financial sign-off.\n\nI have learned that market trajectory shifts, such as the transition from Oil & Gas to Floating Offshore Wind, can render traditional asset ownership models obsolete for local contractors who lack the deep-water capabilities, forcing them to pivot toward technical support, logistics, and regulatory interface management roles.\n\nI have learned that when an entity name yields zero public results or conflicting industry associations, the most likely explanations are either a complete non-existence as a target, a simple orthographic error (misspelling), or a niche subcontractor operating under a different legal name that requires verification through local government registries rather than public search engines.\n\nI have learned that a successful value proposition for a contractor lacking heavy assets must explicitly position the vendor as a \"turnkey\" solution that integrates design, fabrication, and installation to eliminate the coordination risks and interface delays inherent in managing multiple fragmented local subcontractors.\n\nI have learned that in soft clay seabeds typical of Southeast Asian geology, specialized anchor technologies (such as suction piles) offer significant competitive advantages over traditional driven piles by avoiding regulatory friction, environmental impact, and the high costs of noise generation, making them a preferred solution for operators seeking compliance and speed.\n\nI have learned that when an entity is identified as an \"onshore-only\" enabler in the offshore sector, their primary competitive gaps involve the inability to guarantee vessel availability during critical windows and the lack of in-house technical authority to execute heavy-lift operations independently, which necessitates a business model based on third-party vessel chartering and engineering supervision.\n\nI have learned that the \"Preset Installation\" methodology serves as a strategic countermeasure to the specific regulatory constraints of the Bien Dong Terminal, where weather windows are strictly limited, making onshore pre-assembly not just a preference but a commercial necessity for schedule adherence in the region.\n\nI have learned that in the Floating Offshore Wind sector, the lack of domestic deep-water installation vessels forces a market structure reliant on international technology providers, creating a significant opportunity for vendors who can offer \"deep-water depth capability\" as a primary differentiator against local contractors who are structurally limited to shallow-water or onshore support roles.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\nStrategy: Adapt search terminology from generic/academic to industry-specific function labels when initial searches yield no results.\nWhen to use: In highly specialized sectors (capital equipment, offshore, heavy industrial) where standard \"methodology\" or \"research\" terms return noisy or irrelevant academic results.\nWhy it works: Step 1 failed with generic \"capital equipment sales research methodology\" queries, while Step 2 succeeded by pivoting to industry-standard nomenclature (\"procurement intelligence,\" \"vendor research\"), aligning with the actual language used by professionals and software providers in the niche.\n\n## Declarative Cache Updates\nFact: Major offshore project pipelines are tracked and budgeted in five-year EPC (Engineering, Procurement, Construction) forecast cycles, distinct from immediate operational procurement.\nDomain: Offshore Oil & Gas Market Intelligence\nSource context: PlatformLogix market intelligence data showing a projected $110 billion FPS EPC contract value and 68+ contracts awarded within the 2026\u20132030 five-year horizon.",
+  "question_tree": {
+    "I am a BDR at Acteon. I want to sell Acteon Products to\nPTSC Offshore Services JSC & Promor. How should I pitch Mooring installation to PTSC Offshore Services JSC & Promor?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to PTSC Offshore Services JSC & Promor or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What are the core capabilities, specifications, and value propositions of Acteon's mooring installation products and services?",
+      "What is the current operational status, existing fleet, and project portfolio of PTSC Offshore Services JSC?",
+      "What is the current operational status, existing fleet, and project portfolio of Promor?",
+      "What operational pain points, regulatory requirements, or infrastructure challenges are relevant to offshore mooring services in Vietnam and the Asia-Pacific region?",
+      "What buying intent signals, operational expansion indicators, or procurement trends can be identified for PTSC Offshore Services JSC and Promor related to mooring installation?",
+      "What is the correct legal entity, corporate structure, and offshore operations portfolio of Promor in the context of Vietnamese offshore services?",
+      "What specific Acteon subsidiary brands or product lines provide mooring installation services in the Vietnam and Asia-Pacific region?",
+      "What are the specific offshore mooring installation projects currently in progress or awarded to PTSC Offshore Services JSC in Vietnam?",
+      "What Vietnamese maritime regulatory authority governs offshore mooring installation requirements and what certifications are mandatory for foreign vendors?",
+      "What executive-level decision-makers and procurement committees at PTSC Offshore Services JSC are responsible for offshore mooring equipment purchases?",
+      "What competitors or incumbent service providers currently hold mooring installation contracts with PTSC Offshore Services JSC and Promor?",
+      "What is the correct corporate identity, legal status, and operational scope of any company named 'Promor' operating in the Vietnamese offshore services or maritime industry?",
+      "What specific mooring installation capability gaps or service needs does PTSC Offshore Services JSC (PVD Offshore) face given they do not own mooring vessel fleets?",
+      "What are Acteon/InterMoor's documented competitive advantages and differentiators against incumbent mooring service providers in the Vietnam and Southeast Asia region?",
+      "What are the key market trends and projected growth drivers for offshore mooring installation services in Vietnam's oil and gas sector over the next 3-5 years?",
+      "What specific regulatory changes, compliance requirements, or infrastructure initiatives in Vietnam are driving increased demand for offshore mooring installation services?"
+    ],
+    "What is the current operational status, existing fleet, and project portfolio of PTSC Offshore Services JSC?": [
+      "What specific vessel types and capabilities does PTSC Offshore Services JSC (PVD Offshore) fleet include for mooring installation and subsea services?",
+      "What maintenance and repair contracts has PTSC Offshore Services JSC fulfilled in the last 24 months related to offshore mooring systems?"
+    ],
+    "What are the core capabilities, specifications, and value propositions of Acteon's mooring installation products and services?": [
+      "What specific Acteon subsidiary brands (e.g., GBS, Sonsub, etc.) provide offshore mooring installation services and what are their technical capabilities?",
+      "What are the specific Acteon mooring installation product specifications and service offerings relevant to FPSO/FSO operations in Southeast Asia?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [
+      "Acteon"
+    ],
+    "product_information": {
+      "Mooring installation": []
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/training_sales_60samples_neurips5678/batch_003/sample_023/I_am_a_BDR_at_Acteon_I_want_to_sell_Acteon_Products_to\nPTSC_Offshore_Services_JSC__Promor_How_should_20260727_114925",
+  "failure_nodes": [
+    {
+      "question": "What competitors or incumbent service providers currently hold mooring installation contracts with PTSC Offshore Services JSC and Promor?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive search and analysis provided, **there is no publicly disclosed or verifiable information identifying the specific incumbent service providers or contract winners for mooring"
+    },
+    {
+      "question": "What specific mooring installation capability gaps or service needs does PTSC Offshore Services JSC (PVD Offshore) face given they do not own mooring vessel fleets?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the extensive search results provided, **there is no direct public documentation specifying the exact mooring installation capability gaps or specific service needs of ptsc offshore services "
+    },
+    {
+      "question": "What is the current operational status, existing fleet, and project portfolio of PTSC Offshore Services JSC?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive research and previous findings regarding **ptsc offshore services jsc** (often operating its offshore arm as **pvd offshore**), here is the detailed status of their current "
+    }
+  ]
+}

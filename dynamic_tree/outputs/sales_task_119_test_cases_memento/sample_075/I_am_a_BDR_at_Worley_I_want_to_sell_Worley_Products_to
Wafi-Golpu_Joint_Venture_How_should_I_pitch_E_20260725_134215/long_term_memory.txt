@@ -1,0 +1,115 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+Strategy: Distinguish between manufacturer direct content and partner ecosystem content
+When to use: When researching vendor partnerships, channel capabilities, or deployment intelligence
+Why it works: Manufacturer content focuses on product marketing while partner content focuses on implementation realities
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Formal historical relationships provide a stronger trust anchor than recent marketing claims
+Domain: Enterprise Sales / Competitive Positioning
+Context: Long-standing partnerships, joint ventures, or previous operational agreements demonstrate an established track record of navigating specific regulatory and operational contexts
+
+I have learned that ownership transitions and M&A activities often trigger immediate portfolio re-evaluations and strategic pauses in project execution, acting as a stronger inhibitor to tendering than internal engineering readiness or technical capability.
+
+I have learned that in complex joint ventures with multiple parent entities, the ultimate "Economic Buyer" often operates on a consensus model requiring unanimous approval, which can introduce structural bottlenecks that delay decision-making until internal governance is stabilized.
+
+I have learned that in high-stakes infrastructure projects, external factors such as community resistance, landowner disputes, and regulatory approvals frequently act as primary preconditions for execution, often delaying technical decisions and vendor selection by years regardless of engineering progress.
+
+I have learned that public data regarding major capital projects often lacks specific vendor or technology details because final selections are kept strictly confidential until a Final Investment Decision (FID) is reached, and early-stage references are often limited to general feasibility studies rather than committed contracts.
+
+I have learned that successful value propositions for enterprise software must shift from generic feature descriptions to framing specific technical capabilities as direct mitigations for the customer's highest-level non-technical risks, such as regulatory stagnation, social license acquisition, or ESG compliance.
+
+I have learned that when researching technology stacks, it is critical to distinguish between the software manufacturer and the implementation partner, as the partner's proprietary workflows and delivery frameworks often constitute the actual value add rather than the underlying software suite itself.
+
+I have learned that in mature industrial sectors, specific technical implementations often rely on industry-standard suites rather than unique proprietary tools, meaning the differentiator lies in the integration methodology, data architecture (e.g., "single source of truth"), and domain-specific application of those standard tools.
+
+I have learned that project timelines in regulated or resource-intensive industries are often contingent on external macro-obstacles (legal, political, or social) rather than internal project execution metrics, making the identification of these structural triggers more valuable for forecasting than monitoring engineering milestones.
+
+I have learned that distinct brand confusion often arises when multiple projects exist within the same geographic region or sector, requiring researchers to explicitly verify the specific asset, partner, and ownership structure before attributing technical challenges or partner relationships to a specific target.
+
+I have learned that the strategic value of pre-construction digital tools (like digital twins or BIM) is often articulated as a mechanism to "lock in cost certainty and design integrity" before the final investment decision, thereby transforming the pre-FID stall period into an opportunity for risk mitigation rather than a delay.
+
+I have learned that in remote or developing region projects, the "localized execution model" serves as a critical trust anchor, where prior experience with similar infrastructure deficits, security risks, and localization mandates is a stronger sales lever than general global technical expertise.
+
+I have learned that research into vendor capabilities must account for the commercial sensitivity of specific configurations, as the exact module mix, custom scripts, and data schemas are often embedded in private Statements of Work rather than public marketing materials, limiting the ability to verify granular technical differentiators.
+
+I have learned that stakeholder mapping in complex infrastructure projects must prioritize the "veto power" held by non-financial stakeholders (such as government authorities or resource owner groups) over the formal voting structure of the joint venture partners, as these external entities can halt execution regardless of internal consensus.
+
+I have learned that the distinction between "manufacturer content" and "partner ecosystem content" is essential for accurate research, as the former highlights product marketing capabilities while the latter reveals the practical realities of implementation, integration, and operational workflows.
+
+I have learned that in the absence of public performance metrics, successful project research relies on identifying the structural causes of delays (e.g., legal disputes, policy shifts) versus internal execution failures to accurately assess the health and trajectory of a venture.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Prioritize industry-specific trade publications and tender portals over general B2B sales methodology sites
+When to use: When researching procurement intelligence, project pipelines, or technical specifications in capital-intensive sectors (e.g., mining, energy, infrastructure)
+Why it works: General B2B search results often return marketing content rather than technical or operational intelligence; domain-specific sources contain the actual decision criteria and vendor data required for accurate prospecting.
+
+Strategy: Adjust query specificity based on domain indexing reality by shifting to practitioner-focused terminology
+When to use: When initial targeted searches return no results in niche technical fields
+Why it works: Specific product or process terms may not be indexed in general search engines; broadening to "practitioner methodology" or "industry research" retrieves trade content that documents the actual workflow without being blocked by proprietary naming.
+
+## Declarative Cache Updates
+
+Fact: Capital-intensive sector procurement intelligence is primarily housed in trade-specific portals and tender platforms rather than general search indexes
+Domain: Industrial Research / B2B Intelligence
+Source context: Derived from failed general searches requiring pivot to mining/industry trade publications to find actionable EPCM data.

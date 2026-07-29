@@ -1,0 +1,221 @@
+{
+  "sample_idx": 47,
+  "seller": "Salesforce",
+  "customer": "Snapology of Lehi",
+  "products": [
+    "Salesforce Starter"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2022-11-26",
+  "end_date": "2022-11-26",
+  "status": "success",
+  "answer": "[\n    \"Snapology of Lehi operates as a high-mobility franchise delivering kits across multiple community centers and schools, and Salesforce Starter's unified Contact Management eliminates the risk of lost student data by centralizing parent records and class rosters in a single 360-degree view accessible to all staff.\",\n    \"With a business model reliant on recurring camp and after-school fees, Salesforce Starter's built-in Sales Flows and Lead Routing automate the enrollment process to instantly convert inquiries into active students, ensuring no lead falls through the cracks during high-volume registration periods.\",\n    \"Salesforce Starter's AI-driven email and contact synchronization automatically logs all parent interactions and class updates into a single timeline, solving the communication gap where franchise owners currently struggle to track progress across scattered text messages and personal emails.\",\n    \"For a franchise facing seasonal revenue volatility, Salesforce Starter's basic Opportunity Management provides immediate visibility into the enrollment pipeline, allowing owners to forecast cash flow and identify at-risk programs before the next season begins.\",\n    \"As a locally owned franchise with limited IT staff, Salesforce Starter's low-code automation features enable owners to build custom workflows for attendance tracking and billing reminders without requiring expensive developers or complex integrations.\"\n]",
+  "critique": {
+    "is_correct": true,
+    "is_sufficient": true,
+    "explanation": "The answer provides 5 pitch points in the requested JSON array format, each containing a value proposition connected to Salesforce Starter features and Snapology of Lehi's business characteristics. The pitch points cover distinct areas (data management, enrollment automation, communication tracking, pipeline visibility, and low-code automation) without repetition. While the AI-driven feature claim may be slightly optimistic for Starter tier, the overall content is factually reasonable and logically structured to address customer pain points as required."
+  },
+  "error": null,
+  "duration_seconds": 4954.997264,
+  "injected_sizes": {
+    "craft": 5988,
+    "domain": 6347,
+    "craft_sparse": false,
+    "web_rules": 1741,
+    "decomp_rules": 581
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 4715.204182,
+    "total_llm_calls": 309,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 198,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 51,
+      "answer_synthesis": 0,
+      "critique": 28,
+      "scratchpad_update": 10,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 5,
+      "memory": 2,
+      "child_qa": 4
+    },
+    "memory_searches": {
+      "total": 2,
+      "useful_hits": 2,
+      "memory_to_web_attribution": 2
+    },
+    "num_search_queries": 140,
+    "num_urls_scraped_total": 32,
+    "google_result_urls": {
+      "total_seen": 703,
+      "unique_normalized": 529,
+      "repeated_normalized": 174
+    },
+    "scraped_urls": {
+      "total_visited": 32,
+      "unique_normalized": 26,
+      "repeated_normalized": 6
+    },
+    "questions_answered": {
+      "total": 23,
+      "from_scratchpad": 0,
+      "from_child_context": 4,
+      "using_web_search": 22
+    },
+    "avg_agent_steps_per_question": 6.91,
+    "questions_with_metadata": 23,
+    "scratchpad_chars": 37269,
+    "breadth": 15,
+    "tree_nodes": 22,
+    "reflection_actions": 13
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 51,
+      "critique": 28,
+      "scratchpad_update": 10,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 198,
+      "citation_posthoc": 11,
+      "reflection": 2,
+      "memory_recall": 2,
+      "long_term_extraction": 1,
+      "exploration": 4,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 309,
+    "total_search_queries": 140,
+    "total_urls_scraped": 32
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What is the exact Salesforce product naming convention and feature differentiation between Salesforce Starter, Salesforce Essentials, and entry-level offerings for small businesses in 2024?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific financial pressures, operational challenges, and growth goals do independent Snapology franchise owners typically face based on franchise disclosure documents and owner interviews?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What CRM or customer management technology solutions are commonly used by educational service franchises and after-school STEM programs in the Utah/Salt Lake City region?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the typical technology budgets and procurement patterns for education franchises with 1-5 locations operating in the $200,000-$500,000 annual revenue range?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What regional factors and competitive conditions specifically affect STEM education franchises operating in the Lehi Utah market?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What specific operational pain points and technology gaps are characteristic of the industry sector in which Snapology of Lehi operates?",
+      "sub_questions": [
+        "What specific operational pain points are documented for LEGO-based educational franchise owners in recruiting parents, managing class registrations, and tracking student progress?",
+        "What customer management and scheduling technology needs are most common among after-school education franchises with 3-10 weekly classes?",
+        "What is the typical technology stack maturity level for education franchises that have been operating for 3+ years versus new franchise launches?"
+      ]
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "How do the specific capabilities of Salesforce Starter address the operational pain points identified for the business model of Snapology of Lehi?",
+      "sub_questions": [
+        "What specific Salesforce Starter features directly support customer management, class scheduling, and parent communication for education service businesses?",
+        "What ROI metrics and case studies exist for Salesforce Essentials/Starter implementations in education or franchise operations?",
+        "What implementation complexity and onboarding time can a solo franchise owner reasonably expect when adopting Salesforce Starter?"
+      ]
+    },
+    {
+      "action": "add",
+      "question": "What specific CRM and scheduling software solutions are actively marketed to and used by Snapology or similar LEGO-based education franchises across the United States?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the typical technology adoption timelines and budget ranges for new Snapology franchise owners during their first 12 months of operation?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific parent-facing pain points in student progress tracking and class communications are documented in Snapology franchisee forums or reviews?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What Salesforce Starter AI and automation features are specifically marketed to small businesses in the education or childcare service industry?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the common integration requirements that Snapology or similar franchise owners have between their CRM, payment processor, and website booking systems?",
+      "parent": "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "Who holds procurement authority and functional decision-making power for technology investments within the Snapology of Lehi organization?",
+      "sub_questions": [
+        "What are the corporate approval requirements for Snapology franchisees to purchase technology tools above $500 per month?"
+      ]
+    }
+  ],
+  "new_learnings": "I have learned that when researching private franchise units, the distinction between mandatory corporate-mandated systems and autonomous local \"ancillary\" tool purchasing is a critical governance factor that dictates the scope of any proposed solution.\n\nI have learned that \"hybrid\" business models combining on-site and mobile delivery create unique operational friction points regarding asset tracking and logistics that generic CRM solutions often fail to address without significant customization.\n\nI have learned that in early-stage business phases (under three years), technology adoption typically follows a pattern of \"Validation & Foundation\" relying on fragmented, low-cost SaaS tools, whereas mature businesses shift toward \"Evolution & Scale\" seeking integrated ecosystems with predictive analytics.\n\nI have learned that industry-standard competitive landscapes in tech-saturated regions often include high-quality low-cost or free alternatives (such as public charter schools with STEM focus) that reframe the value proposition from \"access to technology\" to \"differentiation in curriculum or convenience.\"\n\nI have learned that entry-level CRM tiers often lack native functionality for complex, recurring scheduling and parent portals, forcing organizations to rely on a hybrid architecture of core CRM plus third-party add-ons to cover operational gaps.\n\nI have learned that revenue models in youth enrichment franchises are heavily impacted by seasonality and fixed cost floors (such as mandatory minimum royalties), creating specific cash flow vulnerabilities that standard forecasting tools in low-tier software cannot effectively manage.\n\nI have learned that the absence of public negative reviews or case studies regarding specific operational pain points does not confirm a lack of friction, but rather suggests that systemic issues are managed internally or are inferred from broader industry trends rather than explicit public complaints.\n\nI have learned that small franchise operations often face a \"dual-model complexity\" where the choice between a mobile model (low overhead, logistical friction) and a storefront model (high overhead, programming freedom) dictates entirely different technology requirements and staffing strategies.\n\nI have learned that the value proposition of entry-level software must be carefully scoped to distinguish between basic automation (like email syncing) and advanced predictive capabilities (like enrollment forecasting), as the latter is often reserved for significantly higher-tier enterprise solutions.\n\nI have learned that procurement authority in franchise models is frequently decentralized for local operational tools, with spending thresholds often defined by self-regulated budget percentages of revenue rather than rigid corporate approval workflows.\n\nI have learned that technology stack maturity in the education sector often requires an \"API-first\" architecture that unifies booking, payment processing, and CRM data, as disconnected systems create data silos that prevent effective retention and win-back campaigns.\n\nI have learned that the \"AI value\" of entry-level products is often limited to contact management and basic workflows, while industry-specific predictive modeling requires specialized cloud platforms that go beyond standard small business editions.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\nStrategy: Evaluate search result domain authority and content type (e.g., social forums vs. specialized platforms) to determine data reliability before incorporating findings into research\nWhen to use: When conducting initial web searches for B2B prospect intelligence where general search engines may return community discussions rather than verified industry data\nWhy it works: Lower-quality sources like Facebook groups or Quora often contain anecdotal advice; specialized platforms (e.g., Clearbit, Salesloft) provide validated behavioral data essential for accurate prospect profiling\n\nStrategy: Incorporate industry-standard sales frameworks into communications to align with enterprise stakeholder expectations\nWhen to use: When engaging with B2B prospects that use formalized sales methodologies, particularly in SaaS or regulated industries\nWhy it works: Using recognized terminology (e.g., MEDDPICC) signals professional competence and allows prospects to map the interaction to their internal processes faster\n\nStrategy: Shift from manual web searching to utilizing AI-integrated prospecting tools for real-time insights and reduced administrative overhead\nWhen to use: When time spent on prospecting is critical and deep, real-time customer research is needed without extensive manual digging\nWhy it works: Modern tools (e.g., Agentforce AI) automate data ingestion and insight generation, allowing reps to focus on relationship building rather than information gathering\n\n## Declarative Cache Updates\nFact: B2B sales prospects typically require 10 to 17 contact attempts before engaging with a sales message\nDomain: Sales Cadence and Persistence\nSource context: Search result snippet identifying contact frequency requirements before prospect attention is paid\n\nFact: Sales representatives dedicate approximately two-thirds of their work hours to prospecting and non-selling activities\nDomain: Sales Operations Efficiency\nSource context: Industry observation regarding time allocation in modern sales roles\n\nFact: Behavioral intent signals are derived from user actions relative to specific products or solutions, rather than static demographic profiles\nDomain: Intent Data and Prospecting Signals\nSource context: Definition of behavioral intent data in B2B context found in search results\n\nFact: MEDDPICC is widely recognized as the standardized methodology for SaaS sales development processes\nDomain: SaaS Sales Methodology\nSource context: Community notes identifying MEDDPICC as the standard for SaaS sales development",
+  "question_tree": {
+    "I am a BDR at Salesforce. I want to sell Salesforce Products to\nSnapology of Lehi. How should I pitch Salesforce Starter to Snapology of Lehi?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Snapology of Lehi or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What is the confirmed operational status, industry sector, and business model of the entity Snapology of Lehi?",
+      "What specific operational pain points and technology gaps are characteristic of the industry sector in which Snapology of Lehi operates?",
+      "What specific features, user limits, and functional scope are defined in the Salesforce Starter product documentation?",
+      "Who holds procurement authority and functional decision-making power for technology investments within the Snapology of Lehi organization?",
+      "How do the specific capabilities of Salesforce Starter address the operational pain points identified for the business model of Snapology of Lehi?",
+      "What is the exact Salesforce product naming convention and feature differentiation between Salesforce Starter, Salesforce Essentials, and entry-level offerings for small businesses in 2024?",
+      "What specific financial pressures, operational challenges, and growth goals do independent Snapology franchise owners typically face based on franchise disclosure documents and owner interviews?",
+      "What CRM or customer management technology solutions are commonly used by educational service franchises and after-school STEM programs in the Utah/Salt Lake City region?",
+      "What are the typical technology budgets and procurement patterns for education franchises with 1-5 locations operating in the $200,000-$500,000 annual revenue range?",
+      "What regional factors and competitive conditions specifically affect STEM education franchises operating in the Lehi Utah market?",
+      "What specific CRM and scheduling software solutions are actively marketed to and used by Snapology or similar LEGO-based education franchises across the United States?",
+      "What are the typical technology adoption timelines and budget ranges for new Snapology franchise owners during their first 12 months of operation?",
+      "What specific parent-facing pain points in student progress tracking and class communications are documented in Snapology franchisee forums or reviews?",
+      "What Salesforce Starter AI and automation features are specifically marketed to small businesses in the education or childcare service industry?",
+      "What are the common integration requirements that Snapology or similar franchise owners have between their CRM, payment processor, and website booking systems?"
+    ],
+    "What specific operational pain points and technology gaps are characteristic of the industry sector in which Snapology of Lehi operates?": [
+      "What specific operational pain points are documented for LEGO-based educational franchise owners in recruiting parents, managing class registrations, and tracking student progress?",
+      "What customer management and scheduling technology needs are most common among after-school education franchises with 3-10 weekly classes?",
+      "What is the typical technology stack maturity level for education franchises that have been operating for 3+ years versus new franchise launches?"
+    ],
+    "How do the specific capabilities of Salesforce Starter address the operational pain points identified for the business model of Snapology of Lehi?": [
+      "What specific Salesforce Starter features directly support customer management, class scheduling, and parent communication for education service businesses?",
+      "What ROI metrics and case studies exist for Salesforce Essentials/Starter implementations in education or franchise operations?",
+      "What implementation complexity and onboarding time can a solo franchise owner reasonably expect when adopting Salesforce Starter?"
+    ],
+    "Who holds procurement authority and functional decision-making power for technology investments within the Snapology of Lehi organization?": [
+      "What are the corporate approval requirements for Snapology franchisees to purchase technology tools above $500 per month?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [
+      "Salesforce"
+    ],
+    "product_information": {
+      "Salesforce Starter": []
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/training_sales_60samples_neurips5678/batch_005/sample_047/I_am_a_BDR_at_Salesforce_I_want_to_sell_Salesforce_Products_to\nSnapology_of_Lehi_How_should_I_pitch__20260727_151005",
+  "failure_nodes": []
+}

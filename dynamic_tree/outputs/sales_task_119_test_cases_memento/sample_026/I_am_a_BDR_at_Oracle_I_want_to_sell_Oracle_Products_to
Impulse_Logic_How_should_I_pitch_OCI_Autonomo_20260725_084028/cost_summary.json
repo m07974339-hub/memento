@@ -1,0 +1,50 @@
+{
+  "solve_duration_seconds": 7705.847421,
+  "total_llm_calls": 261,
+  "llm_calls_breakdown": {
+    "decomposition": 1,
+    "extraction": 0,
+    "agent_reasoning": 172,
+    "node_planning": 0,
+    "query_generation": 0,
+    "answer_extraction": 38,
+    "answer_synthesis": 0,
+    "critique": 21,
+    "scratchpad_update": 9,
+    "reflection": 2
+  },
+  "direct_attribution": {
+    "total": 5,
+    "memory": 3,
+    "child_qa": 3
+  },
+  "memory_searches": {
+    "total": 6,
+    "useful_hits": 3,
+    "memory_to_web_attribution": 2
+  },
+  "num_search_queries": 130,
+  "num_urls_scraped_total": 17,
+  "google_result_urls": {
+    "total_seen": 391,
+    "unique_normalized": 329,
+    "repeated_normalized": 62
+  },
+  "scraped_urls": {
+    "total_visited": 14,
+    "unique_normalized": 11,
+    "repeated_normalized": 3
+  },
+  "questions_answered": {
+    "total": 20,
+    "from_scratchpad": 0,
+    "from_child_context": 3,
+    "using_web_search": 19
+  },
+  "avg_agent_steps_per_question": 6.45,
+  "questions_with_metadata": 22,
+  "scratchpad_chars": 11703,
+  "breadth": 15,
+  "tree_nodes": 21,
+  "reflection_actions": 12
+}

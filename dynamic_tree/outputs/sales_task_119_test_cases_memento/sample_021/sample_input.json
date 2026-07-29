@@ -1,0 +1,67 @@
+{
+  "customer_company": "Coca-Cola",
+  "seller_company": "Adobe",
+  "industry": "",
+  "products": [
+    "Adobe Experience Platform, Adobe Commerce, Adobe Real-Time Customer Data Platform, Adobe Journey Optimizer, Adobe Customer Journey Analytics"
+  ],
+  "story_url": "",
+  "published_date": "2024-06-10",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Adobe Journey Optimizer solved Coca-Cola's need to send timely engagement reminders for basket abandonment because of its ability to use real-time data integration to trigger personalised communications, resulting in a 36% increase in email open rates, 21% increase in click-through rates, and 8.5% increase in conversion rates.",
+      "Adobe Real-Time Customer Data Platform (CDP) solved Coca-Cola's fragmented customer data issue because of its ability to centralise and standardise data into unified customer profiles, enabling personalised omnichannel experiences, resulting in an 89% conversion rate among re-engaged shoppers.",
+      "Adobe Commerce solved Coca-Cola's difficulty in capturing comprehensive customer touchpoints because of its integration that combines behavioural, back-office, and profile data, resulting in a true consumer profile from the moment of first interaction.",
+      "Adobe Journey Optimizer solved Coca-Cola's challenge of orchestrating customer communications across multiple channels because of its AI-driven propensity scores and ability to personalise messaging frequency and channels, resulting in a true omnichannel experience.",
+      "Adobe Customer Journey Analytics solved Coca-Cola's lack of insights into customer behaviours because of its ability to correlate purchase trends with product recommendations, resulting in a 36% increase in revenue from personalised product discovery and a 117% increase in clicks for 1-to-1 recommendations.",
+      "Adobe Customer Journey Analytics solved Coca-Cola's inefficiency in identifying low-frequency customers and optimising media spending because of its ability to segment customers by purchase likelihood and inform targeted actions, such as sending personalised coupons."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Adobe Journey Optimizer solved Coca-Cola's need to send timely engagement reminders for basket abandonment because of its ability to use real-time data integration to trigger personalised communications, resulting in a 36% increase in email open rates, 21% increase in click-through rates, and 8.5% increase in conversion rates.",
+        "evidence": [
+          "Before the data integration, they had to wait up to 48 hours for data to indicate whether a CCETH customer had finished checking out.",
+          "With data now flowing in real time, they were able to start sending immediate, personalised email reminders to users who didn\u2019t check out within an hour, resulting in increases of 36% for email open rates, 21% for click-through rates and 8.5% for conversion rates."
+        ]
+      },
+      {
+        "summary": "Adobe Real-Time Customer Data Platform (CDP) solved Coca-Cola's fragmented customer data issue because of its ability to centralise and standardise data into unified customer profiles, enabling personalised omnichannel experiences, resulting in an 89% conversion rate among re-engaged shoppers.",
+        "evidence": [
+          "With information fragmented across systems and the risks of deprecated third-party data increasing, Coca-Cola needed a fresh approach to understanding its consumers before it could effectively personalise omnichannel customer journeys.",
+          "They used the Adobe Commerce Data Sharing extension to flow the data into Experience Platform and Real-Time CDP, where it was standardised into unified customer profiles.",
+          "That allowed them to create personalised shopping experiences at scale \u2014 and led to an 89% conversion rate among re-engaged shoppers."
+        ]
+      },
+      {
+        "summary": "Adobe Commerce solved Coca-Cola's difficulty in capturing comprehensive customer touchpoints because of its integration that combines behavioural, back-office, and profile data, resulting in a true consumer profile from the moment of first interaction.",
+        "evidence": [
+          "The team needed a way to combine ecommerce data from Adobe Commerce \u2014 including behavioural actions like adding items to a basket, back-office data like order history and profile data \u2014 with information from other sources like the company\u2019s ERP and CRM.",
+          "With the Commerce integration, we\u2019re able to capture every consumer touchpoint. It helps us build a true consumer profile from the moment they first land on the site."
+        ]
+      },
+      {
+        "summary": "Adobe Journey Optimizer solved Coca-Cola's challenge of orchestrating customer communications across multiple channels because of its AI-driven propensity scores and ability to personalise messaging frequency and channels, resulting in a true omnichannel experience.",
+        "evidence": [
+          "Journey Optimizer helped determine the right frequency and channels for communication based on customer behaviour, AI propensity scores and other information.",
+          "Journey Optimizer has unlocked a lot of channels. It\u2019s empowered us to orchestrate a true omnichannel experience."
+        ]
+      },
+      {
+        "summary": "Adobe Customer Journey Analytics solved Coca-Cola's lack of insights into customer behaviours because of its ability to correlate purchase trends with product recommendations, resulting in a 36% increase in revenue from personalised product discovery and a 117% increase in clicks for 1-to-1 recommendations.",
+        "evidence": [
+          "They also used analytics to understand purchase trends and correlate them with product recommendations that drove more revenue.",
+          "Early results showed that 1-to-1 product recommendations based on behavioural actions and shopper affinities drove a 117% increase in clicks and a 36% increase in revenue."
+        ]
+      },
+      {
+        "summary": "Adobe Customer Journey Analytics solved Coca-Cola's inefficiency in identifying low-frequency customers and optimising media spending because of its ability to segment customers by purchase likelihood and inform targeted actions, such as sending personalised coupons.",
+        "evidence": [
+          "Customer Journey Analytics also helped the team find new ways to re-engage and delight low-frequency customers \u2014 for example, by sending personalised coupons during a customer\u2019s birthday month or in response to a potentially negative event, such as an attempt to use an expired promo code.",
+          "At the same time, the team could also understand which customers were least likely to make a purchase so they could be more efficient with media spending."
+        ]
+      }
+    ]
+  }
+}

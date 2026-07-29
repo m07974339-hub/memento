@@ -1,0 +1,42 @@
+{
+  "customer_company": "DONNER & REUSCHEL",
+  "seller_company": "Computacenter",
+  "industry": "",
+  "products": [
+    "Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone"
+  ],
+  "story_url": "",
+  "published_date": "2020-05-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Microsoft 365, Intune, and Azure solved the need for a modern and mobile working environment at DONNER & REUSCHEL because of their ability to support a 'zero data center' strategy and mobile-first infrastructure, resulting in seamless remote work during the pandemic.",
+      "Microsoft Surface series notebooks and tablets, combined with Apple iPhones, solved the challenge of providing up-to-date hardware for efficient work at DONNER & REUSCHEL because of their compatibility with the new cloud-based infrastructure, enabling a state-of-the-art working environment.",
+      "Microsoft 365 and Azure solved the challenge of complying with regulatory requirements at DONNER & REUSCHEL because of their application-specific implementation capabilities in a cloud solution."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Microsoft 365, Intune, and Azure solved the need for a modern and mobile working environment at DONNER & REUSCHEL because of their ability to support a 'zero data center' strategy and mobile-first infrastructure, resulting in seamless remote work during the pandemic.",
+        "evidence": [
+          "The clientele of a private bank has exclusive demands. So DONNER & REUSCHEL aimed to create a modern and future-oriented work platform when redesigning its infrastructure \u2013 not shying away from disruptive technologies.",
+          "A solution proof-of-concept made it clear: this should be a completely mobile working environment based on Microsoft 365, Intune and Azure with a \u2018zero data center\u2019 strategy.",
+          "During the Corona crisis, our users were seamlessly mobile \u2013 this alone made the project worthwhile."
+        ]
+      },
+      {
+        "summary": "Microsoft Surface series notebooks and tablets, combined with Apple iPhones, solved the challenge of providing up-to-date hardware for efficient work at DONNER & REUSCHEL because of their compatibility with the new cloud-based infrastructure, enabling a state-of-the-art working environment.",
+        "evidence": [
+          "On the hardware side, notebooks and tablets from Microsoft\u2018s Surface series and the Apple iPhone were chosen.",
+          "DONNER & REUSCHEL\u2019s users have a state-of-the-art working environment on up-to-date hardware and can work efficiently with the new functions."
+        ]
+      },
+      {
+        "summary": "Microsoft 365 and Azure solved the challenge of complying with regulatory requirements at DONNER & REUSCHEL because of their application-specific implementation capabilities in a cloud solution.",
+        "evidence": [
+          "By switching to a cloud solution, the bank was able to view and implement all regulatory requirements in an application-specific manner."
+        ]
+      }
+    ]
+  }
+}

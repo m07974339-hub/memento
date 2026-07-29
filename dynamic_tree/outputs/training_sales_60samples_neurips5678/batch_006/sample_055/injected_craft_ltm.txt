@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Segment prospects by installed asset age and support horizon to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems) or firmware dependency
+Why it works: Existing equipment age and end-of-support dates are primary drivers of replacement probability; targeting the 12–36 month window or firmware obsolescence allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles or fragmented entities
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between OEM producer and end-user operator when mapping target value propositions
+When to use: When researching capital equipment companies that build machinery for other industries
+Why it works: Manufacturers (producers) and facility operators have distinct CapEx drivers, maintenance strategies, and technical requirements; conflating these leads to misaligned value propositions
+
+## Declarative Knowledge
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Context: Research on heavy machinery and electronics obsolescence patterns
+
+Fact: Technology procurement authority in regulated sectors is typically split between technical leadership (strategy) and financial leadership (CapEx approval)
+Domain: Regulated Industry Procurement Governance
+Context: Patterns of dual authority in technology decision-making hierarchies
+
+Fact: B2B buying committees in industrial sectors average 9-10 decision-makers with champion influence holding 59% of purchasing power
+Domain: B2B Industrial Sales Dynamics
+Context: Modern industrial procurement and stakeholder mapping findings
+
+Fact: Industrial sales cycles average 3-9 months with complex technical validation requirements
+Domain: B2B Industrial Sales Process
+Context: Heavy equipment and automation sales research findings
+
+Fact: Vendor agnosticism is common in mid-sized manufacturing firms; proprietary control strategies may block standard ecosystem assumptions
+Domain: Industrial Automation Market Dynamics
+Context: Industrial procurement and technology ecosystem research
+
+Fact: In regulated manufacturing sectors (automotive, aerospace), compliance documentation and traceability standards are mandatory procurement gates rather than differentiators
+Domain: B2B Manufacturing Compliance Requirements
+Context: Procurement workflow patterns in regulated manufacturing industries
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Operational intent signals (permits, hiring) precede formal procurement announcements in capital-intensive sectors
+Domain: Industrial Procurement Intelligence
+Context: Digital and behavioral intent signals in prospecting

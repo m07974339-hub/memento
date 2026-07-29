@@ -1,0 +1,33 @@
+{
+  "I am a BDR at Acteon. I want to sell Acteon Products to\nTotalEnergies. How should I pitch Roson 100kN seabed CPT system, VKG-6 vibrocores to TotalEnergies?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TotalEnergies or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are TotalEnergies' current seabed investigation and geotechnical data collection systems and incumbent providers?",
+    "What are the core capabilities, specifications, and technical constraints of the Acteon Roson 100kN seabed CPT system?",
+    "What are the core capabilities, specifications, and technical constraints of the Acteon VKG-6 vibrocores?",
+    "What regulatory compliance requirements or strategic environmental goals does TotalEnergies face that relate to seabed investigations and offshore operations?",
+    "What timing indicators or trigger events at TotalEnergies are relevant to seabed geotechnical equipment procurement or fleet upgrades?",
+    "Which competitive providers (firms/companies) does TotalEnergies currently engage for cone penetration test (CPT) and vibrocore sampling services in their global offshore operations?",
+    "What specific major offshore projects or developments is TotalEnergies actively developing or planning in the next 24-48 months that require seabed geotechnical investigation services?",
+    "What operational pain points and cost challenges do offshore operators like TotalEnergies typically experience with seabed investigation and geotechnical data collection services?",
+    "What are the verified specifications, payload capacity, and operational depth ranges of Acteon vibrocore equipment compatible with or replacing the VKG-6 model designation?",
+    "What vessel chartering and operational efficiency metrics do offshore operators prioritize when selecting seabed investigation service providers?",
+    "What performance metrics or KPIs does TotalEnergies track for seabed investigation project delivery and data quality assurance?",
+    "What are the TotalEnergies stakeholder groups and decision-making hierarchies for offshore geotechnical service procurement and equipment selection?",
+    "What is the complete line of Acteon vibrocore systems currently marketed and available for offshore geotechnical services, including verified model designations and specifications?",
+    "How do Acteon vibrocore and CPT systems specifically differentiate from leading competitors like Fugro, Geoservices, and Solstad Subsea in TotalEnergies' target offshore regions?",
+    "What specific TotalEnergies procurement criteria, RFP evaluation standards, or vendor selection frameworks govern seabed geotechnical service provider contracts?",
+    "What cost savings, efficiency gains, or operational value metrics can Acteon demonstrate to TotalEnergies for seabed investigation services compared to industry averages?"
+  ],
+  "What are the core capabilities, specifications, and technical constraints of the Acteon VKG-6 vibrocores?": [
+    "Does Acteon have a VKG-series vibrocore product line, and what are the correct model designations with verified specifications?",
+    "What is the maximum soil penetration depth and operational depth range for Acteon's vibrocore systems?",
+    "What sample retrieval capabilities and soil core quality standards does Acteon's vibrocore equipment achieve?",
+    "What vessel integration requirements and deck space specifications does Acteon's vibrocore systems require?",
+    "What are the key reliability and uptime metrics for Acteon's vibrocore systems in offshore operations?"
+  ],
+  "What timing indicators or trigger events at TotalEnergies are relevant to seabed geotechnical equipment procurement or fleet upgrades?": [
+    "What major offshore project FID dates, development approvals, or regulatory compliance deadlines does TotalEnergies face that require seabed investigation services in 2024-2026?",
+    "What vessel charter contracts or service agreements at TotalEnergies are expiring within the next 12-24 months that could trigger new procurement?",
+    "What capital investment programs or fleet modernization initiatives has TotalEnergies announced for offshore operations in the next 3 years?",
+    "What regional market priorities (North Sea, Gulf of Mexico, Brazil, Africa) are driving TotalEnergies' offshore geotechnical service needs?"
+  ]
+}

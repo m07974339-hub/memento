@@ -1,0 +1,50 @@
+{
+  "memento_vs_parametric": {
+    "technique_a": "memento",
+    "technique_b": "parametric_only",
+    "n_common_samples": 44,
+    "missing_from_a_present_in_b_only": [],
+    "missing_from_b_present_in_a_only": [],
+    "accuracy_a": 0.4091,
+    "accuracy_b": 0.4773,
+    "confusion_matrix": {
+      "a_correct_b_correct": 11,
+      "a_correct_b_incorrect": 7,
+      "a_incorrect_b_correct": 10,
+      "a_incorrect_b_incorrect": 16
+    },
+    "n_discordant_pairs": 17,
+    "mcnemar_chi2_continuity_corrected": {
+      "statistic": 0.2353,
+      "p_value": 0.627626
+    },
+    "mcnemar_exact_binomial": {
+      "p_value": 0.629059
+    },
+    "recommended_test": "exact_binomial"
+  },
+  "memento_vs_react": {
+    "technique_a": "memento",
+    "technique_b": "react_baseline",
+    "n_common_samples": 44,
+    "missing_from_a_present_in_b_only": [],
+    "missing_from_b_present_in_a_only": [],
+    "accuracy_a": 0.4091,
+    "accuracy_b": 0.4091,
+    "confusion_matrix": {
+      "a_correct_b_correct": 10,
+      "a_correct_b_incorrect": 8,
+      "a_incorrect_b_correct": 8,
+      "a_incorrect_b_incorrect": 18
+    },
+    "n_discordant_pairs": 16,
+    "mcnemar_chi2_continuity_corrected": {
+      "statistic": 0.0625,
+      "p_value": 0.802587
+    },
+    "mcnemar_exact_binomial": {
+      "p_value": 1.0
+    },
+    "recommended_test": "exact_binomial"
+  }
+}

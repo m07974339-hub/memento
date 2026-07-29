@@ -1,0 +1,79 @@
+{
+  "customer_company": "Volvo CE",
+  "seller_company": "PTC",
+  "industry": "",
+  "products": [
+    "Windchill"
+  ],
+  "story_url": "",
+  "published_date": "2021-07-06",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Windchill solved the issue of fragmented and inconsistent processes at Volvo CE because of its out-of-the-box capabilities and PTC\u2019s Value-Ready Deployment methodology, resulting in increased efficiency and reduced costs by removing manual work and improving re-usability.",
+      "Windchill solved the lack of integration and transparency across projects, products, and processes at Volvo CE because of its ability to unify engineering tools and implement a PLM-enabled digital thread, enabling better collaboration and traceability.",
+      "Windchill solved the challenge of duplicate parts and redundant designs at Volvo CE because of its PLM foundation, enabling Volvo CE to share and re-use designs and subsystems across its portfolio, resulting in faster time to market.",
+      "Windchill solved the scalability and flexibility issues in Volvo CE\u2019s production and supply chain because of its modular production capabilities, allowing for better adaptability in global operations.",
+      "Windchill addressed the complexity of managing both hardware and software in Volvo CE\u2019s product architecture because of its ability to create a consistent product architecture and enable collaborative management, resulting in better handling of product complexity.",
+      "Windchill solved the issue of siloed and inconsistent product development at Volvo CE because of its 24-7 global product development capabilities and concurrent ways of working, enabling faster implementation of changes and quicker creation of design variants.",
+      "Windchill addressed Volvo CE\u2019s rising costs and need for innovation because of its ability to provide a single source of truth for product lifecycle data, empowering employees to contribute to the company mission and unlocking broader organizational value.",
+      "Windchill enabled Volvo CE to train over 3,000 users and implement the solution at 15 sites because of its scalability and PLM foundation, positioning the organization to continue unlocking benefits into the future."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Windchill solved the issue of fragmented and inconsistent processes at Volvo CE because of its out-of-the-box capabilities and PTC\u2019s Value-Ready Deployment methodology, resulting in increased efficiency and reduced costs by removing manual work and improving re-usability.",
+        "evidence": [
+          "Volvo CE had distributed teams that were working in disparate systems which means that processes were fragmented, redundant, and inconsistent.",
+          "With unified engineering tools that provide governance and traceability for real-time visibility of upstream and downstream data, Volvo CE has increased efficiency and reduced costs by removing manual work and handovers and improving re-usability."
+        ]
+      },
+      {
+        "summary": "Windchill solved the lack of integration and transparency across projects, products, and processes at Volvo CE because of its ability to unify engineering tools and implement a PLM-enabled digital thread, enabling better collaboration and traceability.",
+        "evidence": [
+          "Insufficient transparency led to a lack of integration of projects, products, and processes.",
+          "By implementing a PLM-enabled digital thread, Volvo VE could more easily manage increasing product complexity and focus on innovation and collaboration."
+        ]
+      },
+      {
+        "summary": "Windchill solved the challenge of duplicate parts and redundant designs at Volvo CE because of its PLM foundation, enabling Volvo CE to share and re-use designs and subsystems across its portfolio, resulting in faster time to market.",
+        "evidence": [
+          "PLM makes it possible to achieve effective integration of engineering processes, tools, and people\u2014negating duplicate parts, redundant designs, and more.",
+          "With the new product architecture, Volvo CE is able to share and re-use designs and subsystems across the entire portfolio of construction vehicles, driving faster time to market for new products."
+        ]
+      },
+      {
+        "summary": "Windchill solved the scalability and flexibility issues in Volvo CE\u2019s production and supply chain because of its modular production capabilities, allowing for better adaptability in global operations.",
+        "evidence": [
+          "In terms of production and the supply chain, modular production will enable better flexibility and scalability across global operations."
+        ]
+      },
+      {
+        "summary": "Windchill addressed the complexity of managing both hardware and software in Volvo CE\u2019s product architecture because of its ability to create a consistent product architecture and enable collaborative management, resulting in better handling of product complexity.",
+        "evidence": [
+          "To transform their organization long-term, Volvo CE knew that they needed to break down organizational silos and create a consistent product architecture, enabling all teams to collaboratively manage product hardware and software complexity in one place."
+        ]
+      },
+      {
+        "summary": "Windchill solved the issue of siloed and inconsistent product development at Volvo CE because of its 24-7 global product development capabilities and concurrent ways of working, enabling faster implementation of changes and quicker creation of design variants.",
+        "evidence": [
+          "With the PLM foundation as a backbone for the extended enterprise\u2014enabling 24-7 global product development and a concurrent way of working\u2014Volvo CE can implement changes faster, speed up new product introduction, and create design variants more quickly."
+        ]
+      },
+      {
+        "summary": "Windchill addressed Volvo CE\u2019s rising costs and need for innovation because of its ability to provide a single source of truth for product lifecycle data, empowering employees to contribute to the company mission and unlocking broader organizational value.",
+        "evidence": [
+          "Windchill has been adopted organically into the workflows of the entire organization, covering all of Volvo CE\u2019s fundamental product lifecycle needs, and has quickly become the only source of truth related to its products and architectures\u2019 lifecycle.",
+          "Volvo CE has laid the foundation for broader value across the entire organization, giving employees access to capabilities that allow them to better contribute to the company mission of building a better tomorrow."
+        ]
+      },
+      {
+        "summary": "Windchill enabled Volvo CE to train over 3,000 users and implement the solution at 15 sites because of its scalability and PLM foundation, positioning the organization to continue unlocking benefits into the future.",
+        "evidence": [
+          "By the end of 2021, Volvo CE will have trained over 3,000 users and successfully implemented Windchill in 15 sites.",
+          "Moving forward, the PLM foundation will supercharge Volvo CE\u2019s efforts across its product offerings, production, and supply chain."
+        ]
+      }
+    ]
+  }
+}

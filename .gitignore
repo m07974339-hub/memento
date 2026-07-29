@@ -1,0 +1,22 @@
+# Secrets and local env
+.env
+.env.*
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache / tooling
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,68 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Distinguish between different types of sustainability commitments (e.g., green electricity vs. energy efficiency)
+When to use: When building value propositions around environmental/energy-related pain points
+Why it works: A company can claim sustainability leadership in fleet management while having no facility-level efficiency strategy; conflating these creates misaligned messaging
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems)
+Why it works: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+## Declarative Knowledge
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Sustainability commitments in logistics/manufacturing companies are often segmented by operational area (fleet vs. facilities)
+Domain: Corporate Sustainability Strategy Structure
+Context: Observations of how green transition claims map to specific operational domains rather than organization-wide
+
+Fact: The distinction between purchasing renewable energy and improving building envelope efficiency is meaningful to facility decision-makers
+Domain: Energy Efficiency vs. Green Energy Procurement
+Context: Research on corporate sustainability claim specificity
+
+Fact: B2B buying cycles typically span 3-9 months with multiple stakeholders involved; decision influence grows more concentrated than committee size suggests
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings on purchase timeline and stakeholder concentration
+
+Fact: 57% of B2B buying process completes before initial sales rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement
+
+Fact: Industry verticals share common threat patterns that can be leveraged for value proposition building when prospect-specific threat intelligence is unavailable
+Domain: Cybersecurity Industry Knowledge
+Context: Learnings about using sector-level threat patterns as sales research proxy
+
+Fact: Regulatory compliance frameworks for critical infrastructure impose mandatory vendor standards on security, supply chain, and incident reporting that shape procurement
+Domain: Industrial Cybersecurity Compliance
+Context: German KRITIS regulations and their impact on vendor qualification
+
+Fact: Decarbonization and energy transition in heavy industry creates new IT infrastructure requirements for digital twins and scenario modeling to optimize volatile renewable energy inputs
+Domain: Industrial Energy Transition Technology
+Context: Steel industry hydrogen electrolysis and renewable energy management

@@ -1,0 +1,79 @@
+
+======================================================================
+  Parametric-Only Baseline Execution
+  Dataset: data/legal_new_cases_2025_term.json
+  Output: outputs/parametric_only_44cases/all_results.json
+  Workers: 5 | Model: Qwen/Qwen3.5-35B-A3B
+  LLM endpoints: ['http://127.0.0.1:8000/v1']
+======================================================================
+
+[QwenManager] Created shared backend pool with 1 instance(s): http://127.0.0.1:8000/v1 | strategy=least_inflight
+Loaded 44 total samples. Running 44 (start_idx=0).
+Parametric-Only Baseline:   0%|          | 0/44 [00:00<?, ?it/s][!] Qwen call error | call_id=4 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=1 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=2 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:   2%|▏         | 1/44 [03:58<2:51:12, 238.89s/it]Parametric-Only Baseline:   5%|▍         | 2/44 [05:34<1:48:13, 154.61s/it][!] Qwen call error | call_id=1 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=4 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=1
+[X] All retries exhausted for call_id=4
+Parametric-Only Baseline:   7%|▋         | 3/44 [07:07<1:26:31, 126.62s/it]Parametric-Only Baseline:   9%|▉         | 4/44 [07:59<1:04:39, 96.99s/it] [!] Qwen call error | call_id=13 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  11%|█▏        | 5/44 [09:41<1:04:10, 98.73s/it][!] Qwen call error | call_id=17 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  14%|█▎        | 6/44 [10:22<50:08, 79.16s/it]  [!] Qwen call error | call_id=19 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  16%|█▌        | 7/44 [12:13<55:15, 89.61s/it][!] Qwen call error | call_id=17 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=17
+[!] Qwen call error | call_id=19 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=19
+Parametric-Only Baseline:  18%|█▊        | 8/44 [14:08<58:40, 97.78s/it]Parametric-Only Baseline:  20%|██        | 9/44 [14:24<42:05, 72.16s/it]Parametric-Only Baseline:  23%|██▎       | 10/44 [15:12<36:34, 64.54s/it][!] Qwen call error | call_id=27 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  25%|██▌       | 11/44 [15:57<32:17, 58.71s/it][!] Qwen call error | call_id=33 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  27%|██▋       | 12/44 [17:25<36:04, 67.63s/it][!] Qwen call error | call_id=34 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=36 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=38 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=33 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=33
+[!] Qwen call error | call_id=41 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=34 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=34
+Parametric-Only Baseline:  30%|██▉       | 13/44 [20:42<55:11, 106.84s/it]Parametric-Only Baseline:  32%|███▏      | 14/44 [21:18<42:42, 85.41s/it] Parametric-Only Baseline:  34%|███▍      | 15/44 [21:25<29:50, 61.74s/it][!] Qwen call error | call_id=38 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=38
+Parametric-Only Baseline:  36%|███▋      | 16/44 [23:17<35:50, 76.79s/it]Parametric-Only Baseline:  39%|███▊      | 17/44 [24:12<31:34, 70.18s/it][!] Qwen call error | call_id=49 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=50 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  41%|████      | 18/44 [25:08<28:35, 65.99s/it][!] Qwen call error | call_id=54 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=57 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=49 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=49
+[!] Qwen call error | call_id=50 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=50
+[!] Qwen call error | call_id=59 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  43%|████▎     | 19/44 [29:10<49:32, 118.91s/it]Parametric-Only Baseline:  45%|████▌     | 20/44 [29:23<34:52, 87.19s/it] Parametric-Only Baseline:  48%|████▊     | 21/44 [29:25<23:39, 61.71s/it][!] Qwen call error | call_id=57 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=57
+[!] Qwen call error | call_id=59 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=59
+Parametric-Only Baseline:  50%|█████     | 22/44 [31:58<32:36, 88.94s/it][!] Qwen call error | call_id=66 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=67 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  52%|█████▏    | 23/44 [32:53<27:36, 78.86s/it]Parametric-Only Baseline:  55%|█████▍    | 24/44 [33:20<21:03, 63.16s/it]Parametric-Only Baseline:  57%|█████▋    | 25/44 [34:32<20:48, 65.74s/it][!] Qwen call error | call_id=66 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=66
+Parametric-Only Baseline:  59%|█████▉    | 26/44 [35:21<18:12, 60.72s/it][!] Qwen call error | call_id=67 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=67
+[!] Qwen call error | call_id=76 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  61%|██████▏   | 27/44 [36:20<17:04, 60.27s/it]Parametric-Only Baseline:  64%|██████▎   | 28/44 [36:52<13:49, 51.83s/it][!] Qwen call error | call_id=81 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=84 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  66%|██████▌   | 29/44 [38:58<18:30, 74.05s/it]Parametric-Only Baseline:  68%|██████▊   | 30/44 [40:25<18:10, 77.91s/it][!] Qwen call error | call_id=81 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=81
+Parametric-Only Baseline:  70%|███████   | 31/44 [41:13<14:55, 68.87s/it][!] Qwen call error | call_id=84 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=84
+Parametric-Only Baseline:  73%|███████▎  | 32/44 [41:37<11:05, 55.44s/it]Parametric-Only Baseline:  75%|███████▌  | 33/44 [42:08<08:50, 48.21s/it]Parametric-Only Baseline:  77%|███████▋  | 34/44 [42:34<06:56, 41.65s/it][!] Qwen call error | call_id=100 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  80%|███████▉  | 35/44 [44:20<09:06, 60.71s/it][!] Qwen call error | call_id=106 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  82%|████████▏ | 36/44 [45:14<07:50, 58.76s/it]Parametric-Only Baseline:  84%|████████▍ | 37/44 [46:50<08:09, 69.95s/it][!] Qwen call error | call_id=100 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=100
+Parametric-Only Baseline:  86%|████████▋ | 38/44 [47:31<06:08, 61.45s/it][!] Qwen call error | call_id=106 attempt=2/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[X] All retries exhausted for call_id=106
+Parametric-Only Baseline:  89%|████████▊ | 39/44 [49:00<05:48, 69.61s/it]Parametric-Only Baseline:  91%|█████████ | 40/44 [49:34<03:55, 58.88s/it]Parametric-Only Baseline:  93%|█████████▎| 41/44 [49:35<02:04, 41.43s/it][!] Qwen call error | call_id=117 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+[!] Qwen call error | call_id=124 attempt=1/2 url=http://127.0.0.1:8000/v1 | Request timed out.
+Parametric-Only Baseline:  95%|█████████▌| 42/44 [52:21<02:37, 78.83s/it]Parametric-Only Baseline:  98%|█████████▊| 43/44 [53:56<01:23, 83.76s/it]Parametric-Only Baseline: 100%|██████████| 44/44 [54:26<00:00, 67.55s/it]Parametric-Only Baseline: 100%|██████████| 44/44 [54:26<00:00, 74.23s/it]
+
+======================================================================
+  PARAMETRIC-ONLY BASELINE COMPLETE
+  Accuracy: 0.477 (21/44 scored)
+  Results: outputs/parametric_only_44cases/all_results.json
+======================================================================
+

@@ -1,0 +1,61 @@
+{
+  "customer_company": "Nordic Logistics and Supply Chain Company",
+  "seller_company": "Tietoevry",
+  "industry": "",
+  "products": [
+    "AWS operations center, ServiceNow-based solution, Autodiscovery tools, Infrastructure as code (IaC) via Terraform"
+  ],
+  "story_url": "",
+  "published_date": "2020-01-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "AWS operations center solved the challenge of inefficient AWS operations management and lack of robust backup systems for the Nordic logistics customer because of its implementation of a 24/7 monitoring system, robust backup and recovery processes, and a RACI matrix to streamline responsibilities, resulting in 99.9% infrastructure availability and no critical incidents.",
+      "ServiceNow-based solution solved the customer\u2019s need for efficient infrastructure automation and ticket management because of its integration with AWS and the inclusion of all servers in a single management view, paving the way for end-to-end AWS operations automation.",
+      "Autodiscovery tools solved the customer\u2019s challenge of assessing cloud readiness and planning cost-effective migration because of their ability to analyze the existing environment and propose architecture designs, including identifying applications for 'as-is' migration or redesign.",
+      "Infrastructure as Code (IaC) via Terraform solved the challenge of future infrastructure management scalability for the customer because of its ability to version and automate infrastructure deployment.",
+      "AWS-based platform solved the customer\u2019s need to support their ML-driven side project because of its configuration to include necessary permissions and handle AWS support case management, enabling smooth development of the project."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "AWS operations center solved the challenge of inefficient AWS operations management and lack of robust backup systems for the Nordic logistics customer because of its implementation of a 24/7 monitoring system, robust backup and recovery processes, and a RACI matrix to streamline responsibilities, resulting in 99.9% infrastructure availability and no critical incidents.",
+        "evidence": [
+          "The major part of the customer\u2019s infrastructure was maintained on-premises with only a part deployed on AWS. The primary business challenges were to ensure the seamless functioning of the already existing hybrid infrastructure.",
+          "Implemented 24/7 infrastructure monitoring and event processing with less than 30 minutes reaction time to critical incidents.",
+          "Established a robust backup and recovery across all AWS servers and relational databases (RDS).",
+          "As a result... resulting in 99.9% infrastructure availability and no critical incidents."
+        ]
+      },
+      {
+        "summary": "ServiceNow-based solution solved the customer\u2019s need for efficient infrastructure automation and ticket management because of its integration with AWS and the inclusion of all servers in a single management view, paving the way for end-to-end AWS operations automation.",
+        "evidence": [
+          "Our experts have also developed a multifunctional ServiceNow-driven solution that focuses on infrastructure automation and ticket management.",
+          "The solution is integrated with AWS and includes the full list of the customer\u2019s servers.",
+          "ServiceNow will help to automate the entire scope of the customer\u2019s AWS operations and monitoring processes after the full-scale migration to AWS."
+        ]
+      },
+      {
+        "summary": "Autodiscovery tools solved the customer\u2019s challenge of assessing cloud readiness and planning cost-effective migration because of their ability to analyze the existing environment and propose architecture designs, including identifying applications for 'as-is' migration or redesign.",
+        "evidence": [
+          "By implementing advanced Autodiscovery tools, the Tietoevry Create team conducted a thorough cloud-readiness assessment for the customer.",
+          "The scope included a full-scale analysis of the existing environment, architecture design proposal, including a comprehensive list of applications and databases that can be migrated as-is, and those that require full or partial redesign."
+        ]
+      },
+      {
+        "summary": "Infrastructure as Code (IaC) via Terraform solved the challenge of future infrastructure management scalability for the customer because of its ability to version and automate infrastructure deployment.",
+        "evidence": [
+          "Infrastructure as code (IaC) via Terraform - Terraform is a tool for building, changing, and versioning infrastructure.",
+          "The customer\u2019s environment is planned to be deployed on Terraform to further enhance infrastructure management."
+        ]
+      },
+      {
+        "summary": "AWS-based platform solved the customer\u2019s need to support their ML-driven side project because of its configuration to include necessary permissions and handle AWS support case management, enabling smooth development of the project.",
+        "evidence": [
+          "Set up an AWS-based platform for the customer\u2019s machine learning side project, added and fixed all necessary permissions, and handled AWS support case management.",
+          "Facilitated the customer\u2019s machine learning side project by developing a dedicated AWS platform."
+        ]
+      }
+    ]
+  }
+}

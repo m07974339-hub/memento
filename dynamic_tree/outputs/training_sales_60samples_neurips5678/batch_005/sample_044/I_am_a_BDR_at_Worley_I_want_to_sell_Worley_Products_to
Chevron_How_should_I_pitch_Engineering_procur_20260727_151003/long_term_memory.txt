@@ -1,0 +1,125 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Shift research focus from RFPs/capacity expansion signals to project awards and integration contracts in critical infrastructure sectors
+When to use: Researching regulated or critical infrastructure companies where permits and tenders are not publicly disclosed due to the nature of retrofit work
+Why it works: Work is often retrofitted rather than new construction, meaning standard digital intent signals like permits are absent even when major contracts are active; project awards become the primary valid intent signal
+
+Strategy: Verify commercial relationships versus ownership structures during due diligence on acquired entities
+When to use: Investigating prospects with complex acquisition histories or mixed brand identities
+Why it works: Acquiring entities are frequently mistaken for vendors or partners in market data; manual verification prevents misattribution of commercial capacity and prevents targeting the wrong entity
+
+Strategy: Distinguish between corporate branding and operational procurement authority in venue-based sectors
+When to use: Researching large organizations with site-specific operations (events, retail chains, franchises)
+Why it works: Local venue operators often hold CapEx authority for infrastructure upgrades, independent of central corporate sustainability policies or branding mandates
+
+## Declarative Knowledge
+
+Fact: Major offshore project pipelines are tracked and budgeted in five-year EPC (Engineering, Procurement, Construction) forecast cycles, distinct from immediate operational procurement
+Domain: Offshore Oil & Gas Market Intelligence
+Context: PlatformLogix market intelligence data showing a projected $110 billion FPS EPC contract value and 68+ contracts awarded within the 2026–2030 five-year horizon
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Modern high-consideration B2B purchases typically involve a "Buying Group" of 9 to 10 internal stakeholders working together
+Domain: B2B Buying Committee Dynamics / Europe Market Context
+Context: 2024 European B2B Buyer Experience Report and Buying Groups methodology analysis
+
+Fact: In regulated industries, explicit procurement signals are often confidential or restricted to private portals, making industry trend inference the primary proxy for demand identification
+Domain: B2B Sales Intelligence / Public Signal Reliability
+Context: Observations from telecom operator research where tender activity is private and internal triggers aren't publicly documented
+
+Fact: Capital expenditure planning in regulated industries is dictated by rigid regulatory price control cycles rather than standard fiscal years
+Domain: Regulated Industry Budgeting Dynamics
+Context: Learnings regarding budget locking and release timing post-regulator approval
+
+Fact: Technology procurement authority in regulated sectors is typically split between technical leadership (strategy) and financial leadership (CapEx approval)
+Domain: Regulated Industry Procurement Governance
+Context: Patterns of dual authority in technology decision-making hierarchies
+
+Fact: Incumbents in infrastructure modernization projects are often contracted only for sub-components or civil works rather than core system implementation
+Domain: Infrastructure Project Scope Allocation
+Context: Industry observation of incumbent roles during legacy-to-new system migration phases
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+I have learned that distinguishing between an operator's ownership stake and the actual EPCM contractor is critical, as partners often confuse the project operator (who bears the financial overrun risk) with the primary construction firm, requiring verification of specific technical scopes like CO2 injection or piping to understand a vendor's true historical role.
+
+I have learned that the absence of explicit, granular public data regarding 2024–2025 procurement intent is a common structural feature of large, regulated engineering firms that prefer to hide project pipelines to protect competitive advantage, meaning researchers must infer demand from upstream indicators like permit filings, specific hiring trends, and high-level capital allocation statements rather than waiting for RFPs.
+
+I have learned that corporate governance structures for major projects often distribute authority across distinct functional pillars—where technical leaders validate scope and financial leaders authorize cost—meaning that sales and marketing strategies must address these separate decision gates rather than targeting a single "project manager" persona.
+
+I have learned that strategic value propositions for complex infrastructure projects should pivot from "speed" to "security" when market dynamics shift, as buyers increasingly prioritize risk transfer and supply chain resilience (e.g., securing long-lead items) over rapid deployment, a shift often triggered by historical cost overruns or geopolitical instability.
+
+I have learned that the distinction between a Master Service Agreement (MSA) framework and a specific project award is vital for assessing relationship health, as MSAs indicate an ongoing, stable partnership capability while the lack of named "completed" projects in public records may simply reflect the embedded nature of task orders under those agreements.
+
+I have learned that "digital" claims in engineering firms often lack granular, verifiable public evidence of proprietary software performance, requiring researchers to verify specific platform names and technical integrations rather than accepting high-level assertions about AI or automation capabilities as proof of competitive advantage.
+
+I have learned that in highly regulated or complex industries, historical project failures (such as multi-billion dollar overruns) create a specific demand for "second-opinion" services and FEED accuracy reviews, providing a clear entry point for new vendors even if they were not the primary contractors on the failed projects.
+
+I have learned that the most effective research into corporate strategy involves analyzing the tension between conflicting internal objectives (such as short-cycle cash flow generation versus long-cycle asset security), as these structural gaps often define the precise service requirements that external partners must solve.
+
+I have learned that commercial model flexibility (such as cost-reimbursable EPCM) can offer distinct value over fixed-price models during uncertain project phases by allowing adaptive scope changes and value engineering, a nuance that is often more relevant to client budget constraints than the contractor's pricing preference alone.
+
+I have learned that operational friction points in remote locations (such as labor shortages or environmental mandates) can be effectively addressed by leveraging a vendor's global mobility networks and modular design capabilities, turning a regional constraint into a specific differentiator for a global service provider.
+
+I have learned that the "dual-engine" strategy common in energy companies (balancing high-volume short-cycle projects with complex long-cycle ones) creates a structural need for suppliers who can flexibly switch between agile delivery models and conservative, risk-transfer models within a single engagement framework.
+
+I have learned that verifying the specific "scope of work" on historical joint ventures is often more valuable than tracking the primary EPC contract, as specialist engineering roles (like specific equipment design or detail engineering) reveal the actual depth of collaboration and technical capability integration between partner firms.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Infer procurement intent from upstream operational indicators (permits, hiring, capacity signals) when formal tenders are unavailable.
+When to use: Regulated industries or confidential sectors where RFPs are not publicly disclosed.
+Why it works: Operational expansion precedes public procurement announcements; permits and job postings signal capacity building months before contracts.
+
+Strategy: Map functional decision-gates (Technical Strategy vs. Financial Authority) rather than relying on organizational hierarchy.
+When to use: Complex B2B purchasing where CapEx requires dual-approval across separate leadership pillars.
+Why it works: Technical leaders validate scope while financial leaders approve cost; targeting only one gate risks rejection at the other stage.
+
+Strategy: Identify pain points by analyzing structural tensions between conflicting internal corporate objectives.
+When to use: Prospects with ambiguous needs or self-reported KPIs that don't reveal operational friction.
+Why it works: Strategic conflicts (e.g., cash flow vs. asset security) create specific gaps external partners must solve to create value.
+
+## Declarative Cache Updates
+
+Fact: Enterprise infrastructure budgets often follow multi-year strategic cycles (e.g., 5-year EPC) rather than annual operational cycles.
+Domain: Capital Project Budgeting & Forecasting
+Source context: PlatformLogix market intelligence showing distinct 2026-2030 EPC forecast cycles.
+
+Fact: Modern high-consideration B2B transactions typically involve 9-10 internal stakeholders in the buying committee.
+Domain: B2B Buying Committee Dynamics
+Source context: 2024 European B2B Buyer Experience Report findings.
+
+Fact: Regulated industries allocate CapEx based on regulatory price control cycles rather than standard fiscal years.
+Domain: Regulated Industry Financial Governance
+Source context: Learnings regarding budget locking and release timing post-regulator approval.
+
+Fact: Market dynamics in complex infrastructure often prioritize risk transfer and resilience over speed due to historical overruns.
+Domain: Infrastructure Procurement Priorities
+Source context: Shift in strategic value propositions where security wins over speed.

@@ -1,0 +1,61 @@
+{
+  "customer_company": "Sager Electronics",
+  "seller_company": "PTC",
+  "industry": "",
+  "products": [
+    "MOVE, ThingWorx"
+  ],
+  "story_url": "",
+  "published_date": "2018-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "PTC\u2019s MOVE solved the operational complexity and inefficiency caused by rapid inventory growth at Sager Electronics because of its ability to automate the entire order lifecycle, resulting in a fully-automated distribution network and real-time inventory tracking.",
+      "PTC\u2019s MOVE solved the challenge of scaling operations and maintaining efficiency at Sager Electronics' new facility because of its scalable and flexible architecture, resulting in increased distribution capabilities by 25%.",
+      "PTC\u2019s MOVE solved the risk of costly downtime during WMS implementation because of its ease of use and Sager's familiarity with the solution, resulting in deployment within only two and a half days while avoiding sales cycle disruption.",
+      "PTC\u2019s MOVE solved the issue of managing multiple system integrations at Sager Electronics because of its single solution for logistical capabilities across facilities, resulting in streamlined visibility and reduced ongoing costs.",
+      "PTC\u2019s MOVE solved the need for demand-driven decisions at Sager Electronics because of its real-time inventory tracking and managerial dashboard, resulting in increased order fill rates and reduced inventory carrying costs."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "PTC\u2019s MOVE solved the operational complexity and inefficiency caused by rapid inventory growth at Sager Electronics because of its ability to automate the entire order lifecycle, resulting in a fully-automated distribution network and real-time inventory tracking.",
+        "evidence": [
+          "Sager, like many organizations in the digital age, was facing rapid inventory growth and managing the subsequent operational complexities that came with it.",
+          "MOVE directs the flow of inventory and information by automating the entire order lifecycle, empowering workers with more control over operations.",
+          "With a fully-automated distribution network, the company can easily track inventory from receiving to shipping in near real-time on one common managerial dashboard."
+        ]
+      },
+      {
+        "summary": "PTC\u2019s MOVE solved the challenge of scaling operations and maintaining efficiency at Sager Electronics' new facility because of its scalable and flexible architecture, resulting in increased distribution capabilities by 25%.",
+        "evidence": [
+          "Sager realized it needed to implement a smart, connected and scalable warehouse management system (WMS) capable of supporting increased service levels across both locations, while improving operational efficiency, time to market and third-party logistics spending.",
+          "Designed with a flexible architecture, users can start small and scale implementation as needed to support increases in users, transaction volume, and business processes, all while maintaining performance levels.",
+          "With the Carrollton facility set to increase the company\u2019s distribution capabilities by 25%, Sager developed a digital transformation strategy to ensure seamless communications across its entire network."
+        ]
+      },
+      {
+        "summary": "PTC\u2019s MOVE solved the risk of costly downtime during WMS implementation because of its ease of use and Sager's familiarity with the solution, resulting in deployment within only two and a half days while avoiding sales cycle disruption.",
+        "evidence": [
+          "The initial concern for many organizations adopting a new WMS is how to get it implemented quickly and effectively, minimizing crippling production downtime.",
+          "MOVE\u2019s ease of use, coupled with Sager\u2019s internal resources and knowledge of the solution interfaces, dramatically cut deployment time and cost.",
+          "The process was so seamless that the sales cycle was not affected, orders were not delayed, and PTC personnel were not required onsite during the go-live period."
+        ]
+      },
+      {
+        "summary": "PTC\u2019s MOVE solved the issue of managing multiple system integrations at Sager Electronics because of its single solution for logistical capabilities across facilities, resulting in streamlined visibility and reduced ongoing costs.",
+        "evidence": [
+          "Working with an integration solution across facilities not only eliminated the hassle of dealing with multiple vendors and lowered the ongoing costs to maintain integration between disparate systems, but it also has given Sager streamlined visibility.",
+          "With a fully-automated distribution network, the company can easily track inventory from receiving to shipping in near real-time on one common managerial dashboard."
+        ]
+      },
+      {
+        "summary": "PTC\u2019s MOVE solved the need for demand-driven decisions at Sager Electronics because of its real-time inventory tracking and managerial dashboard, resulting in increased order fill rates and reduced inventory carrying costs.",
+        "evidence": [
+          "With a fully-automated distribution network, the company can easily track inventory from receiving to shipping in near real-time on one common managerial dashboard, allowing them to become more demand-driven in their decisions.",
+          "This resulted in an increase in order fill rate and reduction in inventory carrying costs."
+        ]
+      }
+    ]
+  }
+}

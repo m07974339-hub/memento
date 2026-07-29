@@ -1,0 +1,59 @@
+{
+  "customer_company": "Gabriel Group",
+  "seller_company": "Tietoevry",
+  "industry": "",
+  "products": [
+    "EDI solutions, M3/ERP system"
+  ],
+  "story_url": "",
+  "published_date": "2024-01-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Tietoevry's EDI solutions solved the issue of errors in trade messages at Gabriel Group because of its digitization capabilities, minimizing the number of error sources and ensuring 100% delivery reliability.",
+      "Tietoevry's EDI solutions solved the inefficiency of manual trade message processes at Gabriel Group because of its ability to save time and allocate resources to other tasks, resulting in improved cost-effectiveness.",
+      "Tietoevry's EDI solutions solved the challenge of integrating Gabriel's complex product configurations with customer systems because of its ability to customize EDI solutions to customer needs.",
+      "Tietoevry's EDI solutions solved Gabriel Group's need for accurate order handling because of its integration with the M3/ERP system, resulting in reduced delivery errors.",
+      "Tietoevry's EDI solutions solved Gabriel Group's challenge of maintaining up-to-date trade message standards because of ongoing development and customization capabilities, such as integrating FSC environmental certifications."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Tietoevry's EDI solutions solved the issue of errors in trade messages at Gabriel Group because of its digitization capabilities, minimizing the number of error sources and ensuring 100% delivery reliability.",
+        "evidence": [
+          "Dealing with complex products, there are significant potential sources of errors in manual handling of trade messages such as orders, order confirmations, delivery notes, and invoices.",
+          "Using EDI minimizes the number of error sources.",
+          "Tietoevry ensures 100% delivery reliability for Gabriel's trade messages across borders."
+        ]
+      },
+      {
+        "summary": "Tietoevry's EDI solutions solved the inefficiency of manual trade message processes at Gabriel Group because of its ability to save time and allocate resources to other tasks, resulting in improved cost-effectiveness.",
+        "evidence": [
+          "One of the benefits of digitized trade messages is timesaving, which allows for the allocation of free resources to other tasks.",
+          "It's certainly a matter of cost-effectiveness."
+        ]
+      },
+      {
+        "summary": "Tietoevry's EDI solutions solved the challenge of integrating Gabriel's complex product configurations with customer systems because of its ability to customize EDI solutions to customer needs.",
+        "evidence": [
+          "Around half of our customers are in the furniture industry, dealing with many configured items. This makes the tasks more complex.",
+          "That's why we greatly benefit from Tietoevry, allowing us to customize the different solutions that come from our customers."
+        ]
+      },
+      {
+        "summary": "Tietoevry's EDI solutions solved Gabriel Group's need for accurate order handling because of its integration with the M3/ERP system, resulting in reduced delivery errors.",
+        "evidence": [
+          "All trade messages between Gabriel and their customers are naturally integrated into M3.",
+          "We have the security of receiving accurate orders and sending the right products to customers, which is optimized with these solutions."
+        ]
+      },
+      {
+        "summary": "Tietoevry's EDI solutions solved Gabriel Group's challenge of maintaining up-to-date trade message standards because of ongoing development and customization capabilities, such as integrating FSC environmental certifications.",
+        "evidence": [
+          "Ongoing development ensures satisfied customers.",
+          "New fields are added to an XML file from Gabriel, which we extract and integrate into relevant message documents, as customers expect to find the information."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Triangulate information when vendor documentation is truncated
+When to use: When gathering product specifications, partner program details, or implementation guidance
+Why it works: Vendor documentation snippets often cut off mid-thought; cross-reference with partner portals and customer-facing presentations
+
+Strategy: Distinguish between manufacturer direct content and partner ecosystem content
+When to use: When researching vendor partnerships, channel capabilities, or deployment intelligence
+Why it works: Manufacturer content focuses on product marketing while partner content focuses on implementation realities
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Vendor documentation and partner ecosystem content serve fundamentally different information purposes
+Domain: Solution Research / Technical Intelligence
+Context: Manufacturers focus on product capabilities and roadmap while partners disclose implementation realities, success patterns, and customer-facing operational details
+
+I have learned that generic cultural or descriptive terms used as business names often result in a lack of specific corporate entity data, requiring researchers to distinguish between the term as a room function, a cultural archetype, or a niche local brand to avoid false assumptions about scale or availability.
+
+I have learned that product model suffixes (such as "W," "U," or "A") frequently indicate regional market variations rather than fundamental feature differences, meaning models lacking specific regional certifications like AHAM or Energy Star are often simply designed for non-North American markets rather than being inferior or non-compliant.
+
+I have learned that when searching for specific technical documentation, the absence of a model number in global indexes is a strong indicator of regional exclusivity, necessitating the cross-referencing of local naming conventions and certification schemes to identify the correct product family and specifications.
+
+I have learned that the operational revenue model of a business (e.g., cover charge vs. high-turnover) directly dictates its environmental requirements, creating specific HVAC challenges where systems must handle high heat loads from kitchen equipment while simultaneously maintaining quiet, stable conditions for long-duration customer stays.
+
+I have learned that in small, owner-operated hospitality businesses, the building owner's aesthetic vision and immediate operational constraints often serve as the primary decision drivers for equipment selection, frequently outweighing technical specifications like energy efficiency or advanced automation features.
+
+I have learned that regulatory compliance for specific industry niches is often achieved indirectly through a combination of general laws (e.g., food safety, fire codes, odor control) rather than specific mandates, meaning sales pitches must address compliance as a byproduct of broader safety requirements rather than a standalone air quality regulation.
+
+I have learned that the financial triggers for capital equipment replacement in small hospitality venues are frequently tied to external policy events (such as subsidy windows or refrigerant phase-outs) rather than simple equipment failure, making the timing of replacement a strategic decision based on available financial incentives.
+
+I have learned that decentralized government funding structures often require local intermediaries (such as administrative scriveners or local chambers of commerce) to access subsidies, as national grants are rarely targeted at specific business types and instead operate through broad technology or efficiency keywords.
+
+I have learned that technical specifications found in public search snippets are often conflicting or inaccurate regarding capacity and features, requiring a verification process that distinguishes between specific model variants, series-wide capabilities, and common data errors (such as mixing humidifier tank sizes with dry filtration units).
+
+I have learned that successful sales narratives for specialized niches must synthesize the unique operational constraints of the business (such as "low-velocity, high-duration" occupancy) with specific product capabilities (such as demand-controlled ventilation or silent operation) to demonstrate relevance beyond generic feature lists.
+
+I have learned that the "W" suffix in model numbers or specific naming conventions can be a critical indicator of a product's regional origin and lack of local certification, necessitating a strategy that focuses on functional equivalence and safety compliance rather than relying on standard North American regulatory marks.
+
+I have learned that in traditional or historically preserved spaces, the aesthetic integration of HVAC systems (slim profiles, unobtrusive design) is a hard constraint that can override technical preferences, making visual compatibility a primary selling point alongside performance metrics.
+
+I have learned that long-term operating costs and maintenance schedules (such as 10-year filter lifetimes) can serve as more compelling value propositions for small businesses than upfront energy efficiency ratings, as they directly impact the bottom-line margin of low-volume, high-margin service models.
+
+I have learned that the lack of explicit Wi-Fi or app connectivity on specific model variants of a product line is a common data gap, where the broader series may have smart features but the specific regional model relies on manual or remote control, requiring careful distinction during technical evaluation.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: When product/model data appears incomplete or conflicting in public sources, triangulate across manufacturer regional indexes, certification databases, and local market documentation
+When to use: When researching specialized or region-specific products where global documentation is incomplete
+Why it works: Product specifications often vary by region; cross-referencing regional naming conventions and certification schemes resolves conflicts and prevents misidentifying model variants
+
+Strategy: Distinguish between generic cultural/architectural terms and actual business entities during customer identification
+When to use: When researching potential customers with ambiguous or culturally-specific names
+Why it works: Generic terms (e.g., "Cha No Ma" meaning tea room) can yield false positives; researchers must verify whether the term refers to a specific company, a business type, or a cultural archetype before constructing narratives
+
+Strategy: Map operational business models (cover charge, high-turnover, long-duration) to technical infrastructure requirements before product recommendation
+When to use: When researching hospitality or service businesses with irregular occupancy patterns
+Why it works: Different revenue models create distinct environmental constraints (heat loads, noise sensitivity, occupancy duration) that directly dictate HVAC/IAQ needs more than general business category
+
+Strategy: Verify technical specifications from public search snippets against certification databases and local regulatory frameworks
+When to use: When evaluating product compliance or regional availability
+Why it works: Public search results often contain conflicting data; certification schemes (AHAM, Energy Star) and regional naming conventions are more reliable indicators of actual product variants than aggregated summary data
+
+Strategy: Prioritize executional business constraints (aesthetic integration, space limitations, maintenance schedules) over technical specifications during prospect research
+When to use: When researching small hospitality or owner-operated businesses
+Why it works: Aesthetic vision and operational constraints frequently drive equipment selection in these businesses, making functional fit and maintenance requirements more valuable sales conversation starters than energy efficiency ratings
+
+## Declarative Cache Updates
+
+Fact: In small hospitality and owner-operated businesses, the building owner's aesthetic vision and immediate operational constraints often serve as primary decision drivers for equipment selection, frequently outweighing technical specifications like energy efficiency or advanced automation features
+Domain: Small Business Equipment Procurement / Decision Influence
+Context: Visual compatibility and space integration are hard constraints that can override performance metrics, especially in historically preserved or design-focused establishments
+
+Fact: Regional product naming suffixes (W, U, A, etc.) typically indicate market-specific variants rather than fundamental feature differences
+Domain: Product Identification / Global Sales Intelligence
+Context: Suffixes often denote regional certifications or distribution channels; models lacking North American certifications may simply be designed for non-North American markets rather than being inferior
+
+Fact: Long-term operating costs and maintenance schedules (such as filter replacement lifetimes or service intervals) can be more compelling value propositions for small businesses than upfront energy efficiency ratings
+Domain: Value Proposition Design / SMB Sales
+Context: Small businesses with narrow margins prioritize predictable operational costs and extended service intervals over efficiency claims, as they directly impact bottom-line sustainability
+
+Fact: Compliance in niche hospitality industries is often achieved indirectly through a combination of general laws (food safety, fire codes, odor control) rather than specific air quality mandates
+Domain: Regulated Industries / Compliance Strategy
+Context: Sales narratives should address compliance as a byproduct of broader safety requirements rather than positioning air quality systems as standalone regulatory solutions
+
+Fact: Decentralized government funding and subsidy programs typically require local intermediaries (administrative professionals, chambers of commerce, local government offices) to access, as national grants rarely target specific business types
+Domain: Government Incentives / Sales Timing
+Context: Subsidy windows and financial triggers for equipment replacement are often accessible through local channels rather than national programs, making local regulatory research a critical step in identifying timing opportunities

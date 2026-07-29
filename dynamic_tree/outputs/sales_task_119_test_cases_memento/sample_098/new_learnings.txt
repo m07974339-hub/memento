@@ -1,0 +1,72 @@
+I have learned that when an entity cannot be verified through official commercial registries despite public claims of its existence, the absence of a registry entry (such as a Zefix ID in Switzerland) is a definitive indicator that the entity is either fictitious, unregistered, or operating under a different legal name, which necessitates demanding the specific legal extract rather than relying on secondary news sources.
+
+I have learned that in jurisdictions with strict corporate naming laws, suffixes like "AG" (Aktiengesellschaft) carry mandatory legal weight requiring public registration, and the inability to find an entity under that suffix in the official commercial register implies a violation of naming conventions or a non-existent legal status.
+
+I have learned that reliance on news snippets, press releases, or startup blogs for entity verification is insufficient and prone to hallucination or conflation, as these sources often report on pre-incorporation projects, misspelled names, or unregistered ventures without explicitly clarifying their legal standing.
+
+I have learned that the absence of specific operational data (such as job postings, technical architecture details, or public pricing) is not merely a lack of information but often a structural signal that the entity is either too early-stage, a shell, or a hypothetical construct, rather than an established enterprise with a public footprint.
+
+I have learned that in B2B research, the "language and channel divide" is a critical barrier where essential verification data (like partner tier status or internal partner directories) may be locked behind language-specific portals or private networks that standard English search engines cannot index.
+
+I have learned that competitive landscape research in regulated sectors often reveals that specific vertical case studies are handled by competitors under strict NDAs, meaning the lack of public proof points for a specific client in a vendor's portfolio does not confirm the absence of a relationship but rather indicates confidentiality constraints.
+
+I have learned that verifying a vendor's partnership tier (such as AWS Premier status) requires direct access to the partner's live directory listing rather than relying on static marketing pages, as partner status is dynamic and often misattributed in general search results.
+
+I have learned that regulatory frameworks (such as data sovereignty or financial oversight) often act as hard constraints that override technical preferences, forcing organizations to select vendors based on specific legal residency and compliance capabilities rather than feature sets alone.
+
+I have learned that when researching a potential client, the specific industry classification code (e.g., NACE or GICS) provides the necessary context to determine which regulatory bodies, licensing requirements, and market standards apply, even if the specific company details are unavailable.
+
+I have learned that the "Project Name vs. Legal Entity" distinction is a common source of confusion in research, where a product or initiative name may be used publicly while the actual legal entity operates under a different name or as a subsidiary, requiring a shift in search strategy to find the underlying corporate structure.
+
+I have learned that in enterprise sales, the most critical due diligence step for unverified entities is the "Zefix-Auszug test" or equivalent legal extract request, as the inability of a prospect to provide a valid registry number is a primary red flag for legitimacy regardless of their marketing claims.
+
+I have learned that search strategies must account for phonetic variations and cross-jurisdictional naming conventions (e.g., GmbH vs. AG vs. Ltd) because entities may operate in a specific region under a corporate form different from what is implied by a specific suffix in the query.
+
+I have learned that the specific operational pain points of a hypothetical or unverified entity can be accurately modeled by analyzing the mandatory regulatory and structural requirements of its assumed industry sector, rather than searching for specific, non-existent company records.
+
+I have learned that in the Swiss context, the distinction between "Professional Services" (project-based) and "Managed Services" (retainer-based) is a fundamental service model dichotomy that dictates how vendors structure proposals and how clients evaluate long-term operational support.
+
+I have learned that the "seven-figure investment" claim for a startup is a specific verification anchor that must be cross-referenced with official funding databases, as unverified public reports of funding can be easily conflated with other entities or projects.
+
+I have learned that when a specific executive name (like "Felix Graule") cannot be linked to a company through public professional networks or registry data, the attribution of that individual to the company's leadership is likely erroneous or based on an internal source that does not reflect public reality.
+
+I have learned that the "data sovereignty" value proposition for cloud services is not just about hosting location but specifically about the technical implementation (e.g., AWS Outposts, specific regional setups) required to satisfy local data protection laws, which serves as a primary differentiator against global providers.
+
+I have learned that the absence of a public customer list for a vendor in a specific sector (like energy) does not indicate a lack of capability, but rather reflects a standard industry practice of treating enterprise customer relationships as confidential business information.
+
+I have learned that the "FinTech/PropTech" business model requires a specific regulatory framework (FinSA, FinMA oversight) that dictates architectural needs (immutable logging, HSM integration) distinct from general enterprise software requirements.
+
+I have learned that when researching a company with a recent founding date, the lack of immediate entry in third-party directories is expected, but the absence of an entry in the official commercial register remains a definitive proof of non-existence for legal entities.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Use official commercial registries as primary verification anchor before constructing value propositions
+When to use: When conducting enterprise prospect research in regulated jurisdictions (especially Switzerland, Germany, EU)
+Why it works: The Zefix-Auszug (Swiss commercial registry extract) is definitive proof of entity legitimacy; marketing claims, LinkedIn profiles, and press releases can be unreliable or refer to hypothetical/early-stage entities that lack actual legal standing
+
+Strategy: Request legal registry extracts when entity verification fails through standard search channels
+When to use: When company appears to exist in public communications but cannot be found in official registries
+Why it works: A prospect's inability to provide a valid registry number is a primary red flag for legitimacy and indicates the entity may be fictitious, under a different legal name, or not yet incorporated
+
+Strategy: Distinguish between project/product names and legal entities before mapping decision makers
+When to use: When researching companies in early-stage phases or specialized industry verticals
+Why it works: Public-facing initiatives often use different naming conventions than underlying corporate structures, causing search conflation and misattribution of leadership teams
+
+Strategy: Cross-reference "seven-figure investment" or funding claims against official databases rather than news sources
+When to use: When evaluating prospect financial capacity or growth stage for sales prioritization
+Why it works: Startup funding reports frequently conflate different entities, projects, or pre-incorporation activity, making financial qualification unreliable without registry or third-party database verification
+
+## Declarative Cache Updates
+
+Fact: In Swiss business registration, the "AG" (Aktiengesellschaft) suffix carries mandatory legal weight requiring public registration under Swiss Code of Obligations
+Domain: Swiss Corporate Law / Entity Verification
+Context: The inability to find an entity with "AG" suffix in the official commercial register (Zefix) indicates either non-existence, a different legal form, or an unregistered operation—this is a compliance violation in itself
+
+Fact: In Swiss B2B service models, Professional Services (project-based) and Managed Services (retainer-based) represent fundamentally different engagement structures with distinct pricing, SLA expectations, and decision criteria
+Domain: Swiss Technology Services Market
+Context: Understanding this distinction is critical for Swisscom positioning as it affects how clients evaluate vendor capability, contractual structure, and long-term operational support needs
+
+Fact: Official commercial registries are the authoritative source for legal entity status in most European jurisdictions, superseding all secondary sources for verification
+Domain: Enterprise Sales Compliance / Due Diligence
+Context: Marketing pages, press releases, and startup blogs may report on pre-incorporation activity or conflated entities; only registry extracts provide definitive proof of legal standing and authorized signatories

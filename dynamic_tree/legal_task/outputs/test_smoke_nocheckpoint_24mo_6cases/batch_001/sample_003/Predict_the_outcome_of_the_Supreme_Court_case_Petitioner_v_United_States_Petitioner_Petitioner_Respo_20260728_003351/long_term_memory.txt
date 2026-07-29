@@ -1,0 +1,87 @@
+--- Exploration Learnings ---
+## Procedural Cache Updates
+- Strategy: When decomposing Supreme Court cases for prediction, explicitly separate "Personal Precedent" (individual justice's past voting patterns and doctrinal shifts) from "Institutional Precedent" (the Court's collective, established rulings). Do not rely solely on the institutional record to predict outcomes in cases involving recent doctrinal shifts.
+- When to use: In legal prediction tasks where the case involves the interaction of recent, controversial Supreme Court decisions (e.g., cases relying on *Davis*, *Moore*, or *Lora*) or where the specific Justices' histories suggest a divergence from established doctrine.
+- Why it works: Analysis of judicial decision-making reveals that Justices often navigate "foundational facts" (their intuitive understanding of the world) and personal jurisprudential evolution. Ignoring the "Personal" layer when a case turns on a specific statutory interpretation (like § 924(c) vs. § 924(j)) can lead to errors if the Justices' personal precedents conflict with the Court's general institutional stance.
+
+- Strategy: Avoid over-simplified "status quo" models when analyzing cases with unresolved circuit splits or where the "decision space" is non-continuous. Explicitly model the "doctrinal shift" as a discontinuous event rather than a gradual evolution, particularly when recent lower court decisions contradict established higher court trends.
+- When to use: When the Supreme Court grants certiorari to resolve a split in a rapidly evolving area of law (e.g., federal sentencing, double jeopardy, or statutory interpretation of new amendments) where the lower courts have not yet reached a stable consensus.
+- Why it works: Simplified models that assume a continuous decision space or a stable status quo often fail in "close cases" involving sudden doctrinal shifts. Recognizing that the Court may be correcting a "wrongheaded" application of law by the lower courts or the bench itself requires a framework that accounts for discrete, non-linear legal changes rather than linear trends.
+
+- Strategy: Prioritize the analysis of "Foundational Facts" (judicial intuitions about how the world works) over the surface-level "material facts" of the case when predicting the *reasoning* of a dissenting or concurring opinion, or the Court's approach to a new legal standard.
+- When to use: During the deep-dive phase of legal research when standard statutory text and explicit precedent fail to yield a clear predictive signal, especially in cases involving complex sentencing enhancements or new statutory interpretations.
+- Why it works: Judges and Justices often rely on generalized, invisible intuitions about policy and reality ("foundational facts") to bridge gaps in the law. Understanding that these intuitions drive the application of doctrine (rather than doctrine driving the intuition) allows for a more accurate prediction of how the Court will interpret ambiguous statutes like the Hobbs Act or federal firearms provisions.
+
+## Declarative Cache Updates
+- Fact: The Supreme Court's grant of certiorari is frequently driven by the need to resolve "circuit splits" or to correct "doctrinal cycles" where lower courts have applied a new precedent inconsistently, rather than merely to affirm settled law.
+- Domain: Supreme Court jurisdiction and case selection strategy.
+- Source context: Analysis of "How Not to Lie with Judicial Votes" and "Foundational Facts and Doctrinal Change," which highlight the Court's role in managing the decision space and correcting lower court applications of recent shifts (like *Davis*).
+
+- Fact: Legal analysis of statutory interpretation, particularly in criminal sentencing contexts, requires distinguishing between "Personal Precedent" (a Justice's individual history with a specific issue) and "Institutional Precedent" (the collective Court's ruling), as the former can sometimes override the latter in close cases involving statutory ambiguity.
+- Domain: Judicial decision-making and precedent theory.
+- Source context: "Personal Precedent at the Supreme Court" (Harvard Law Review), which categorizes precedent into personal and institutional types and notes their reconciliation is a central analytic task.
+
+- Fact: In statutory interpretation cases involving sentencing enhancements (e.g., § 924(c) vs. § 924(j)), the "unit of prosecution" is often determined by the "foundational facts" or judicial intuitions about the nature of the criminal act (e.g., a single robbery vs. a continuous conspiracy) rather than a strict, mechanical reading of the text.
+- Domain: Criminal law and statutory construction.
+- Source context: "Foundational Facts and Doctrinal Change" (Illinois Law Review), which discusses how judges' generalized intuitions about the world shape the application of legal doctrine in cases of sudden doctrinal shifts.
+
+I have learned that legal "foundational facts" are often treated as judicial conclusions of law made by judges rather than factual findings by juries, which fundamentally alters the burden of proof and the role of the jury in unit-of-prosecution analysis.
+
+I have learned that when statutory texts contain ambiguous terms like "act" or "occurrence," courts resolve ambiguity by applying a totality-of-the-circumstances analysis that considers time, place, manner, and the criminal impulse, rather than relying on rigid, singular tests.
+
+I have learned that a single criminal act resulting in multiple distinct victims can create multiple statutory units of prosecution (one per victim), whereas a single act resulting in a single victim generally establishes only one unit, regardless of the specific number of times the mechanism of harm was triggered.
+
+I have learned that distinct statutory violations can support cumulative punishments for the same conduct if each statute requires proof of a different element that the other does not, even when the underlying criminal facts are identical.
+
+I have learned that statutory sentencing structures vary significantly in their mandatory consecutiveness requirements, meaning that a specific enhancement statute may allow for concurrent sentencing with other sentences even when other related statutes strictly mandate consecutive terms.
+
+I have learned that statutory interpretation often treats a derivative offense (which adjusts penalties based on a specific result like death) as a distinct aggravated charge rather than a mere penalty provision, allowing for concurrent punishment with the underlying predicate offense despite apparent double jeopardy concerns.
+
+I have learned that when searching for legal authority on specific statutory interpretations, a lack of confirmed circuit splits may indicate a stable, consensus-driven legal standard, whereas significant friction often arises only when lower courts diverge on recent or controversial doctrinal shifts.
+
+I have learned that when evaluating new research claims, it is critical to cross-reference them against established, verified knowledge to identify potential hallucinations or fictional case names that contradict the actual state of case law.
+
+I have learned that predicting judicial outcomes in complex statutory cases requires distinguishing between the Court's collective institutional precedent and the individual Justices' personal jurisprudential histories, as the latter can override the former when the case involves recent doctrinal shifts.
+
+I have learned that legal decision-making in areas of unresolved statutory ambiguity is frequently driven by a discontinuous "doctrinal shift" where the court corrects a wrongheaded application of law, rather than a linear, gradual evolution of existing doctrine.
+
+I have learned that in the absence of clear statutory text or explicit precedent, judges often rely on generalized, intuitive understandings of reality (foundational facts) to determine the appropriate scope of criminal liability and sentencing enhancements.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: When analyzing "unit of prosecution" or double jeopardy cases, explicitly decompose the statutory text to identify the "predicate act" requirement, then apply a hierarchical test: (1) Determine if the statutes are the same under the *Blockburger* test (elements test), and (2) If they are the same offense, determine if the legislature explicitly authorized cumulative punishment for the *same* act.
+When to use: When researching cases involving multiple convictions for a single event, specifically where one statute is a predicate or enhancement of another (e.g., gang statutes, firearms enhancements, RICO).
+Why it works: Exploration of legal analysis frameworks reveals that courts do not simply count acts; they first determine if the legal elements overlap completely. If they do, the *Blockburger* test fails, but the *Missouri v. Hunter* exception allows cumulative punishment *only if* legislative intent is clear. This two-step decomposition prevents the error of assuming multiple charges are automatically separate or automatically merged based on a single "act" count.
+
+Strategy: Prioritize "factual unit" evidence (time, place, manner, criminal impulse) to interpret ambiguous statutory terms like "act" or "occurrence," rather than relying solely on a mechanical count of statutory violations.
+When to use: When the statutory text is silent or ambiguous regarding how to define a single criminal event versus multiple events.
+Why it works: The exploration highlighted that courts resolve ambiguity in "unit of prosecution" cases by looking at the totality of circumstances (time, place, and nature of the act) to infer legislative intent, rather than applying a rigid rule. This suggests that research must focus on case law examples of how specific factual scenarios (e.g., continuous robbery vs. distinct robberies) were treated, rather than just reading the statute text.
+
+Strategy: When searching for legal methodology on statutory interpretation, prioritize scraping "slip opinions" and "case study" articles from law reviews over general search results, as these often contain the specific analytical frameworks (e.g., "modified Blockburger analysis") used by courts.
+When to use: When generic search results yield only definitions or metadata without the actual analytical steps taken by judges.
+Why it works: The attempt to scrape a Washington State slip opinion and a New Mexico Court of Appeals decision (even when metadata was truncated) confirmed that these sources contain the "how-to" logic of the court's decision-making process, whereas general search engines often return high-level summaries that miss the specific procedural tests applied.
+
+Strategy: In double jeopardy analysis, distinguish between "simultaneous double jeopardy" (multiple punishments in one proceeding) and "successive prosecution" (multiple trials), as the legal tests and outcomes differ significantly.
+When to use: When the research task involves a single trial or sentencing proceeding where multiple counts are being adjudicated at once.
+Why it works: The UCLA Law Review analysis demonstrated that "simultaneous double jeopardy" arguments often hinge on whether the legislature intended cumulative punishment for a single act, whereas successive prosecution arguments focus on the constitutional bar against being tried twice. Confusing these leads to incorrect application of case law.
+
+## Declarative Cache Updates
+Fact: The Supreme Court's "unit of prosecution" doctrine distinguishes between the number of *statutory violations* and the number of *criminal acts*, often allowing multiple convictions for a single act if each statutory provision requires proof of an element the other does not.
+Domain: Criminal Law / Statutory Interpretation
+Source context: Synthesis of *Blockburger v. United States* and *Missouri v. Hunter* frameworks found in legal analysis articles.
+
+Fact: In statutory interpretation involving sentencing enhancements, the determination of whether a "single act" constitutes a single unit of prosecution often relies on the "legislative intent" to punish the specific conduct separately, even if the conduct overlaps with a substantive crime.
+Domain: Sentencing Law / Double Jeopardy
+Source context: Analysis of "Unit of Prosecution" frameworks in gang statutes and firearm enhancements.
+
+Fact: A "single act" resulting in multiple victims can legally constitute multiple units of prosecution (one per victim) for the purpose of sentencing enhancements, whereas a single act resulting in a single victim generally establishes only one unit.
+Domain: Criminal Law / Victim Impact
+Source context: General principles of statutory construction regarding "unit of prosecution" derived from case law discussions.
+
+Fact: The "Blockburger test" (elements test) is the primary threshold for determining if two offenses are the "same offense" under the Double Jeopardy Clause, but it is not dispositive if the legislature clearly intends cumulative punishment.
+Domain: Constitutional Law / Double Jeopardy
+Source context: Application of *Blockburger* and *Missouri v. Hunter* in legal case studies.
+
+Fact: Courts often treat derivative offenses (e.g., a homicide occurring during a robbery) as distinct aggravated charges rather than mere penalty provisions, allowing for concurrent or consecutive punishment with the underlying predicate offense depending on the statutory language.
+Domain: Criminal Law / Homicide and Robbery
+Source context: Analysis of *Lora v. United States* and related statutory interpretation discussions.

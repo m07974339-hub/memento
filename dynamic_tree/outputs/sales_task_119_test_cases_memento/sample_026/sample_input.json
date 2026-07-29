@@ -1,0 +1,60 @@
+{
+  "customer_company": "Impulse Logic",
+  "seller_company": "Oracle",
+  "industry": "",
+  "products": [
+    "OCI Autonomous Database, OCI Kubernetes Engine (OKE), Autonomous Transaction Processing"
+  ],
+  "story_url": "",
+  "published_date": "2023-12-26",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "OCI Autonomous Database solved the infrastructure and database management burden of Impulse Logic because of its self-driving, self-securing, and self-repairing capabilities, resulting in faster customer onboarding within 75 days.",
+      "OCI Kubernetes Engine (OKE) solved the scalability issues of Impulse Logic because of its ability to transform applications into cloud native architectures with automatic scaling and security patching, resulting in reduced testing and implementation times.",
+      "OCI Autonomous Transaction Processing solved the inventory prediction inaccuracies of Impulse Logic because of its ability to perform machine learning analysis on real-time data, resulting in actionable insights that reduced labor costs by 40%.",
+      "OCI Flexible Load Balancing solved the high availability challenges of Impulse Logic because of its automated traffic distribution and fault tolerance mechanisms, ensuring uninterrupted SLiQ transactions.",
+      "OCI's uniform global pricing solved the pricing unpredictability issues of Impulse Logic because of its consistent cost structure across regions, enabling optimal pricing for customers worldwide."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "OCI Autonomous Database solved the infrastructure and database management burden of Impulse Logic because of its self-driving, self-securing, and self-repairing capabilities, resulting in faster customer onboarding within 75 days.",
+        "evidence": [
+          "Impulse Logic needed to simplify and offload much of its infrastructure and database management by leveraging managed services.",
+          "Using Oracle Autonomous Transaction Processing, Impulse Logic has simplified its operations and maintenance because of the Autonomous Database's self-driving, self-securing, and self-repairing capabilities.",
+          "New customers typically go live within 75 days."
+        ]
+      },
+      {
+        "summary": "OCI Kubernetes Engine (OKE) solved the scalability issues of Impulse Logic because of its ability to transform applications into cloud native architectures with automatic scaling and security patching, resulting in reduced testing and implementation times.",
+        "evidence": [
+          "Impulse Logic was looking to modernize its SLiQ application from a monolithic application to a cloud native application to make the application more scalable and more resilient to large spikes in demand.",
+          "With OKE, the company transformed SLiQ into a cloud native application. They can add more capabilities without affecting existing components of the application.",
+          "They can continue to improve the ML capabilities, introduce new training models, and reduce testing and implementation times with a cloud native application developed through OKE."
+        ]
+      },
+      {
+        "summary": "OCI Autonomous Transaction Processing solved the inventory prediction inaccuracies of Impulse Logic because of its ability to perform machine learning analysis on real-time data, resulting in actionable insights that reduced labor costs by 40%.",
+        "evidence": [
+          "Impulse Logic wanted to help its customers with the following processes: Predict inventory targets with greater accuracy.",
+          "SLiQ loads this data into Oracle Autonomous Transaction Processing for ML analysis. The ML capability trains the model, predicts inventory events, and then sends recommendations back to the retail employees.",
+          "New customers typically go live within 75 days and have reduced labor costs by 40%."
+        ]
+      },
+      {
+        "summary": "OCI Flexible Load Balancing solved the high availability challenges of Impulse Logic because of its automated traffic distribution and fault tolerance mechanisms, ensuring uninterrupted SLiQ transactions.",
+        "evidence": [
+          "OCI\u2019s Flexible Load Balancing distributes web requests across a fleet of servers or automatically routes traffic across fault domains, availability domains, or regions.",
+          "This yields high availability and fault tolerance for SLiQ transactions."
+        ]
+      },
+      {
+        "summary": "OCI's uniform global pricing solved the pricing unpredictability issues of Impulse Logic because of its consistent cost structure across regions, enabling optimal pricing for customers worldwide.",
+        "evidence": [
+          "OCI offers uniform pricing across all global regions, enabling the firm to maintain a predictable, consistent, and optimal pricing structure for its clients worldwide."
+        ]
+      }
+    ]
+  }
+}

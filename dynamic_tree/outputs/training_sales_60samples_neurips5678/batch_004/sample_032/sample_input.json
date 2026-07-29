@@ -1,0 +1,74 @@
+{
+  "customer_company": "Telent",
+  "seller_company": "DXC Technology",
+  "industry": "",
+  "products": [
+    "Microsoft Azure, Oracle Cloud"
+  ],
+  "story_url": "",
+  "published_date": "2025-01-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Microsoft Azure and Oracle Cloud solved the need for a scalable and agile IT infrastructure at Telent because of their consumption-based pricing model and public cloud capabilities, resulting in reduced costs and increased operational agility.",
+      "DXC's expertise in cloud migration solved Telent's challenge of modernizing its IT platform within a tight 6-month timeframe because of DXC's structured processes and automation platform, enabling rapid, low-risk execution.",
+      "Oracle Cloud Infrastructure solved the inefficiency and rigidity in Telent's Oracle ERP applications because of its enterprise-grade performance, elasticity, and resiliency, resulting in optimized application operations.",
+      "Microsoft Azure solved Telent's need for reliable and cost-efficient IT infrastructure because of features like geo-redundant storage, Azure Site Recovery services, and Infrastructure as Code, ensuring high reliability during outages and adherence to standards.",
+      "Microsoft Azure and DXC\u2019s managed services solved the slow delivery of customer-focused services at Telent because of Azure\u2019s modern features and DXC\u2019s daily operational support, resulting in reducing development timelines from 2 weeks to 2 hours.",
+      "Microsoft Azure helped Telent initiate application modernization projects because of its advanced cloud features, enabling secure and modernized apps for future scalability.",
+      "DXC's structured delivery approach solved Telent's risk of missed deadlines during IT transformation because of DXC's proven processes and deep understanding of Telent's business goals, ensuring timely execution."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Microsoft Azure and Oracle Cloud solved the need for a scalable and agile IT infrastructure at Telent because of their consumption-based pricing model and public cloud capabilities, resulting in reduced costs and increased operational agility.",
+        "evidence": [
+          "\"We needed a solution that was cost effective so we could deliver reduced cost of services to our business,\" says Ian Price, head of IT Operations at Telent.",
+          "\"We were also looking for a consumption-based model that was both scalable and agile.\""
+        ]
+      },
+      {
+        "summary": "DXC's expertise in cloud migration solved Telent's challenge of modernizing its IT platform within a tight 6-month timeframe because of DXC's structured processes and automation platform, enabling rapid, low-risk execution.",
+        "evidence": [
+          "\"As the timeframe for completing the move to the cloud was just 6 months, DXC took an agile approach and conducted the migration in waves.\"",
+          "\"The project was aided by DXC\u2019s advanced automation platform that analyzes and automates IT environments using real-time data collection and analysis to continuously monitor and improve performance.\""
+        ]
+      },
+      {
+        "summary": "Oracle Cloud Infrastructure solved the inefficiency and rigidity in Telent's Oracle ERP applications because of its enterprise-grade performance, elasticity, and resiliency, resulting in optimized application operations.",
+        "evidence": [
+          "\"The migration included moving Telent\u2019s Oracle ERP applications to Oracle Cloud Infrastructure to optimize the Oracle estate to achieve elasticity, efficiency and resiliency.\"",
+          "\"The Oracle cloud provides enterprise-grade performance, security and availability by modernizing applications to consume Oracle platform-native services.\""
+        ]
+      },
+      {
+        "summary": "Microsoft Azure solved Telent's need for reliable and cost-efficient IT infrastructure because of features like geo-redundant storage, Azure Site Recovery services, and Infrastructure as Code, ensuring high reliability during outages and adherence to standards.",
+        "evidence": [
+          "\"With the Microsoft Azure cloud, Telent has access to reliability resources such as geo-redundant storage and Azure Site Recovery services, designed to keep applications running during planned or unplanned outages.\"",
+          "\"Where possible, DXC used Infrastructure as Code for the deployment. This was audited against Azure\u2019s policies to ensure standards were being met.\""
+        ]
+      },
+      {
+        "summary": "Microsoft Azure and DXC\u2019s managed services solved the slow delivery of customer-focused services at Telent because of Azure\u2019s modern features and DXC\u2019s daily operational support, resulting in reducing development timelines from 2 weeks to 2 hours.",
+        "evidence": [
+          "\"Spinning up new customer-focused services is now much faster and easier for Telent. Some initiatives that used to take 2 weeks now take as little as 2 hours from concept to delivery, improving customer satisfaction.\"",
+          "\"DXC provides daily operational support of Azure compute, storage and virtual network infrastructure, by monitoring and managing system software, infrastructure configurations and service consumption using proven processes.\""
+        ]
+      },
+      {
+        "summary": "Microsoft Azure helped Telent initiate application modernization projects because of its advanced cloud features, enabling secure and modernized apps for future scalability.",
+        "evidence": [
+          "\"We\u2019ve initiated some application modernization projects that are taking advantage of the features available in Azure that weren\u2019t available to us in our previous environment.\"",
+          "\"We\u2019ll use the features that are now available in the public cloud to modernize and further secure our applications.\""
+        ]
+      },
+      {
+        "summary": "DXC's structured delivery approach solved Telent's risk of missed deadlines during IT transformation because of DXC's proven processes and deep understanding of Telent's business goals, ensuring timely execution.",
+        "evidence": [
+          "\"DXC has proven, structured processes for delivery and also understands our business goals.\"",
+          "\"Price says Telent appreciates DXC\u2019s planning, tools and experience to meet deadlines and deliver services as promised.\""
+        ]
+      }
+    ]
+  }
+}

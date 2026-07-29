@@ -1,0 +1,74 @@
+{
+  "customer_company": "Addition Financial",
+  "seller_company": "CrowdStrike",
+  "industry": "",
+  "products": [
+    "Falcon\u00ae Complete Next-Gen MDR, Falcon\u00ae Identity Protection, Falcon\u00ae Next-Gen SIEM, Charlotte AI, Falcon Fusion workflows, Recon, Falcon\u00ae Exposure Management"
+  ],
+  "story_url": "",
+  "published_date": "2023-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Falcon Complete Next-Gen MDR solved the alert fatigue and manual triage workload of Addition Financial because of its AI-native platform and elite threat intelligence that streamlined true positive detection, saving up to half a day per day for the security engineer.",
+      "Falcon Complete Next-Gen MDR stopped a real-world ATM jackpotting attempt for Addition Financial because of its real-time protection and AI-native detection, preventing any cash from being stolen.",
+      "Falcon Identity Protection solved the issue of identity misuse and risky IT staff behavior at Addition Financial because of its behavior-based detection and advanced enforcement policies, enabling proactive policy enforcement without adding manual work.",
+      "Falcon Next-Gen SIEM solved the lack of centralized telemetry and audit preparation challenges at Addition Financial because of its ability to centralize log data and leverage Charlotte AI for rapid query generation, allowing audit evidence to be provided in minutes with no findings.",
+      "Falcon Fusion workflows solved the inefficiency of resetting leaked credentials for Addition Financial because of its automation capabilities, making the process instant and reducing the burden on the help desk.",
+      "Falcon Exposure Management solved the challenge of identifying vulnerabilities at Addition Financial because of its improved detection and usability, eliminating the need for manual reporting and pivot tables.",
+      "The Falcon platform solved the operational complexity at Addition Financial because of its unified endpoint, identity, and exposure management capabilities, allowing the retirement of three legacy tools and reducing integration gaps."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Falcon Complete Next-Gen MDR solved the alert fatigue and manual triage workload of Addition Financial because of its AI-native platform and elite threat intelligence that streamlined true positive detection, saving up to half a day per day for the security engineer.",
+        "evidence": [
+          "Disconnected MDR and EDR tools created alert fatigue and visibility gaps.",
+          "Since the switch, I haven\u2019t had to triage anything unless it\u2019s a true positive. That alone gives me back hours every day."
+        ]
+      },
+      {
+        "summary": "Falcon Complete Next-Gen MDR stopped a real-world ATM jackpotting attempt for Addition Financial because of its real-time protection and AI-native detection, preventing any cash from being stolen.",
+        "evidence": [
+          "Despite the malware executing before the Falcon sensor was fully operational, it was detected and blocked.",
+          "No cash was stolen."
+        ]
+      },
+      {
+        "summary": "Falcon Identity Protection solved the issue of identity misuse and risky IT staff behavior at Addition Financial because of its behavior-based detection and advanced enforcement policies, enabling proactive policy enforcement without adding manual work.",
+        "evidence": [
+          "That visibility quickly uncovered patterns of risky behavior among IT staff.",
+          "Any time an admin steps outside their baseline, Falcon Identity Protection catches it. That\u2019s the kind of visibility that helps us enforce policy and reduce real risk, without adding manual work."
+        ]
+      },
+      {
+        "summary": "Falcon Next-Gen SIEM solved the lack of centralized telemetry and audit preparation challenges at Addition Financial because of its ability to centralize log data and leverage Charlotte AI for rapid query generation, allowing audit evidence to be provided in minutes with no findings.",
+        "evidence": [
+          "No centralized telemetry or automation for identity threats and privileged activity.",
+          "This year, I used Charlotte AI to build the exact query I needed. We showed evidence of every privileged action in just minutes. And there were no findings from the auditors."
+        ]
+      },
+      {
+        "summary": "Falcon Fusion workflows solved the inefficiency of resetting leaked credentials for Addition Financial because of its automation capabilities, making the process instant and reducing the burden on the help desk.",
+        "evidence": [
+          "One workflow already in production resets employee passwords automatically when leaked credentials are detected on the dark web.",
+          "Now it\u2019s instant, which means faster protection with less burden on the help desk."
+        ]
+      },
+      {
+        "summary": "Falcon Exposure Management solved the challenge of identifying vulnerabilities at Addition Financial because of its improved detection and usability, eliminating the need for manual reporting and pivot tables.",
+        "evidence": [
+          "The solution immediately began identifying more vulnerabilities than the previous scanner, while also improving usability.",
+          "I don\u2019t have to export reports and build pivot tables anymore."
+        ]
+      },
+      {
+        "summary": "The Falcon platform solved the operational complexity at Addition Financial because of its unified endpoint, identity, and exposure management capabilities, allowing the retirement of three legacy tools and reducing integration gaps.",
+        "evidence": [
+          "Overreliance on multiple point solutions added operational overhead.",
+          "We\u2019ve eliminated three tools by consolidating on the Falcon platform."
+        ]
+      }
+    ]
+  }
+}

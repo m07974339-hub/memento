@@ -1,0 +1,59 @@
+{
+  "customer_company": "Finland's State Treasury",
+  "seller_company": "Accenture",
+  "industry": "",
+  "products": [
+    "Microsoft Azure, Oracle Cloud Infrastructure (OCI)"
+  ],
+  "story_url": "",
+  "published_date": "2022-12-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Microsoft Azure solved the inefficiency and security risks of Finland's State Treasury's paper-based claims system because of its cloud migration capabilities, resulting in nearly 50% of operations being hosted in the cloud and better preparedness for crisis management.",
+      "Oracle Cloud Infrastructure (OCI) solved the challenge of protecting sensitive data and streamlining operations at Finland's State Treasury because of its secure and integrated cloud infrastructure, resulting in reduced platform ownership costs by 50-70%.",
+      "Microsoft Azure and Oracle Cloud Infrastructure (OCI) together solved the issue of slow claims processing and grant disbursement during Finland's pandemic crisis because of their cloud-native application integration and advanced automation, resulting in over one billion euros granted to 40,000 companies.",
+      "Oracle Cloud Infrastructure (OCI) solved the difficulty of scaling crisis management services for Finland's State Treasury because of its support for advanced automation and secure data handling, enabling new services like energy crisis compensation to process 3,000 applications with an average decision time of 23 hours.",
+      "Microsoft Azure and Oracle Cloud Infrastructure (OCI) solved the challenge of long-term digital capability building at Finland's State Treasury because of their certification programs and continuous innovation support, ensuring sustained adoption and improvement."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Microsoft Azure solved the inefficiency and security risks of Finland's State Treasury's paper-based claims system because of its cloud migration capabilities, resulting in nearly 50% of operations being hosted in the cloud and better preparedness for crisis management.",
+        "evidence": [
+          "Partnering with Accenture, the Treasury migrated its paper-based system for managing individual claims\u2014including travel insurance, work accidents and compensations for disabled veterans\u2014into Microsoft\u2019s Azure cloud.",
+          "By the start of 2020, nearly 50% of the Treasury department\u2019s operations were hosted in the cloud, up significantly from its mostly on-premise infrastructure a few years prior."
+        ]
+      },
+      {
+        "summary": "Oracle Cloud Infrastructure (OCI) solved the challenge of protecting sensitive data and streamlining operations at Finland's State Treasury because of its secure and integrated cloud infrastructure, resulting in reduced platform ownership costs by 50-70%.",
+        "evidence": [
+          "To streamline operations and better protect sensitive business and personal data (including protected characteristics and bank account numbers), the State Treasury ported the system\u2019s backbone to Oracle Cloud Infrastructure (OCI).",
+          "And it reduced the cost of platform and infrastructure ownership by 50-70% (which translates to hundreds of thousands of Euros), compared to on-premise costs."
+        ]
+      },
+      {
+        "summary": "Microsoft Azure and Oracle Cloud Infrastructure (OCI) together solved the issue of slow claims processing and grant disbursement during Finland's pandemic crisis because of their cloud-native application integration and advanced automation, resulting in over one billion euros granted to 40,000 companies.",
+        "evidence": [
+          "The Treasury\u2019s existing Microsoft Azure cloud platform served as an effective self-service portal for citizens, but its claims handling and payment disbursement system was still running on-premises in a third-party data center.",
+          "Integration with Finland\u2019s tax administration meant verifying eligibility and grant totals\u2014up to \u20ac500k per company\u2014could be done faster and more accurately than ever before.",
+          "So far, more than 40,000 companies have applied for support and State Treasury has granted more than one billion euros in cost support."
+        ]
+      },
+      {
+        "summary": "Oracle Cloud Infrastructure (OCI) solved the difficulty of scaling crisis management services for Finland's State Treasury because of its support for advanced automation and secure data handling, enabling new services like energy crisis compensation to process 3,000 applications with an average decision time of 23 hours.",
+        "evidence": [
+          "The service launched June 1, 2023 with very positive feedback from the customers. During the first week, 3,000 customers applied for support and got a decision within an average of 23 hours, thanks to advanced automation.",
+          "The backend migration to Oracle Cloud Infrastructure (OCI) offers the State Treasury one of the strongest security measures; all customer data is stored safely and securely, while all operations are securely logged, audited and analyzed."
+        ]
+      },
+      {
+        "summary": "Microsoft Azure and Oracle Cloud Infrastructure (OCI) solved the challenge of long-term digital capability building at Finland's State Treasury because of their certification programs and continuous innovation support, ensuring sustained adoption and improvement.",
+        "evidence": [
+          "Throughout the journey of moving on-prem environments to the multicloud system, Treasury staff across IT and business teams alike earned certifications in both Azure and Oracle cloud fundamentals.",
+          "A focus on fundamentals may sound simple\u2014but because cloud is an ongoing capability rather than a one-time project, training talent is critical to ensuring long-term adoption and success."
+        ]
+      }
+    ]
+  }
+}

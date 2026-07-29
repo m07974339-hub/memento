@@ -1,0 +1,111 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Vendor documentation and partner ecosystem content serve fundamentally different information purposes
+Domain: Solution Research / Technical Intelligence
+Context: Manufacturers focus on product capabilities and roadmap while partners disclose implementation realities, success patterns, and customer-facing operational details
+
+I have learned that when researching a target company, one must first validate its current corporate entity status and recent M&A activity because data for a legacy brand often becomes inaccessible or misleading once it is subsumed into a merged organization, requiring a strategic pivot to the new parent entity's acquisition strategy rather than the original company's independent trajectory.
+
+I have learned that in complex industrial environments, the primary value proposition for connectivity middleware is not the replacement of hardware but the ability to act as a universal protocol translator that bridges disparate legacy systems without requiring a "rip-and-replace" approach, thereby preserving capital expenditures while enabling modernization.
+
+I have learned that specific product naming conventions in software portfolios can become obsolete or confusing due to mergers, product retirements, and rebranding, requiring researchers to map deprecated terms to current functional equivalents and distinct product codes to avoid pitching non-existent bundles.
+
+I have learned that in regulated high-stakes industries like offshore drilling, public technical roadmaps are often sparse or non-existent due to confidentiality, meaning that sales strategies must infer internal pain points from industry-wide post-merger integration challenges and generic operational constraints rather than relying on specific, named public initiatives.
+
+I have learned that successful enterprise pitches in the industrial sector must align with the specific urgency of structural events, such as post-merger fleet standardization or compliance deadlines, rather than generic efficiency claims, as these structural triggers provide the necessary justification for investment.
+
+I have learned that technical architecture research must distinguish between the physical hardware layer (SCADA, rig control) and the data platform layer, as the latter is frequently proprietary or undisclosed, necessitating a solution strategy that positions new software as an integration layer sitting on top of known legacy infrastructure rather than a direct replacement.
+
+I have learned that when specific industry case studies with quantified ROI are unavailable due to strict non-disclosure agreements, researchers must construct value arguments by translating documented metrics from adjacent, less sensitive market segments (such as offshore wind) and applying them to the unique cost structures (like Non-Productive Time) of the target sector.
+
+I have learned that the competitive advantage of connectivity platforms in multi-vendor environments often lies in their vendor neutrality and breadth of protocol support, which allows them to integrate with fragmented legacy hardware stacks that competing ecosystem-specific vendors cannot access.
+
+I have learned that regulatory compliance mandates can serve as a powerful technical entry point for digital twin solutions, where the specific requirement for "reverse instantiation" of aging assets provides a concrete, audit-ready use case that justifies the investment beyond general operational efficiency.
+
+I have learned that the distinction between server-based and edge-based deployments is critical in remote, resource-constrained environments, as the edge version often provides necessary features like data buffering during network outages and lower resource consumption that the standard server version cannot guarantee.
+
+I have learned that research into corporate history and acquisition timelines often yields conflicting information across sources, requiring the researcher to synthesize multiple data points to establish a definitive narrative of the current corporate identity to ensure the sales target is accurate.
+
+I have learned that in the context of industrial data platforms, deprecated big data stacks often have precise end-of-life dates and require a clear migration path to modern, cloud-native equivalents, meaning that a sales pitch must address the immediate deprecation risk rather than just the theoretical capabilities of the new stack.
+
+I have learned that the "single source of truth" in industrial IoT architectures is often achieved through secure tunneling and granular access control mechanisms rather than a simple data pipe, ensuring that OT devices remain isolated from direct internet exposure while still feeding enterprise systems.
+
+I have learned that identifying the specific "decision triggers" for a sale is more effective when they are tied to the immediate need to unify two distinct legacy data landscapes following a merger, rather than waiting for general technology refresh cycles.
+
+I have learned that the specific technical mechanisms for handling bandwidth constraints in offshore environments go beyond simple filtering, utilizing protocol-specific optimizations and data conditioning to transmit only relevant changes, which is a critical differentiator for reliability in harsh connectivity conditions.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Target community discourse using site-specific operators (e.g., `site:reddit.com`, `site:slack.com`) when researching niche sales methodologies.
+When to use: When public documentation is scarce, marketing-heavy, or dominated by HR/job posting content for operational topics.
+Why it works: Practitioner tactics in specialized industrial domains often remain within semi-private community spaces rather than being indexed in standard public search results.
+
+## Declarative Cache Updates
+
+Fact: Industrial B2B sales intelligence is heavily reliant on peer-to-peer communication channels (Slack, Discord, Reddit) rather than public case studies or formal reports.
+Domain: Industrial Sales / Knowledge Management
+Source context: Exploration search results for "industrial equipment BDR prospect research tools" explicitly listed informal community platforms as primary sources for actionable insights, unlike corporate documentation.

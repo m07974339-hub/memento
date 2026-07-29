@@ -1,0 +1,22 @@
+{
+  "llm_calls": {
+    "decomposition": 1,
+    "extraction": 0,
+    "query_generation": 0,
+    "answer_extraction": 38,
+    "critique": 10,
+    "scratchpad_update": 10,
+    "node_planning": 0,
+    "answer_synthesis": 0,
+    "exploration": 10,
+    "exploration_extraction": 2,
+    "agent_reasoning": 213,
+    "memory_recall": 8,
+    "citation_posthoc": 12,
+    "reflection": 2,
+    "long_term_extraction": 1
+  },
+  "total_llm_calls": 307,
+  "total_search_queries": 173,
+  "total_urls_scraped": 30
+}

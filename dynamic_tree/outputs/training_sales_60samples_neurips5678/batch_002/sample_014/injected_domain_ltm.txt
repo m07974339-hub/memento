@@ -1,0 +1,32 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Salesforce]
+- B2B Commerce is built natively on the Salesforce Lightning Platform, sharing the same database infrastructure as Salesforce CRM to enable a unified data model.
+- The platform is a core component of the Salesforce Customer 360 and Revenue Cloud ecosystems.
+- Revenue Cloud includes a dedicated connector that links the B2B Commerce storefront directly to the Salesforce CPQ engine.
+- Salesforce B2B Commerce supports a 'Bridge' architecture where it handles front-end agility while integrating with external ERPs for backend processing.
+- The platform leverages the AppExchange (AgentExchange) for pre-built connector apps for major ERPs, order allocation, and financial reporting.
+- Salesforce Order Management acts as the central coordinator between the commerce storefront and backend systems like ERPs or WMS.
+- The architecture supports high-volume transactions, capable of ingesting up to 2,500 orders per minute.
+- Service agents can intervene in the order process directly within the Service Console, including editing delivery dates, placing orders on behalf of shoppers, and handling exceptions.
+- The platform supports 'Assisted Selling' where agents can place orders on behalf of a shopper without switching systems.
+- The platform enables 'Even Exchanges' (swapping variants without financial impact) and reshipping missing items through integrated workflows.
+- The platform supports real-time inventory synchronization to prevent overselling and dynamic pricing based on account-specific contracts.
+- The platform supports the conversion of saved carts into formal quotes that can be routed for internal approvals and instantly converted to orders.
+- The platform supports 'Complete View' of the customer by combining commerce data (browsing, cart activity) with CRM data (contact roles, account hierarchies, contract terms).
+
+[Product Information: B2B Commerce]
+- The platform integrates with Salesforce CPQ to handle complex product configurations, option exclusions, and custom account-specific pricing derived from contracts.
+- The platform enables self-service complexity by invoking CPQ logic for real-time pricing, configuration, tax calculation, and shipping dynamics.
+- The platform supports a 'Quote-to-Order' transition where buyers can save carts as formal quotes, route them for approval, and convert them to orders without re-entering data.
+- The platform provides a unified order view for Service Cloud agents, allowing visibility into order lifecycle, cart contents, and order history.
+- The platform supports rules-based routing for regulatory approvals, triggering workflows for high-value or high-risk items requiring specific officer sign-off.
+- The platform supports automated document management for Certificates of Origin, Safety Data Sheets, and Labor Compliance Certificates with expiration alerts.
+- The platform supports supplier scorecards to calculate ESG scores and filter results based on EU Taxonomy or LEED contribution criteria.
+- The platform supports integrated carbon footprint calculators to estimate the environmental impact of proposed purchases.
+- The platform supports dynamic cataloging that tags products with specific certification data (UL number, IEC standard version, manufacturing origin).
+- The platform supports buyer-specific views that automatically filter catalogs to show only products meeting specific project eligibility criteria (e.g., domestic content thresholds).
+- The platform supports checkout process programming to reject orders if the aggregate domestic content falls below required regulatory thresholds.
+- The platform supports the generation of 'Compliance Packs' for government audits by grouping all product certificates and COOs required for a specific project.
+- The platform supports the integration of 'Digital Twin of Documents' where vendors mandate the upload of current compliance documents for every product listing.
+- The platform supports the enforcement of contractual terms regarding safety liability, prevailing wage compliance, and environmental standards based on project type.
+- The platform supports the creation of 'Fast Reorder' and 'Quick Buy' experiences for MRO parts and service agreements to streamline procurement for high-friction items.

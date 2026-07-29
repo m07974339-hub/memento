@@ -1,0 +1,64 @@
+{
+  "customer_company": "Insud Pharma",
+  "seller_company": "Fortinet",
+  "industry": "",
+  "products": [
+    "FortiGate next-generation firewalls (NGFWs), FortiManager, FortiAnalyzer"
+  ],
+  "story_url": "",
+  "published_date": "2020-08-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "FortiGate next-generation firewalls (NGFWs) solved the challenge of achieving visibility and control across IT and OT networks for Insud Pharma because of their Industrial Control Systems/Supervisory Control and Data Acquisition (ICS/SCADA) protocol support and secure SD-WAN functionality, resulting in improved reliability and savings in WAN connectivity costs.",
+      "FortiManager solved the issue of decentralized and complex network management across 44 global offices for Insud Pharma because of its single management console that unifies and centralizes security policies.",
+      "FortiAnalyzer solved the challenge of detecting threats and correlating events across Insud Pharma\u2019s IT and OT environments because of its event correlation and threat detection capabilities.",
+      "Fortinet's internal segmentation firewall (ISFW) solved the problem of secure IT and OT convergence for Insud Pharma because of its ability to provide unified visibility and security across digital infrastructure through the FortiOS operating system.",
+      "Fortinet technology solved the issue of maintaining daily operations during a major digital transformation project for Insud Pharma because of the company's involvement from design to implementation, resulting in the completion of the project within three months.",
+      "Fortinet Security Fabric solved the broad challenge of securing IT and OT environments for Insud Pharma because of its integrated solutions that deliver total visibility and control across all assets and events."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "FortiGate next-generation firewalls (NGFWs) solved the challenge of achieving visibility and control across IT and OT networks for Insud Pharma because of their Industrial Control Systems/Supervisory Control and Data Acquisition (ICS/SCADA) protocol support and secure SD-WAN functionality, resulting in improved reliability and savings in WAN connectivity costs.",
+        "evidence": [
+          "The NGFWs met all of Insud Pharma\u2019s Industrial Control Systems/Supervisory Control and Data Acquisition (ICS/SCADA) protocol requirements, delivering complete visibility into security events across OT systems.",
+          "The FortiGate firewalls also include secure software-defined wide area networking (SD-WAN) functionality, improving reliability while delivering savings in WAN connectivity costs."
+        ]
+      },
+      {
+        "summary": "FortiManager solved the issue of decentralized and complex network management across 44 global offices for Insud Pharma because of its single management console that unifies and centralizes security policies.",
+        "evidence": [
+          "In order to simplify network management, and to unify and centralize the security policies of its 44 offices around the world, Insud Pharma leverages FortiManager, which gives the IT team end-to-end visibility from a single management console."
+        ]
+      },
+      {
+        "summary": "FortiAnalyzer solved the challenge of detecting threats and correlating events across Insud Pharma\u2019s IT and OT environments because of its event correlation and threat detection capabilities.",
+        "evidence": [
+          "They have also implemented FortiAnalyzer for event correlation, threat detection, and security reporting."
+        ]
+      },
+      {
+        "summary": "Fortinet's internal segmentation firewall (ISFW) solved the problem of secure IT and OT convergence for Insud Pharma because of its ability to provide unified visibility and security across digital infrastructure through the FortiOS operating system.",
+        "evidence": [
+          "One of the challenges of the project was to enable the secure convergence of the IT and OT infrastructure.",
+          "To do this, Fortinet deployed an internal segmentation firewall (ISFW), ensuring visibility across the entire digital infrastructure by having the same FortiGate operating system (FortiOS) in their IT networks and OT networks all reporting back to FortiManager and FortiAnalyzer."
+        ]
+      },
+      {
+        "summary": "Fortinet technology solved the issue of maintaining daily operations during a major digital transformation project for Insud Pharma because of the company's involvement from design to implementation, resulting in the completion of the project within three months.",
+        "evidence": [
+          "In only three months, Insud Pharma and Fortinet were able to define a new network based on the Fortinet technology. And they did so without impacting the daily operations and performance of the company.",
+          "From the beginning, the Fortinet team understood the complexity and the level of demands involved in this networking and security digitalization project."
+        ]
+      },
+      {
+        "summary": "Fortinet Security Fabric solved the broad challenge of securing IT and OT environments for Insud Pharma because of its integrated solutions that deliver total visibility and control across all assets and events.",
+        "evidence": [
+          "The framework, comprised of solutions from the Fortinet Security Fabric, provides the necessary protection for the pharmaceutical manufacturer\u2019s IT and OT networks, offering complete visibility of all assets and events that occur across its digital infrastructure.",
+          "The differentiator that led us to choose Fortinet was the capacity of their technology to offer us total visibility of our assets and of what is happening at any given moment."
+        ]
+      }
+    ]
+  }
+}

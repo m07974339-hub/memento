@@ -1,0 +1,17 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Johnson Controls]
+- Operates an 'Outcome-Based' business model where upfront capital risk is assumed by the vendor, with payments tied to meeting specific sustainability and efficiency targets.
+- Provides 'Net Zero Buildings as a Service' through performance-based contracts, such as the 30-year lifecycle management agreement at Humber River Hospital.
+- Maintains a 'Plant Simulator' capability within OpenBlue to project hourly utility use and costs over a one-year period for scenario planning.
+- Offers 'Central Utility Plant Optimization (CUPO)' which monitors thousands of variables every 15 minutes to balance energy cost reduction with critical infrastructure reliability.
+- Adheres to SOC 2 Type II and ISO/IEC 27001 security standards for its OpenBlue ecosystem infrastructure.
+- Utilizes the open-source 'Brick Schema' to normalize data from over 130 distinct sources, including HVAC, security, and life safety systems.
+
+[Product Information: OpenBlue smart building technologies]
+- Integrates data from over 130 distinct sources using industry-standard protocols including BACnet/IP, Modbus, MQTT, and OPC UA.
+- Claims potential HVAC energy cost savings of 20% to 60% through AI-driven optimization of the full system.
+- Features 'OpenBlue Healthy Buildings' capabilities including contact tracing, social distancing monitoring, touchless automation, and sanitization status tracking.
+- Demonstrated a 23.9% reduction in energy use and 37.2% efficiency improvement at the Humber River Hospital implementation.
+- Enables 'Economic Load Demand Response (ELDR)' revenue generation, which can double revenue streams when integrated with Central Utility Plant optimization.
+- Supports a 'Digital Twin' architecture accessible via a single API to simplify third-party app integration and analytics.
+- Includes a 'Plant Simulator' to model 'what-if' scenarios and project utility impacts for budgeting and capacity planning.

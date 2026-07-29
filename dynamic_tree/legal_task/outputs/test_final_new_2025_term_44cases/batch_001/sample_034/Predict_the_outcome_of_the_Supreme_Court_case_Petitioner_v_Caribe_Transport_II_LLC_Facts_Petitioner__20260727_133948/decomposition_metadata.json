@@ -1,0 +1,10 @@
+{
+  "Predict the outcome of the Supreme Court case 'Petitioner v. Caribe Transport II, LLC'. Facts: Petitioner was severely injured when his tractor-trailer, stopped on the shoulder of an Illinois highway, was struck by another truck. The other driver was employed by the motor carrier Caribe Transport II, LLC (\"Caribe\"). C.H. Robinson Worldwide, Inc. (\"Robinson\"), a freight broker, had arranged for Caribe to haul the shipment. Robinson and Caribe operated under an agreement stating that Caribe was an independent contractor and retained exclusive control over its personnel and the manner of its performance.\n\nPetitioner sued the driver and Caribe, and also sued the broker, Robinson. His claims against Robinson alleged that the broker was vicariously liable for the driver's negligence, arguing Caribe was Robinson's agent. Petitioner also claimed Robinson had negligently hired the driver and the carrier.\n\nThe district court granted judgment to Robinson on all claims. The U.S. Court of Appeals for the Seventh Circuit affirmed, holding that Caribe was an independent contractor, which defeated the vicarious liability claim, and that the Federal Aviation Administration Authorization Act preempted the state-law negligent hiring claim. Legal Question: Does 49 U.S.C. \u00a7 14501(c) preempt a state common-law claim against a broker for negligently selecting a motor carrier or driver? Who wins this case \u2014 the petitioner or respondent? State the winning party name explicitly and explain why.": {
+    "depth": 0,
+    "prompt_mode": "shared_standard",
+    "child_budget": 5,
+    "raw_child_count": 5,
+    "kept_child_count": 5,
+    "budget_truncated": false
+  }
+}

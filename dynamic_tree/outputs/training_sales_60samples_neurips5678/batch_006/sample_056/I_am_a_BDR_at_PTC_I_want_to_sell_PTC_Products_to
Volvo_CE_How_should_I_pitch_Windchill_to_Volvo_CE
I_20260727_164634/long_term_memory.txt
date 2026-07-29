@@ -1,0 +1,113 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Segment prospects by installed asset age and support horizon to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems) or firmware dependency
+Why it works: Existing equipment age and end-of-support dates are primary drivers of replacement probability; targeting the 12–36 month window or firmware obsolescence allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles or fragmented entities
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between OEM producer and end-user operator when mapping target value propositions
+When to use: When researching capital equipment companies that build machinery for other industries
+Why it works: Manufacturers (producers) and facility operators have distinct CapEx drivers, maintenance strategies, and technical requirements; conflating these leads to misaligned value propositions
+
+Strategy: Interpret absence of public case studies as likely NDA governance rather than absence of contract success
+When to use: Prospecting large enterprise clients in highly regulated sectors where public disclosures are restricted
+Why it works: Competitive sectors intentionally obscure vendor stacks to protect intellectual property; lack of public info is a feature of the market, not a lack of capability
+
+Strategy: Verify commercial relationships versus ownership structures during due diligence on acquired entities
+When to use: Investigating prospects with complex acquisition histories or mixed brand identities
+Why it works: Acquiring entities are frequently mistaken for vendors or partners in market data; manual verification prevents misattribution of commercial capacity and prevents targeting the wrong entity
+
+Strategy: Verify the specific legal identity and financial capacity of subsidiary entities before assuming their digital maturity matches the parent conglomerate
+When to use: When prospecting targets where the operating company is a subsidiary of a larger group with distinct operational mandates
+Why it works: Operational scale and legal entity structures can be distinct from parent metrics; verifying the subsidiary's specific capacity prevents misalignment of solution scope and budget authority
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Context: Research on heavy machinery and electronics obsolescence patterns
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Technology procurement authority in regulated sectors is typically split between technical leadership (strategy) and financial leadership (CapEx approval)
+Domain: Regulated Industry Procurement Governance
+Context: Patterns of dual authority in technology decision-making hierarchies
+
+Fact: Modern high-consideration B2B purchases typically involve a "Buying Group" of 9 to 10 internal stakeholders working together
+Domain: B2B Buying Committee Dynamics / Europe Market Context
+Context: 2024 European B2B Buyer Experience Report and Buying Groups methodology analysis
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: Industrial buyers expect ROI modeling tools to be configurable within 5-15 minutes during initial engagement
+Domain: Industrial Sales Economics
+Context: Industrial sales economics findings on economic validation expectations
+
+Fact: Vendor agnosticism is common in mid-sized manufacturing firms; proprietary control strategies may block standard ecosystem assumptions
+Domain: Industrial Automation Market Dynamics
+Context: Industrial procurement and technology ecosystem research
+
+I have learned that research into "hidden" procurement signals like hiring patterns, permits, and partnerships is often more reliable for identifying strategic urgency than relying on the absence of public RFPs, as enterprise vendors frequently withhold specific digital infrastructure details due to competitive confidentiality.
+
+I have learned that when a legacy "homemade" execution system is replaced by a unified platform, the most significant operational gains often come from the reduction of cognitive load and training time required for complex, high-variety workflows rather than just raw speed of data entry.
+
+I have learned that the shift from hardware-centric to software-defined products creates a specific architectural gap where traditional PLM systems lack native Application Lifecycle Management (ALM) capabilities, requiring middleware or convergence strategies rather than simple platform replacement to manage firmware and software versioning.
+
+I have learned that in high-mix manufacturing environments, the inability to generate valid Bill of Materials (BOM) constraints instantly creates a "binary risk" scenario where strategic pivots (like electrification) can halt production pipelines if fallback mechanical options are retired too early.
+
+I have learned that operational bottlenecks in quality assurance, such as the inability to trace defects back to specific design revisions in real-time, are often systemic issues of data fragmentation rather than a lack of manual inspection capability.
+
+I have learned that the distinction between "mature implementation success" and "current strategic expansion needs" requires separating historical legacy friction (which is solved) from new complexity friction (like software-hardware convergence) which emerges from new business goals like electrification and autonomy.
+
+I have learned that in regulated or highly competitive industrial sectors, the absence of public case studies regarding specific module usage (like simulation or quality management) often indicates a strategic preference for integrating third-party edge solutions or proprietary tools rather than a lack of capability or investment.
+
+I have learned that supply chain visibility in complex manufacturing is often a composite architecture where third-party hardware and network providers feed data into an application layer, meaning the "core" management capabilities may not be native to the primary PLM or IoT platform.
+
+I have learned that strategic inference based on customer-facing product roadmaps (like "smart sites" or "digital twins") is a valid method to identify internal PLM gaps when executive leadership avoids explicitly stating technical deficiencies in public communications.
+
+I have learned that the evaluation of PLM vendors in complex manufacturing contexts often prioritizes integration capability and scalability to handle massive variant counts over functional incumbency, as disconnected systems create more value loss than switching costs.
+
+I have learned that the "Zero Part Per Million" quality goal in high-variety environments is best achieved through bi-directional data sharing that links field telemetry directly to design revisions, rather than relying on post-production statistical process control or manual reporting.
+
+I have learned that capital expenditure approval authority for digital transformation in large conglomerates often resides in a hierarchical flow where operational leaders define the business case, IT defines technical feasibility, and financial leaders hold final veto power based on ROI modeling.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Filter search queries by domain authority and commercial intent to distinguish B2B sales intelligence from academic or non-profit methodologies
+When to use: When researching sales frameworks, prospecting methodologies, or account planning processes
+Why it works: The exploration session showed that high-ranking results for "Prospect Research" were dominated by non-profit fundraising (APRA University) and government guidelines, which use similar terminology but apply different success metrics and stakeholder structures than commercial B2B sales
+
+## Declarative Cache Updates
+
+Fact: The term "Prospect Research" has significant semantic overlap between Non-Profit/Fundraising and Commercial B2B sectors
+Domain: Search Query Semantics & Information Landscape
+Source context: Step 1 search results revealed multiple .edu and .gov entries for "Prospect Research" that were unrelated to industrial sales intelligence, highlighting the need for commercial qualifiers in search queries

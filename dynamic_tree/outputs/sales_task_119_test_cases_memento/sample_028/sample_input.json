@@ -1,0 +1,51 @@
+{
+  "customer_company": "Equinix",
+  "seller_company": "Oracle",
+  "industry": "",
+  "products": [
+    "Oracle Cloud Infrastructure (OCI), Oracle Exadata Cloud Service, Oracle Exadata Extreme Flash (EF), Exadata-X8 (Hybrid Cloud Database)"
+  ],
+  "story_url": "",
+  "published_date": "2022-12-23",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Oracle Exadata Cloud Service solved the latency issues of a large system integrator hosting extreme OLTP, high-throughput applications because of its hybrid cloud architecture with low-latency connectivity through Equinix, resulting in average latency between 0.4\u20130.6 ms and scalability to 850K IOPs.",
+      "Oracle Exadata Extreme Flash (EF) solved the transaction throughput limitations of the system integrator\u2019s largest customers because of its flash storage technology, which accommodated high-throughput OLTP workloads with lower latency.",
+      "Oracle Exadata-X8 (Hybrid Cloud Database) solved the issue of sub-millisecond latency requirements for critical OLTP applications because of its cloud-adjacent architecture hosted at Equinix, resulting in average latency of 0.4\u20130.6 ms.",
+      "Oracle Exadata X9-M2 with EF storage servers solved the challenge of achieving 1 Million IOPs for the system integrator\u2019s application because of its all-flash configuration with 8 NVMe PCI Flash drives, each with 6.4 TB of raw storage, resulting in latency rates averaging 0.6\u20130.8 ms."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Oracle Exadata Cloud Service solved the latency issues of a large system integrator hosting extreme OLTP, high-throughput applications because of its hybrid cloud architecture with low-latency connectivity through Equinix, resulting in average latency between 0.4\u20130.6 ms and scalability to 850K IOPs.",
+        "evidence": [
+          "The Equinix distributed cloud solution for Oracle Cloud Infrastructure (OCI) optimizes applications and database workloads for complex hybrid environments that entail systems in a mix of on-premises and public cloud ecosystems.",
+          "Coupled with Equinix crossconnect, the data tier met the sub-millisecond latency requirements for the OLTP application.",
+          "The network latency tests from applications running on OCI to the database running in Exadata in the Equinix cage in Ashburn averaged between 0.6\u20130.8 ms on a two-node RAC database scaling to 850K IOPs."
+        ]
+      },
+      {
+        "summary": "Oracle Exadata Extreme Flash (EF) solved the transaction throughput limitations of the system integrator\u2019s largest customers because of its flash storage technology, which accommodated high-throughput OLTP workloads with lower latency.",
+        "evidence": [
+          "For their biggest customers, Oracle Exadata Extreme Flash (EF) is ideal to accommodate transaction throughput with lower latency.",
+          "Consistent I/O performance observed from only Flash drives being used for data."
+        ]
+      },
+      {
+        "summary": "Oracle Exadata-X8 (Hybrid Cloud Database) solved the issue of sub-millisecond latency requirements for critical OLTP applications because of its cloud-adjacent architecture hosted at Equinix, resulting in average latency of 0.4\u20130.6 ms.",
+        "evidence": [
+          "They adapted and ran this proof of concept (POC) the application tier\u2019s latency in OCI to cloud-adjacent Exadata-X8 (Hybrid Cloud Database), co-located at Equinix\u2019s Ashburn (ASH) data center.",
+          "The OCI to Equinix app to Database network latency saw the following results: Average latency observed between 0.4\u20130.6 ms.",
+          "Testing from all three OCI availability domains and data centers showed latency in the 0.4\u20130.6 ms range."
+        ]
+      },
+      {
+        "summary": "Oracle Exadata X9-M2 with EF storage servers solved the challenge of achieving 1 Million IOPs for the system integrator\u2019s application because of its all-flash configuration with 8 NVMe PCI Flash drives, each with 6.4 TB of raw storage, resulting in latency rates averaging 0.6\u20130.8 ms.",
+        "evidence": [
+          "For meeting the stringent demands of 1 Million IOPs at latency rates averaging 0.6\u20130.8 ms from the system integrator\u2019s application, we recommended a database on Exadata X9-M2 with EF storage servers with an all-flash configuration with 8 NVMe PCI Flash drives, each with 6.4 TB of raw storage."
+        ]
+      }
+    ]
+  }
+}

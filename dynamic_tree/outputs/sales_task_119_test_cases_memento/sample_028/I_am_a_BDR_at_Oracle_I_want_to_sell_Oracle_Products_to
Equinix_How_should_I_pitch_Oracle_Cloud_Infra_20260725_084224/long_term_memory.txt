@@ -1,0 +1,127 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Triangulate information when vendor documentation is truncated
+When to use: When gathering product specifications, partner program details, or implementation guidance
+Why it works: Vendor documentation snippets often cut off mid-thought; cross-reference with partner portals and customer-facing presentations
+
+Strategy: Distinguish between manufacturer direct content and partner ecosystem content
+When to use: When researching vendor partnerships, channel capabilities, or deployment intelligence
+Why it works: Manufacturer content focuses on product marketing while partner content focuses on implementation realities
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Hybrid service-platform solutions face operational dependencies rather than technical license limits
+Domain: Enterprise Solution Positioning / Deployment
+Context: Primary deployment constraints are rarely technical license limits but rather operational dependencies such as data maturity requirements and the complexity of customizing unique business logic
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: The most potent competitive narrative against incumbents is to act as the "orchestrator" that connects them
+Domain: Enterprise Sales / Competitive Positioning
+Context: Emphasizing "Speed-to-Revenue" and "Zero Defect" governance models that pure software vendors cannot natively manage
+
+I have learned that in complex enterprise B2B transactions, success requires mapping the distinct decision-making hierarchy (Economic, Technical, and Strategic Buyers) to specific product attributes, as different stakeholders validate different value drivers such as budget authority versus technical viability.
+
+I have learned that the most effective research strategy involves identifying the specific technical integration constraints and protocols of incumbent providers, as interoperability and existing infrastructure dependencies often dictate purchase decisions more than standalone feature sets.
+
+I have learned that public documentation frequently contains significant gaps regarding implementation-specific details (such as ASN assignments or VLAN tagging standards), necessitating a triangulation approach that combines vendor documentation with partner ecosystem insights to find executable technical realities.
+
+I have learned that understanding a vendor's specific business model is critical to identifying true sales opportunities, as companies acting as infrastructure enablers often do not have internal budgets for the specific hardware or software products that their customers purchase.
+
+I have learned that strategic alignment in enterprise sales is often driven by regulatory frameworks and compliance mandates rather than purely technical specifications, requiring sales narratives to address data sovereignty and operational resilience as primary decision triggers.
+
+I have learned that competitive displacement strategies are most successful when they leverage cost-arbitrage mechanics (like eliminating data egress fees) combined with performance differentials (like deterministic latency) rather than attempting to replace incumbent hardware directly without a migration path.
+
+I have learned that formal co-selling programs between major technology partners are often less common than infrastructure-centric partnerships, meaning sales teams must often coordinate independent but complementary sales efforts rather than relying on a unified joint sales force.
+
+I have learned that financial data reporting cycles (Fiscal vs. Calendar quarters) can create significant information retrieval gaps, requiring researchers to align their search terminology with the specific reporting structures of the target organization to access accurate growth metrics.
+
+I have learned that enterprise value propositions must be segmented to address three distinct stakeholder tiers: the Economic Buyer (focused on revenue and cost), the Technical Decision Maker (focused on interoperability), and the Operational Decision Maker (focused on stability and execution speed).
+
+I have learned that regulatory frameworks create functional residency and architecture requirements that act as hard constraints on infrastructure, often overriding technical capabilities in favor of compliant, localized deployment models.
+
+I have learned that public enterprise case studies rarely disclose quantified ROI, meaning sales teams must construct narratives around industry benchmarks and technical performance proofs rather than relying on specific client testimonials for hard financial data.
+
+I have learned that the "orchestrator" narrative—positioning a solution as the connective layer between existing incumbents—is often more potent in enterprise sales than positioning as a direct replacement for legacy systems.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Pivot search queries from methodology-focused to artifact-focused when practitioner workflows aren't publicly available
+When to use: When initial searches yield only marketing content and job advice rather than actionable frameworks
+Why it works: This exploration revealed that BDR prospecting workflows are proprietary IP and rarely published; shifting to search for templates, checklists, and operational tools yields more practical outcomes
+
+Strategy: Target specific domain sites known for practitioner content rather than broad searches
+When to use: When constructing research queries for sales intelligence, prospecting methodologies, or operational frameworks
+Why it works: Enterprise sales resources are fragmented; targeting domains like HubSpot, SalesLoft, LinkedIn practitioner posts surfaces more usable content than generic queries
+
+Strategy: Recognize when information is proprietary vs. public during research
+When to use: When evaluating the completeness and actionability of found resources
+Why it works: Multiple failed search iterations revealed that workflow methodologies are rarely public; this awareness prevents wasted effort searching for unavailable information
+
+Strategy: Validate search result quality before deep-diving by scanning snippet patterns
+When to use: During initial search result review to determine if further investment in scraping/reading is warranted
+Why it works: Marketing content and job advice (evident in snippets) can be filtered quickly, allowing researchers to pivot to better query formulations without wasting time on unproductive content
+
+## Declarative Cache Updates
+Fact: Sales prospecting workflows and methodologies are typically proprietary intellectual property
+Domain: Enterprise Sales Operations / Sales Intelligence
+Context: Practitioner-level research workflows and processes are rarely published publicly due to competitive advantage considerations
+
+Fact: Search engine algorithms prioritize vendor marketing content over practitioner operational content
+Domain: Information Retrieval / Sales Research
+Context: Public search results for sales methodologies are dominated by vendor content (HubSpot, Salesforce) rather than practitioner-shared frameworks
+
+Fact: Enterprise sales intelligence requires accessing non-public sources for actionable research
+Domain: Enterprise Sales Research / B2B Prospecting
+Context: Accessing practitioner communities, internal tools, and paid databases is often necessary beyond publicly available web content
+
+Fact: Generic sales advice rarely provides actionable research methodologies for enterprise B2B
+Domain: B2B Sales Education / Research Quality
+Context: Educational content for sales roles focuses on general methodologies (MEDDIC, SPIN) rather than specific, executable research workflows

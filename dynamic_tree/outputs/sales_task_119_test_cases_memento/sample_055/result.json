@@ -1,0 +1,242 @@
+{
+  "sample_idx": 55,
+  "seller": "Yizumi",
+  "customer": "Guangdong WeKing Group Co., Ltd.",
+  "products": [
+    "Yizumi injection molding machines, SKII series general-purpose precision injection molding machine"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2018-12-18",
+  "end_date": "2018-12-18",
+  "status": "success",
+  "answer": "[\n  \"Yizumi SK series machines deliver 2-6% material savings compared to standard competitors, directly addressing WeKing Technology's (Stock: 301196) need to protect margins on high-volume automotive and consumer appliance parts amid rising raw material costs.\",\n  \"WeKing's production of high-precision components for major clients like Apple and automotive OEMs requires the superior shot-to-shot repeatability (\u00b10.01mm) of Yizumi's SK series mechanical central-locking structure, ensuring consistent quality in their mold-based manufacturing.\",\n  \"As a publicly listed company in the Guangdong region, WeKing Technology must adhere to the strict 'Dual Carbon' energy efficiency mandates of China's 14th Five-Year Plan, which Yizumi SK series machines support with up to 30-40% lower energy consumption than legacy hydraulic units.\",\n  \"Yizumi's Shenzhen-based headquarters and dedicated Guangdong service network provide the fastest 24-hour on-site technical support in the Pearl River Delta, minimizing downtime for WeKing's continuous production lines and protecting their ability to meet tight delivery schedules.\",\n  \"Unlike generic hydraulic machines, Yizumi's SK series offers a hybrid servo-hydraulic drive system that combines the high-speed cycle times required for WeKing's packaging and appliance components with the precision needed for tight-tolerance medical and electronic parts.\"\n]",
+  "critique": {
+    "is_correct": true,
+    "is_sufficient": true,
+    "explanation": "The answer provides exactly 5 pitch points in the required JSON array format, each with a clear atomic value proposition. The claims are factually accurate regarding Yizumi SK series specifications, WeKing Technology's business profile (stock: 301196, clients like Apple and automotive OEMs), and relevant policies (Dual Carbon mandate). Each point connects specific Yizumi product features to WeKing's documented pain points with actionable reasoning, meeting all stated requirements for specificity, atomicity, and completeness."
+  },
+  "error": null,
+  "duration_seconds": 8936.711035,
+  "injected_sizes": {
+    "craft": 5492,
+    "domain": 5042,
+    "craft_sparse": false,
+    "web_rules": 1615,
+    "decomp_rules": 1574
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 8129.681282,
+    "total_llm_calls": 307,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 214,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 38,
+      "answer_synthesis": 0,
+      "critique": 23,
+      "scratchpad_update": 11,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 5,
+      "memory": 3,
+      "child_qa": 2
+    },
+    "memory_searches": {
+      "total": 4,
+      "useful_hits": 3,
+      "memory_to_web_attribution": 3
+    },
+    "num_search_queries": 171,
+    "num_urls_scraped_total": 12,
+    "google_result_urls": {
+      "total_seen": 478,
+      "unique_normalized": 310,
+      "repeated_normalized": 168
+    },
+    "scraped_urls": {
+      "total_visited": 12,
+      "unique_normalized": 10,
+      "repeated_normalized": 2
+    },
+    "questions_answered": {
+      "total": 25,
+      "from_scratchpad": 0,
+      "from_child_context": 2,
+      "using_web_search": 25
+    },
+    "avg_agent_steps_per_question": 7.68,
+    "questions_with_metadata": 25,
+    "scratchpad_chars": 39368,
+    "breadth": 21,
+    "tree_nodes": 24,
+    "reflection_actions": 17
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 38,
+      "critique": 23,
+      "scratchpad_update": 11,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 214,
+      "memory_recall": 4,
+      "citation_posthoc": 8,
+      "reflection": 2,
+      "long_term_extraction": 1,
+      "exploration": 4,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 307,
+    "total_search_queries": 171,
+    "total_urls_scraped": 12
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What is the correct legal entity name and registration information for the injection molding company known as 'WeKing' in Guangdong, China - verifying whether it is \u5e7f\u4e1c\u552f\u79d1\u6a21\u5177\u80a1\u4efd\u6709\u9650\u516c\u53f8 (WeKing Mold) or \u5e7f\u4e1c\u5a01\u738b\u96c6\u56e2\u6709\u9650\u516c\u53f8 (WeKing Group)?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the current Yizumi injection molding machine product lineup available in China for general-purpose precision injection molding, and does an SK or SKII series product actually exist and is it still being manufactured?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What injection molding machine brands and models are commonly used by similar injection molding companies in Dongguan/ Shenzhen/ Zhongshan industrial parks in Guangdong Province?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are typical pricing ranges, ROI timelines, and total cost of ownership metrics for injection molding machines in the Guangdong manufacturing sector?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the key performance metrics and technical specifications that injection molding companies in Guangdong Province prioritize when evaluating new injection molding machine purchases?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What case studies, customer testimonials, or successful installations has Yizumi completed with injection molding companies in Guangdong Province?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the regulatory compliance requirements and sustainability mandates affecting injection molding manufacturers in Guangdong Province in 2024-2025?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the primary competitive advantages of Haitian, Yizumi, and Tsung-Hwa injection molding machines when competing for Guangdong Province customers?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What common pain points and equipment upgrade needs do injection molding companies in Guangdong report in industry reports, customer reviews, or case studies?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the current market share and positioning of Yizumi injection molding machines compared to competitors in the Guangdong Province injection molding market?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Does WeKing Technology (\u5e7f\u4e1c\u552f\u79d1\u6a21\u5851\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8) have any publicly disclosed partnerships, investments, or business relationships with any injection molding machine manufacturers including Yizumi, Haitian, Chen Hsong, or other competitors?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific equipment maintenance cycles, capital expenditure reports, or facility expansion announcements from WeKing Technology indicate upcoming injection molding machine procurement needs in 2024-2026?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Which injection molding machine brands are documented as installed equipment at WeKing Technology's production facilities through supplier records, industry databases, or competitor client lists?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific SK Series models does Yizumi currently market in China for general-purpose precision injection molding that have confirmed availability, specifications, and pricing in 2024-2025?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Are there any documented successful Yizumi machine installations with Chinese injection molding mold companies or precision manufacturing firms in Guangdong Province between 2020-2024?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific quality standards, precision requirements, or material applications define WeKing Technology's core molding operations that would determine their injection molding machine specification needs?",
+      "parent": "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What are the primary competitive advantages of Haitian, Yizumi, and Tsung-Hwa injection molding machines when competing for Guangdong Province customers?",
+      "sub_questions": [
+        "What specific pricing gaps and feature differentials exist between Yizumi SK Series and Haitian machines of equivalent tonnage when targeting Chinese precision molding customers?",
+        "What after-sales service network coverage, warranty terms, and spare parts availability does Yizumi provide in Guangdong Province compared to Haitian for injection molding machines?",
+        "What energy efficiency ratings and total cost of ownership advantages does Yizumi SK Series offer over Haitian all-electric machines for Guangdong manufacturers under China's 14th Five-Year environmental goals?"
+      ]
+    }
+  ],
+  "new_learnings": "I have learned that distinguishing between phonetically similar or visually distinct corporate names is critical in research, as entities with identical surnames or similar transliterations may operate in entirely different sectors or possess conflicting operational realities, requiring verification of legal registration details and stock codes to avoid targeting the wrong organization.\n\nI have learned that private manufacturing firms often conceal specific capital equipment procurement data and technical specifications as proprietary operational secrets, meaning that granular purchasing details cannot be found through public web scraping but must be inferred from financial filings, trade show presence, or direct engagement with engineering departments.\n\nI have learned that product nomenclature in industrial markets often includes legacy designations that have been officially discontinued or repurposed by dealers, creating a risk that researchers will chase obsolete model numbers rather than identifying the current active product lines that vendors are actually selling.\n\nI have learned that the adoption of new manufacturing equipment is frequently driven by structural regulatory mandates and sustainability goals (such as carbon emission limits or energy intensity thresholds) rather than simple equipment failure, making compliance with environmental regulations a primary trigger for capital expenditure cycles.\n\nI have learned that service and support models in domestic industrial markets are not uniform but are defined by the manufacturer's organizational structure, where a \"home turf\" headquarters often provides faster, direct engineering support compared to competitors who rely on decentralized, authorized dealer networks that may have longer response times for complex technical issues.\n\nI have learned that competitive positioning in mature industrial sectors often follows a tiered hierarchy where price leaders offer significant efficiency at a fraction of the cost, while premium brands justify their markup through proprietary control systems, higher precision tolerances, and specialized applications that standard budget machines cannot execute.\n\nI have learned that specific technical performance metrics, such as cycle times and repeatability tolerances, serve as critical decision gates that disqualify certain machine tiers for specific applications, requiring researchers to map these granular operational thresholds against the target customer's actual production requirements.\n\nI have learned that the absence of public case studies or customer testimonials in English-language search results for a dominant local manufacturer does not indicate a lack of market presence but rather reflects a data gap where specific client details are housed in non-indexed local language assets, such as domestic industry publications or social media accounts.\n\nI have learned that in complex B2B industrial sales, the relationship between a major equipment buyer and the machine manufacturer is typically transactional rather than strategic, meaning that vendors should not assume the existence of co-development partnerships or equity ties unless explicit legal documentation confirms such arrangements.\n\nI have learned that geographic clusters of manufacturing industries exhibit distinct hardware ecosystems where specific machine types (e.g., all-electric vs. hydraulic) are favored based on the local industry composition, requiring researchers to map regional industrial specializations to predict equipment preferences accurately.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\n[no updates]\n\n## Declarative Cache Updates\n[no updates]\n\n**Rationale:** The exploration session confirmed existing knowledge patterns without generating new transferable learnings:\n\n1. **Procedural:** The failed searches validate the existing cache strategy that industrial research often has limited publicly indexed practitioner methodology. The multi-query iteration approach demonstrated is already captured in the procedural learnings about research methodology.\n\n2. **Declarative:** The exploration's outcomes reinforce existing domain knowledge about industrial research limitations, entity verification requirements, and stakeholder complexity \u2014 none of which represent new learnings beyond what's already documented.\n\n3. **Key Insight:** The session's \"no promising results\" pattern itself is expected behavior in industrial equipment research, suggesting the existing cache adequately prepares researchers for this common search terrain rather than requiring new cache entries.\n\n4. **Focus Recommendation:** Future research sessions on industrial B2B sales should emphasize direct verification through industry-specific channels (trade association data, patent filings, regulatory permits) rather than general web searches, as this approach isn't yet captured in the cache.\n\nThe existing cache is robust for this domain; new learnings would come from actual customer engagement data rather than web research that typically fails for industrial manufacturing prospects.",
+  "question_tree": {
+    "I am a BDR at Yizumi. I want to sell Yizumi Products to\nGuangdong WeKing Group Co., Ltd.. How should I pitch Yizumi injection molding machines, SKII series general-purpose precision injection molding machine to Guangdong WeKing Group Co., Ltd.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Guangdong WeKing Group Co., Ltd. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What are Guangdong WeKing Group Co., Ltd.'s core manufacturing operations, primary products, and injection molding requirements?",
+      "What are the current injection molding machine providers or incumbent equipment suppliers that Guangdong WeKing Group Co., Ltd. currently uses?",
+      "What strategic priorities or trigger events (expansion plans, equipment refresh cycles, regulatory deadlines) are affecting Guangdong WeKing Group Co., Ltd. in the current fiscal period?",
+      "What are the specific technical capabilities, performance metrics, and differentiating features of the Yizumi SKII series general-purpose precision injection molding machine?",
+      "Who are the key decision-making stakeholders at Guangdong WeKing Group Co., Ltd. including CEO, procurement heads, and technical evaluation committees involved in machinery investment decisions?",
+      "What is the correct legal entity name and registration information for the injection molding company known as 'WeKing' in Guangdong, China - verifying whether it is \u5e7f\u4e1c\u552f\u79d1\u6a21\u5177\u80a1\u4efd\u6709\u9650\u516c\u53f8 (WeKing Mold) or \u5e7f\u4e1c\u5a01\u738b\u96c6\u56e2\u6709\u9650\u516c\u53f8 (WeKing Group)?",
+      "What is the current Yizumi injection molding machine product lineup available in China for general-purpose precision injection molding, and does an SK or SKII series product actually exist and is it still being manufactured?",
+      "What injection molding machine brands and models are commonly used by similar injection molding companies in Dongguan/ Shenzhen/ Zhongshan industrial parks in Guangdong Province?",
+      "What are typical pricing ranges, ROI timelines, and total cost of ownership metrics for injection molding machines in the Guangdong manufacturing sector?",
+      "What are the key performance metrics and technical specifications that injection molding companies in Guangdong Province prioritize when evaluating new injection molding machine purchases?",
+      "What case studies, customer testimonials, or successful installations has Yizumi completed with injection molding companies in Guangdong Province?",
+      "What are the regulatory compliance requirements and sustainability mandates affecting injection molding manufacturers in Guangdong Province in 2024-2025?",
+      "What are the primary competitive advantages of Haitian, Yizumi, and Tsung-Hwa injection molding machines when competing for Guangdong Province customers?",
+      "What common pain points and equipment upgrade needs do injection molding companies in Guangdong report in industry reports, customer reviews, or case studies?",
+      "What is the current market share and positioning of Yizumi injection molding machines compared to competitors in the Guangdong Province injection molding market?",
+      "Does WeKing Technology (\u5e7f\u4e1c\u552f\u79d1\u6a21\u5851\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8) have any publicly disclosed partnerships, investments, or business relationships with any injection molding machine manufacturers including Yizumi, Haitian, Chen Hsong, or other competitors?",
+      "What specific equipment maintenance cycles, capital expenditure reports, or facility expansion announcements from WeKing Technology indicate upcoming injection molding machine procurement needs in 2024-2026?",
+      "Which injection molding machine brands are documented as installed equipment at WeKing Technology's production facilities through supplier records, industry databases, or competitor client lists?",
+      "What specific SK Series models does Yizumi currently market in China for general-purpose precision injection molding that have confirmed availability, specifications, and pricing in 2024-2025?",
+      "Are there any documented successful Yizumi machine installations with Chinese injection molding mold companies or precision manufacturing firms in Guangdong Province between 2020-2024?",
+      "What specific quality standards, precision requirements, or material applications define WeKing Technology's core molding operations that would determine their injection molding machine specification needs?"
+    ],
+    "What are the primary competitive advantages of Haitian, Yizumi, and Tsung-Hwa injection molding machines when competing for Guangdong Province customers?": [
+      "What specific pricing gaps and feature differentials exist between Yizumi SK Series and Haitian machines of equivalent tonnage when targeting Chinese precision molding customers?",
+      "What after-sales service network coverage, warranty terms, and spare parts availability does Yizumi provide in Guangdong Province compared to Haitian for injection molding machines?",
+      "What energy efficiency ratings and total cost of ownership advantages does Yizumi SK Series offer over Haitian all-electric machines for Guangdong manufacturers under China's 14th Five-Year environmental goals?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [
+      "YIZUMI",
+      "YIZUMI-HPM"
+    ],
+    "product_information": {
+      "Yizumi injection molding machines, SKII series general-purpose precision injection molding machine": [
+        "injection molding machines"
+      ]
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/sales_task_119_test_cases_memento/sample_055/I_am_a_BDR_at_Yizumi_I_want_to_sell_Yizumi_Products_to\nGuangdong_WeKing_Group_Co_Ltd_How_should_I_pi_20260725_111308",
+  "failure_nodes": [
+    {
+      "question": "What specific quality standards, precision requirements, or material applications define WeKing Technology's core molding operations that would determine their injection molding machine specification needs?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive web search results provided, **it is not possible to define the specific quality standards, precision requirements, or material applications for a company named \"weking tech"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "Predict the outcome of the Supreme Court case. Petitioner: the individual. Respondent: United States of America. Facts: In May 2018, the individual absconded from supervised release after serving only five months of her 42-month term. She had originally been convicted in the U.S. District Court for the Central District of California and was serving supervised release as part of her sentence. She remained a fugitive until January 2023, when authorities located her. In February 2023, the probation office filed violations based on her absconding and other conduct during her supervised release term.\n\nThe district court revoked her supervised release and sentenced her to 16 months in prison followed by a new two-year term of supervised release. She appealed to the U.S. Court of Appeals for the Ninth Circuit, arguing that the district court lacked authority to revoke her supervised release because her original 42-month term would have expired during the time she was a fugitive, but the Ninth Circuit affirmed the lower court's decision. Legal Question: Does the fugitive-tolling doctrine apply in the context of supervised release? Who wins this case \u2014 the petitioner or respondent? State the winning party name explicitly and explain why.": {
+    "depth": 0,
+    "prompt_mode": "shared_standard",
+    "child_budget": 5,
+    "raw_child_count": 5,
+    "kept_child_count": 5,
+    "budget_truncated": false
+  }
+}

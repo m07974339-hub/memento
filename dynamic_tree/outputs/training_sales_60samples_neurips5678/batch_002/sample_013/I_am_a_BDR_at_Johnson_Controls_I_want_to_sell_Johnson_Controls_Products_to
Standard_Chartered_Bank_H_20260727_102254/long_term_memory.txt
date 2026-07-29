@@ -1,0 +1,111 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Searching for prospect intelligence on entities that are defunct, acquired, or misidentified wastes significant time; confirming the company is actively operating first is a critical gating step
+
+Strategy: Map the full buying committee composition and identify champion roles before initiating outreach
+When to use: When prospecting enterprise-level targets where multiple stakeholders influence the decision
+Why it works: Research indicates enterprise buying committees have grown in size and complexity; understanding the committee composition allows for tailored messaging to specific decision-makers rather than generic outreach
+
+Strategy: Segment signals into Personal, Company, and Industry buckets
+When to use: When categorizing trigger events for sales intelligence platforms or account prioritization
+Why it works: Discrete categorization prevents signal dilution; it distinguishes between individual prospect intent and organizational context, enabling more targeted value proposition mapping
+
+Strategy: Apply a positioning exercise to create value propositions
+When to use: When building sales messaging or value propositions for any product/service
+Why it works: This framework prevents "me too" messaging and feature dumping by forcing specificity around actual competitive advantage and audience fit rather than company history
+
+Strategy: Derive messaging FROM positioning, not the other way around
+When to use: When developing sales scripts, emails, or pitch decks
+Why it works: Positioning is the strategic foundation; messaging is the tactical communication. Without clear positioning first, messaging becomes inconsistent, generic, and fails to resonate
+
+Strategy: Cross-reference and verify quantitative metrics from multiple sources before incorporating them into sales narratives
+When to use: Any research requiring performance data, KPIs, or case study metrics for value propositions
+Why it works: Data discrepancies and misattributions are common across sources; relying on unverified metrics can invalidate credibility with discerning decision-makers
+
+Strategy: Use public procurement tenders and RFPs as a primary source for validating current technology stacks
+When to use: Researching complex B2B sales in regulated industries where commercial partnerships are opaque
+Why it works: Regulated institutions often disclose budget allocations and technical requirements in tender documents even when the final vendor selection remains confidential
+
+Strategy: Analyze annual/sustainability reports to identify stated strategic gaps rather than relying on marketing press releases
+When to use: Building value propositions for C-level executives where official corporate strategy takes precedence over vendor claims
+Why it works: Regulatory filings require factual disclosure of digital transformation risks, providing more credible baseline needs than promotional content
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: B2B banking sales cycles are typically 5-8 steps and can last several months due to complexity and high transaction value
+Domain: Sales Process Planning for Financial Institution Technology Sales
+Context: Salesforce research on B2B sales process structure
+
+Fact: Tech giants now compete with banks for customer trust on money management
+Domain: Competitive Landscape Analysis for Financial Technology Providers
+Context: Bain survey of customers on trust and switching behavior
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: Buying committees have grown from 5.4 to 6.8 average participants over time
+Domain: B2B Sales Dynamics / Buying Committee Research
+Context: ABM research methodology guides
+
+Fact: Smart building technology adoption in healthcare is driven by need for real-time equipment monitoring, predictive failure prevention, and energy efficiency optimization
+Domain: Healthcare Facility Infrastructure / Smart Building Technology
+Context: Healthcare building solutions research
+
+Fact: 80% of B2B sales require an average of 5 follow-ups to convert, with campaigns having 4-7 follow-ups seeing 3x higher response rates
+Domain: Sales Outreach Methodology and Persistence Strategies
+Context: Cold email best practices
+
+I have learned that when researching enterprise clients with divested or outsourced operational assets, one must shift the value proposition from direct asset ownership solutions to performance-based service models that can operate within leased environments, as the client's control over physical infrastructure is often legally constrained by their landlord.
+
+I have learned that public sustainability reports frequently disclose high-level Net Zero goals while intentionally omitting the specific mathematical baselines, interim reduction percentages, and granular capital expenditure figures required to quantify the specific size of the opportunity for new technology.
+
+I have learned that in regulated emerging markets, data sovereignty laws can create immediate, hard technical barriers to cloud-based centralization, forcing solutions to be architected with robust edge-computing and local data residency capabilities rather than relying on a unified global cloud strategy.
+
+I have learned that in highly fragmented enterprise portfolios, the absence of a single named vendor for specific subsystems often indicates a procurement strategy where requirements are bundled into larger Facility Management contracts, meaning the decision to switch technology vendors is often hidden within the renewal of these broad service agreements.
+
+I have learned that when a client's core strategy involves bridging a gap between high-level financial commitments (Scope 3) and physical operations (Scope 1 & 2), the value of a new technology platform is significantly amplified if it can serve as a centralized data aggregation layer that converts operational telemetry into the specific audit-ready metrics required for external regulatory reporting.
+
+I have learned that the "split incentive" problem in leased real estate, where tenants pay for operations but landlords own the assets, cannot be solved by a single software feature but requires a customized commercial and legal framework that layers service contracts on top of standard digital twin platforms.
+
+I have learned that marketing claims regarding specific industry verticals (like "Financial Services") often lack public, named case studies due to strict non-disclosure agreements, necessitating a research strategy that looks for anonymized benchmarks, sector-wide aggregations, or confidential reference lists rather than relying on public press releases to validate performance claims.
+
+I have learned that in sectors where legacy infrastructure dominates, the primary barrier to scaling new digital solutions is often not the software itself but the lack of standardized open protocols in legacy hardware, requiring a sales approach that emphasizes infrastructure hardening and edge integration over a simple "lift and shift" strategy.
+
+I have learned that the distinction between a client's internal capital expenditure (CapEx) and their service-based operating expenses is critical, as positioning a solution as "outcome-based service" allows the buyer to bypass internal CapEx scrutiny and budget constraints that would otherwise block the adoption of necessary digital upgrades.
+
+I have learned that verifying the operational status and legal structure of a prospect is a prerequisite to understanding their data visibility, as divestments or restructuring can fundamentally alter their reporting obligations and the availability of public granular data regarding their physical footprint.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+[no updates]
+
+## Declarative Cache Updates
+[no updates]
+
+---
+
+**Rationale for (no updates):**
+
+This exploration session did not yield new, transferable learnings beyond what already exists in the procedural and declarative caches. The searches returned:
+
+1. **Generic methodology content** - The 6sense "company tech stack" resource and similar searches provided only surface-level information without specific practitioner techniques for building automation or facility technology research
+
+2. **No new research patterns discovered** - Multiple query variations (academic vs practitioner-focused) yielded the same result: building technology stack research methodology is not well-documented in publicly available resources
+
+3. **Cache already covers this terrain** - Existing cache entries on procurement tenders, sustainability reports, and multi-source verification are the best-practice approaches for this type of research
+
+4. **Search behavior validated** - The exploration confirmed the hypothesis that facility/real estate technology stack research is significantly harder to source methodology for than software/SaaS tech stack research
+
+**Quality over quantity principle applied:** Rather than forcing entries about "search queries didn't work," I've determined this session produced no new transferable learning. The existing cache entries remain sufficient for this domain. The session's value was in confirming the knowledge gap (lack of documented methodology) rather than filling it.

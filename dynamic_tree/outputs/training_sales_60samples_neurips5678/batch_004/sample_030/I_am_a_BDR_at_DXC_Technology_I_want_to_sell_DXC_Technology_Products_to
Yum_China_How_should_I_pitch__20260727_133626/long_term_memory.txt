@@ -1,0 +1,125 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Apply "Elephant" triangulation methodology combining behavioral, internal, and persona data
+When to use: Any enterprise B2B prospecting scenario requiring comprehensive account intelligence
+Why it works: Single-source research creates incomplete picture; triangulating behavior (intent signals), internal strategy (earnings calls, job postings), and persona details (stakeholder profiles) connects the dots between what, why, and who, shortening sales cycles and increasing conversion
+
+Strategy: Map full stakeholder ecosystem across multiple departments before engagement
+When to use: Any enterprise B2B sale involving budget, technical implementation, or operational impact
+Why it works: Enterprise purchases require buy-in from 6-10 decision-makers; selling to only one role creates deal vulnerability if they leave or lack authority; multi-threading reduces risk of engagement failure
+
+Strategy: Align outreach content and timing to specific buying stages (Awareness, Solution, Proof, Confidence)
+When to use: When engaging prospects who are actively researching solutions but haven't requested a sales call
+Why it works: ~70% of the buyer journey occurs before vendor contact; matching content types (e.g., whitepapers for Awareness, case studies for Proof) to the prospect's research stage significantly improves conversion rates over generic outreach
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: 57% of B2B buying process completes before rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: "Xin Chuang" is a mandatory national policy driving state-owned enterprises to replace foreign core infrastructure with domestic suppliers
+Domain: Enterprise Technology Procurement Strategy in China
+Context: Sector-wide search constraints
+
+Fact: Large Chinese banks typically maintain a "dual-mode" IT architecture where legacy cores are preserved for stability while new data platforms serve as agile front-ends
+Domain: Enterprise System Architecture in Financial Institutions
+Context: General industry knowledge derived from failed direct case study searches
+
+Fact: State-owned financial institutions prioritize domestic technology supply chain security over global vendor brand recognition
+Domain: Vendor Selection Criteria in Chinese Banking
+Context: Search session outcomes
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Structural friction in legacy modernization stems from interoperability gaps between critical systems and new digital platforms, not just outdated technology
+Domain: Enterprise System Modernization Challenges
+Context: IT infrastructure and digital transformation industry patterns
+
+I have learned that validating a vendor's claimed partnership with a specific client is critical because marketing materials often conflate global portfolio achievements with specific client engagements, leading to the false assumption that a vendor has proven case studies in a target sector where none publicly exist.
+
+I have learned that in highly regulated markets, operational constraints and data sovereignty laws often drive technology architecture more significantly than vendor capabilities, forcing clients to prioritize domestic infrastructure compliance over global "end-to-end" solutions that lack local regulatory integration.
+
+I have learned that when researching complex B2B transactions, the absence of public case studies or press releases does not indicate a lack of a contract, but rather suggests the relationship is governed by strict non-disclosure agreements or is non-material to the vendor's public disclosures, requiring researchers to treat such links as hypothetical until direct confirmation is obtained.
+
+I have learned that distinguishing between a vendor's "infrastructure pipe" capabilities and the client's "intelligence layer" is essential, as vendors often market comprehensive solutions while actually providing only the connectivity framework, leaving the critical data logic, algorithmic decision-making, and compliance governance to the client or specialized local partners.
+
+I have learned that marketing metrics regarding speed improvements and cost savings are frequently internal or portfolio-wide assertions that lack public validation for specific client deployments, making it dangerous to rely on these general figures as proof of value without verifying specific, client-tied ROI data.
+
+I have learned that a vendor's "global-end-to-end" value proposition can be a significant liability in markets with hyper-localized ecosystems, as the lack of native expertise in local super-app integrations or payment gateways often outweighs the benefit of global standardization, creating a service gap that local competitors can exploit.
+
+I have learned that the transition from monolithic architectures to microservices introduces a specific, high-probability risk of system destabilization in high-concurrency environments, where the complexity of integration often negates the theoretical speed benefits of containerization if event-driven architectures are not manually engineered by the client.
+
+I have learned that structural friction in digital transformation often stems from the tension between aggressive expansion strategies and the stability requirements of existing legacy infrastructure, where the need for rapid deployment clashes with the operational constraints of maintaining real-time data integrity and on-time service levels.
+
+I have learned that verifying the existence of a strategic partner is often complicated by the "disclosure constraint" inherent in competitive B2B sectors, where the full technology stack is intentionally obscured to protect competitive intelligence, leaving only fragmented public information about primary vendors while the actual integrators for critical channels remain unconfirmed.
+
+I have learned that the assumption of a seamless bridge between global headquarters and local subsidiaries is frequently a hallucination in markets with strict data sovereignty laws, as local entities often build independent, localized super-app ecosystems that operate in parallel with global platforms rather than as extensions of them.
+
+I have learned that the "Store in a Box" or turnkey solution narrative often relies on regional case studies that may not scale to the specific operational complexity of a larger target market, meaning a proven model in one region does not guarantee a verified, scalable track record for a different jurisdiction or client scale.
+
+I have learned that in the context of China's technology landscape, the responsibility for data governance, encryption, and regulatory compliance (such as PIPL and CAC filings) lies entirely with the client, and vendors often misrepresent their role by implying they provide a "compliance shield" when they only provide the architectural pipes.
+
+I have learned that reliance on generic industry trends to infer vendor capabilities is risky because it often leads to the attribution of specific technical features (like WeChat or Meituan integrations) to vendors who lack the specialized local delivery teams to execute them, resulting in a mismatch between the marketed solution and actual implementation reality.
+
+I have learned that the "Dual-Mode" architecture (preserving legacy cores while building agile front-ends) is a necessary but precarious strategy in high-stakes industries, where the risk of breaking the legacy core during modernization phases is often underestimated in the pursuit of new digital capabilities.
+
+I have learned that the lack of public validation for specific technical claims (such as container sizes or deployment speeds) in a specific client context suggests these figures are likely generic marketing assertions rather than documented, auditable results, requiring researchers to decouple general vendor capabilities from specific client outcomes.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Validate vendor partnership claims by distinguishing between global portfolio metrics and specific, client-tied case studies
+When to use: Researching vendor capabilities where marketing materials conflate global achievements with local delivery capacity
+Why it works: Marketing materials often use portfolio-level success to imply specific client validation; separating these prevents selling on false proof points
+
+Strategy: Interpret absence of public case studies as likely NDA governance rather than absence of contract success
+When to use: Prospecting large enterprise clients in highly regulated sectors where public disclosures are restricted
+Why it works: Competitive sectors intentionally obscure vendor stacks to protect intellectual property; lack of public info is a feature of the market, not a lack of capability
+
+Strategy: Require client-tied ROI data rather than portfolio averages before asserting value in value propositions
+When to use: Drafting pitch decks or outreach where specific cost-saving or speed claims are central to the argument
+Why it works: Generic metrics are often internal assertions that lack external validation, reducing credibility with skeptical enterprise buyers
+
+## Declarative Cache Updates
+Fact: In data-sensitive markets, regulatory sovereignty laws often dictate technology architecture choices more than vendor technical capability
+Domain: Enterprise Technology Procurement Strategy
+Source context: Analysis of vendor claims and regulatory constraints in China tech landscape
+
+Fact: B2B vendor liability splits between providing infrastructure connectivity and the client assuming data governance and compliance logic
+Domain: Enterprise IT Liability and Compliance
+Source context: Examination of vendor claims regarding compliance "shields" versus actual architectural responsibilities
+
+Fact: Hyper-localized digital ecosystems frequently invalidate global "standardization" value propositions without native adaptation
+Domain: Market Structure and Competitive Dynamics
+Source context: Comparison of global vendor strategies against localized super-app and payment gateway requirements

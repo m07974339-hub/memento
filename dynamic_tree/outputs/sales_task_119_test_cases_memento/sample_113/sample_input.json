@@ -1,0 +1,58 @@
+{
+  "customer_company": "Royal Adelaide Hospital",
+  "seller_company": "DXC Technology",
+  "industry": "",
+  "products": [
+    "integration engine, wireless locating system (WLS)"
+  ],
+  "story_url": "",
+  "published_date": "2025-03-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The integration engine solved the challenge of coordinating hospital operations at Royal Adelaide Hospital because of its hub-and-spoke model that integrates 13 ICT and building engineering systems, resulting in improved operational efficiency and patient care.",
+      "The wireless locating system (WLS) solved the problem of tracking assets and at-risk patients at Royal Adelaide Hospital because of its combination of ultrasound and wireless technology, improving medical equipment utilization and service quality.",
+      "The integration engine solved the difficulty of adapting to technology changes during construction at Royal Adelaide Hospital because of its seamless scalability, reducing complexity and time for updates.",
+      "The integration engine solved the issue of delayed coordination for trauma care at Royal Adelaide Hospital because it enables real-time booking of operating rooms and elevators for trauma teams, ensuring timely response.",
+      "The wireless locating system (WLS) solved inefficiencies in service requests at Royal Adelaide Hospital because it identifies the closest qualified resource and communicates via mobile handsets, improving response times."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The integration engine solved the challenge of coordinating hospital operations at Royal Adelaide Hospital because of its hub-and-spoke model that integrates 13 ICT and building engineering systems, resulting in improved operational efficiency and patient care.",
+        "evidence": [
+          "DXC designed, built and now operates an integrated messaging and workflow application that lets medical staff and facilities management at Royal Adelaide Hospital collaborate and share data in real time.",
+          "DXC designed and built an integration engine that uses a hub-and-spoke model to integrate 13 ICT and building engineering services-based systems from 13 different vendors."
+        ]
+      },
+      {
+        "summary": "The wireless locating system (WLS) solved the problem of tracking assets and at-risk patients at Royal Adelaide Hospital because of its combination of ultrasound and wireless technology, improving medical equipment utilization and service quality.",
+        "evidence": [
+          "The wireless locating system (WLS) provides many benefits, such as giving the Royal Adelaide the ability to use a combination of ultrasound and wireless technology to track assets and at-risk patients throughout the hospital.",
+          "The messaging infrastructure enhances staff efficiency and has significantly improved medical equipment utilization."
+        ]
+      },
+      {
+        "summary": "The integration engine solved the difficulty of adapting to technology changes during construction at Royal Adelaide Hospital because of its seamless scalability, reducing complexity and time for updates.",
+        "evidence": [
+          "The team encountered a challenge about halfway through the construction phase when the technology underlying the WLS changed. Thanks to the integration engine, adapting to the change was simple, whereas without it the change would have added considerable complexity and time.",
+          "Another significant benefit is the scalability of the integration engine, which makes it easy for the hospital to add new technology to keep up with the latest best practices and trends."
+        ]
+      },
+      {
+        "summary": "The integration engine solved the issue of delayed coordination for trauma care at Royal Adelaide Hospital because it enables real-time booking of operating rooms and elevators for trauma teams, ensuring timely response.",
+        "evidence": [
+          "For example, the system was designed so that before a trauma patient arrives, an operating room can be booked and an elevator reserved for the trauma team to go directly to the desired location.",
+          "The primary goal of the integration engine is to facilitate the seamless flow of information required to coordinate the process of getting the right people and the right equipment to the right place at the right time."
+        ]
+      },
+      {
+        "summary": "The wireless locating system (WLS) solved inefficiencies in service requests at Royal Adelaide Hospital because it identifies the closest qualified resource and communicates via mobile handsets, improving response times.",
+        "evidence": [
+          "For example, the system is able to coordinate service requests, such as the delivery of a meals cart to a particular location; then it can identify the closest qualified resource to perform the activity and contact that resource via a mobile handset.",
+          "By building and supporting an integrated platform that enables real-time communications among systems, people and services, DXC helped the Royal Adelaide increase service quality and patient and staff experiences."
+        ]
+      }
+    ]
+  }
+}

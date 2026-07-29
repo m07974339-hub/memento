@@ -1,0 +1,147 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize quantified operational metrics alongside technical specifications
+When to use: When constructing research pipelines for sales strategies
+Why it works: Technical specs alone do not indicate market fit; pricing, implementation timelines, and ROI metrics are required to build credible financial cases
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+Strategy: Distinguish between manufacturer direct content and partner ecosystem content
+When to use: When researching vendor partnerships, channel capabilities, or deployment intelligence
+Why it works: Manufacturer content focuses on product marketing while partner content focuses on implementation realities
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: In highly specialized industrial niches, comparative technical benchmarks are frequently locked within tender documents
+Domain: Industrial Equipment / Procurement Intelligence
+Context: Researchers must infer capabilities from project outcomes rather than direct specification comparisons
+
+Fact: The transition from legacy fleets to new assets is often triggered by regulatory deadlines rather than equipment obsolescence
+Domain: Industrial Equipment / Procurement Timing
+Context: Organizations maintain equipment past useful life until regulatory compliance requires replacement
+
+Fact: The Total Cost of Ownership for insulation in cold chain logistics is a dominant decision metric
+Domain: Industrial Equipment / Value Proposition Design
+Context: Higher upfront cost of non-combustible materials is justified by the elimination of secondary fire protection costs
+
+Fact: Sustainability in logistics procurement is increasingly driven by the "Energy Guardian" value proposition
+Domain: Industrial Equipment / Value Proposition Design
+Context: Framing permanent thermal stability as a financial safeguard against performance degradation and rising energy costs
+
+Fact: In Nordic markets, regulatory compliance has shifted from voluntary sustainability goals to mandatory climate declarations
+Domain: Industrial Equipment / Regulatory Compliance
+Context: EPDs and GWP data are as critical for procurement eligibility as traditional thermal performance metrics
+
+I have learned that effective research requires explicitly mapping a client's specific decision-making hierarchy and approval thresholds, as financial authority often dictates the procurement process more strongly than broad industry trends.
+
+I have learned that in B2B industrial sectors, public data often contains misleading conflation between facility-level infrastructure and mobile fleet operations, requiring researchers to rigorously distinguish between fixed assets and transport assets to avoid incorrect product recommendations.
+
+I have learned that industry standard naming conventions can become outdated or conflated over time, creating "ghost products" that must be deconstructed into their actual constituent components to ensure technical accuracy in value propositions.
+
+I have learned that regulatory compliance in industrial logistics often operates through three distinct but interconnected pillars (emissions, refrigerants, and energy efficiency), where non-compliance in one area creates a mandatory trigger for procurement in others.
+
+I have learned that corporate sustainability strategies in mature markets are frequently executed through "silent implementation" where operational upgrades are driven by downstream audit requirements rather than upstream public marketing, meaning value must be demonstrated through compliance data rather than aspirational claims.
+
+I have learned that the total cost of ownership for complex industrial equipment cannot be estimated from generic industry averages due to the siloed nature of private operational data, requiring a shift toward calculating localized variables like regional energy prices and specific carbon credit mechanisms.
+
+I have learned that electric and hybrid solutions in transport equipment often involve specific trade-offs regarding fixed output capabilities and charging infrastructure dependencies, which must be clearly distinguished from the variable output of traditional combustion systems to avoid operational mismatches.
+
+I have learned that regulatory mandates in the European market often establish hard "maintenance loops" where the ability to service legacy equipment is phased out alongside the ability to purchase new units, creating a forced replacement window regardless of the physical condition of existing assets.
+
+I have learned that in specialized industrial niches, equipment is often procured as integrated "cooling packages" where the chassis and refrigeration unit are engineered together, making component-level replacements or mismatched vendor pairings a significant operational risk.
+
+I have learned that the absence of specific ROI or financial data in public records is a systemic industry feature due to competitive secrecy, forcing researchers to rely on structural triggers like contract expirations or regulatory deadlines rather than quantitative performance claims to identify buying opportunities.
+
+I have learned that environmental product declarations (EPDs) and lifecycle assessments have transitioned from optional marketing tools to mandatory procurement criteria, effectively acting as a de facto eligibility requirement for suppliers in green public and private tenders.
+
+I have learned that certification standards like noise limits (e.g., PIEK) provide critical operational differentiators for equipment used in specific geographies, directly enabling access to restricted zones like urban centers during off-hours where standard equipment is prohibited.
+
+I have learned that data transparency in regulated industries is increasingly driven by the recipient's own reporting mandates (such as Scope 3 emissions), creating a value chain where the service provider must supply auditable data to satisfy the customer's regulatory obligations rather than their own internal goals.
+
+I have learned that "smart" or "connected" features in industrial equipment serve a dual purpose of operational monitoring and regulatory compliance, functioning as an integrated audit trail that satisfies multiple stakeholder requirements simultaneously.
+
+I have learned that the strategic alignment between a client and their suppliers often remains operational and private rather than public, meaning that successful partnerships are defined by technical integration and reliability rather than co-marketing visibility.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: When vendor marketing dominates public information, infer operational realities from project outcomes and regulatory triggers rather than product specs
+When to use: Researching specialized industrial equipment where public data is limited or marketing-heavy
+Why it works: Project outcomes and compliance requirements reveal actual operational constraints that product specs cannot, enabling more credible value propositions
+
+Strategy: Rigorously distinguish between fixed assets and mobile fleet operations during customer research
+When to use: Any B2B industrial research where customer facilities and transportation assets could be conflated
+Why it works: Public data frequently merges facility infrastructure with mobile equipment, leading to incorrect product recommendations and mismatched value propositions
+
+Strategy: Verify product availability and specification accuracy before constructing value propositions
+When to use: Building sales narratives for industrial equipment
+Why it works: Research that builds pitches on discontinued or unavailable products loses credibility immediately; verification prevents embarrassment and maintains trust
+
+Strategy: When regional practitioners are underserved, target local-language sources for authentic operational intelligence
+When to use: European market research where English sources lack regional specificity
+Why it works: Local publications and regulatory documents contain practical procurement triggers and compliance requirements that international sources miss
+
+Strategy: Use regulatory deadlines and maintenance contract expirations as structural buying triggers when operational data is opaque
+When to use: Enterprise sales research where customer ROI data is confidential
+Why it works: Structural triggers are observable, actionable timing indicators that exist regardless of competitive secrecy around performance metrics
+
+## Declarative Cache Updates
+
+Fact: Cold chain logistics operates through three interdependent regulatory pillars (emissions, refrigerants, energy efficiency) where non-compliance in one area triggers procurement in others
+Domain: Industrial Equipment / Regulatory Compliance
+Context: European logistics procurement often responds to regulatory pressure cascades rather than technical obsolescence
+
+Fact: Fleet and chassis refrigeration systems are frequently procured as integrated packages where manufacturer compatibility is engineered at the design level
+Domain: Industrial Equipment / Procurement Structure
+Context: Mismatched chassis and refrigeration units create operational risk, making vendor consolidation a natural procurement driver
+
+Fact: Sustainability procurement in logistics is increasingly driven by downstream audit requirements rather than internal marketing goals
+Domain: Industrial Equipment / Value Proposition Design
+Context: Customers purchase equipment to satisfy third-party reporting obligations, not their own sustainability campaigns
+
+Fact: In Nordic and European markets, environmental product declarations (EPDs) have become de facto eligibility requirements for public and private tenders
+Domain: Industrial Equipment / Procurement Criteria
+Context: Sustainability certifications now function as compliance gates rather than competitive differentiators
+
+Fact: Noise restrictions like PIEK provide geographic access differentiators that enable off-hour urban deliveries in restricted zones
+Domain: Industrial Equipment / Operational Capabilities
+Context: Certification standards directly determine service area eligibility, not just comfort or compliance
+
+Fact: European cold chain equipment procurement follows "maintenance loops" where legacy service support is phased out alongside new part availability
+Domain: Industrial Equipment / Lifecycle Management
+Context: Regulatory frameworks force replacement windows that override physical equipment condition, creating predictable buying cycles

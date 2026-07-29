@@ -1,0 +1,67 @@
+{
+  "customer_company": "TKS GmbH",
+  "seller_company": "Daikin",
+  "industry": "",
+  "products": [
+    "2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units"
+  ],
+  "story_url": "",
+  "published_date": "2018-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The 2 x 40 kW air-water heat pump solved the need for efficient heating and cooling of TKS's office building because of its Total Solution approach and hydronic module that eliminates the need for glycol, resulting in increased system efficiency and reduced defrosting requirements.",
+      "The Daikin ventilation unit with ERQ connection solved the challenge of providing tempered supply air to TKS's office spaces because of its direct evaporator with a 20 kW output.",
+      "The 2 x VAM ventilation systems solved the need for efficient aeration and deaeration at TKS's office building because of their heat recovery capabilities.",
+      "The Daikin intelligent Touch Manager (iTM) solved the need for centralized and efficient control of multiple systems at TKS's office building because of its ability to integrate Daikin technology with third-party systems via the WAGO interface, resulting in energy savings and streamlined operation.",
+      "The cooling and heating ceilings solved the need for unobtrusive and efficient climate control at TKS's office building because of their ability to deliver heating and cooling via stainless steel pipes and ceiling tiles, while maintaining aesthetic design and room flexibility.",
+      "The variable volume flow controller solved the issue of inconsistent air quality and temperature in TKS's office rooms because of its sensors that adjust air volume flow dynamically, ensuring optimal conditions."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The 2 x 40 kW air-water heat pump solved the need for efficient heating and cooling of TKS's office building because of its Total Solution approach and hydronic module that eliminates the need for glycol, resulting in increased system efficiency and reduced defrosting requirements.",
+        "evidence": [
+          "The client paid particular attention to the same make of all equipment in order to avoid unnecessary interfaces, as well as to the possibility of heating and cooling the building with only one system.",
+          "Thanks to a hydronic module, no glycol needs to be used. This and the weather protection hoods further increase the efficiency of the units located on the roofs of the two wings of the building, as defrosting is seldom required."
+        ]
+      },
+      {
+        "summary": "The Daikin ventilation unit with ERQ connection solved the challenge of providing tempered supply air to TKS's office spaces because of its direct evaporator with a 20 kW output.",
+        "evidence": [
+          "A D-AHU Modular P series unit with an air volume flow of 3,650m3 for outdoor installation is responsible for the ventilation.",
+          "A connected direct evaporator with an output of 20 kW tempers the supply air into the offices."
+        ]
+      },
+      {
+        "summary": "The 2 x VAM ventilation systems solved the need for efficient aeration and deaeration at TKS's office building because of their heat recovery capabilities.",
+        "evidence": [
+          "In addition, two VAM series 650m3 ventilation systems with heat recovery were installed for aeration and deaeration."
+        ]
+      },
+      {
+        "summary": "The Daikin intelligent Touch Manager (iTM) solved the need for centralized and efficient control of multiple systems at TKS's office building because of its ability to integrate Daikin technology with third-party systems via the WAGO interface, resulting in energy savings and streamlined operation.",
+        "evidence": [
+          "All units are controlled by Daikin's intelligent Touch Manager (iTM).",
+          "The user-friendly control system ensures further energy savings thanks to intelligent energy management and easy maintenance and operation.",
+          "Daikin technology and technology from other manufacturers, such as lighting, pumps and fans, can also be controlled with the iTM via the WAGO interface."
+        ]
+      },
+      {
+        "summary": "The cooling and heating ceilings solved the need for unobtrusive and efficient climate control at TKS's office building because of their ability to deliver heating and cooling via stainless steel pipes and ceiling tiles, while maintaining aesthetic design and room flexibility.",
+        "evidence": [
+          "Cooling and heating ceilings give off heat or coolness to the rooms.",
+          "Stainless steel pipes lead the hot and cold water to the ceiling tiles."
+        ]
+      },
+      {
+        "summary": "The variable volume flow controller solved the issue of inconsistent air quality and temperature in TKS's office rooms because of its sensors that adjust air volume flow dynamically, ensuring optimal conditions.",
+        "evidence": [
+          "A variable volume flow controller allows the air volume per room to be increased to a preset maximum.",
+          "The volume flow regulators are controlled via a duct temperature sensor and an air quality sensor, which are installed in the respective extract air ducts of the rooms.",
+          "If the room air quality deteriorates or if the room extract air temperatures rise, the volume flow controller is opened and the air volume flow increases."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Apply "Elephant" triangulation methodology combining behavioral, internal, and persona data
+When to use: Any enterprise B2B prospecting scenario requiring comprehensive account intelligence
+Why it works: Single-source research creates incomplete picture; triangulating behavior (intent signals), internal strategy (earnings calls, job postings), and persona details (stakeholder profiles) connects the dots between what, why, and who, shortening sales cycles and increasing conversion
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: 57% of B2B buying process completes before rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement
+
+Fact: In regulated sectors, security and compliance standards function as mandatory procurement gatekeepers rather than competitive differentiators
+Domain: Regulated Industry Procurement Requirements
+Context: Healthcare, government-adjacent, and critical infrastructure sector sales patterns
+
+Fact: Structural friction in legacy modernization stems from interoperability gaps between critical systems and new digital platforms, not just outdated technology
+Domain: Enterprise System Modernization Challenges
+Context: IT infrastructure and digital transformation industry patterns
+
+Fact: Heavy industrial digital transformation necessitates OT/IT convergence to manage real-time operational technology alongside traditional business processes
+Domain: Manufacturing/Industrial Technology Architecture
+Context: Research on steel industry digital transformation requirements
+
+Fact: Vendor partnerships in industrial sectors often evolve from single-project implementations into multi-year managed service engagements encompassing broader infrastructure
+Domain: Enterprise Technology Services Contracts
+Context: Patterns in industrial sector vendor engagement evolution
+
+Fact: Modern high-consideration B2B purchases typically involve a "Buying Group" of 9 to 10 internal stakeholders working together
+Domain: B2B Buying Committee Dynamics / Europe Market Context
+Context: 2024 European B2B Buyer Experience Report and Buying Groups methodology analysis
+
+Fact: Champions influence 59% of purchasing power and make 97% of decision before committee fully forms
+Domain: B2B Stakeholder Influence
+Context: Anteriad buying group role analysis
+
+I have learned that when researching specific corporate partnerships or migration projects, it is critical to distinguish between general industry trends and verified entity-specific facts, as search data frequently conflates industry-wide metrics or competitor outcomes with the specific target company, leading to significant errors in attribution and financial modeling.
+
+I have learned that in complex B2B transformation scenarios, the most reliable indicators of operational pain and modernization urgency are often structural frictions and interoperability gaps between legacy and new systems, which are more consistently reported in industry analysis than self-reported operational failures or specific downtime costs in public financial filings.
+
+I have learned that in regulated industries, security and compliance frameworks often function as mandatory procurement gatekeepers driven by contractual obligations and insurance requirements rather than explicit federal statutes, meaning that compliance adherence is a prerequisite for partnership viability even in the absence of direct government mandates.
+
+I have learned that executive governance for large-scale technology investments often follows a committee-based model involving multiple layers of approval (such as CapEx committees and risk committees) rather than a single decision-maker, requiring researchers to map a network of functional authorities rather than relying on standard title-based hierarchies.
+
+I have learned that the absence of publicly disclosed financial data, specific ROI metrics, or detailed investment timelines for enterprise modernization projects is a common industry norm where such data is treated as internal operating detail, necessitating a reliance on qualitative differentiators and operational capability proxies rather than quantitative benchmarks.
+
+I have learned that vendor positioning in highly competitive enterprise sectors is often defined by qualitative factors such as niche operational experience, alliance portfolios, and specific competency certifications rather than publicly available win/loss ratios or market share percentages.
+
+I have learned that the assumption of a linear "big bang" migration from legacy to modern systems is often incorrect for large enterprises, which frequently pursue a concurrent, non-linear hybrid model to maintain operational continuity, creating a "dual-track" burden that drives specific interoperability challenges rather than a simple replacement.
+
+I have learned that specific outage events involving third-party vendors (such as network hardware or software updates) can reveal critical architectural vulnerabilities like a lack of decoupling, serving as more practical case studies for modernization needs than generalized legacy system slowness.
+
+I have learned that in the absence of explicit procurement signals like RFPs in regulated or private sectors, researchers must infer urgency and need from indirect structural drivers such as regulatory shifts, standardization mandates, and the operational friction caused by legacy technology limitations.
+
+I have learned that verifying the specific details of corporate incidents, such as outage dates and their financial impact, is essential because widely circulated industry narratives often misattribute events to specific companies or confuse general industry statistics with entity-specific losses.
+
+I have learned that a robust B2B research strategy requires an "Elephant" triangulation methodology that combines behavioral intent signals, internal strategic documents, and stakeholder profiles to construct a complete picture when direct prospect intelligence is unavailable.
+
+I have learned that the value of a potential vendor relationship in complex enterprise migrations is often validated through specific, high-level partner statuses (like "Premier Tier" or "Strategic Partner") and co-development activities rather than general partnership acknowledgments.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Treat negative search results (null/no-result responses) as research signal rather than failure - this indicates query specificity issues that require reframing around behavioral intent, indirect proxies, or operational data points
+When to use: Any web research session returning no relevant or promising result cards
+Why it works: This exploration showed that generic enterprise research queries fail more consistently than targeted ones; the absence of results itself is diagnostic information requiring methodology adjustment
+
+Strategy: Explicitly distinguish between industry-wide trends and entity-specific facts during attribution validation
+When to use: When building value propositions that reference company-specific challenges, capabilities, or incidents
+Why it works: This exploration showed that search data frequently conflates general industry metrics with specific company outcomes, creating significant attribution errors that undermine pitch credibility
+
+## Declarative Cache Updates
+Fact: Third-party vendor outage events can reveal specific architectural vulnerabilities like lack of system decoupling, which serves as more actionable case evidence than generalized claims about legacy system performance
+Domain: Enterprise System Architecture Assessment
+Context: Patterns in enterprise incident analysis and technology modernization research
+
+Fact: High-value vendor relationships in enterprise contexts are validated through specific tier partnerships (Premier Tier, Strategic Partner) and co-development activities rather than general partnership acknowledgments or market share claims
+Domain: Enterprise Vendor Relationship Dynamics
+Context: Patterns in enterprise technology services contract validation and partner evaluation

@@ -1,0 +1,13 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Palo Alto Networks]
+- Pioneered the Single-Pass Architecture for Next-Generation Firewalls, processing all traffic through a single flow of the CPU/Application Processor to improve performance.
+- Developed App-ID technology to identify over 6,000 applications regardless of port, protocol, or encryption.
+- Developed User-ID technology to correlate network traffic to specific users or groups by integrating with identity providers like AD, LDAP, and Radius.
+- Developed Content-ID technology for real-time inspection of threats, data loss prevention (DLP), and file blocking.
+- Operates WildFire, a cloud-based malware analysis engine that detects unknown threats and zero-day attacks by submitting samples for analysis.
+- Offers GlobalProtect for secure, scalable remote access and network extension for remote users and sites.
+- Provides Cortex Data Lake for centralized log management and analytics, supporting regional data sovereignty requirements.
+- Offers FIPS 140-2 validated cryptographic modules for compliance with federal and international encryption standards.
+- Supports Dynamic Sandboxing to analyze complex file formats (e.g., PDFs, video codecs, Adobe binaries) for zero-day threats.
+- The PA-5000 Series (including models like PA-5220, PA-5250, PA-5400, PA-5550) has reached End-of-Life (EOL) and End-of-Support (EOS) status, with no new sales or standard support available for 2024-2025.
+- Current high-throughput enterprise firewall offerings include the PA-3400, PA-4400, and PA-7000 Series, which replace the legacy PA-5000 line.

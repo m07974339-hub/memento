@@ -1,0 +1,31 @@
+{
+  "I am a BDR at ASSA ABLOY. I want to sell ASSA ABLOY Products to\nTH Resorts. How should I pitch CYS10 master key locking system to TH Resorts?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TH Resorts or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core security features and master keying capabilities of the ASSA ABLOY CYS10 master key locking system?",
+    "What are the specific operational scale, property count, and current security infrastructure requirements of TH Resorts?",
+    "What current key management providers or legacy locking systems are currently installed at TH Resorts properties?",
+    "What are the primary security and operational pain points or strategic goals prioritized by TH Resorts leadership regarding guest safety and access control?",
+    "Are there documented case studies, testimonials, or implementation data for the ASSA ABLOY CYS10 master key locking system within the hospitality or resort industry?",
+    "What is the correct legal entity name, headquarters location, and property portfolio details for TH Resorts in the hospitality sector?",
+    "Is the ASSA ABLOY CYS10 master key locking system still an active product or has it been discontinued or replaced by a newer generation system?",
+    "What are the leading competitors in the hospitality master key and electronic access control systems market that compete with ASSA ABLOY in resort environments?",
+    "What is the typical procurement decision-making hierarchy and key stakeholder roles (e.g., CFO, Director of Security, General Manager) involved in major security infrastructure purchases at resort chains?",
+    "What timing indicators or trigger events commonly drive resort chains to upgrade their key management systems (e.g., contract expirations, security incidents, regulatory changes, ownership changes)?",
+    "What are the average cost savings or operational efficiency gains documented in resort implementations of upgraded key management systems, particularly for chains of 5+ properties?",
+    "What electronic access control or Property Management System (PMS) integrations are typically required for a master key system in a modern resort environment?",
+    "Are there specific security regulations or compliance requirements that apply to resort properties in the region where TH Resorts operates regarding guest access control?",
+    "What is the typical replacement cycle or maintenance contract structure for hotel door locking systems in the resort hospitality industry?",
+    "Are there any recent public security incidents or security-related news stories involving TH Resorts or similar resort chains that would motivate security infrastructure upgrades?",
+    "What is the current active product name in the ASSA ABLOY master key locking system portfolio that replaces or supersedes the legacy CYS10 designation, and what are its core hospitality industry specifications?",
+    "What is the total number of properties, geographic distribution, and average room count across TH Resorts (Mexico/Riva Group) hospitality portfolio that would inform the master key system scale requirements?",
+    "What Property Management System (PMS) platforms are most commonly used by Mexican and Latin American resort chains, and what integration requirements do these systems have with modern electronic key management solutions?",
+    "What recent corporate events, maintenance contract expirations, or ownership changes have occurred within the TH Resorts Mexico Group that could serve as timing triggers for security infrastructure procurement?"
+  ],
+  "What current key management providers or legacy locking systems are currently installed at TH Resorts properties?": [
+    "What common legacy key management system brands and models are most prevalent in the resort hospitality industry that would be candidates for replacement?",
+    "What typical pain points do hotels and resorts experience with traditional key systems versus modern electronic key management systems?"
+  ],
+  "What are the primary security and operational pain points or strategic goals prioritized by TH Resorts leadership regarding guest safety and access control?": [
+    "What industry-wide security trends and guest safety priorities are top-of-mind for resort operators in the current year?",
+    "What specific operational challenges do resort managers face in managing master keys across multiple properties with high staff turnover?"
+  ]
+}

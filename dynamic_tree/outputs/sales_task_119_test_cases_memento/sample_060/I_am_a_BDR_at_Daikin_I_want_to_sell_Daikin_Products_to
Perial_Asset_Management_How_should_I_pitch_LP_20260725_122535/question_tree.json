@@ -1,0 +1,33 @@
+{
+  "I am a BDR at Daikin. I want to sell Daikin Products to\nPerial Asset Management. How should I pitch L\u221eP by Daikin VRV heat pump units, Roundflow Cassettes, iTouch Manager to Perial Asset Management?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Perial Asset Management or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What strategic sustainability and operational efficiency goals does Perial Asset Management have for their commercial real estate portfolio?",
+    "What current HVAC and Building Management System infrastructure is deployed across Perial Asset Management's property portfolio?",
+    "Who are the specific economic and technical decision-makers at Perial Asset Management responsible for approving facility technology investments?",
+    "What specific integration capabilities and interoperability features does Daikin L\u221eP VRV heat pump units, Roundflow Cassettes, and iTouch Manager provide for existing building systems?",
+    "What quantified performance metrics or case study results exist for Daikin L\u221eP and VRV heat pump units in commercial asset management contexts?",
+    "What is the geographic distribution and property type composition of Perial Asset Management's commercial real estate portfolio?",
+    "What HVAC and facility management incumbent providers or vendors currently service Perial Asset Management's property portfolio or similar asset managers in their sector?",
+    "What timing indicators, maintenance contract expiration dates, or renovation triggers exist for HVAC infrastructure upgrades in Perial Asset Management's property portfolio?",
+    "What pricing tiers, ROI expectations, and budget frameworks do French real estate asset managers typically allocate for facility technology and HVAC upgrades?",
+    "What property renovation or acquisition activity timelines are scheduled for Perial Asset Management's commercial portfolio over the next 12-24 months?",
+    "What competitive HVAC solutions and vendors serve French commercial real estate asset managers with SCPI-managed portfolios in the same market segment as Perial?",
+    "What energy efficiency compliance requirements or regulations apply to French commercial real estate properties under Perial Asset Management's portfolio management?",
+    "What are the typical investment priorities, portfolio acquisition strategies, and ESG reporting requirements specific to French SCPI (Real Estate Investment Funds) that could be targeted by HVAC technology value propositions?",
+    "What French government energy transition incentives, tax credits, or grant programs are available for commercial real estate HVAC upgrades that could subsidize Daikin installations in SCPI portfolios?",
+    "What documented case studies or reference customers does Daikin have with French commercial real estate firms, SCPI asset managers, or property funds similar to Perial Asset Management?",
+    "What ESG and sustainability certification programs (e.g., BREEAM, HQE, LEED, BBCA) are most prevalent and valued among French SCPI-managed commercial real estate portfolios?",
+    "What are the typical capital expenditure allocation priorities and budget cycles for French commercial real estate asset managers when planning facility technology and HVAC infrastructure investments?",
+    "What are the most common operational pain points and facility management challenges reported by French SCPI asset managers in published industry reports or sector analyses?"
+  ],
+  "What energy efficiency compliance requirements or regulations apply to French commercial real estate properties under Perial Asset Management's portfolio management?": [
+    "What are the specific DPE (Diagnostic de Performance \u00c9nerg\u00e9tique) classification requirements for French commercial buildings that create HVAC upgrade triggers or value protection opportunities?",
+    "How do French 'Tiers 2025' and 2030 energy transition targets for commercial buildings impact SCPI asset valuation and investment eligibility?",
+    "What are the financial penalties or valuation discounts for French commercial buildings failing to meet minimum energy efficiency standards under current regulations?",
+    "Which French regional energy efficiency programs or municipal mandates create time-sensitive HVAC upgrade opportunities in commercial real estate?"
+  ],
+  "What competitive HVAC solutions and vendors serve French commercial real estate asset managers with SCPI-managed portfolios in the same market segment as Perial?": [
+    "What are the market share rankings of major HVAC vendors (Daikin, Mitsubishi, Carrier, etc.) in French commercial real estate and SCPI-managed building segments?",
+    "What pricing premiums or discount patterns exist for Daikin versus competing HVAC brands in French commercial building projects?",
+    "Which HVAC vendor relationships or partnerships are most common among top 20 French SCPI asset managers based on industry reports or tender databases?"
+  ]
+}

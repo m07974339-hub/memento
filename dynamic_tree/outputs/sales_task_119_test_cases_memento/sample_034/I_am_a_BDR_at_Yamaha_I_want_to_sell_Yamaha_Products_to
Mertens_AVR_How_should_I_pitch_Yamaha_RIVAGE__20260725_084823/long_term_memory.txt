@@ -1,0 +1,137 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Prioritize customer commercial reality over seller internal capabilities
+When to use: When conducting prospect research for sales opportunity identification
+Why it works: Research quality depends on understanding the customer's current vendors, pain points, and triggers
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+Strategy: Triangulate information when vendor documentation is truncated
+When to use: When gathering product specifications, partner program details, or implementation guidance
+Why it works: Vendor documentation snippets often cut off mid-thought; cross-reference with partner portals and customer-facing presentations
+
+Strategy: Distinguish between manufacturer direct content and partner ecosystem content
+When to use: When researching vendor partnerships, channel capabilities, or deployment intelligence
+Why it works: Manufacturer content focuses on product marketing while partner content focuses on implementation realities
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: In technical domains, perceived application mismatches often stem from the equipment's secondary use cases
+Domain: Industrial Equipment / Technical Requirements
+Context: Requiring researchers to verify primary operational intent before analyzing relevant industry benchmarks
+
+I have learned that verifying the current status of legacy equipment requires cross-referencing historical acquisition dates with recent operational data, as rental fleets and infrastructure often upgrade every 3–5 years, making older public announcements factually risky if not explicitly updated for the current year.
+
+I have learned that when a specific company entity name yields no direct search results, the organization may exist as a division, alias, or legacy team within a larger parent corporation, requiring researchers to investigate associated names, individual owners, or broader corporate groups to avoid concluding that the entity is non-existent.
+
+I have learned that high-end professional equipment suppliers often operate without public, itemized inventory lists, forcing researchers to rely on inferred data from dated price lists or press releases while acknowledging a significant data gap regarding current fleet composition.
+
+I have learned that manufacturer support for high-volume commercial partners, such as rental houses, is rarely a standardized public program but is instead delivered through confidential, negotiation-based strategic account agreements that define custom terms for loaners, priority service, and firmware coordination.
+
+I have learned that regional market analysis is often hindered by a lack of publicly available operational metrics (such as TCO or reliability ratings), requiring researchers to infer regional pain points from global industry patterns while noting the absence of localized, verified data.
+
+I have learned that historical case studies for specific hardware models can be misleading if the timeline of the product's market introduction does not align with the date of the cited project, often leading to the conflation of earlier hardware generations with newer technologies in public records.
+
+I have learned that distinguishing between an integrator/rental provider and a product manufacturer is critical, as the former operates entirely on third-party OEM protocols and schedules, while the latter has proprietary maintenance cycles and internal product lines.
+
+I have learned that public corporate contact information often lacks specific stakeholder names for technical or executive decision-makers, necessitating direct inquiry to identify the specific roles (e.g., Technical Director vs. Managing Director) responsible for capital expenditure approvals.
+
+I have learned that in the AV and live production sector, "A-brand" preference for large-scale events often excludes mid-tier or secondary systems, meaning that while a brand may have a presence in the fleet, it is frequently relegated to supporting roles rather than serving as a primary flagship for critical operations.
+
+I have learned that the definition of a "Rental Partner Program" by manufacturers is often misunderstood as a public benefit package, whereas in reality, these programs are bespoke commercial agreements that bundle technical support, training, and logistics benefits specific to the volume and needs of the partner.
+
+I have learned that the absence of recent news releases or project announcements for a long-standing client should not be interpreted as inactivity, but rather as a data blind spot common in B2B sectors where project wins are often kept confidential or associated with the parent brand name rather than the specific division.
+
+I have learned that when researching a client's technical capabilities, one must distinguish between the equipment they have *historically* purchased and the equipment they *currently* deploy, as fleet rotation and obsolescence mean that confirmed historical purchases (e.g., from 2015) may not reflect the 2023–2024 operational reality.
+
+I have learned that successful research into technical ecosystems requires triangulating explicit protocol usage (e.g., Dante, AVB Milan) with hardware acquisitions to infer interoperability strategies, as explicit documentation of network architecture is often missing from public-facing materials.
+
+I have learned that when evaluating a potential client's pain points, one must consider the specific logistical constraints of their industry (e.g., truck space for touring festivals), as hardware form factors that reduce physical footprint often solve critical operational bottlenecks that are not immediately obvious from a feature list.
+
+I have learned that the transferability of a sales pitch depends on aligning specific technical capabilities (e.g., sample rate, plugin integration) with the client's verified past success metrics (e.g., voice intelligibility at 30,000+ person events), creating a narrative that leverages their own historical achievements as a justification for new investment.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Search for practitioner communities (forums, industry boards) before vendor marketing sites when researching professional equipment procurement decisions
+When to use: When researching B2B technical equipment purchases where operators discuss real-world decision criteria
+Why it works: This exploration demonstrated that manufacturer and retail sites return marketing content; industry forums like Gearspace contain operational decision discussions, pricing concerns, and upgrade patterns that shape value propositions
+
+Strategy: Build industry-specific source maps before starting research queries
+When to use: When working in specialized B2B domains where generic search yields irrelevant results (tax forms, retail portals, government procurement)
+Why it works: The search exhausted budget on irrelevant sources; knowing practitioner communities (trade publications, professional forums, rental operator discussions) upfront prevents wasted queries on non-industry sources
+
+Strategy: Validate source substance by checking snippet quality before scraping
+When to use: When selecting sources for deep analysis of procurement decisions or operational intelligence
+Why it works: Many search snippets were truncated or irrelevant (food mixers, tax forms); quality gating prevents effort spent scraping unusable content
+
+Strategy: Expect data blind spots for B2B sectors where project wins are confidential
+When to use: When researching a prospect's operational reality or current fleet composition
+Why it works: Rental companies rarely publicize specific equipment deployments; absence of news doesn't indicate inactivity but rather confidentiality norms in B2B AV sector
+
+## Declarative Cache Updates
+Fact: Professional AV rental fleets typically upgrade major systems every 3–5 years
+Domain: AV Industry Equipment Lifecycle / Capital Planning
+Context: This creates predictable procurement windows based on equipment obsolescence rather than product failure or sudden need
+
+Fact: Industry decision-making on flagship audio systems follows "A-brand" hierarchy for critical operations
+Domain: Professional Audio / Equipment Selection
+Context: Brands occupying supporting roles in a fleet may not be evaluated for primary mixing systems due to brand preference patterns in live production
+
+Fact: High-volume commercial partners operate under confidential, negotiation-based strategic agreements rather than public partner programs
+Domain: Professional Audio Distribution / Channel Relationships
+Context: Manufacturer support benefits (loaners, priority service, firmware coordination) are custom terms requiring direct engagement to understand
+
+Fact: Public procurement data rarely reflects actual deployment decisions in professional audio
+Domain: AV Industry / Market Intelligence
+Context: Equipment lists and acquisition dates are often historical; current operational reality requires inference from project announcements, crew affiliations, and recent news patterns
+
+Fact: Operational pain points in rental operations are often logistical (truck space, system weight, setup time) rather than purely technical specifications
+Domain: AV Rental Operations / Pain Point Analysis
+Context: Form factor and deployability frequently override raw technical capability when evaluating new equipment for rental fleets

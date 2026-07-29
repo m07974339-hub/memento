@@ -1,0 +1,139 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Searching for prospect intelligence on entities that are defunct, acquired, or misidentified wastes significant time; confirming the company is actively operating first is a critical gating step
+
+Strategy: Map the full buying committee composition and identify champion roles before initiating outreach
+When to use: When prospecting enterprise-level targets where multiple stakeholders influence the decision
+Why it works: Research indicates enterprise buying committees have grown in size and complexity; understanding the committee composition allows for tailored messaging to specific decision-makers rather than generic outreach
+
+Strategy: Segment signals into Personal, Company, and Industry buckets
+When to use: When categorizing trigger events for sales intelligence platforms or account prioritization
+Why it works: Discrete categorization prevents signal dilution; it distinguishes between individual prospect intent and organizational context, enabling more targeted value proposition mapping
+
+Strategy: Conduct pre-outreach role verification before crafting any messaging
+When to use: Before creating any sales pitch, email, or outreach material for a target prospect
+Why it works: A pitch sent to a business owner assuming they're a hiring manager fails immediately. Verifying job title, function, and decision authority ensures messaging aligns with their actual needs and authority level
+
+Strategy: Apply a positioning exercise to create value propositions
+When to use: When building sales messaging or value propositions for any product/service
+Why it works: This framework prevents "me too" messaging and feature dumping by forcing specificity around actual competitive advantage and audience fit rather than company history
+
+Strategy: Derive messaging FROM positioning, not the other way around
+When to use: When developing sales scripts, emails, or pitch decks
+Why it works: Positioning is the strategic foundation; messaging is the tactical communication. Without clear positioning first, messaging becomes inconsistent, generic, and fails to resonate
+
+Strategy: Research first, pitch second—use account research to surface "telling details" rather than generic value statements
+When to use: In B2B sales prospect research and value proposition development for enterprise accounts
+Why it works: 57% of B2B buying process completes before rep contact, meaning buyers expect you to validate their research and provide new insights, not basic information
+
+Strategy: Use the "Jobs to Be Done" framework to structure value propositions around specific outcomes the account is trying to achieve
+When to use: When developing middle-of-cycle value propositions during the evaluation phase
+Why it works: Customers "hire" solutions to solve specific problems or opportunities, not just to buy features—this shifts pitch focus from capabilities to outcomes
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Buying committees have grown from 5.4 to 6.8 average participants over time
+Domain: B2B Sales Dynamics / Buying Committee Research
+Context: ABM research methodology guides
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: 80% of B2B sales require an average of 5 follow-ups to convert, with campaigns having 4-7 follow-ups seeing 3x higher response rates
+Domain: Sales Outreach Methodology and Persistence Strategies
+Context: Cold email best practices
+
+Fact: Account-Based Marketing (ABM) delivers a higher ROI than other marketing activities according to 87% of B2B marketers
+Domain: B2B Marketing Approach Effectiveness and Strategy Selection
+Context: B2B sales and marketing integration research
+
+Fact: Companies with a structured sales process see an 18% boost in revenue
+Domain: Sales Operations / Process Optimization
+Context: Industry performance data
+
+I have learned that in enterprise research, a confirmed corporate identity transition or rebranding acts as a primary indexing barrier, requiring researchers to immediately pivot search strategies to the new legal entity name rather than the legacy name to access current operational and sustainability data.
+
+I have learned that regulatory retention requirements in the financial sector are rarely defined by a single statute; instead, they function as a tiered matrix derived from the intersection of industry-specific financial acts, general civil code statutes of limitations, and tax laws, necessitating a multi-year retention strategy rather than a uniform timeline.
+
+I have learned that in regulated industries, the absence of a specific statutory mandate for a security certification (like ISO 27001) does not imply the standard is optional, as outcome-based regulatory bodies often enforce it as a de facto requirement through "prudent person" rules and supervisory expectations.
+
+I have learned that when analyzing a target's technology stack, the presence of a native ecosystem (such as Microsoft 365) often implies that standalone third-party Document Management Systems are absent, with the native platform serving as the primary repository augmented by specialized automation and low-code integrations.
+
+I have learned that the strategic shift from "static file repositories" to "workflow-driven digital processes" fundamentally changes document management requirements, moving the focus from manual storage governance to automated metadata classification and API-first integration at the point of data creation.
+
+I have learned that the value proposition for rapid retrieval services in claims processing is defined by strict, time-bound Service Level Agreements (SLAs) designed to prevent settlement delays, distinguishing these "on-demand" services from standard bulk digitization projects.
+
+I have learned that the Total Cost of Ownership (TCO) analysis for records management often fails to capture the true cost of in-house operations because it overlooks hidden expenditures such as real estate maintenance, specialized labor for retrieval, and the ongoing costs of compliance risk mitigation.
+
+I have learned that regulatory pressure regarding unstructured data is evolving from simple system testing to outcome-based supervision, where regulators specifically require the ability to extract and analyze high-quality data from legacy non-digital formats to ensure market conduct.
+
+I have learned that a company's "data minimization" policy, while legally mandated under principles like GDPR, is often fragmented across different business units in public disclosures, requiring researchers to infer the group-wide standard rather than finding a single consolidated policy document.
+
+I have learned that the buying committee for enterprise infrastructure solutions is complex and often lacks a single dedicated executive for data governance, with final accountability typically delegated to a Board Member with a broad portfolio or functional officers (CIO/CDO) whose specific authority may not be publicly listed.
+
+I have learned that general industry "best practices" for ESG and sustainability often serve as a proxy for missing specific corporate metrics, as large financial institutions typically align their digital transformation and carbon footprint goals with broader frameworks like the EU's Sustainable Finance Disclosure Regulation (SFDR).
+
+I have learned that historical data discrepancies in search results (such as metadata dates conflicting with document titles) are a common signal of index lag or rebranding artifacts, requiring cross-referencing with official governance pages or annual reports to verify current status.
+
+I have learned that the primary operational driver for records management modernization in mature financial institutions is often internal brand unification and the rationalization of legacy systems following divestments, rather than external merger and acquisition activity.
+
+I have learned that the "Prudent Person" principle in financial supervision creates a specific regulatory environment where the burden of proof for data security and system resilience rests on the institution, forcing the adoption of international standards even in the absence of explicit local legislation.
+
+I have learned that the transition to low-code and AI-driven platforms creates a critical dependency on automated classification and metadata tagging, as manual intervention becomes a bottleneck when documents are generated as part of dynamic application logic rather than static file storage.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Segment regulatory research queries by industry vertical before searching for compliance pain points
+When to use: When researching pain points for any regulated industry prospect (insurance, finance, healthcare, etc.)
+Why it works: General "financial services" or "banking" search results returned only industry-agnostic challenges; insurance-specific document retention requirements, GDPR interpretations, and claims processing SLAs differ significantly from banking. Using "insurance record management compliance" instead of "financial services record management" yields relevant vendor analysis and regulatory frameworks.
+
+Strategy: Cross-reference vendor ecosystem mentions to infer prospect technology stack and pain points
+When to use: When researching a target account's existing record management infrastructure and potential vendor relationships
+Why it works: The SteelEye reference in search results revealed it serves major financial institutions (Schroders, Fidelity) with communications archiving and trade surveillance. Similar vendor research on the target prospect's page can reveal current solutions, contract renewal cycles, and compliance gaps without needing direct stakeholder interviews.
+
+Strategy: Treat metadata inconsistencies as critical signals of index lag, rebranding, or historical data issues
+When to use: When encountering conflicting dates, names, or document versions in search results about a target account
+Why it works: Historical discrepancies in web results (like file dates conflicting with titles) indicate the search result may reference outdated information from before reorganizations. This signal requires verification through official governance pages or annual reports before building research on top of that data.
+
+Strategy: Use "outcome-based" regulatory language when researching compliance drivers, not statute names
+When to use: When researching regulatory pressures on prospects in regulated industries
+Why it works: Modern financial supervision focuses on "prudent person" outcomes and extractable data quality rather than explicit statutory mandates. Searching for terms like "regulatory examination expectations" or "supervisory guidance" rather than just "GDPR compliance" reveals the actual operational pressures from regulators.
+
+Strategy: Verify prospect entity identity transition (rebranding, divestment, acquisition) before initiating deep research
+When to use: When the target company name may have changed or has undergone corporate restructuring
+Why it works: Achmea's corporate history includes divestments and rebranding phases. Research on legacy names yields outdated information while the new legal entity name requires a completely different set of financial disclosures, governance pages, and compliance records.
+
+## Declarative Cache Updates
+
+Fact: Insurance document retention requirements function as a tiered matrix from financial acts, tax laws, and civil code statutes of limitations rather than a single uniform timeline
+Domain: Insurance Regulatory Compliance / Records Management
+Context: Financial services research on compliance frameworks
+
+Fact: Financial institutions operate under "outcome-based" regulatory supervision where regulators require data extraction and analysis capability from legacy formats to ensure market conduct, regardless of specific certification mandates
+Domain: Insurance Regulatory Compliance / Data Governance
+Context: Understanding what actually drives compliance investments vs. theoretical requirements
+
+Fact: The transition from static file repositories to workflow-driven digital processes shifts document management focus from manual storage governance to automated metadata classification and API-first integration
+Domain: Records Management Technology Evolution
+Context: Understanding the modernization pressures facing insurance companies
+
+Fact: Claims processing SLAs are strict, time-bound service level requirements that distinguish on-demand retrieval services from standard bulk digitization projects
+Domain: Insurance Claims Processing / Records Service
+Context: What operational metrics actually matter to insurance decision-makers
+
+Fact: General industry ESG and sustainability "best practices" often serve as proxies for missing specific corporate metrics, as large financial institutions align digital transformation goals with broader frameworks like the EU's SFDR
+Domain: Insurance ESG / Digital Transformation
+Context: How to research and pitch sustainability initiatives in regulated financial institutions

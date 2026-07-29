@@ -1,0 +1,112 @@
+{
+  "run_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/training_sales_60samples_neurips5678",
+  "test_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/sales_task_119_test_cases_memento",
+  "note": "Answer/tree-grounded attribution of per-batch increments. Task-suite framing: outputs came from a near-identical sibling run; the 1->6 trend is the signal.",
+  "domain_to_answers": {
+    "per_batch": {
+      "1": {
+        "n_retrieved_fact_instances": 431,
+        "attribution_relevant": 0.35,
+        "attribution_used": 0.16
+      },
+      "2": {
+        "n_retrieved_fact_instances": 376,
+        "attribution_relevant": 0.418,
+        "attribution_used": 0.189
+      },
+      "3": {
+        "n_retrieved_fact_instances": 358,
+        "attribution_relevant": 0.522,
+        "attribution_used": 0.246
+      },
+      "4": {
+        "n_retrieved_fact_instances": 372,
+        "attribution_relevant": 0.21,
+        "attribution_used": 0.097
+      },
+      "5": {
+        "n_retrieved_fact_instances": 295,
+        "attribution_relevant": 0.41,
+        "attribution_used": 0.237
+      },
+      "6": {
+        "n_retrieved_fact_instances": 377,
+        "attribution_relevant": 0.451,
+        "attribution_used": 0.122
+      }
+    },
+    "trends": {
+      "attribution_relevant": [
+        0.35,
+        0.418,
+        0.522,
+        0.21,
+        0.41,
+        0.451
+      ],
+      "attribution_used": [
+        0.16,
+        0.189,
+        0.246,
+        0.097,
+        0.237,
+        0.122
+      ],
+      "n_retrieved_fact_instances": [
+        431,
+        376,
+        358,
+        372,
+        295,
+        377
+      ]
+    }
+  },
+  "craft_to_question_trees": {
+    "k_trees": 10,
+    "per_batch": {
+      "1": {
+        "n_strategies_first_added": 161,
+        "mean_tree_coverage": 0.271
+      },
+      "2": {
+        "n_strategies_first_added": 78,
+        "mean_tree_coverage": 0.273
+      },
+      "3": {
+        "n_strategies_first_added": 73,
+        "mean_tree_coverage": 0.152
+      },
+      "4": {
+        "n_strategies_first_added": 65,
+        "mean_tree_coverage": 0.208
+      },
+      "5": {
+        "n_strategies_first_added": 215,
+        "mean_tree_coverage": 0.148
+      },
+      "6": {
+        "n_strategies_first_added": 30,
+        "mean_tree_coverage": 0.457
+      }
+    },
+    "trends": {
+      "mean_tree_coverage": [
+        0.271,
+        0.273,
+        0.152,
+        0.208,
+        0.148,
+        0.457
+      ],
+      "n_strategies_first_added": [
+        161,
+        78,
+        73,
+        65,
+        215,
+        30
+      ]
+    }
+  }
+}

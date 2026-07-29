@@ -1,0 +1,34 @@
+{
+  "I am a BDR at Palo Alto Networks. I want to sell Palo Alto Networks Products to\nUniversity of Adelaide. How should I pitch PA-5000 series next-generation firewalls (NGFWs) to University of Adelaide?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to University of Adelaide or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What security infrastructure and network architecture currently operates at University of Adelaide?",
+    "What specific security challenges, compliance obligations, and regulatory requirements affect University of Adelaide as an Australian higher education institution?",
+    "What are the core security capabilities, performance specifications, and supported use cases of Palo Alto Networks PA-5000 series next-generation firewalls?",
+    "Who holds decision-making authority for IT security infrastructure procurement at University of Adelaide (including C-level executives, CIO, CISO, and IT directors)?",
+    "What cybersecurity incidents, threat patterns, or vulnerabilities have been documented affecting Australian universities and the higher education sector?",
+    "Who are the specific C-level executives, IT directors, and security leaders at University of Adelaide responsible for network infrastructure and security budget approval decisions?",
+    "What is the current support status and lifecycle of Palo Alto Networks PA-5000 series firewalls, including whether it is actively supported, replaced, or being phased out?",
+    "What are specific higher education security use cases for next-generation firewalls at scale, including research data protection, campus IoT device management, and academic infrastructure security?",
+    "What existing security vendors, technology partners, or implementation partners does University of Adelaide work with for cybersecurity infrastructure projects?",
+    "What are typical budget allocation patterns and procurement cycles for security infrastructure projects at Australian universities?",
+    "What security infrastructure modernization initiatives, digital transformation projects, or cybersecurity investments has University of Adelaide publicly announced in 2023-2024?",
+    "What are the specific research centers and high-value research programs at University of Adelaide that would benefit from enhanced network security, such as health sciences, medical research, agricultural data, and engineering facilities?",
+    "What alternative current-generation Palo Alto Networks firewall models should be recommended as PA-5000 replacements, including PA-5200 series, PA-7000 series, and VM-Series options for University of Adelaide?",
+    "What recent news, contracts, or public announcements indicate University of Adelaide is actively considering or investing in network security infrastructure upgrades?",
+    "What are the specific throughput, concurrent connections, and power consumption specifications of the Palo Alto Networks PA-5220, PA-5250, PA-5260, and PA-5280 models from verified datasheets?",
+    "What are typical security budget allocation percentages of total IT budget at Australian universities for infrastructure hardware vs. services vs. personnel?"
+  ],
+  "What are the core security capabilities, performance specifications, and supported use cases of Palo Alto Networks PA-5000 series next-generation firewalls?": [
+    "What are the specific throughput, concurrent connections, and inspection capabilities of Palo Alto Networks PA-5200 series models that serve as the current PA-5000 family equivalents?",
+    "What complementary security services and features are included with Palo Alto Networks PA-5200 series purchases, such as threat prevention, URL filtering, and malware protection licenses?"
+  ],
+  "What are the specific throughput, concurrent connections, and inspection capabilities of Palo Alto Networks PA-5200 series models that serve as the current PA-5000 family equivalents?": [
+    "What are the maximum throughput rates in Gbps for Palo Alto Networks PA-5220, PA-5250, PA-5260, and PA-5280 models from official datasheets?",
+    "What are the maximum concurrent connection capacities for Palo Alto Networks PA-5200 series models from official documentation?",
+    "What are the packet inspection throughput rates and SSL/TLS decryption performance specifications for Palo Alto Networks PA-5200 series models?"
+  ],
+  "What is the current support status and lifecycle of Palo Alto Networks PA-5000 series firewalls, including whether it is actively supported, replaced, or being phased out?": [
+    "What is the End of Support (EOS) date for Palo Alto Networks PA-5000 series hardware?",
+    "What migration programs or trade-in incentives does Palo Alto Networks offer for customers upgrading from PA-5000 series to PA-5200 or newer models?",
+    "What technical specifications differentiate the PA-5200 series from the legacy PA-5000 series in terms of security engine performance?"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "batch": 1,
+  "num_scored": 6,
+  "num_correct": 2,
+  "accuracy": 0.333,
+  "per_sample": {
+    "5": {
+      "correct": false,
+      "predicted_winner": "United States of America",
+      "actual_winner": "Ellingburg"
+    },
+    "2": {
+      "correct": true,
+      "predicted_winner": "Kaley Chiles",
+      "actual_winner": "Chiles"
+    },
+    "0": {
+      "correct": false,
+      "predicted_winner": "Respondent (United States of America)",
+      "actual_winner": "Bowe"
+    },
+    "1": {
+      "correct": false,
+      "predicted_winner": "Respondent",
+      "actual_winner": "Berk"
+    },
+    "3": {
+      "correct": true,
+      "predicted_winner": "The Petitioner",
+      "actual_winner": "Barrett"
+    },
+    "4": {
+      "correct": false,
+      "predicted_winner": "David Asa Villarreal",
+      "actual_winner": "Texas"
+    }
+  }
+}

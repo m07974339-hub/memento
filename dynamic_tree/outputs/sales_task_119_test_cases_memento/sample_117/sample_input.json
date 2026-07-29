@@ -1,0 +1,45 @@
+{
+  "customer_company": "Brico",
+  "seller_company": "Sopra Steria",
+  "industry": "",
+  "products": [
+    "Intelligent Data Organisation, Management Dashboards, Data Engineering, Data Platforms, Data Science, Data Foundations, Business Intelligence, Data Strategy"
+  ],
+  "story_url": "",
+  "published_date": "2024-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The Intelligent Data Organisation solved the lack of insights into customer base composition and evolution at Brico because of its ability to integrate multiple data sources into a unified analytical base table, resulting in marketers being able to tailor campaigns immediately and freeing up to 80% of data scientists' time.",
+      "Predictive models solved the challenge of targeting the right customers for Brico because of the use of explainable analytical models tailored to human expertise and automation, resulting in a 75% email open rate.",
+      "Model deployment and scheduling solved the inefficiency in managing structural insights and marketing data pipelines at Brico because of automated ingestion, processing, and serving of data for reporting, analytics, and PowerBI dashboards, resulting in a cost-effective solution tailored to marketing and CRM needs."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The Intelligent Data Organisation solved the lack of insights into customer base composition and evolution at Brico because of its ability to integrate multiple data sources into a unified analytical base table, resulting in marketers being able to tailor campaigns immediately and freeing up to 80% of data scientists' time.",
+        "evidence": [
+          "Brico needed better insights into its customer base composition and evolution...",
+          "We brought several sources together into one table to describe customers by creating all the necessary data pipelines, with transparent and well-documented definitions of all parameters.",
+          "This frees up to 80% of the data scientist\u2019s time to focus on what matters, preparing algorithms to personalise all communication with customers!"
+        ]
+      },
+      {
+        "summary": "Predictive models solved the challenge of targeting the right customers for Brico because of the use of explainable analytical models tailored to human expertise and automation, resulting in a 75% email open rate.",
+        "evidence": [
+          "We have created two explainable analytical models to better understand the retailer\u2019s customers.",
+          "These analytical models are scored automatically at the frequency that is required for marketing campaigns.",
+          "The targeted customers were so triggered by the communication that was sent to them that the open rate of the e-mails increased to a whopping 75%."
+        ]
+      },
+      {
+        "summary": "Model deployment and scheduling solved the inefficiency in managing structural insights and marketing data pipelines at Brico because of automated ingestion, processing, and serving of data for reporting, analytics, and PowerBI dashboards, resulting in a cost-effective solution tailored to marketing and CRM needs.",
+        "evidence": [
+          "Brico wanted to have structural insights into its data and customer base and wanted to leverage analytical models for marketing campaigns.",
+          "Python Predictions developed a solution to structurally: Ingest, process, and serve data for their analytical base table, used for reporting & analytics. Score analytical models to target the right customers. Prepare required views for PowerBI dashboards. Automate all data pipelines.",
+          "While making sure that the solution was cost-effective and tailored to the needs of Brico\u2019s marketing and CRM teams."
+        ]
+      }
+    ]
+  }
+}

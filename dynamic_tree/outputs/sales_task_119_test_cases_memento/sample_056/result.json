@@ -1,0 +1,192 @@
+{
+  "sample_idx": 56,
+  "seller": "YIZUMI",
+  "customer": "Aurora Precision Plastic Co., LTD.",
+  "products": [
+    "C series multi-component injection molding machines, A5 series injection molding machines"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2023-02-11",
+  "end_date": "2023-02-11",
+  "status": "success",
+  "answer": "[\n\"Given that Aurora Precision Plastics Co., Ltd. in Dongguan operates a fleet of approximately 30 injection machines including dual-color (two-shot) molds, upgrading your aging hardware to the YIZUMI C Series (Piggyback/Parallel) provides a direct solution for your specific dual-color needs by integrating two injection units into a single, compact footprint, which reduces floor space requirements and eliminates the material handling inefficiencies of your current multi-machine workflow.\",\n\"Aurora Precision Plastics Co., Ltd. specializes in 'Two Colors Plastic Injection Molding' for the communications sector, a field requiring extreme precision to prevent material mixing and ensure bond integrity; the YIZUMI A5 Series utilizes high-end servo-hydraulic Omega technology to deliver the tight tolerances and consistent injection pressure necessary to eliminate warpage and bonding failures common in older hydraulic machines.\",\n\"As a manufacturer with an established equipment fleet likely nearing the 8\u201312 year industry lifecycle benchmark, Aurora faces rising energy costs and maintenance downtime from legacy non-servo equipment; the YIZUMI A5 Series offers a proven 20\u201330% energy reduction via its servo system, delivering a rapid ROI within 12\u201318 months while simultaneously reducing operational noise to 68dB to improve worker retention and compliance.\",\n\"Your focus on communication electronics and double-shot molding demands a high degree of process stability to meet international standards; YIZUMI's C Series architecture (specifically the D1-M Two-Platen or MultiPro configurations) significantly reduces cycle times through faster platen movements and eliminates secondary assembly steps by over-molding soft-touch grips or seals in a single automated cycle.\",\n\"Current equipment from incumbent vendors (historically Chantion Inc.) may lack the advanced integrated control systems required for modern two-component molding; transitioning to YIZUMI provides a Euromap 67-compliant ecosystem that seamlessly integrates with automation and robotics, future-proofing Aurora's production line for high-volume, precision communication components.\"\n]",
+  "critique": {
+    "is_correct": true,
+    "is_sufficient": true,
+    "explanation": "The answer provides exactly 5 atomic pitch points with unique value propositions (space reduction, precision bonding, energy savings, cycle time efficiency, and system integration). Each point connects specific YIZUMI product features (C Series, A5 Series) to Aurora's identified pain points (dual-color molding, communications sector precision needs, aging equipment, energy costs). The reasoning for each point is sound and logically follows from the customer's business context."
+  },
+  "error": null,
+  "duration_seconds": 6670.683534,
+  "injected_sizes": {
+    "craft": 5492,
+    "domain": 5042,
+    "craft_sparse": false,
+    "web_rules": 1615,
+    "decomp_rules": 1574
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 6096.788868,
+    "total_llm_calls": 203,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 138,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 25,
+      "answer_synthesis": 0,
+      "critique": 10,
+      "scratchpad_update": 7,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 5,
+      "memory": 4,
+      "child_qa": 1
+    },
+    "memory_searches": {
+      "total": 5,
+      "useful_hits": 4,
+      "memory_to_web_attribution": 4
+    },
+    "num_search_queries": 96,
+    "num_urls_scraped_total": 24,
+    "google_result_urls": {
+      "total_seen": 274,
+      "unique_normalized": 209,
+      "repeated_normalized": 65
+    },
+    "scraped_urls": {
+      "total_visited": 24,
+      "unique_normalized": 17,
+      "repeated_normalized": 7
+    },
+    "questions_answered": {
+      "total": 16,
+      "from_scratchpad": 0,
+      "from_child_context": 1,
+      "using_web_search": 16
+    },
+    "avg_agent_steps_per_question": 8.19,
+    "questions_with_metadata": 16,
+    "scratchpad_chars": 22106,
+    "breadth": 15,
+    "tree_nodes": 15,
+    "reflection_actions": 10
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 25,
+      "critique": 10,
+      "scratchpad_update": 7,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 138,
+      "memory_recall": 5,
+      "citation_posthoc": 9,
+      "reflection": 2,
+      "long_term_extraction": 1,
+      "exploration": 4,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 203,
+    "total_search_queries": 96,
+    "total_urls_scraped": 24
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What is the correct legal entity name and registered location of Aurora Precision Plastic Co., LTD. in China's business registry system?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What product line categories or variations does YIZUMI actually offer that may include multi-component injection molding technology?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Which injection molding equipment manufacturers (e.g., Haitian, TAI SING, Nissei) are most commonly used by precision plastic component manufacturers in China?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are typical ROI metrics (energy savings, cycle time reduction, material waste reduction) for upgrading to modern servo-hydraulic injection molding machines in precision plastic manufacturing?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What product categories do precision plastic component manufacturers typically produce that require multi-component injection molding capabilities?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the procurement cycle timelines and decision triggers for injection molding equipment replacement in mid-sized Chinese plastic manufacturers?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What alternative spellings, variations, or Chinese name characters (e.g., \u5965\u7f57\u62c9\u7cbe\u5bc6\u5851\u6599) might refer to Aurora Precision Plastic Co., LTD. and do any match a verifiable registered business entity in China?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the official official product lineup for YIZUMI multi-component injection molding machines and which specific series (beyond 'MultiPro' branding) include dual-shot/two-shot technology capabilities?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the primary reasons injection molding customers in China switch from established competitors (Haitian, TAI SING) to YIZUMI equipment, and what competitive advantages drive these purchasing decisions?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific pain points or operational challenges do precision plastic component manufacturers face that could justify equipment investment in multi-component or A5 series injection molding technology?",
+      "parent": "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    }
+  ],
+  "new_learnings": "I have learned that when researching a specific target company, it is critical to validate the exact legal entity name because public queries often fail due to transliteration variances, brand aliases, or pluralization differences that hide the actual registered entity in official databases.\n\nI have learned that historical vendor relationships found in public records often reflect obsolete data, meaning researchers must treat old associations as historical context rather than proof of current procurement needs or active fleet configurations.\n\nI have learned that stakeholder information in open-source data, particularly for private small and medium enterprises, frequently suffers from high turnover and obsolescence, requiring researchers to verify names against official corporate registries rather than relying on outdated directories.\n\nI have learned that identity inconsistencies across different data sources regarding location and corporate structure are common signals of complex legal setups, such as a parent company operating through subsidiary shells or using different names for international trading versus local manufacturing.\n\nI have learned that understanding the specific architectural configurations of a technology category is necessary to differentiate between generic market terms and distinct functional solutions that solve unique process problems like material mixing or footprint efficiency.\n\nI have learned that value propositions based on energy efficiency are most persuasive when the researcher can explain the specific operational mechanism of savings, such as power draw only during movement versus idle power consumption during cooling cycles, rather than simply citing percentage reductions.\n\nI have learned that the procurement lifecycle for industrial equipment is often driven by regulatory compliance deadlines and strategic milestones rather than equipment failure, with decision triggers typically occurring 6 to 18 months before a formal request for proposal.\n\nI have learned that the replacement of legacy machinery in specialized sectors is frequently a tier-upgrade decision triggered by the inability of standard-volume machines to meet new tolerance or sustainability requirements, rather than a simple cost-based replacement.\n\nI have learned that effective stakeholder mapping requires segmenting the decision-making unit into Economic Buyers, Technical Decision Makers, and Operational Buyers, each with distinct, non-interchangeable criteria such as ROI, micron-level tolerances, and noise-floor compliance.\n\nI have learned that in complex B2B research, a company's brand name may be an international trading alias while the actual operating entity is a legally distinct shell company with a different local registration name, requiring a dual search strategy to uncover true ownership.\n\nI have learned that technical failures in specific manufacturing processes, such as warpage or bond integrity issues in multi-material molding, often stem from inherent limitations in legacy machine control architectures rather than operator error or material flaws.\n\nI have learned that specific branding for advanced technologies may represent a modular configuration attached to a base hardware platform rather than a standalone machine series, meaning product recommendations must align with the specific base unit capabilities rather than just the add-on features.\n\nI have learned that operational metrics like noise levels and secondary market value serve as tangible, quantifiable levers for sales conversations that address worker retention and asset liquidity, which are often as critical as raw technical specifications.\n\nI have learned that the specific alignment between a target company's industry sector and the technical failure modes of their current equipment is a powerful method for validating the relevance of a proposed solution before presenting a pitch.\n\nI have learned that in industrial equipment markets, the transition to new technology is often delayed until structural changes like new C-suite appointments or maintenance contract expirations act as catalysts, making the identification of these timing indicators critical for opportunity sizing.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\n\nStrategy: Prioritize equipment lifecycle and replacement timing data from industry forums and technical sources over generic vendor catalogs\nWhen to use: When conducting prospect research for capital equipment sales cycles\nWhy it works: Industrial replacement decisions follow predictable equipment lifetime patterns (e.g., 8-12 years for injection molding machines) that are more reliable than vendor-provided spec sheets\n\nStrategy: Search for industry-specific trade publications and practitioner forums rather than general business intelligence platforms\nWhen to use: When researching manufacturing and industrial equipment sectors\nWhy it works: Trade forums and niche industry sources contain procurement trigger information and competitive intelligence not available in mainstream sales databases\n\nStrategy: Treat historical vendor relationships as obsolescent context rather than current procurement signal\nWhen to use: When inferring customer technology stack or procurement needs from public records\nWhy it works: Vendor associations in public records can be outdated by years in capital equipment sectors where replacement cycles are 8+ years\n\nStrategy: Identify regulatory and compliance deadlines as primary procurement triggers rather than equipment failure\nWhen to use: When constructing sales narratives for industrial/manufacturing equipment\nWhy it works: Regulatory constraints often force equipment replacement before operational failure, making compliance timelines more valuable timing indicators than utilization metrics\n\nStrategy: Account for modular technology configurations in product research to avoid misrepresenting capabilities\nWhen to use: When mapping customer needs to specific product offerings\nWhy it works: Advanced features often require base platform compatibility; modular add-ons cannot be recommended without verifying core unit specifications\n\n## Declarative Cache Updates\n\nFact: Injection molding machine equipment lifecycle typically ranges from 8-12 years for standard-sized machines\nDomain: Industrial Manufacturing Equipment / Lifecycle Management\nSource context: Industry forum discussion on molding machine replacement standards\n\nFact: Regulatory compliance deadlines often serve as the primary equipment replacement trigger in industrial sectors\nDomain: Industrial Procurement / Timing Indicators\nSource context: Learning that replacement is often driven by new regulatory requirements rather than equipment failure or cost considerations\n\nFact: Industrial procurement decision timelines typically begin 6-18 months before formal RFP issuance\nDomain: Industrial Equipment / Procurement Process\nSource context: Enterprise buying behavior for capital equipment where decision cycles are lengthy and multi-stakeholder\n\nFact: Energy efficiency value propositions are most persuasive when tied to specific operational mechanisms rather than percentage claims\nDomain: Industrial Equipment / Value Proposition Design\nSource context: Technical messaging that explains power draw during movement vs. idle consumption performs better than generic efficiency claims\n\nFact: Equipment replacement decisions often involve tier upgrades driven by capability limitations rather than cost-based considerations\nDomain: Industrial Manufacturing / Technology Transition\nSource context: Transition to new technology driven by tolerance requirements and sustainability goals rather than simple equipment obsolescence",
+  "question_tree": {
+    "I am a BDR at YIZUMI. I want to sell YIZUMI Products to\nAurora Precision Plastic Co., LTD.. How should I pitch C series multi-component injection molding machines, A5 series injection molding machines to Aurora Precision Plastic Co., LTD.?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Aurora Precision Plastic Co., LTD. or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What are the current manufacturing capabilities, product lines, and operational scale of Aurora Precision Plastic Co., LTD. for injection molding requirements?",
+      "What are Aurora Precision Plastic Co., LTD.'s current injection molding equipment vendors and incumbent providers they are replacing or competing against?",
+      "Who are the key decision-making stakeholders at Aurora Precision Plastic Co., LTD. including CEO, procurement leads, and technical decision makers for injection molding equipment purchases?",
+      "What are the core technical specifications, capabilities, and unique differentiators of YIZUMI C series multi-component injection molding machines compared to industry standards?",
+      "What are the core technical specifications, capabilities, and unique differentiators of YIZUMI A5 series injection molding machines and what operational metrics or ROI evidence supports their value proposition?",
+      "What is the correct legal entity name and registered location of Aurora Precision Plastic Co., LTD. in China's business registry system?",
+      "What product line categories or variations does YIZUMI actually offer that may include multi-component injection molding technology?",
+      "Which injection molding equipment manufacturers (e.g., Haitian, TAI SING, Nissei) are most commonly used by precision plastic component manufacturers in China?",
+      "What are typical ROI metrics (energy savings, cycle time reduction, material waste reduction) for upgrading to modern servo-hydraulic injection molding machines in precision plastic manufacturing?",
+      "What product categories do precision plastic component manufacturers typically produce that require multi-component injection molding capabilities?",
+      "What are the procurement cycle timelines and decision triggers for injection molding equipment replacement in mid-sized Chinese plastic manufacturers?",
+      "What alternative spellings, variations, or Chinese name characters (e.g., \u5965\u7f57\u62c9\u7cbe\u5bc6\u5851\u6599) might refer to Aurora Precision Plastic Co., LTD. and do any match a verifiable registered business entity in China?",
+      "What is the official official product lineup for YIZUMI multi-component injection molding machines and which specific series (beyond 'MultiPro' branding) include dual-shot/two-shot technology capabilities?",
+      "What are the primary reasons injection molding customers in China switch from established competitors (Haitian, TAI SING) to YIZUMI equipment, and what competitive advantages drive these purchasing decisions?",
+      "What specific pain points or operational challenges do precision plastic component manufacturers face that could justify equipment investment in multi-component or A5 series injection molding technology?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [
+      "YIZUMI",
+      "YIZUMI-HPM"
+    ],
+    "product_information": {
+      "C series multi-component injection molding machines, A5 series injection molding machines": [
+        "injection molding machines"
+      ]
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/sales_task_119_test_cases_memento/sample_056/I_am_a_BDR_at_YIZUMI_I_want_to_sell_YIZUMI_Products_to\nAurora_Precision_Plastic_Co_LTD_How_should_I__20260725_111323",
+  "failure_nodes": [
+    {
+      "question": "Who are the key decision-making stakeholders at Aurora Precision Plastic Co., LTD. including CEO, procurement leads, and technical decision makers for injection molding equipment purchases?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the extensive research attempts and search results provided, **it is not possible to provide a verified, comprehensive list of the specific key decision-making stakeholders (names of the ceo,"
+    }
+  ]
+}

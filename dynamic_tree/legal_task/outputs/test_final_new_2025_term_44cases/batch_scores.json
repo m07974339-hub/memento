@@ -1,0 +1,228 @@
+{
+  "batch": 1,
+  "num_scored": 44,
+  "num_correct": 18,
+  "accuracy": 0.409,
+  "per_sample": {
+    "3": {
+      "correct": true,
+      "predicted_winner": "Barrett",
+      "actual_winner": "Barrett"
+    },
+    "8": {
+      "correct": false,
+      "predicted_winner": "Petitioner",
+      "actual_winner": "Louisiana DoC"
+    },
+    "2": {
+      "correct": false,
+      "predicted_winner": "Salazar",
+      "actual_winner": "Chiles"
+    },
+    "16": {
+      "correct": true,
+      "predicted_winner": "Bondi",
+      "actual_winner": "Bondi"
+    },
+    "14": {
+      "correct": false,
+      "predicted_winner": "William Trevor Case",
+      "actual_winner": "Montana"
+    },
+    "4": {
+      "correct": true,
+      "predicted_winner": "State of Texas",
+      "actual_winner": "Texas"
+    },
+    "10": {
+      "correct": false,
+      "predicted_winner": "Sony Music Entertainment",
+      "actual_winner": "Cox"
+    },
+    "19": {
+      "correct": true,
+      "predicted_winner": "The Respondent",
+      "actual_winner": "Burton"
+    },
+    "18": {
+      "correct": true,
+      "predicted_winner": "Dana Nessel",
+      "actual_winner": "Nessel"
+    },
+    "6": {
+      "correct": true,
+      "predicted_winner": "United States Postal Service",
+      "actual_winner": "USPS"
+    },
+    "11": {
+      "correct": true,
+      "predicted_winner": "FS Credit Opportunities Corp.",
+      "actual_winner": "FS Credit Opportunities"
+    },
+    "5": {
+      "correct": false,
+      "predicted_winner": "James A. Kirkland",
+      "actual_winner": "Ellingburg"
+    },
+    "0": {
+      "correct": false,
+      "predicted_winner": "United States of America",
+      "actual_winner": "Bowe"
+    },
+    "13": {
+      "correct": false,
+      "predicted_winner": "Illinois State Board of Elections",
+      "actual_winner": "Bost"
+    },
+    "1": {
+      "correct": false,
+      "predicted_winner": "Wilson C. Choy",
+      "actual_winner": "Berk"
+    },
+    "9": {
+      "correct": true,
+      "predicted_winner": "Trustees of the IAM National Pension Fund",
+      "actual_winner": "Trustees of the IAM National Pension Fund"
+    },
+    "17": {
+      "correct": true,
+      "predicted_winner": "First Choice Women's Resource Centers, Inc.",
+      "actual_winner": "First Choice"
+    },
+    "15": {
+      "correct": false,
+      "predicted_winner": "The GEO Group, Inc.",
+      "actual_winner": "Menocal"
+    },
+    "12": {
+      "correct": true,
+      "predicted_winner": "United States of America (The Respondent)",
+      "actual_winner": "United States"
+    },
+    "7": {
+      "correct": false,
+      "predicted_winner": "The Hain Celestial Group, Inc., et al.",
+      "actual_winner": "Palmquist"
+    },
+    "27": {
+      "correct": true,
+      "predicted_winner": "Gabriel Olivier",
+      "actual_winner": "Olivier"
+    },
+    "28": {
+      "correct": true,
+      "predicted_winner": "Learning Resources",
+      "actual_winner": "Learning Resources"
+    },
+    "29": {
+      "correct": true,
+      "predicted_winner": "Angelo Brock",
+      "actual_winner": "Brock"
+    },
+    "23": {
+      "correct": false,
+      "predicted_winner": "Fluor Corporation",
+      "actual_winner": "Hencely"
+    },
+    "35": {
+      "correct": true,
+      "predicted_winner": "Petitioner",
+      "actual_winner": "Pung"
+    },
+    "21": {
+      "correct": false,
+      "predicted_winner": "Daniel Rutherford",
+      "actual_winner": "United States"
+    },
+    "22": {
+      "correct": false,
+      "predicted_winner": "Joseph Clifton Smith",
+      "actual_winner": "dismissal"
+    },
+    "26": {
+      "correct": true,
+      "predicted_winner": "Cedric Galette",
+      "actual_winner": "Galette"
+    },
+    "24": {
+      "correct": false,
+      "predicted_winner": "United States of America",
+      "actual_winner": "Rico"
+    },
+    "30": {
+      "correct": false,
+      "predicted_winner": "United States of America",
+      "actual_winner": "Hemani"
+    },
+    "37": {
+      "correct": true,
+      "predicted_winner": "Ahmad Abouammo",
+      "actual_winner": "Abouammo"
+    },
+    "34": {
+      "correct": false,
+      "predicted_winner": "Caribe Transport II, LLC",
+      "actual_winner": "Montgomery"
+    },
+    "36": {
+      "correct": true,
+      "predicted_winner": "University of Maryland Medical System Corporation",
+      "actual_winner": "University of Maryland Medical System Corp."
+    },
+    "33": {
+      "correct": false,
+      "predicted_winner": "United States of America",
+      "actual_winner": "Hunter"
+    },
+    "31": {
+      "correct": false,
+      "predicted_winner": "Buddy Ayers Construction, Incorporated",
+      "actual_winner": "Keathley"
+    },
+    "20": {
+      "correct": false,
+      "predicted_winner": "Plaquemines Parish, Louisiana",
+      "actual_winner": "Chevron USA"
+    },
+    "39": {
+      "correct": false,
+      "predicted_winner": "The Respondent (The Anonymous Individual)",
+      "actual_winner": "Cisco"
+    },
+    "25": {
+      "correct": false,
+      "predicted_winner": "The Respondent (the Plaintiffs challenging the map)",
+      "actual_winner": "Louisiana"
+    },
+    "38": {
+      "correct": false,
+      "predicted_winner": "Burl Cain, Commissioner, Mississippi Department of Corrections",
+      "actual_winner": "Pitchford"
+    },
+    "32": {
+      "correct": false,
+      "predicted_winner": "Corporaci\u00f3n Cimex, S.A. (Cuba), et al.",
+      "actual_winner": "Exxon Mobil Corp."
+    },
+    "42": {
+      "correct": true,
+      "predicted_winner": "SEC",
+      "actual_winner": "SEC"
+    },
+    "41": {
+      "correct": false,
+      "predicted_winner": "The Respondent",
+      "actual_winner": "Blanche"
+    },
+    "43": {
+      "correct": false,
+      "predicted_winner": "Amarin Pharma, Inc.",
+      "actual_winner": "Hikma"
+    },
+    "40": {
+      "correct": false,
+      "predicted_winner": "AT&T, Inc.",
+      "actual_winner": "FCC"
+    }
+  }
+}

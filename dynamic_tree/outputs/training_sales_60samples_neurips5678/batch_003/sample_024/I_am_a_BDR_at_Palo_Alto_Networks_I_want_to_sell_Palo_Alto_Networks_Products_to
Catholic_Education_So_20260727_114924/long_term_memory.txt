@@ -1,0 +1,131 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Distinguish between production and research network environments when researching university or R&D organizations
+When to use: When pitching security infrastructure to research-intensive institutions or academic settings
+Why it works: Universities operate multiple network zones with different risk profiles; research infrastructure requires different controls (IP protection, data sharing) than production/admin networks
+
+Strategy: Align security sales research with national or regional cybersecurity strategy documents
+When to use: When targeting public sector, government-funded institutions, or regions with strong cybersecurity mandates
+Why it works: Organizations must comply with national frameworks; understanding government strategy reveals compliance drivers and funding availability
+
+Strategy: Verify product model continuity and naming conventions before making technical claims
+When to use: When pitching legacy or established product lines to enterprise customers
+Why it works: Product naming evolves over time; outdated documentation may reference End-of-Life hardware that lacks subscription support, making the pitch technically invalid
+
+Strategy: Use industry-vertical threat patterns as proxy when prospect-specific threat data is unavailable
+When to use: When direct security vulnerability data for a specific prospect cannot be discovered through public research
+Why it works: Traditional industries (agriculture, manufacturing, logistics) share sector-specific risk patterns that can be used to build reasonable value propositions even without prospect-specific intelligence
+
+Strategy: Apply regulatory framework verification before any procurement-related selling
+When to use: Selling to organizations in regulated industries (energy, healthcare, critical infrastructure, manufacturing)
+Why it works: Regulatory requirements like KRITIS in Germany impose non-negotiable standards on vendors regarding supply chain security, vulnerability management timelines, and incident reporting, which fundamentally shape procurement contracts and vendor eligibility
+
+## Declarative Knowledge
+
+Fact: Technical sales for security hardware must account for product lifecycle status and End-of-Life considerations
+Domain: Enterprise Security Sales
+Context: Exploration revealed that legacy product series research requires validation against current support
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Australian universities operate under the Australian Government Cyber Security Strategy 2020, which includes $1.67 billion investment affecting IT procurement decisions
+Domain: Public Sector Cybersecurity Policy and Funding
+Context: Government strategy documents discovered during research on higher education infrastructure
+
+Fact: Research-intensive universities maintain separate network infrastructures for research activities versus administrative/production operations, each with distinct security requirements
+Domain: Higher Education Technology Architecture
+Context: Understanding of university IT complexity during procurement research
+
+Fact: Higher education cybersecurity threats center on research data protection, student device proliferation, and multi-departmental access management
+Domain: Higher Education Security Priorities
+Context: Sector vulnerability patterns identified during Australian university research
+
+Fact: Australian public sector IT procurement follows rigid fiscal cycles and capital expenditure classifications tied to government governance laws
+Domain: Public Sector Procurement Constraints
+Context: Discovery of funding cycle implications during university research
+
+Fact: Industry verticals share common threat patterns that can be leveraged for value proposition building when prospect-specific threat intelligence is unavailable
+Domain: Cybersecurity Industry Knowledge
+Context: Learnings about using sector-level threat patterns as sales research proxy
+
+Fact: 57% of B2B buying process completes before initial sales rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement
+
+I have learned that understanding the target customer's specific infrastructure constraints, such as unmanaged device proliferation or legacy hardware, is critical before proposing feature sets because technical capabilities must be mapped to解决实际 operational friction points like shadow IT or maintenance bottlenecks.
+
+I have learned that in regulated or semi-private sectors, the absence of public procurement documents (RFPs, tenders) does not indicate a lack of activity but often signals a structural reliance on master service agreements or joint procurement frameworks that operate outside public notification channels.
+
+I have learned that compliance mandates in semi-independent organizations (such as private or religious entities within a public sector ecosystem) are often derived from funding agreements and insurance requirements rather than direct government mandates, requiring a sales approach that targets internal self-governance frameworks rather than external state directives.
+
+I have learned that information asymmetry regarding specific leadership names or titles in certain sectors is often a structural feature of their reporting model, meaning stakeholder mapping must rely on inferring roles and responsibilities from organizational hierarchy descriptions rather than searching for specific named individuals in public databases.
+
+I have learned that the lack of public "named" cyber incidents in a specific sector or timeframe for a given year is frequently a deliberate choice by regulatory bodies to protect victim privacy and avoid alerting attackers, rather than evidence of sector stability, requiring researchers to rely on aggregated threat trends instead of specific incident case studies.
+
+I have learned that when a primary product vendor does not offer native, one-click compliance mapping for specific industry standards, the implementation strategy must include external orchestration tools or manual correlation processes to bridge the gap between technical telemetry and regulatory reporting requirements.
+
+I have learned that distinguishing between similar acronyms and verifying the existence of industry-specific alliances is a critical research step, as non-existent entities or conflation of national and local bodies can lead to flawed strategic assumptions about how procurement or governance is organized.
+
+I have learned that financial opacity in non-profit or associative organizations is often a structural reporting feature rather than data unavailability, meaning that IT security budget discussions must frame value propositions around aggregated administrative costs or capital works thresholds rather than specific line-item cybersecurity spend.
+
+I have learned that for small or centralized IT teams, automation capabilities are not just efficiency tools but strategic necessities to overcome resource constraints, requiring a value proposition that highlights how orchestration platforms reduce the cognitive load of managing complex security policies across a decentralized network.
+
+I have learned that product lifecycle management includes nuanced conditions where support and signature updates can terminate entirely if not proactively secured before an "End of Support" date, emphasizing the critical need to verify contract status timelines before evaluating the long-term viability of any security investment.
+
+I have learned that the ability to map unmanaged devices to specific user identities without domain integration is a fundamental requirement for securing modern environments, allowing for policy enforcement and micro-segmentation that remains consistent regardless of the device's ownership status or network location.
+
+I have learned that specific data protection mechanisms like "Exact Data Match" offer superior efficacy over generic pattern matching for compliance scenarios, enabling the blocking of specific known data fingerprints (like student ID lists) even when they appear within encrypted traffic or vary in formatting.
+
+I have learned that the primary security risks in education sectors are often tied to the integrity of critical operational systems (such as examination platforms) rather than just data theft, creating a unique leverage point for selling resilience and anti-ransomware capabilities that align with the institution's core mission.
+
+I have learned that in sectors with decentralized governance (like Dioceses), vendor selection is often managed at a state-wide or regional level through master contracts rather than individual institutional tenders, meaning that "social proof" and case studies must be sourced through regional sales channels or system integrators rather than public case repositories.
+
+I have learned that understanding the specific interplay between national laws (which apply universally) and state-specific mandates (which may not apply to independent entities) is essential for accurate regulatory risk assessment, as assuming state-level obligations for private entities can lead to incorrect compliance framing.
+
+I have learned that threat intelligence for specific sectors often relies on identifying third-party supply chain vulnerabilities (such as compromised Learning Management Systems or file transfer tools) as the primary entry vector, rather than direct attacks on the organization's perimeter.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+- Strategy: When generic search queries for methodology or specific vendor data return only marketing noise, refine queries to target specific frameworks, industry acronyms, or regional terminology associated with the procurement sector.
+- When to use: Early research phases where initial broad searches fail to yield actionable intelligence or reveal only commercial pages.
+- Why it works: Search algorithms prioritize high-traffic marketing content for broad terms; specific domain terminology bypasses generic results to uncover technical or procedural details used by professionals.
+
+- Strategy: When specific executive names or titles are missing from public records, infer stakeholder responsibilities from organizational hierarchy descriptions and reporting lines common to the sector's governance model.
+- When to use: Targeting structured institutions (universities, religious networks, government bodies) where public visibility of leadership is intentionally limited or fragmented.
+- Why it works: Organizational charts and annual reports often define roles implicitly through structure; relying on hierarchy ensures stakeholder mapping aligns with actual decision-making authority rather than public name visibility.
+
+- Strategy: When prospect-specific security incident data is silent or unavailable, interpret this absence as regulatory privacy protection rather than security maturity, and rely on sector-aggregated threat intelligence.
+- When to use: Building threat scenarios for regulated or public-facing institutions where breach disclosure laws restrict specific incident reporting.
+- Why it works: Regulatory bodies often redact specific incident details to prevent alerting attackers; understanding this convention prevents researchers from falsely assuming a prospect is secure based on data opacity.
+
+## Declarative Cache Updates
+- Fact: Independent educational bodies (private or religious) derive compliance obligations primarily from funding agreements and insurance requirements rather than direct state legislation.
+- Domain: Regulatory Compliance and Sales Requirements
+- Source context: Sector analysis of semi-private education governance structures
+
+- Fact: Education sector financial reporting aggregates security spend under administrative or capital works categories, obscuring specific technology budget line items for research.
+- Domain: Public Sector Procurement Constraints
+- Source context: Discovery of budget reporting implications during institutional financial research
+
+- Fact: Decentralized governance structures (e.g., Dioceses) typically consolidate vendor selection at a state or regional level via master contracts, rendering individual institutional case studies less portable for sales proof.
+- Domain: Sales Strategy and Value Proposition
+- Source context: Understanding of centralized procurement channels in educational governance
+
+- Fact: Threat intelligence for education sectors frequently targets third-party supply chain vulnerabilities (e.g., Learning Management Systems) rather than direct perimeter attacks.
+- Domain: Cybersecurity Industry Knowledge
+- Source context: Sector vulnerability patterns identified during educational research

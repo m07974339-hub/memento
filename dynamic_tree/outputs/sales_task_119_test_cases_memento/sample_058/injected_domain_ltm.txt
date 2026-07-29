@@ -1,0 +1,25 @@
+[Domain Knowledge — entity-specific facts]
+[Seller Information: Rockwell Automation]
+- Offers FactoryTalk PharmaSuite as a specialized, industry-specific Manufacturing Execution System (MES) suite built on the FactoryTalk ProductionCentre platform.
+- FactoryTalk PharmaSuite is designed to support Quality by Design (QbD) and Process Analytical Technology (PAT) initiatives in pharmaceutical manufacturing.
+- The solution emphasizes automatic data capture from control systems to eliminate manual entry errors and shorten data reporting loops.
+- Rockwell provides a server-based batch architecture (FactoryTalk Batch) that coordinates interaction between MES and distributed control systems like PlantPAx.
+- The platform utilizes a Service-Oriented Architecture (SOA) and open architecture to ensure flexibility and seamless connectivity.
+- FactoryTalk PharmaSuite is built upon the FactoryTalk ProductionCentre foundation, leveraging shared data structures and security protocols.
+- Rockwell offers FactoryTalk Asset Centre for configuration management and versioning of DCS logic and MES recipes to ensure synchronization.
+- The company supports 21 CFR Part 11 compliance through electronic batch records (EBR), electronic signatures, and immutable audit trails.
+- Rockwell's Integrated Architecture™ unifies hardware and software, allowing FactoryTalk PharmaSuite to communicate directly with PlantPAx controllers.
+- FactoryTalk View Site Edition is used for visualization across the PlantPAx system, providing a unified HMI for both process control and batch execution.
+- Rockwell has transitioned its legacy MES offerings toward the FactoryTalk ProductionCentre and FactoryTalk Operations Suite for modern, cloud-ready deployments.
+- The company offers Plex MES as a cloud-native, multi-tenant solution that complements its traditional on-premise FactoryTalk offerings.
+- Rockwell utilizes the Converged Plantwide Ethernet (CPwE) reference architecture to unify IT and OT networks for improved data flow and security.
+- Operates an 'Integrated Architecture' platform that unifies process control, discrete control, and safety automation on a single hardware and software foundation.
+- Utilizes the Converged Plantwide Ethernet (CPwE) design methodology to bridge IT and OT networks using standard Ethernet/IP and CIP protocols.
+- Offers the PlantPAx system as a DCS solution built on Allen-Bradley ControlLogix and CompactLogix controllers, enabling a unified database for logic, HMI, and historian.
+- Provides native integration of safety systems (GuardLogix) with process control systems on the same hardware to reduce engineering complexity and hardware costs.
+- Delivers the FactoryTalk suite (including Optix, Asset Centre, and EnergyMetrix) as a unified ecosystem for visualization, asset management, and energy monitoring.
+- Supports virtualization of DCS nodes using VMware ESX to consolidate hardware resources and improve flexibility.
+- Offers pre-configured 'Process Objects' and 'Device Objects' within the PlantPAx library to accelerate engineering deployment and standardize logic across sites.
+- Provides 'FactoryTalk Batch' for recipe-driven execution of complex batch processes with unified control and information management.
+- Maintains a 'Single Pane of Glass' for enterprise-wide data visibility through the FactoryTalk Innovation Suite and Process History Hub.
+- Aligns with Cisco's CPwE architecture to ensure robust, secure, and scalable industrial networking infrastructure.

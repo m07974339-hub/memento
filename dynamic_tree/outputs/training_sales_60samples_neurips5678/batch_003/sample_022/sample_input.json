@@ -1,0 +1,50 @@
+{
+  "customer_company": "Alstom",
+  "seller_company": "DXC Technology",
+  "industry": "",
+  "products": [
+    "Dell EMC VxRailTM hyperconverged platform, VMware Cloud DirectorTM, VMware NSXTM Data Center software suite"
+  ],
+  "story_url": "",
+  "published_date": "2025-04-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Dell EMC VxRailTM hyperconverged platform solved the scalability challenges of Alstom because of its integration of hyperconverged units that combine storage, CPU, and RAM, resulting in a 5X expansion in virtual machine usage in 2 years.",
+      "VMware Cloud DirectorTM solved the issue of lengthy deployment times at Alstom because of its ability to create digital clones that reduced the setup timeframe from several months to a few weeks.",
+      "VMware NSXTM Data Center software suite solved the security concerns of Alstom because of its environment segregation capabilities, ensuring secure operations throughout their production systems.",
+      "Dell EMC VxRailTM hyperconverged platform solved Alstom\u2019s outdated IT infrastructure problem because of its scalable architecture and ability to host 1,500 virtual machines securely."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Dell EMC VxRailTM hyperconverged platform solved the scalability challenges of Alstom because of its integration of hyperconverged units that combine storage, CPU, and RAM, resulting in a 5X expansion in virtual machine usage in 2 years.",
+        "evidence": [
+          "In the end, the platform is a pre-packaged solution of 21 hyperconverged units integrating storage, CPU and RAM.",
+          "We have gone from a base of 300 virtual machines to more than 1,500 virtual machines, in less than 2 years."
+        ]
+      },
+      {
+        "summary": "VMware Cloud DirectorTM solved the issue of lengthy deployment times at Alstom because of its ability to create digital clones that reduced the setup timeframe from several months to a few weeks.",
+        "evidence": [
+          "Where a traditional model would have taken several months, the digital clone only required a few weeks of work, including validations.",
+          "ADM\u2019s experts used the platform we provided to create what is known as a digital clone (or digital mock-up) and demonstrated to our Amsterdam client the viability of the proposed solution."
+        ]
+      },
+      {
+        "summary": "VMware NSXTM Data Center software suite solved the security concerns of Alstom because of its environment segregation capabilities, ensuring secure operations throughout their production systems.",
+        "evidence": [
+          "Security is a strong demand from Alstom. In response to this demand, we integrated the VMware NSXTM Data Center software suite to segregate its production environment and secure it as a whole.",
+          "Segregation allows us to isolate all environments operated and hosted on the VxRail platform and provide a level of security and exchange around applications."
+        ]
+      },
+      {
+        "summary": "Dell EMC VxRailTM hyperconverged platform solved Alstom\u2019s outdated IT infrastructure problem because of its scalable architecture and ability to host 1,500 virtual machines securely.",
+        "evidence": [
+          "My mission is to support the employees in the Alstom Digital Mobility (ADM) department, which produces rail traffic management systems, not only towards the modernization of the production platform but also to address the outdated IT pool while guaranteeing the scalability and security of the technical infrastructures at their disposal.",
+          "Alstom\u2019s private cloud, public cloud, and legacy infrastructure environments are operated by DXC Technology\u2019s technical teams."
+        ]
+      }
+    ]
+  }
+}

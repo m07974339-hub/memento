@@ -1,0 +1,65 @@
+{
+  "customer_company": "Ministry of Infrastructure and Transport - Venice Water Authority",
+  "seller_company": "Daikin",
+  "industry": "",
+  "products": [
+    "water-cooled VRV system, heat pump, BACnet interface, Intelligent Touch controller, heat reclaim ventilation unit (VAM), hot water hydroboxes, medium and high static pressure concealed ceiling indoor units, concealed floor standing units, water-cooled VRV outdoor units with BS boxes"
+  ],
+  "story_url": "",
+  "published_date": "2014-01-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The water-cooled VRV system solved the challenge of preserving historic architecture and providing efficient climate control at the Venetian Arsenal because of its discreet installation and heat recovery capabilities, resulting in higher energy efficiency.",
+      "The water-cooled VRV system solved the issue of energy inefficiency at the Venetian Arsenal complex because of its ability to transfer excess heat between buildings via a water-loop system.",
+      "The water-cooled VRV system and fan coil units solved the need for precise climate control in the Generatori building because of their ability to provide zone-specific temperature control and fresh air ventilation.",
+      "The heat reclaim ventilation unit (VAM) solved the need for improved air quality in the Generatori building because of its ability to ensure fresh and pure air throughout the building.",
+      "The Intelligent Touch controller solved the challenge of managing multiple climate zones in the Generatori building because of its central control capabilities.",
+      "The water-cooled VRV outdoor units with BS boxes solved the need for energy-efficient heating and cooling across the Venetian Arsenal because of their heat recovery capability."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The water-cooled VRV system solved the challenge of preserving historic architecture and providing efficient climate control at the Venetian Arsenal because of its discreet installation and heat recovery capabilities, resulting in higher energy efficiency.",
+        "evidence": [
+          "Our goal was to deliver the right climate control solution to provide heating and hot water for the buildings, without disrupting the existing architecture and infrastructure.",
+          "Our water-cooled VRV system easily achieved higher energy efficiency. It also served as the perfect solution for a sensitive restoration project such as the Venetian Arsenale because it is discreet and avoided disrupting existing architecture."
+        ]
+      },
+      {
+        "summary": "The water-cooled VRV system solved the issue of energy inefficiency at the Venetian Arsenal complex because of its ability to transfer excess heat between buildings via a water-loop system.",
+        "evidence": [
+          "Each building uses a heat pump attached to a water-loop system which connects several buildings in one complex.",
+          "By installing the same system in each building, excess heat can easily transfer from one building to another in need of heating or hot water."
+        ]
+      },
+      {
+        "summary": "The water-cooled VRV system and fan coil units solved the need for precise climate control in the Generatori building because of their ability to provide zone-specific temperature control and fresh air ventilation.",
+        "evidence": [
+          "The building uses a water-cooled VRV system to supply underfloor heating for the ground floor reception hall, meeting rooms and basement, as well as fan coil units to provide cooling and heating on the two upper floors of office space.",
+          "A control system enables occupants to individually control the temperature of different zones while linking it all back to a central management system."
+        ]
+      },
+      {
+        "summary": "The heat reclaim ventilation unit (VAM) solved the need for improved air quality in the Generatori building because of its ability to ensure fresh and pure air throughout the building.",
+        "evidence": [
+          "There are also ventilation units throughout the building to ensure the air is fresh and pure."
+        ]
+      },
+      {
+        "summary": "The Intelligent Touch controller solved the challenge of managing multiple climate zones in the Generatori building because of its central control capabilities.",
+        "evidence": [
+          "A control system enables occupants to individually control the temperature of different zones while linking it all back to a central management system.",
+          "1 Intelligent Touch controller for central control"
+        ]
+      },
+      {
+        "summary": "The water-cooled VRV outdoor units with BS boxes solved the need for energy-efficient heating and cooling across the Venetian Arsenal because of their heat recovery capability.",
+        "evidence": [
+          "8 water-cooled VRV outdoor units with BS boxes allowing heat recovery",
+          "By installing the same system in each building, excess heat can easily transfer from one building to another in need of heating or hot water."
+        ]
+      }
+    ]
+  }
+}

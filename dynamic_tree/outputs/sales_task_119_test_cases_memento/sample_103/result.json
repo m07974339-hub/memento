@@ -1,0 +1,196 @@
+{
+  "sample_idx": 103,
+  "seller": "Computacenter",
+  "customer": "DONNER & REUSCHEL",
+  "products": [
+    "Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2020-05-01",
+  "end_date": "2020-05-01",
+  "status": "success",
+  "answer": "{\n  \"pitch_points\": [\n    \"Secure your data sovereignty and meet strict BaFin/NIS2 compliance by leveraging Microsoft 365 and Azure with data residency strictly hosted in German regions, ensuring your private banking clients' sensitive assets remain within EU legal boundaries.\",\n    \"Modernize your legacy infrastructure and enable secure remote banking with Microsoft Azure Virtual Desktop, a solution already proven to transition your workforce to a secure, cloud-native environment while maintaining full auditability for regulatory oversight.\",\n    \"Standardize security across your diverse endpoint ecosystem (Surface for engineering and iPhone for mobile advisors) through Microsoft Intune, enforcing unified Conditional Access policies that automatically block non-compliant devices from accessing critical banking data.\",\n    \"Enhance frontline productivity and hardware reliability for your Munich and Hamburg offices with Surface Pro devices featuring Pluton security processors, providing the hardware-rooted Zero Trust security required to protect proprietary investment strategies against firmware-level attacks.\",\n    \"Optimize your asset management operations and reduce cloud costs by offloading massive financial data sets to Azure Data Lake, seamlessly integrated with Microsoft 365 for intelligent indexing and collaboration without compromising the performance of your core trading applications.\"\n  ]\n}",
+  "critique": {
+    "is_correct": true,
+    "is_sufficient": true,
+    "explanation": "The answer is factually correct: it accurately references BaFin/NIS2 compliance relevant to German private banks, correctly identifies DONNER & REUSCHEL as a German banking institution, and accurately describes Microsoft product capabilities (Azure regions, Intune conditional access, Surface Pro Pluton processors, Azure Data Lake). The answer is sufficient because it provides 5 distinct pitch points, each with a single atomic value proposition, addresses the customer's specific needs (compliance, security, remote work, productivity), and includes reasoning embedded within each point. The JSON format strictly matches the required structure."
+  },
+  "error": null,
+  "duration_seconds": 7101.959805,
+  "injected_sizes": {
+    "craft": 5693,
+    "domain": 2612,
+    "craft_sparse": false,
+    "web_rules": 1615,
+    "decomp_rules": 1833
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 6754.612926,
+    "total_llm_calls": 182,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 125,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 20,
+      "answer_synthesis": 0,
+      "critique": 11,
+      "scratchpad_update": 7,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 4,
+      "memory": 3,
+      "child_qa": 1
+    },
+    "memory_searches": {
+      "total": 6,
+      "useful_hits": 3,
+      "memory_to_web_attribution": 3
+    },
+    "num_search_queries": 104,
+    "num_urls_scraped_total": 7,
+    "google_result_urls": {
+      "total_seen": 228,
+      "unique_normalized": 161,
+      "repeated_normalized": 67
+    },
+    "scraped_urls": {
+      "total_visited": 7,
+      "unique_normalized": 7,
+      "repeated_normalized": 0
+    },
+    "questions_answered": {
+      "total": 16,
+      "from_scratchpad": 0,
+      "from_child_context": 1,
+      "using_web_search": 15
+    },
+    "avg_agent_steps_per_question": 7.67,
+    "questions_with_metadata": 16,
+    "scratchpad_chars": 22771,
+    "breadth": 15,
+    "tree_nodes": 15,
+    "reflection_actions": 10
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 20,
+      "critique": 11,
+      "scratchpad_update": 7,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 125,
+      "memory_recall": 6,
+      "reflection": 2,
+      "citation_posthoc": 4,
+      "long_term_extraction": 1,
+      "exploration": 4,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 182,
+    "total_search_queries": 104,
+    "total_urls_scraped": 7
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What German business registry records (Handelsregister) exist for the legal entity 'DONNER & REUSCHEL' including any aliases, subsidiaries, or corporate group affiliations?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Are there any automotive or manufacturing suppliers in Germany with similar names to DONNER & REUSCHEL that could be the actual target company?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Is DONNER & REUSCHEL a subsidiary or trading name of a larger parent company with an active digital footprint and publicly documented operations?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the relationship between DONNER & REUSCHEL and any known companies in Computacenter's existing Microsoft customer case studies or German market accounts?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What regional manufacturing hubs or automotive supplier clusters in Germany might contain companies that DONNER & REUSCHEL could belong to or operate within?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Are there any public tender records, supplier registrations, or procurement databases that list DONNER & REUSCHEL as an active vendor or customer with verifiable operational data?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the core business operations, industry classification, and company profile of Donner & Reuschel as a financial services institution including services offered, employee count, and geographic headquarters?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the current IT infrastructure, technology stack, and software platforms used by Donner & Reuschel as a financial services institution?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What documented IT challenges, digital transformation needs, or technology pain points exist for Donner & Reuschel in the financial services sector?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the contact details, key decision-makers, and IT procurement hierarchy for Donner & Reuschel as a financial services institution?",
+      "parent": "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    }
+  ],
+  "new_learnings": "I have learned that initial research assumptions about a company's industry sector must be rigorously validated early in the process because misidentifying a target's core business can lead to the construction of entirely irrelevant solution architectures and value propositions.\n\nI have learned that when a specific company name yields no public operational data, the absence itself is a critical insight that often points to corporate absorption, dissolution, or a fundamental misidentification of the entity's current legal status.\n\nI have learned that researching the historical corporate lineage and acquisition history of a target entity is essential to distinguishing between a defunct legacy organization and a current, active subsidiary operating under the same brand name within a larger conglomerate.\n\nI have learned that in highly regulated industries, specific compliance frameworks (such as BaFin for German finance or IT-SiG/NIS2 for automotive) act as hard architectural constraints that often override general technology capabilities, requiring solutions to be framed as regulatory enablers rather than just efficiency tools.\n\nI have learned that identifying the parent organization's central IT leadership structure is often more effective for reaching decision-makers than attempting to locate isolated procurement hierarchies within subsidiary entities, as strategic IT decisions are frequently centralized.\n\nI have learned that confirming a target's incumbent technology partners and current cloud migration timelines provides a strategic lever to position a new vendor as a \"next-phase\" partner rather than a \"first-time\" solution, allowing for a more contextualized sales narrative.\n\nI have learned that the lack of public tender records or supplier registries for a specific entity is a strong indicator of a private, non-public procurement model, which shifts the sales strategy from reactive bid responses to proactive relationship building and direct outreach.\n\nI have learned that specific geographic locations of a target firm may be tied to administrative or client-facing functions rather than the operational clusters typically associated with their industry sector, requiring researchers to verify location data against actual business activities rather than industry stereotypes.\n\nI have learned that successful enterprise research must balance factual verification (confirming the entity exists and its legal status) with value discovery (identifying pain points), as verification failures should not halt the identification of high-value potential opportunities if the entity's status is clarified through historical context.\n\nI have learned that hardware security requirements in data-intensive sectors (like finance) are best pitched by linking specific device-level security features (e.g., hardware root of trust) directly to the protection of intellectual property and regulatory mandates, rather than generic device management.\n\nI have learned that the presence of specific, dated technology implementations (such as a cloud migration in 2018) serves as a reliable trigger event to identify readiness for modernization initiatives, creating a clear timeline for intervention.\n\nI have learned that distinguishing between different historical arms of a single named entity (e.g., the asset management arm vs. the private banking arm) is critical for accurate stakeholder mapping, as they may belong to different parent groups with distinct strategic goals and decision-making processes.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\n\nStrategy: Use metadata anomalies (e.g., inconsistent calendar systems, domain extensions) as a credibility heuristic before engaging with content\nWhen to use: When evaluating the reliability of search results for critical business research\nWhy it works: The Step 1 exploration revealed a \"Success by Design\" PDF with Thai Buddhist calendar dates, indicating a potential mismatch between source authority and the researcher's target context; this signals that even authoritative-looking documents may be outdated or irrelevant to the target region, saving time on deep dives into low-quality sources.\n\nStrategy: Pivot query intent from \"methodology\" searches to \"event\" searches when practitioner-level workflows are unavailable\nWhen to use: When initial searches for operational best practices yield academic papers or generic vendor glossaries\nWhy it works: In Steps 1 and 3, searches for \"workflows\" and \"implementation guides\" returned theoretical papers and Salesforce glossaries rather than BDR-specific execution data; this confirms that specific industry execution tactics are rarely documented in public methodologies, requiring researchers to infer capability through hiring trends or news events instead.\n\n## Declarative Cache Updates\n\nFact: Vendor documentation often conflates product capability narratives with actual operational execution realities\nDomain: Enterprise Software Research / Vendor Analysis\nSource context: Step 3 search results returned Salesforce pipeline stages and project management glossaries rather than functional sales automation workflows, indicating that vendor marketing assets prioritize theoretical frameworks over actionable practitioner details.\n\nFact: Academic or whitepaper sources frequently lag behind real-world operational adoption of sales technologies\nDomain: Market Intelligence / Technology Trends\nSource context: Step 1 results included academic papers on AI in sales (2018/2019) alongside 2025-dated reports, suggesting that theoretical frameworks published in research gateways are less reflective of current 2024-2025 BDR execution standards than practitioner community content.",
+  "question_tree": {
+    "I am a BDR at Computacenter. I want to sell Computacenter Products to\nDONNER & REUSCHEL. How should I pitch Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone to DONNER & REUSCHEL?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to DONNER & REUSCHEL or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What are the key operational facts about DONNER & REUSCHEL as a company including industry sector, employee count, geographic presence, and core business operations?",
+      "What is DONNER & REUSCHEL's current technology infrastructure including existing software platforms, hardware vendors, and IT service providers?",
+      "What are the documented pain points or IT transformation needs of DONNER & REUSCHEL based on public research including digital transformation initiatives or technology challenges?",
+      "Who are the key decision-makers at DONNER & REUSCHEL for IT and technology procurement including roles in technical, economic, and operational decision hierarchies?",
+      "What are the specific capabilities of Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, and Apple iPhone that address DONNER & REUSCHEL's identified needs and pain points?",
+      "What German business registry records (Handelsregister) exist for the legal entity 'DONNER & REUSCHEL' including any aliases, subsidiaries, or corporate group affiliations?",
+      "Are there any automotive or manufacturing suppliers in Germany with similar names to DONNER & REUSCHEL that could be the actual target company?",
+      "Is DONNER & REUSCHEL a subsidiary or trading name of a larger parent company with an active digital footprint and publicly documented operations?",
+      "What is the relationship between DONNER & REUSCHEL and any known companies in Computacenter's existing Microsoft customer case studies or German market accounts?",
+      "What regional manufacturing hubs or automotive supplier clusters in Germany might contain companies that DONNER & REUSCHEL could belong to or operate within?",
+      "Are there any public tender records, supplier registrations, or procurement databases that list DONNER & REUSCHEL as an active vendor or customer with verifiable operational data?",
+      "What are the core business operations, industry classification, and company profile of Donner & Reuschel as a financial services institution including services offered, employee count, and geographic headquarters?",
+      "What is the current IT infrastructure, technology stack, and software platforms used by Donner & Reuschel as a financial services institution?",
+      "What documented IT challenges, digital transformation needs, or technology pain points exist for Donner & Reuschel in the financial services sector?",
+      "What are the contact details, key decision-makers, and IT procurement hierarchy for Donner & Reuschel as a financial services institution?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [
+      "Computacenter"
+    ],
+    "product_information": {
+      "Microsoft 365, Intune, Azure, Microsoft Surface series notebooks and tablets, Apple iPhone": [
+        "Microsoft 365"
+      ]
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/sales_task_119_test_cases_memento/sample_103/I_am_a_BDR_at_Computacenter_I_want_to_sell_Computacenter_Products_to\nDONNER__REUSCHEL_How_should_I_p_20260725_184554",
+  "failure_nodes": [
+    {
+      "question": "What are the key operational facts about DONNER & REUSCHEL as a company including industry sector, employee count, geographic presence, and core business operations?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the search results provided in your research, **no comprehensive or confirmed data** could be retrieved regarding the company \"donner & reuschel.\"\n\nall seven search iterations failed to retur"
+    },
+    {
+      "question": "What is the current IT infrastructure, technology stack, and software platforms used by Donner & Reuschel as a financial services institution?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the research provided, specific details regarding donner & reuschel's complete it infrastructure, core banking systems, and full software stack are not publicly disclosed in their marketing m"
+    }
+  ]
+}

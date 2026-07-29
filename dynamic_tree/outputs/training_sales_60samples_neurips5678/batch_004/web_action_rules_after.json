@@ -1,0 +1,409 @@
+{
+  "formulate queries using concise natural language and avoid keyword stuffing.": {
+    "text": "Formulate queries using concise natural language and avoid keyword stuffing.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Formulate queries using concise natural language and avoid keyword stuffing.",
+      "Keep queries concise and natural language; avoid keyword stuffing."
+    ],
+    "last_updated_batch": 4
+  },
+  "verify entity existence and public documentation before assuming vendor partnerships.": {
+    "text": "Verify entity existence and public documentation before assuming vendor partnerships.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Verify entity existence and public documentation before assuming specific vendor partnerships.",
+      "Verify entity existence and public documentation before assuming vendor partnerships."
+    ],
+    "last_updated_batch": 4
+  },
+  "exclude future years from queries unless explicitly searching for planned events.": {
+    "text": "Exclude future years from queries unless explicitly searching for planned events.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Exclude future years from queries unless explicitly searching for planned events."
+    ],
+    "last_updated_batch": 4
+  },
+  "pivot to industry benchmarks when specific internal metrics are not indexed.": {
+    "text": "Pivot to industry benchmarks when specific internal metrics are not indexed.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Pivot to industry benchmarks when specific internal metrics are not indexed."
+    ],
+    "last_updated_batch": 4
+  },
+  "avoid over-quoting common terms or long phrases.": {
+    "text": "Avoid over-quoting common terms or long phrases.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Avoid over-quoting common terms or long phrases."
+    ],
+    "last_updated_batch": 4
+  },
+  "avoid re-scraping the same url unless content is incomplete.": {
+    "text": "Avoid re-scraping the same URL unless content is incomplete.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Avoid re-scraping the same URL unless content is incomplete.",
+      "Avoid re-scraping the same URL within a node unless content is incomplete."
+    ],
+    "last_updated_batch": 4
+  },
+  "prioritize html pages over pdfs for initial content extraction.": {
+    "text": "Prioritize HTML pages over PDFs for initial content extraction.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Prioritize HTML pages over PDFs for initial content extraction."
+    ],
+    "last_updated_batch": 4
+  },
+  "if scraping fails on a promising snippet, try a different url from the same result set.": {
+    "text": "If scraping fails on a promising snippet, try a different URL from the same result set.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "If a snippet looks promising but scraping fails, try a different URL from the same result set.",
+      "If scraping fails on a promising snippet, try a different URL from the same result set."
+    ],
+    "last_updated_batch": 4
+  },
+  "limit scraping retries to two attempts per url.": {
+    "text": "Limit scraping retries to two attempts per URL.",
+    "action_type": "scrape_constraint",
+    "kind": "tool_constraint",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Limit scraping retries to 2 attempts per URL to avoid budget waste.",
+      "Limit scraping retries to two attempts per URL."
+    ],
+    "last_updated_batch": 4
+  },
+  "treat pdfs as low-priority sources for text extraction.": {
+    "text": "Treat PDFs as low-priority sources for text extraction.",
+    "action_type": "scrape_constraint",
+    "kind": "tool_constraint",
+    "support_count": 4,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_1",
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Treat PDFs as low-priority sources for text extraction."
+    ],
+    "last_updated_batch": 4
+  },
+  "if a scrape returns empty content, immediately select a different url from the result set.": {
+    "text": "If a scrape returns empty content, immediately select a different URL from the result set.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 3,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "If a scrape returns empty content, immediately select a different URL from the result set."
+    ],
+    "last_updated_batch": 4
+  },
+  "if specific product names yield no results, pivot to product categories or parent company offerings.": {
+    "text": "If specific product names yield no results, pivot to product categories or parent company offerings.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 3,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "If specific product names yield no results, pivot to product categories or parent company offerings."
+    ],
+    "last_updated_batch": 4
+  },
+  "avoid assuming specific vendor partnerships or procurement details without public evidence.": {
+    "text": "Avoid assuming specific vendor partnerships or procurement details without public evidence.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 3,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_2",
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Avoid assuming specific vendor partnerships or procurement details without public evidence."
+    ],
+    "last_updated_batch": 4
+  },
+  "disambiguate common acronyms by including geographic or industry qualifiers in queries.": {
+    "text": "Disambiguate common acronyms by including geographic or industry qualifiers in queries.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_3"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Disambiguate common acronyms by including geographic or industry qualifiers in queries."
+    ],
+    "last_updated_batch": 3
+  },
+  "avoid specific project names, decree numbers, or internal codes unless widely publicized.": {
+    "text": "Avoid specific project names, decree numbers, or internal codes unless widely publicized.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_3"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Avoid specific project names, decree numbers, or internal codes unless widely publicized."
+    ],
+    "last_updated_batch": 3
+  },
+  "if a search returns zero results after two attempts with different phrasing, consider the information unavailable.": {
+    "text": "If a search returns zero results after two attempts with different phrasing, consider the information unavailable.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 2,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_3",
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "If a search returns zero results after two attempts with different phrasing, consider the information unavailable."
+    ],
+    "last_updated_batch": 4
+  },
+  "verify pdf document titles and snippets for relevance before scraping to avoid irrelevant content.": {
+    "text": "Verify PDF document titles and snippets for relevance before scraping to avoid irrelevant content.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_3"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Verify PDF document titles and snippets for relevance before scraping to avoid irrelevant content."
+    ],
+    "last_updated_batch": 3
+  },
+  "limit pdf scraping attempts to one per document unless the snippet indicates critical missing data.": {
+    "text": "Limit PDF scraping attempts to one per document unless the snippet indicates critical missing data.",
+    "action_type": "scrape_constraint",
+    "kind": "tool_constraint",
+    "support_count": 1,
+    "contradiction_count": 1,
+    "support_batches": [
+      "batch_3"
+    ],
+    "contradiction_batches": [
+      "batch_4"
+    ],
+    "raw_variants": [
+      "Limit PDF scraping attempts to one per document unless the snippet indicates critical missing data."
+    ],
+    "last_updated_batch": 4
+  },
+  "verify document titles and snippets for relevance before scraping.": {
+    "text": "Verify document titles and snippets for relevance before scraping.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Verify PDF document titles and snippets for relevance before scraping to avoid irrelevant content.",
+      "Verify document titles and snippets for relevance before scraping."
+    ],
+    "last_updated_batch": 4
+  },
+  "verify acronyms and internal codes against public documentation before searching.": {
+    "text": "Verify acronyms and internal codes against public documentation before searching.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Verify acronyms and internal codes against public documentation before searching."
+    ],
+    "last_updated_batch": 4
+  },
+  "avoid specific dates in queries unless the event is publicly confirmed.": {
+    "text": "Avoid specific dates in queries unless the event is publicly confirmed.",
+    "action_type": "query",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Avoid specific dates in queries unless the event is publicly confirmed."
+    ],
+    "last_updated_batch": 4
+  },
+  "prioritize official domains for entity-specific data.": {
+    "text": "Prioritize official domains for entity-specific data.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Prioritize official domains (e.g., site:company.com, site:gov) for entity-specific data.",
+      "Prioritize official domains for entity-specific data."
+    ],
+    "last_updated_batch": 4
+  },
+  "avoid pdfs unless no html alternative exists.": {
+    "text": "Avoid PDFs unless no HTML alternative exists.",
+    "action_type": "url_selection",
+    "kind": "learned",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Avoid PDFs unless no HTML alternative exists."
+    ],
+    "last_updated_batch": 4
+  },
+  "if scraping returns timeout errors, treat the url as inaccessible and select a new one.": {
+    "text": "If scraping returns timeout errors, treat the URL as inaccessible and select a new one.",
+    "action_type": "scrape_constraint",
+    "kind": "tool_constraint",
+    "support_count": 1,
+    "contradiction_count": 0,
+    "support_batches": [
+      "batch_4"
+    ],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "If scraping returns 'futures unfinished' or timeout errors, treat the URL as inaccessible and select a new one.",
+      "If scraping returns timeout errors, treat the URL as inaccessible and select a new one."
+    ],
+    "last_updated_batch": 4
+  }
+}

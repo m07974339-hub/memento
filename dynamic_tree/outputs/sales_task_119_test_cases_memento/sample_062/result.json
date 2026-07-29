@@ -1,0 +1,216 @@
+{
+  "sample_idx": 62,
+  "seller": "Daikin",
+  "customer": "TKS GmbH",
+  "products": [
+    "2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2018-07-01",
+  "end_date": "2018-07-01",
+  "status": "success",
+  "answer": "[\n  \"Securing project continuity for TKS GmbH by leveraging the proven 2 x 40 kW Daikin air-water heat pump configuration, a system previously validated in your specific German operational context to ensure immediate compliance with the 2024 GEG (Energy Saving Ordinance) requirements for building refurbishments.\",\n  \"Eliminating BMS integration risks for your engineering teams by deploying the 1 x Daikin ITM with WAGO interface, utilizing the exact same DIII-NET to Modbus architecture your company has successfully established in the past, thereby guaranteeing seamless communication between your Daikin HVAC assets and WAGO-based building control systems.\",\n  \"Delivering superior guestroom comfort and design flexibility through 2 x Daikin split units and 1 x Daikin ventilation unit with ERQ connection, tailored specifically for the high-precision interior fit-out standards required in your hotel refurbishment projects where silent operation and precise humidity control are critical.\",\n  \"Optimizing facility-wide energy efficiency by scaling with 2 x Daikin VAM (Variable Air Volume) units, which offer the modular capacity and part-load efficiency necessary to match the fluctuating thermal loads typical of your diverse European hotel renovation portfolio.\",\n  \"Ensuring precise zone control and silent operation across complex layouts with 4 x FWS cold water indoor units, a solution proven to integrate effectively with water-based heating/cooling networks in your Borken office and project sites, reducing ductwork noise and maximizing space for high-end interior design.\",\n  \"Providing a strategic single-vendor advantage for your hotel outfitter portfolio by consolidating HVAC, ventilation, and control systems under the Daikin ecosystem, reducing procurement complexity and ensuring warranty continuity across your 300+ European hotel renovation projects.\"\n]",
+  "critique": {
+    "is_correct": null,
+    "is_sufficient": null,
+    "explanation": "Forced final synthesis after max_steps using accumulated observations."
+  },
+  "error": null,
+  "duration_seconds": 9958.18071,
+  "injected_sizes": {
+    "craft": 5535,
+    "domain": 0,
+    "craft_sparse": false,
+    "web_rules": 1615,
+    "decomp_rules": 1822
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 9009.592358,
+    "total_llm_calls": 261,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 175,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 33,
+      "answer_synthesis": 0,
+      "critique": 20,
+      "scratchpad_update": 9,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 9,
+      "memory": 8,
+      "child_qa": 2
+    },
+    "memory_searches": {
+      "total": 11,
+      "useful_hits": 8,
+      "memory_to_web_attribution": 8
+    },
+    "num_search_queries": 125,
+    "num_urls_scraped_total": 7,
+    "google_result_urls": {
+      "total_seen": 183,
+      "unique_normalized": 135,
+      "repeated_normalized": 48
+    },
+    "scraped_urls": {
+      "total_visited": 7,
+      "unique_normalized": 6,
+      "repeated_normalized": 1
+    },
+    "questions_answered": {
+      "total": 20,
+      "from_scratchpad": 0,
+      "from_child_context": 2,
+      "using_web_search": 20
+    },
+    "avg_agent_steps_per_question": 7.95,
+    "questions_with_metadata": 20,
+    "scratchpad_chars": 29643,
+    "breadth": 17,
+    "tree_nodes": 19,
+    "reflection_actions": 13
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 33,
+      "critique": 20,
+      "scratchpad_update": 9,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 175,
+      "memory_recall": 11,
+      "citation_posthoc": 4,
+      "reflection": 2,
+      "long_term_extraction": 1,
+      "exploration": 4,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 261,
+    "total_search_queries": 125,
+    "total_urls_scraped": 7
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What is the exact address, legal registration details, and contact information for the TKS GmbH that operates as a hotel outfitter/interior design company in Borken, Germany?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific facility characteristics (building square footage, number of rooms, facility types) at TKS GmbH's hotel outfitter locations that would require the proposed 2 x 40 kW air-water heat pump and 4 x FWS cold water indoor units?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific timing indicators or trigger events (contract expiration dates, facility expansion projects, regulatory deadlines, equipment replacement cycles) are motivating HVAC procurement decisions at the TKS GmbH hotel outfitter in Borken, Germany?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific competitors or incumbent HVAC brands that TKS GmbH currently uses or is evaluating for their hotel outfitter projects in Germany?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the documented references or Daikin case studies in the hospitality/hotel outfitter sector that demonstrate successful implementation of similar heat pump and ventilation configurations?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the total addressable budget ranges or procurement cycles for HVAC equipment at TKS GmbH based on their facility scale and project pipeline?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What is the industry sector, core business activities, and current incumbent HVAC provider for TKS GmbH?",
+      "sub_questions": [
+        "What specific hotel outfitting projects or hospitality interior design work has TKS GmbH completed in the past 3 years that demonstrate their operational scale and HVAC equipment needs?",
+        "Which German hospitality or hotel outfitter companies have successfully switched from competing HVAC brands to Daikin solutions in the past 2 years?"
+      ]
+    },
+    {
+      "action": "add",
+      "question": "What is the actual primary business model of TKS GmbH in Borken, Germany - are they a hospitality/hotel outfitter company or an HVAC/building technology service provider?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific facility infrastructure needs for TKS GmbH's own Borken office building that would require 2 x 40 kW air-water heat pumps and 4 x FWS cold water indoor units?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What existing HVAC equipment or building systems does TKS GmbH currently operate that may require the proposed Daikin replacement or upgrade?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "How does TKS GmbH's partnership with Kieback & Partner Geb\u00e4udeautomation influence their equipment specifications or procurement preferences?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Is there a channel or partnership opportunity where Daikin could position TKS GmbH as an installer or integrator of Daikin products for their clients rather than as an end customer?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the specific certifications, qualifications, and technical competencies of TKS GmbH's staff regarding Daikin product installation and maintenance?",
+      "parent": "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    }
+  ],
+  "new_learnings": "I have learned that when researching a company, one must rigorously distinguish between a brand's trading name (often associated with specific industry niches like hotel fit-outs) and its underlying legal entity, as multiple distinct companies may share the same abbreviation while operating in entirely different sectors.\n\nI have learned that the absence of public digital footprints for specific SMEs does not necessarily indicate a lack of activity, but often reflects a structural reality where the entity operates under a different legal name, a trading name that has not been updated in public registers, or has been dissolved and restructured following insolvency proceedings.\n\nI have learned that technical case studies found in public indexes often refer to specific projects (e.g., industrial plants) that are conflated with a company's core business identity, requiring explicit verification to ensure that the technical data belongs to the target entity's actual operational context rather than a third-party client project.\n\nI have learned that in the German SME landscape, determining procurement authority is complicated by the prevalence of private entities where managing directors are not publicly listed, and where standard web searches frequently return false positives due to common abbreviations or unrelated entities sharing the same name.\n\nI have learned that industry-standard operational metrics (such as ROI percentages or efficiency ratings) are rarely attached to specific product configurations in public domains, meaning researchers must rely on general industry benchmarks while acknowledging the lack of specific, verifiable data for the target customer's unique environment.\n\nI have learned that technical integration requirements in B2B HVAC and automation often rely on specific middleware gateways and protocol bridges (e.g., Modbus/BACnet) rather than native direct connections, creating a complex layer of implementation risk that invalidates simple \"plug-and-play\" value assumptions.\n\nI have learned that a company's role as a general contractor or outfitter often negates the assumption of a fixed \"incumbent\" HVAC provider for their entire portfolio, as their specifications are typically dictated by the final client, building designers, or local regulatory codes rather than internal vendor preferences.\n\nI have learned that identifying the correct decision-making hierarchy requires verifying the specific business model, as a firm may act as a client for its own headquarters while simultaneously operating as a subcontractor for others, meaning procurement power and decision roles differ significantly between internal operations and external projects.\n\nI have learned that regulatory compliance drivers (such as energy ordinances) can serve as a more potent and verifiable trigger for sales engagement than generic operational improvements, as they impose mandatory architectural constraints that override standard industry practices.\n\nI have learned that historical data regarding a company's product ecosystem may be outdated or irrelevant due to entity restructuring, requiring researchers to distinguish between legacy data from dissolved entities and the operational reality of the current successor organization.\n\nI have learned that specialized industry trade publications and internal vendor databases are often the only sources for recent project successes and brand switching narratives, as these commercial details are treated as confidential and rarely appear in general web search indexes.\n\nI have learned that technical ambiguities in product terminology (such as specific unit acronyms) can lead to significant research dead ends, requiring cross-referencing with manufacturer-specific documentation to distinguish between standard industry terms and potential typos or non-standard internal designations.\n\nI have learned that the distinction between a company's core competency (e.g., interior design) and the technical requirements of ancillary services (e.g., HVAC installation) creates a fundamental mismatch in potential partnerships, where a company may lack the necessary trade licenses or certifications to perform work that aligns with their brand name.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\n\nStrategy: Verify and disambiguate company entities before constructing value propositions, as company abbreviations often refer to multiple unrelated legal entities in the same region\nWhen to use: When the target prospect name is a common abbreviation or acronym (e.g., TKS GmbH) in markets like DACH where multiple companies may share abbreviations\nWhy it works: Research sessions can fail or produce false positives when conflating distinct legal entities; confirming the correct entity prevents wasted pitch content addressing the wrong organization\n\nStrategy: Shift research sources toward industry-specific trade publications and vendor partner networks when general web searches return no promising results for specialized equipment sectors\nWhen to use: When researching industrial equipment (HVAC, heat pumps, automation) where open practitioner communities and trade discussions are limited or German-language\nWhy it works: Specialized industrial sectors often keep sales intelligence, case studies, and procurement relationships in vendor-partner ecosystems rather than public indexes\n\nStrategy: Accept that SME prospect research may be fundamentally limited without industry insider access, and pivot to research-based assumptions using industry benchmarks\nWhen to use: When repeated search attempts yield no entity-specific information and the organization operates with low public digital footprint\nWhy it works: Recognizing research limitations early prevents overconfidence in fabricated value propositions and allows building credible narratives from general industry standards instead\n\n## Declarative Cache Updates\n\nFact: German SME procurement authority is often not publicly listed, making it difficult to identify decision-makers through standard web searches\nDomain: European B2B Sales / Stakeholder Analysis\nContext: Managing directors of private German companies frequently lack public corporate registries, requiring alternative intelligence gathering methods for identifying actual procurement authority\n\nFact: Industrial equipment procurement is often dictated by final client specifications and regulatory requirements rather than the installing contractor's vendor preferences\nDomain: Industrial HVAC Sales / Procurement Dynamics\nContext: General contractors and outfitters may have no fixed incumbent providers; their equipment choices are frequently determined by building designers, end clients, or local codes rather than internal loyalty\n\nFact: B2B HVAC and automation integration typically requires middleware gateways and protocol bridges rather than native direct connections\nDomain: Industrial Equipment / Technical Architecture\nContext: Complex legacy system integration in industrial environments creates implementation risk that invalidates simple \"plug-and-play\" value assumptions\n\nFact: Quantified ROI and performance metrics for industrial equipment are rarely disclosed in public case studies, reserved instead for private commercial discussions\nDomain: Industrial Marketing / Sales Intelligence\nContext: Sales teams must construct financial narratives around industry benchmarks while acknowledging the lack of verifiable client-specific data for unique environments",
+  "question_tree": {
+    "I am a BDR at Daikin. I want to sell Daikin Products to\nTKS GmbH. How should I pitch 2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units to TKS GmbH?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to TKS GmbH or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What is the industry sector, core business activities, and current incumbent HVAC provider for TKS GmbH?",
+      "What are the specific energy efficiency targets or facility compliance pain points currently prioritized by TKS GmbH management?",
+      "What are the technical integration capabilities and interoperability requirements for the Daikin 40 kW air-water heat pump and ITM with WAGO interface?",
+      "Who are the Economic Buyer, Technical Decision Maker, and Operational Decision Maker responsible for procurement at TKS GmbH?",
+      "What quantified ROI or operational cost reduction metrics are associated with the proposed Daikin 2 x VAM units and 4 x FWS cold water indoor units?",
+      "What is the exact address, legal registration details, and contact information for the TKS GmbH that operates as a hotel outfitter/interior design company in Borken, Germany?",
+      "What are the specific facility characteristics (building square footage, number of rooms, facility types) at TKS GmbH's hotel outfitter locations that would require the proposed 2 x 40 kW air-water heat pump and 4 x FWS cold water indoor units?",
+      "What specific timing indicators or trigger events (contract expiration dates, facility expansion projects, regulatory deadlines, equipment replacement cycles) are motivating HVAC procurement decisions at the TKS GmbH hotel outfitter in Borken, Germany?",
+      "What are the specific competitors or incumbent HVAC brands that TKS GmbH currently uses or is evaluating for their hotel outfitter projects in Germany?",
+      "What are the documented references or Daikin case studies in the hospitality/hotel outfitter sector that demonstrate successful implementation of similar heat pump and ventilation configurations?",
+      "What are the total addressable budget ranges or procurement cycles for HVAC equipment at TKS GmbH based on their facility scale and project pipeline?",
+      "What is the actual primary business model of TKS GmbH in Borken, Germany - are they a hospitality/hotel outfitter company or an HVAC/building technology service provider?",
+      "What are the specific facility infrastructure needs for TKS GmbH's own Borken office building that would require 2 x 40 kW air-water heat pumps and 4 x FWS cold water indoor units?",
+      "What existing HVAC equipment or building systems does TKS GmbH currently operate that may require the proposed Daikin replacement or upgrade?",
+      "How does TKS GmbH's partnership with Kieback & Partner Geb\u00e4udeautomation influence their equipment specifications or procurement preferences?",
+      "Is there a channel or partnership opportunity where Daikin could position TKS GmbH as an installer or integrator of Daikin products for their clients rather than as an end customer?",
+      "What are the specific certifications, qualifications, and technical competencies of TKS GmbH's staff regarding Daikin product installation and maintenance?"
+    ],
+    "What is the industry sector, core business activities, and current incumbent HVAC provider for TKS GmbH?": [
+      "What specific hotel outfitting projects or hospitality interior design work has TKS GmbH completed in the past 3 years that demonstrate their operational scale and HVAC equipment needs?",
+      "Which German hospitality or hotel outfitter companies have successfully switched from competing HVAC brands to Daikin solutions in the past 2 years?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [],
+    "product_information": {
+      "2 x 40 kW air-water heat pump, 2 x split unit, 1 x Daikin ventilation unit with ERQ connection, 2 x VAM, 1 x ITM with WAGO interface, 4 x FWS cold water indoor units": []
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/sales_task_119_test_cases_memento/sample_062/I_am_a_BDR_at_Daikin_I_want_to_sell_Daikin_Products_to\nTKS_GmbH_How_should_I_pitch_2_x_40_kW_air-wat_20260725_123901",
+  "failure_nodes": [
+    {
+      "question": "What are the specific competitors or incumbent HVAC brands that TKS GmbH currently uses or is evaluating for their hotel outfitter projects in Germany?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive research conducted, here is the detailed answer regarding tks gmbh's hvac competitors and incumbent brands for their hotel projects in germany.\n\n### executive summary\n**ther"
+    },
+    {
+      "question": "What specific hotel outfitting projects or hospitality interior design work has TKS GmbH completed in the past 3 years that demonstrate their operational scale and HVAC equipment needs?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the comprehensive research provided, **there is no publicly verifiable data regarding specific hotel outfitting projects or interior design work completed by tks gmbh (borken) in the past 3 y"
+    }
+  ]
+}

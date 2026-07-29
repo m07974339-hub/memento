@@ -1,0 +1,155 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Prioritize customer commercial reality over seller internal capabilities
+When to use: When conducting prospect research for sales opportunity identification
+Why it works: Research quality depends on understanding the customer's current vendors, pain points, and triggers
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: In highly specialized industrial niches, comparative technical benchmarks are frequently locked within tender documents
+Domain: Industrial Equipment / Procurement Intelligence
+Context: Researchers must infer capabilities from project outcomes rather than direct specification comparisons
+
+I have learned that when specific public data for a target entity is missing, the most probable causes are entity name variance or a lack of digital footprint, necessitating research strategies that move beyond web searching to include business registries, investor relations reports, and direct inquiries with regulatory bodies.
+
+I have learned that specific product model names often become conflated with legacy designations or regional naming conventions, requiring researchers to verify nomenclature against current commercial lines to avoid pitching discontinued or non-existent products.
+
+I have learned that the most predictable windows of opportunity for enterprise technology upgrades occur 6 to 18 months prior to an RFP, specifically triggered by structural events such as new C-suite appointments, contract expirations, ownership changes, or regulatory deadlines rather than just general operational inefficiencies.
+
+I have learned that in high-turnover environments, a critical operational failure mode is the "shadow fleet" where the number of active access keys exceeds the number of employees, creating a breach of trust and security gap that digital systems can only resolve through centralized, real-time revocation capabilities.
+
+I have learned that major enterprise property management systems typically require certified middleware or access control hubs to bridge the gap between legacy locking hardware and modern software, relying on specific data payloads and protocols rather than direct plug-and-play integration.
+
+I have learned that the operational lifespan of electronic access hardware is driven by software support cycles and warranty periods (typically 5 to 7 years) rather than mechanical durability, creating a predictable replacement window based on the end-of-life of firmware and component availability.
+
+I have learned that in complex enterprise procurement, decision-making is often bifurcated between a brand pushing for guest standardization and an owner focused on asset value, requiring value propositions to align with both security compliance and financial ROI to avoid stalls.
+
+I have learned that regulatory compliance drivers for regional hospitality operations are often local and specific (such as national migration data submission or local police ledger requirements) rather than broad global frameworks like DORA or HIPAA, which may not apply to the specific jurisdiction or industry vertical.
+
+I have learned that while theoretical savings from digitalization are significant, quantified ROI data for specific industry verticals is rarely publicly documented, meaning sales strategies must rely on custom projections based on the client's specific volume metrics rather than citing generic industry benchmarks.
+
+I have learned that the "Brand vs. Owner" conflict in resort procurement creates a tripartite stakeholder model where the General Manager, CFO, and Director of Engineering must all be aligned on security, finance, and operations respectively, or the procurement process will likely fail or stall.
+
+I have learned that legacy hardware specific to a product line may have discontinued components that are no longer available, forcing a full system replacement rather than a simple repair, driven by the high cost of scarcity and the manufacturer's discontinuation of the specific product line.
+
+I have learned that modern cloud-based PMS integrations introduce critical dependency on internet stability and API middleware, requiring robust fallback mechanisms like emergency keys or local caching to maintain operations in regions with variable connectivity.
+
+I have learned that competitive landscapes in specialized niches are often bifurcated, with legacy brands competing on high-security mechanical foundations while modern competitors compete on digital audit trails and mobile access, requiring a "hybrid transition" strategy to address both physical and digital security needs.
+
+I have learned that the absence of public case study data regarding specific metrics (such as hours saved or dollar amounts) is a standard industry practice where detailed success stories are locked behind vendor portals, requiring direct sales engagement or internal procurement data to retrieve quantitative validation.
+
+I have learned that the specific vulnerability of guest physical privacy in luxury sectors can be addressed by emphasizing the anti-drill and anti-pick features of high-security mechanical cylinders, providing a unique value proposition distinct from the general convenience of electronic mobile keys.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Verify the exact legal entity name and variations before web research
+When to use: When researching a specific target company or prospect with potential name variance
+Why it works: The session demonstrated that entity name confusion leads to finding zero relevant public data; TH Resorts may operate under multiple legal names or variations that affect search results
+
+Strategy: Prioritize sector-specific vendor databases over general search engines for procurement research
+When to use: When searching for industry procurement triggers or technology adoption patterns
+Why it works: General search engines returned pharmaceutical and government documents when hospitality tech was requested; industry-specific platforms (construction tenders, hospitality trade databases) may have higher signal-to-noise ratio
+
+Strategy: Cross-reference multiple stakeholder titles when researching decision hierarchies
+When to use: When mapping enterprise sales opportunities with ambiguous organizational structures
+Why it works: The search results conflated various procurement-related roles (CFO, Director of Engineering, GM); hospitality decision-making often spans 3+ tiers that need separate narrative alignment
+
+Strategy: Build pitch content around regulatory compliance frameworks rather than product features alone
+When to use: When the target operates in a regulated industry or region
+Why it works: Hotel classification manuals and safety codes create functional requirements that can serve as anchor points for value propositions independent of competitive landscape data
+
+Strategy: When public case study data is unavailable, construct narratives around industry benchmark scenarios
+When to use: When the target's competitor case studies or ROI metrics are not publicly disclosed
+Why it works: The exploration found that quantified metrics are typically proprietary; using industry-wide "shadow fleet" or operational failure patterns creates compelling narratives without needing client-specific data
+
+## Declarative Cache Updates
+
+Fact: Hotel security and access control compliance is often codified in national or regional hotel classification manuals
+Domain: Hospitality Industry / Regulatory Compliance
+Context: Regulatory requirements for access security exist independently of market trends and can serve as universal pain points across properties in that jurisdiction
+
+Fact: Hospitality technology procurement typically involves three distinct stakeholder tiers with different priorities
+Domain: Enterprise Sales / Hospitality Technology
+Context: General Manager (guest experience), CFO (cost/ROI), and Director of Engineering (operational stability) must all align for successful procurement
+
+Fact: The "shadow fleet" vulnerability (more active keys than employees) is a universal access control risk in hospitality
+Domain: Hospitality Security / Access Management
+Context: Traditional mechanical key systems inherently create this breach risk; digital systems address it through centralized revocation, making this a consistent value proposition
+
+Fact: Electronic access control system lifecycles are driven by software support and firmware availability rather than mechanical durability
+Domain: Hospitality Technology / Hardware Lifecycle
+Context: 5-7 year replacement windows are predictable based on end-of-support dates rather than hardware wear, creating natural upgrade timing opportunities
+
+Fact: Integration between property management systems and access control requires middleware or certified hubs rather than direct connectivity
+Domain: Hospitality Technology / System Architecture
+Context: Legacy hardware requires specific protocols and API bridging; integration capability is a critical decision factor for technical buyers
+
+Fact: Publicly disclosed ROI metrics for hospitality security technology upgrades are typically proprietary
+Domain: Hospitality Sales Intelligence / Market Research
+Context: Detailed success metrics remain behind vendor portals; sales narratives must use industry benchmarks and operational failure patterns instead
+
+Fact: Brand standards and owner financial interests often create a tripartite procurement decision dynamic
+Domain: Hospitality Real Estate / Procurement
+Context: Franchise brand requirements and owner ROI calculations can conflict; successful pitches must address both compliance and financial value
+
+Fact: Regional regulatory drivers for hospitality security are jurisdiction-specific rather than globally standardized
+Domain: Hospitality Compliance / International Markets
+Context: Local police ledger requirements, national migration data submission, and other regulatory frameworks drive procurement more than global frameworks like GDPR or DORA

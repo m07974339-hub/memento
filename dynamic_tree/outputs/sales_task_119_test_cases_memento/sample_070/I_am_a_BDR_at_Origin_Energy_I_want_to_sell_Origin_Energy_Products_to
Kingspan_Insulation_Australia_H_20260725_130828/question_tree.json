@@ -1,0 +1,35 @@
+{
+  "I am a BDR at Origin Energy. I want to sell Origin Energy Products to\nKingspan Insulation Australia. How should I pitch Origin 360 EV Fleet to Kingspan Insulation Australia?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Kingspan Insulation Australia or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core features, pricing structures, and integration capabilities of the Origin 360 EV Fleet solution for managing commercial electric vehicle fleets?",
+    "Who are the current energy providers or fleet management solutions currently used by Kingspan Insulation Australia for their commercial operations?",
+    "What specific sustainability targets or EV adoption roadmaps has Kingspan Insulation Australia committed to in their corporate reporting or public strategy documents?",
+    "Are there verified performance metrics or case studies demonstrating Origin 360 EV Fleet success with other Australian industrial or manufacturing sector clients?",
+    "What timing indicators or trigger events, such as contract expirations or regulatory deadlines, are relevant to energy procurement decisions at Kingspan Insulation Australia?",
+    "What EV fleet management solutions and commercial electricity offerings does Origin Energy actually provide to Australian businesses in the manufacturing and industrial sector, and are there specific product names available for purchase?",
+    "What is the public operational footprint of Kingspan Insulation Australia, including number of locations, employee count, and type of facilities, as this would inform their commercial energy and vehicle fleet requirements?",
+    "What are the current Australian federal and state regulatory requirements or incentives for commercial fleet electrification in the manufacturing and industrial sectors that could influence EV adoption decisions?",
+    "Which competitors or alternative energy providers in Australia offer commercial EV fleet charging and management solutions, and what competitive advantages could Origin Energy claim in this space?",
+    "What is the typical energy consumption profile and electricity cost structure for industrial manufacturing facilities with commercial fleet operations in Australia, including average consumption ranges and regional price variations?",
+    "What are Kingspan Group's global sustainability commitments and environmental strategy targets that would apply to all regional operations including Australia?",
+    "What are the specific Origin 360 EV product offerings (names, features, pricing tiers, service levels) available for purchase by Australian commercial and industrial businesses, and which are most suitable for manufacturing sector clients?",
+    "What is the Australian headquarters location, factory locations, and distribution center network operated by Kingspan Insulation Australia, including city locations for each facility?",
+    "What specific Australian government grants, tax incentives, rebates, or green energy programs are currently available to Australian manufacturing companies for purchasing electric vehicles or commercial charging infrastructure?",
+    "What specific stakeholder roles and departments at Kingspan Insulation Australia would be responsible for energy procurement, fleet management decisions, and sustainability initiatives in Australia?",
+    "What are the typical fuel and charging costs for Australian industrial companies operating delivery fleets with 20-100 vehicles, including monthly operational expense estimates?"
+  ],
+  "What is the public operational footprint of Kingspan Insulation Australia, including number of locations, employee count, and type of facilities, as this would inform their commercial energy and vehicle fleet requirements?": [
+    "What city locations in Australia host Kingspan Insulation Australia manufacturing plants, warehouses, or distribution centers?",
+    "How many vehicles would typically be in a delivery fleet for a manufacturing company with Kingspan Australia's facility footprint and operational scope?",
+    "What is the typical annual delivery mileage and vehicle usage pattern for Australian insulation manufacturing companies?"
+  ],
+  "What EV fleet management solutions and commercial electricity offerings does Origin Energy actually provide to Australian businesses in the manufacturing and industrial sector, and are there specific product names available for purchase?": [
+    "What specific Origin 360 EV product packages or tiers are marketed for Australian commercial fleet customers, and what services does each include?",
+    "What is the competitive positioning of Origin 360 EV versus other energy retailers offering fleet solutions in Australia?",
+    "What onboarding timeline and implementation support does Origin provide for commercial fleet electrification projects?"
+  ],
+  "What are Kingspan Group's global sustainability commitments and environmental strategy targets that would apply to all regional operations including Australia?": [
+    "What specific emission reduction targets has Kingspan Group committed to for their global operations by 2030 and 2050?",
+    "Does Kingspan Group have public commitments related to EV fleet adoption, renewable energy procurement, or supply chain decarbonization?",
+    "What sustainability reporting framework does Kingspan Group use that would apply to their Australian operations (e.g., TCFD, GRI, CDP)?"
+  ]
+}

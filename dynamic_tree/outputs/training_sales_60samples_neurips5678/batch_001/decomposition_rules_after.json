@@ -1,0 +1,50 @@
+{
+  "each root child must be self-contained and understandable in isolation.": {
+    "text": "Each root child must be self-contained and understandable in isolation.",
+    "kind": "base",
+    "support_count": 0,
+    "contradiction_count": 0,
+    "support_batches": [],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "Each root child must be self-contained and understandable in isolation."
+    ],
+    "last_updated_batch": 0
+  },
+  "i should explicitly name the product, entity, and evidence target inside each question whenever relevant.": {
+    "text": "I should explicitly name the product, entity, and evidence target inside each question whenever relevant.",
+    "kind": "base",
+    "support_count": 0,
+    "contradiction_count": 0,
+    "support_batches": [],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "I should explicitly name the product, entity, and evidence target inside each question whenever relevant."
+    ],
+    "last_updated_batch": 0
+  },
+  "i should avoid pronouns or phrases like \"this solution\", \"this stack\", or \"this platform\" unless the reference is completely unambiguous inside the question itself.": {
+    "text": "I should avoid pronouns or phrases like \"this solution\", \"this stack\", or \"this platform\" unless the reference is completely unambiguous inside the question itself.",
+    "kind": "base",
+    "support_count": 0,
+    "contradiction_count": 0,
+    "support_batches": [],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "I should avoid pronouns or phrases like \"this solution\", \"this stack\", or \"this platform\" unless the reference is completely unambiguous inside the question itself."
+    ],
+    "last_updated_batch": 0
+  },
+  "if the root question names a central artifact, system, method, product, platform, tool, or component, i should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior.": {
+    "text": "If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior.",
+    "kind": "base",
+    "support_count": 0,
+    "contradiction_count": 0,
+    "support_batches": [],
+    "contradiction_batches": [],
+    "raw_variants": [
+      "If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior."
+    ],
+    "last_updated_batch": 0
+  }
+}

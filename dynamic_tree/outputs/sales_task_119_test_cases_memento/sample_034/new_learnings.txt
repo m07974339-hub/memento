@@ -1,0 +1,68 @@
+I have learned that verifying the current status of legacy equipment requires cross-referencing historical acquisition dates with recent operational data, as rental fleets and infrastructure often upgrade every 3–5 years, making older public announcements factually risky if not explicitly updated for the current year.
+
+I have learned that when a specific company entity name yields no direct search results, the organization may exist as a division, alias, or legacy team within a larger parent corporation, requiring researchers to investigate associated names, individual owners, or broader corporate groups to avoid concluding that the entity is non-existent.
+
+I have learned that high-end professional equipment suppliers often operate without public, itemized inventory lists, forcing researchers to rely on inferred data from dated price lists or press releases while acknowledging a significant data gap regarding current fleet composition.
+
+I have learned that manufacturer support for high-volume commercial partners, such as rental houses, is rarely a standardized public program but is instead delivered through confidential, negotiation-based strategic account agreements that define custom terms for loaners, priority service, and firmware coordination.
+
+I have learned that regional market analysis is often hindered by a lack of publicly available operational metrics (such as TCO or reliability ratings), requiring researchers to infer regional pain points from global industry patterns while noting the absence of localized, verified data.
+
+I have learned that historical case studies for specific hardware models can be misleading if the timeline of the product's market introduction does not align with the date of the cited project, often leading to the conflation of earlier hardware generations with newer technologies in public records.
+
+I have learned that distinguishing between an integrator/rental provider and a product manufacturer is critical, as the former operates entirely on third-party OEM protocols and schedules, while the latter has proprietary maintenance cycles and internal product lines.
+
+I have learned that public corporate contact information often lacks specific stakeholder names for technical or executive decision-makers, necessitating direct inquiry to identify the specific roles (e.g., Technical Director vs. Managing Director) responsible for capital expenditure approvals.
+
+I have learned that in the AV and live production sector, "A-brand" preference for large-scale events often excludes mid-tier or secondary systems, meaning that while a brand may have a presence in the fleet, it is frequently relegated to supporting roles rather than serving as a primary flagship for critical operations.
+
+I have learned that the definition of a "Rental Partner Program" by manufacturers is often misunderstood as a public benefit package, whereas in reality, these programs are bespoke commercial agreements that bundle technical support, training, and logistics benefits specific to the volume and needs of the partner.
+
+I have learned that the absence of recent news releases or project announcements for a long-standing client should not be interpreted as inactivity, but rather as a data blind spot common in B2B sectors where project wins are often kept confidential or associated with the parent brand name rather than the specific division.
+
+I have learned that when researching a client's technical capabilities, one must distinguish between the equipment they have *historically* purchased and the equipment they *currently* deploy, as fleet rotation and obsolescence mean that confirmed historical purchases (e.g., from 2015) may not reflect the 2023–2024 operational reality.
+
+I have learned that successful research into technical ecosystems requires triangulating explicit protocol usage (e.g., Dante, AVB Milan) with hardware acquisitions to infer interoperability strategies, as explicit documentation of network architecture is often missing from public-facing materials.
+
+I have learned that when evaluating a potential client's pain points, one must consider the specific logistical constraints of their industry (e.g., truck space for touring festivals), as hardware form factors that reduce physical footprint often solve critical operational bottlenecks that are not immediately obvious from a feature list.
+
+I have learned that the transferability of a sales pitch depends on aligning specific technical capabilities (e.g., sample rate, plugin integration) with the client's verified past success metrics (e.g., voice intelligibility at 30,000+ person events), creating a narrative that leverages their own historical achievements as a justification for new investment.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Search for practitioner communities (forums, industry boards) before vendor marketing sites when researching professional equipment procurement decisions
+When to use: When researching B2B technical equipment purchases where operators discuss real-world decision criteria
+Why it works: This exploration demonstrated that manufacturer and retail sites return marketing content; industry forums like Gearspace contain operational decision discussions, pricing concerns, and upgrade patterns that shape value propositions
+
+Strategy: Build industry-specific source maps before starting research queries
+When to use: When working in specialized B2B domains where generic search yields irrelevant results (tax forms, retail portals, government procurement)
+Why it works: The search exhausted budget on irrelevant sources; knowing practitioner communities (trade publications, professional forums, rental operator discussions) upfront prevents wasted queries on non-industry sources
+
+Strategy: Validate source substance by checking snippet quality before scraping
+When to use: When selecting sources for deep analysis of procurement decisions or operational intelligence
+Why it works: Many search snippets were truncated or irrelevant (food mixers, tax forms); quality gating prevents effort spent scraping unusable content
+
+Strategy: Expect data blind spots for B2B sectors where project wins are confidential
+When to use: When researching a prospect's operational reality or current fleet composition
+Why it works: Rental companies rarely publicize specific equipment deployments; absence of news doesn't indicate inactivity but rather confidentiality norms in B2B AV sector
+
+## Declarative Cache Updates
+Fact: Professional AV rental fleets typically upgrade major systems every 3–5 years
+Domain: AV Industry Equipment Lifecycle / Capital Planning
+Context: This creates predictable procurement windows based on equipment obsolescence rather than product failure or sudden need
+
+Fact: Industry decision-making on flagship audio systems follows "A-brand" hierarchy for critical operations
+Domain: Professional Audio / Equipment Selection
+Context: Brands occupying supporting roles in a fleet may not be evaluated for primary mixing systems due to brand preference patterns in live production
+
+Fact: High-volume commercial partners operate under confidential, negotiation-based strategic agreements rather than public partner programs
+Domain: Professional Audio Distribution / Channel Relationships
+Context: Manufacturer support benefits (loaners, priority service, firmware coordination) are custom terms requiring direct engagement to understand
+
+Fact: Public procurement data rarely reflects actual deployment decisions in professional audio
+Domain: AV Industry / Market Intelligence
+Context: Equipment lists and acquisition dates are often historical; current operational reality requires inference from project announcements, crew affiliations, and recent news patterns
+
+Fact: Operational pain points in rental operations are often logistical (truck space, system weight, setup time) rather than purely technical specifications
+Domain: AV Rental Operations / Pain Point Analysis
+Context: Form factor and deployability frequently override raw technical capability when evaluating new equipment for rental fleets

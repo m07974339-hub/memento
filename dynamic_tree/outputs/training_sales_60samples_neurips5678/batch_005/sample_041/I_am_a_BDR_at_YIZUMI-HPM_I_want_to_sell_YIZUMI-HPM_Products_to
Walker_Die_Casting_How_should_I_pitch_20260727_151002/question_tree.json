@@ -1,0 +1,33 @@
+{
+  "I am a BDR at YIZUMI-HPM. I want to sell YIZUMI-HPM Products to\nWalker Die Casting. How should I pitch HPM II-4500-A to Walker Die Casting?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Walker Die Casting or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What is the current operational status, legal entity information, and business profile of Walker Die Casting as a die casting facility?",
+    "What is Walker Die Casting's existing die casting equipment installed base and what is the approximate age or age range of their current HPM or other machinery?",
+    "What are Walker Die Casting's current manufacturing production volumes, operational constraints, and technical requirements that create replacement or upgrade needs?",
+    "What are the core technical specifications, capabilities, and value propositions of the YIZUMI-HPM HPM II-4500-A product?",
+    "Who are the key CapEx approval authorities and decision-makers at Walker Die Casting for heavy equipment purchases including facility, operational, or finance roles?",
+    "What specific die-cast product applications, markets, and material specifications does Walker Die Casting currently produce that determine their technical equipment requirements?",
+    "What is the detailed scope, cost, and specifications of Walker Die Casting's 2015-2017 capital equipment project that may indicate their current capacity constraints?",
+    "What die-casting equipment vendors and brands does Walker Die Casting actively use or consider in addition to HPM, and what are their current contract relationships?",
+    "What are the detailed technical specifications, tonnage capacity, clamping force, and control systems of the HPM II series die-casting machines for pitch preparation?",
+    "What is the specific relationship and contract history between Walker Die Casting and HPM/Yizumi, including the documented 2015-2017 project that HPM leadership cited as proof of recovery?",
+    "What regulatory, sustainability, and industry compliance pressures (emissions, energy efficiency, recycling) affect Walker Die Casting's die casting operations and equipment upgrade needs?",
+    "What specific aluminum or zinc die-cast components and end-use applications does Walker Die Casting supply to customers like Ford, Chrysler, Stellantis, or other automotive OEMs and their tier-one suppliers?",
+    "What are the key operational performance metrics that Walker Die Casting prioritizes for their die-casting operations including cycle time targets, energy consumption per unit, maintenance frequency, and yield rates?",
+    "What are the specific maintenance challenges, downtime patterns, or equipment reliability issues with Walker Die Casting's existing HPM machinery in their Lewisburg, Tennessee facility?",
+    "What are the detailed environmental compliance requirements and emissions standards that Walker Die Casting must meet under Tennessee EPA regulations including 40 CFR Part 63 Subpart RRR for hazardous air pollutants?",
+    "What are the known pain points, operational bottlenecks, or production challenges that Walker Die Casting has faced in recent years that would drive equipment replacement decisions?",
+    "What are the typical ROI expectations, budget considerations, and payback period requirements for Walker Die Casting when evaluating heavy equipment purchases in the $2-5 million range?",
+    "What are the specific material grades, alloy types (aluminum, magnesium, zinc), and quality standards that Walker Die Casting requires for their die-casting operations to meet customer specifications?",
+    "What are the specific capacity expansion needs, production growth projections, or new customer contracts that Walker Die Casting is planning for 2024-2026 that would require additional die-casting equipment?"
+  ],
+  "What are the core technical specifications, capabilities, and value propositions of the YIZUMI-HPM HPM II-4500-A product?": [
+    "What are the documented technical specifications for HPM II series machines in the 4,000-5,000 ton range including clamping force, platen size, shot capacity, and injection pressure?",
+    "What value propositions and competitive advantages does Yizumi-HPM position for their HPM II series machines compared to competitor brands like Buhler, Rixson, or Fiac?",
+    "What are the specific control system features, automation capabilities, and energy efficiency technologies integrated into HPM II series die-casting machines that provide operational benefits?",
+    "What are the documented uptime rates, maintenance intervals, and service support offerings for HPM II series machines that provide total cost of ownership benefits?"
+  ],
+  "What is the specific relationship and contract history between Walker Die Casting and HPM/Yizumi, including the documented 2015-2017 project that HPM leadership cited as proof of recovery?": [
+    "What specific HPM machines (tonnage, model year, configuration) were installed at Walker Die Casting during the 2015-2017 project that HPM leadership referenced?",
+    "What was the specific scope of work for the 2015-2017 Walker-HPM project including installation timeline, commissioning, and training requirements?"
+  ]
+}

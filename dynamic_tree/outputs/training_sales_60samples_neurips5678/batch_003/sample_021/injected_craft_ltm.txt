@@ -1,0 +1,80 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Align security sales research with national or regional cybersecurity strategy documents
+When to use: When targeting public sector, government-funded institutions, or regions with strong cybersecurity mandates
+Why it works: Organizations must comply with national frameworks; understanding government strategy reveals compliance drivers and funding availability
+
+Strategy: Use industry-vertical threat patterns as proxy when prospect-specific threat data is unavailable
+When to use: When direct security vulnerability data for a specific prospect cannot be discovered through public research
+Why it works: Traditional industries (agriculture, manufacturing, logistics) share sector-specific risk patterns that can be used to build reasonable value propositions even without prospect-specific intelligence
+
+Strategy: Apply "Elephant" triangulation methodology combining behavioral, internal, and persona data
+When to use: Any enterprise B2B prospecting scenario requiring comprehensive account intelligence
+Why it works: Single-source research creates incomplete picture; triangulating behavior (intent signals), internal strategy (earnings calls, job postings), and persona details (stakeholder profiles) connects the dots between what, why, and who, shortening sales cycles and increasing conversion
+
+Strategy: Verify entity existence and active status before investing research effort—check for recent hiring, job postings, and operational signals rather than relying on domain names or legacy branding
+When to use: Before creating any outreach for targets with ambiguous or historical public profiles
+Why it works: Search ambiguity and dormant footprints create false positives; a company name alone may not indicate current operations or active purchasing authority, wasting effort on dead targets
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: In regulated sectors, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare research context
+
+Fact: Client security compliance depends on internal workflow configuration, not just vendor certifications
+Domain: Security and Risk Management
+Context: Observation that vendor certifications alone do not guarantee client security status
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: In regulated industries, explicit procurement signals are often confidential or restricted to private portals, making industry trend inference the primary proxy for demand identification
+Domain: B2B Sales Intelligence / Public Signal Reliability
+Context: Observations from telecom operator research where tender activity is private and internal triggers aren't publicly documented
+
+Fact: Industry verticals share common threat patterns that can be leveraged for value proposition building when prospect-specific threat intelligence is unavailable
+Domain: Cybersecurity Industry Knowledge
+Context: Learnings about using sector-level threat patterns as sales research proxy
+
+Fact: B2B buying cycles typically span 3-9 months with multiple stakeholders involved; decision influence grows more concentrated than committee size suggests
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings on purchase timeline and stakeholder concentration
+
+Fact: Regulatory compliance frameworks for critical infrastructure impose mandatory vendor standards on security, supply chain, and incident reporting that shape procurement
+Domain: Industrial Cybersecurity Compliance
+Context: German KRITIS regulations and their impact on vendor qualification
+
+Fact: Financial institutions operate under "outcome-based" regulatory supervision where regulators require data extraction and analysis capability from legacy formats to ensure market conduct, regardless of specific certification mandates
+Domain: Insurance Regulatory Compliance / Data Governance
+Context: Understanding what actually drives compliance investments vs. theoretical requirements

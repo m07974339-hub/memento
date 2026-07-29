@@ -1,0 +1,163 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, acquired, or operates under multiple legal entities
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regional trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare, government) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Segment prospects by installed asset age and support horizon to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems) or firmware dependency
+Why it works: Existing equipment age and end-of-support dates are primary drivers of replacement probability; targeting the 12–36 month window or firmware obsolescence allows for budget-aligned outreach before competitors are engaged
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Pair sales research with technical engineering profiles for capital equipment leads
+When to use: Selling complex machinery where specifications and ROI validation drive the purchase decision
+Why it works: Engagement analysis shows that technical engineering involvement reduces evaluation cycles; standardized scripts focusing on process metrics (cycle time, waste) are more effective than generic value statements
+
+Strategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies
+When to use: When prospecting targets where facility/operational decisions may be consolidated under non-obvious roles or fragmented entities
+Why it works: Facility decisions often route through operational directors or financial officers rather than dedicated "Facility Manager" titles, requiring broader mapping of CapEx approval workflows
+
+Strategy: Distinguish between different types of sustainability commitments (e.g., green electricity vs. energy efficiency)
+When to use: When building value propositions around environmental/energy-related pain points
+Why it works: A company can claim sustainability leadership in fleet management while having no facility-level efficiency strategy; conflating these creates misaligned messaging
+
+## Declarative Knowledge
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Context: Research on heavy machinery and electronics obsolescence patterns
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Context: Healthcare, government-adjacent, and critical infrastructure sector sales patterns
+
+Fact: Industrial buyers expect ROI modeling tools to be configurable within 5-15 minutes during initial engagement
+Domain: Industrial Sales Economics
+Context: Industrial sales economics findings on economic validation expectations
+
+Fact: B2B buying committees in industrial sectors average 9-10 decision-makers with champion influence holding 59% of purchasing power
+Domain: B2B Industrial Sales Dynamics
+Context: Modern industrial procurement and stakeholder mapping findings
+
+Fact: Industrial sales cycles average 3-9 months with complex technical validation requirements
+Domain: B2B Industrial Sales Process
+Context: Heavy equipment and automation sales research findings
+
+Fact: Corporate sustainability goals in specialized sectors are often embedded in partner technologies and operational shifts rather than public ESG documents
+Domain: Corporate Sustainability Strategy
+Context: Observations of green transition claims in racing and logistics sectors
+
+Fact: The decision to replace complex capital equipment is driven primarily by the "Support Horizon"—the date when manufacturers cease firmware updates or stop supporting modern connectivity protocols—rather than the physical failure of the hardware
+Domain: Industrial Asset Lifecycle Management / Support Horizon
+Context: Learnings on support horizon driving replacement decisions
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+I have learned that product naming confusion between legacy model codes and current series often masks a consolidation of functional scope, requiring researchers to verify if a perceived product lineage is actually an obsolete generator line rebranded as a storage solution or vice versa to avoid architectural errors in value propositions.
+
+I have learned that procurement strategies for large infrastructure developers often prioritize acquiring projects at advanced EPC stages over organic development specifically to capture time-sensitive regulatory tax credits, which creates a distinct, compressed timeline that overrides standard multi-year development cycles.
+
+I have learned that public marketing claims regarding fuel savings or ROI for industrial hybrid systems are frequently buried under Non-Disclosure Agreements common in mining and construction, meaning that validation of technical claims must rely on engineering constraints and modular scalability limits rather than public case studies.
+
+I have learned that vertical integration strategies in energy companies do not always preclude the use of Tier-1 external components for grid-critical hardware, as pilots or specific technical requirements often necessitate a hybrid procurement model combining internal branding with external cell or inverter suppliers to ensure stability.
+
+I have learned that regulatory mechanisms such as mandatory dual-role certification for inverters or specific transmission remuneration cycles can dictate hardware procurement specifications, forcing buyers to prioritize shallow cycle durability over deep-cycle longevity regardless of manufacturer preferences.
+
+I have learned that in markets with undefined grid codes or regulatory ambiguity, procurement strategies shift toward modular, flexible systems with robust communication protocols that can be retrofitted later, rather than committing to rigid, fixed-specification hardware designed for mature markets.
+
+I have learned that scalability constraints in containerized energy storage systems often create a hard architectural cap per cluster, requiring the deployment of hundreds of distributed nodes managed by external Energy Management Systems rather than relying on native "super-clustering" for utility-scale portfolios.
+
+I have learned that cybersecurity transparency gaps in proprietary industrial energy management systems, specifically the lack of open protocol support and published encryption standards, present a critical procurement risk for large developers who must adhere to strict audit requirements for critical infrastructure.
+
+I have learned that organizational decision triggers for storage deployment are often driven by the need to secure long-term Power Purchase Agreements or mitigate specific historical grid failure risks, rather than simple capacity addition or general sustainability mandates.
+
+I have learned that research into a company's hiring activity for specific engineering roles (such as substation design or electrical engineering) can serve as a high-fidelity signal for upcoming infrastructure bottlenecks and grid interconnection requirements months before formal tender announcements.
+
+I have learned that the distinction between "behind-the-meter" hybridization and standalone grid-scale projects is often dictated by the maturity of local grid infrastructure and the ability to comply with system strength rules, forcing buyers in developing regions to prioritize self-sufficient hybrid solutions over grid-dependent storage.
+
+I have learned that the "support horizon" for capital equipment, defined by the cessation of firmware updates or connectivity protocol support, is a primary driver for replacement decisions in industrial sectors, often overriding the physical lifespan of the hardware itself.
+
+I have learned that in regulated industries, compliance capabilities such as thermal runaway mitigation and specific safety standards are often mandatory prerequisites for market entry rather than competitive differentiators, fundamentally shaping the initial shortlist of potential vendors.
+
+I have learned that corporate sustainability targets in specialized energy sectors are frequently realized through specific partner technologies and operational shifts (like second-life battery pilots) rather than being fully articulated in public ESG documents, requiring researchers to look beyond general commitments to specific project-level implementations.
+
+I have learned that large infrastructure players often operate on multi-year investment cycles triggered by project milestones rather than annual budget windows, meaning procurement signals like permits and hiring should be monitored continuously rather than during specific seasonal tender periods.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Map multi-channel prospecting with clear sequencing hierarchy (direct contact → email → social)
+When to use: Building outreach strategies for complex B2B industrial sales where channel selection directly impacts success
+Why it works: Research shows channels work in tiers—phone requires capacity investment, email enables connection with larger organizations at scale, social provides leverage through shared connections but requires prior authority building; adding channels without testing foundation leads to "noise drowning the fish"
+
+Strategy: Conduct structural friction analysis rather than searching for self-reported operational failures
+When to use: Crafting value propositions when prospects publicly report positive outcomes in filings
+Why it works: Public documents typically highlight success; revealing signals emerge from tension between legacy infrastructure and new strategic initiatives, which appears more in industry trend analysis than in prospect self-reporting
+
+Strategy: Infer procurement urgency from hiring activity and operational signals when explicit tenders are unavailable
+When to use: Researching prospects in regulated or confidential sectors where RFPs are not publicly disclosed
+Why it works: Hiring for specific engineering roles (substation design, electrical engineering) signals capacity expansion and grid interconnection needs months before formal procurement requests appear, allowing earlier engagement
+
+Strategy: Calculate replacement probability using "support horizon" rather than physical asset age
+When to use: Capital equipment research where manufacturers provide firmware/protocol updates over hardware lifespan
+Why it works: The date when manufacturers cease firmware updates or stop supporting connectivity protocols drives replacement decisions more than physical failure—this creates a predictable replacement window for outreach timing
+
+Strategy: Build research authority and "platform" before pursuing social/LinkedIn outreach
+When to use: When considering social selling as part of prospecting strategy
+Why it works: Social channels are not miracle solutions; without prior authority building, indiscriminate contact damages reputation while high open rates mask conversion issues
+
+Strategy: Qualify prospects through data enrichment before channel testing
+When to use: Before launching any prospecting campaign for complex sales
+Why it works: Conversion rates depend entirely on prospecting file quality rather than volume; pre-qualification and file generation account for the bulk of cost in successful outreach
+
+## Declarative Cache Updates
+
+Fact: Capital equipment replacement cycles differ between physical structures (20-40 years) and automation/control systems (8-10 years)
+Domain: Industrial Asset Lifecycle Management
+Source context: Research findings on heavy machinery and electronics obsolescence patterns
+
+Fact: In regulated industries, compliance capabilities are often mandatory prerequisites rather than competitive differentiators
+Domain: Regulatory Compliance and Sales Requirements
+Source context: Learnings on mandatory entry requirements for healthcare, government-adjacent, and critical infrastructure sectors
+
+Fact: Industrial buying committees average 9-10 decision-makers with champion influence holding 59% of purchasing power
+Domain: B2B Industrial Sales Dynamics
+Source context: Modern industrial procurement and stakeholder mapping research
+
+Fact: Corporate sustainability commitments are often embedded in operational shifts and partner technologies rather than public ESG documents
+Domain: Corporate Sustainability Strategy
+Source context: Observations of green transition claims in energy and logistics sectors
+
+Fact: Scalability constraints in containerized systems create hard architectural caps requiring distributed node management rather than super-clustering
+Domain: Energy Storage System Architecture
+Source context: Research findings on utility-scale portfolio deployment requirements
+
+Fact: Cybersecurity transparency gaps in proprietary systems present critical procurement risk for infrastructure buyers
+Domain: Industrial Software Security
+Source context: Findings on open protocol support and encryption standard disclosure expectations
+
+Fact: Hiring activity for specialized engineering roles serves as high-fidelity signal for infrastructure development before tender announcements
+Domain: Procurement Intelligence
+Source context: Observations of job posting patterns correlating with capacity expansion and interconnection needs
+
+Fact: Regulatory ambiguity drives procurement toward modular, flexible systems over rigid specifications
+Domain: Regulatory-Driven Procurement
+Source context: Findings on buyer behavior in markets with undefined grid codes or transmission rules
+
+Fact: Behind-the-meter versus grid-scale project decisions are dictated by grid infrastructure maturity and system strength compliance
+Domain: Grid Infrastructure and Project Design
+Source context: Research on how local grid conditions determine self-sufficient versus grid-dependent solutions

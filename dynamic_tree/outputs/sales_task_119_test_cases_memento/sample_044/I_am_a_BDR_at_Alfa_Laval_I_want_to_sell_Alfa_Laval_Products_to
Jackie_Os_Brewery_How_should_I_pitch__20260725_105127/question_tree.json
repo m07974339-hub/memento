@@ -1,0 +1,31 @@
+{
+  "I am a BDR at Alfa Laval. I want to sell Alfa Laval Products to\nJackie O's Brewery. How should I pitch Brew 250, ProCarb to Jackie O's Brewery?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Jackie O's Brewery or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core capabilities and technical specifications of the Alfa Laval Brew 250 and ProCarb systems?",
+    "What specific operational challenges or pain points are identified for Jackie O's Brewery regarding their brewing efficiency or product quality?",
+    "Which incumbent suppliers or competing technologies does Jackie O's Brewery currently utilize for filtration and carbonation?",
+    "What decision-making roles or stakeholders at Jackie O's Brewery are involved in equipment procurement for the brewing department?",
+    "What quantified performance metrics or industry benchmarks exist to support the value of Alfa Laval Brew 250 and ProCarb in craft brewery operations?",
+    "What specific expansion projects, equipment upgrades, or new facility openings has Jackie O's Brewery announced in 2024-2025 that would create opportunities for new brewing or filtration equipment?",
+    "What is the production capacity (barrels per year) and equipment setup (tanks, kettles, fermentation vessels) currently at Jackie O's Brewery's Athens GA production facility?",
+    "What sustainability initiatives, carbon reduction goals, or water conservation programs does Jackie O's Brewery publicly commit to that could align with Alfa Laval's efficiency technology?",
+    "What are the specific job titles and names of the operations director, brewery manager, or procurement decision makers currently employed at Jackie O's Brewery?",
+    "What are the typical maintenance intervals, cleaning protocols, and labor requirements for Jackie O's Brewery's current filtration and carbonation equipment?",
+    "What specific beer styles or product lines at Jackie O's Brewery require high-precision filtration or carbonation that would benefit from Alfa Laval technology?",
+    "What are the current water-to-beer ratios and energy consumption metrics at Jackie O's Brewery's production facility that Alfa Laval efficiency technology could improve?",
+    "What procurement decision timelines or budget cycles does Jackie O's Brewery typically follow for major brewing equipment purchases?",
+    "What regulatory compliance requirements (FDA, USDA, local health codes) does Jackie O's Brewery need to meet that could be addressed by Alfa Laval's hermetic filtration systems?",
+    "What customer complaints, product recalls, or quality inconsistencies have been publicly reported about Jackie O's Brewery products in the last 3 years?",
+    "What distribution channels and retail footprint does Jackie O's Brewery serve that would benefit from improved product consistency and shelf stability?",
+    "What trade shows, industry certifications, or brewing awards has Jackie O's Brewery recently won that indicate their focus on quality standards?"
+  ],
+  "What are the core capabilities and technical specifications of the Alfa Laval Brew 250 and ProCarb systems?": [
+    "What is the exact product line naming convention and model availability for Alfa Laval clarifiers in the 200-300 hL range that could serve craft breweries?",
+    "What specific centrifuge specifications (flow rate, clarity level, power consumption) does the Alfa Laval SCANDIBREW 250 or similar model offer?",
+    "What technical documentation, white papers, or case studies exist demonstrating Alfa Laval separation technology performance in craft brewery environments?",
+    "What maintenance requirements, service schedules, and uptime guarantees does Alfa Laval provide for the SCANDIBREW 250 clarifier system?",
+    "What compatibility and integration requirements does the Alfa Laval separation system have with existing tank farm layouts and piping infrastructure at small craft breweries?",
+    "What specific oxidation prevention, oxygen ingress protection, and hermetic sealing features are included in Alfa Laval's craft brewery separation equipment?",
+    "What water recovery rates and CIP (clean-in-place) cycle times are achieved with Alfa Laval clarifiers in comparative industry testing?",
+    "What capital expenditure, installation costs, and ROI payback periods are publicly documented or typical for Alfa Laval clarification systems in the 200-300 hL range?"
+  ]
+}

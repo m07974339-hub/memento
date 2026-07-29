@@ -1,0 +1,127 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+Strategy: Triangulate information when vendor documentation is truncated
+When to use: When gathering product specifications, partner program details, or implementation guidance
+Why it works: Vendor documentation snippets often cut off mid-thought; cross-reference with partner portals and customer-facing presentations
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: In technical domains, perceived application mismatches often stem from the equipment's secondary use cases
+Domain: Industrial Equipment / Technical Requirements
+Context: Requiring researchers to verify primary operational intent before analyzing relevant industry benchmarks
+
+Fact: The decision-making timeline for major infrastructure projects requires engagement 6–18 months before the formal RFP
+Domain: Industrial Equipment / Procurement Timing
+Context: Triggered by strategic events like C-suite changes or regulatory deadlines, rather than reacting to open tenders
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+I have learned that in complex public sector infrastructure, the operational entity responsible for maintenance often differs significantly from the construction consortium or the high-level regulatory body, requiring researchers to verify the specific legal status (liquidated vs. active) and the precise current mandate of each organization before mapping decision-making authority.
+
+I have learned that specialized procurement processes in major infrastructure projects frequently hide critical subsystem suppliers by embedding them as confidential components within large, master Engineering, Procurement, and Construction (EPC) contracts, rendering standard public tender searches ineffective for identifying specific brand incumbents.
+
+I have learned that the absence of public documentation regarding operational failures or specific pain points in critical infrastructure often reflects a structural reality of internal resolution and non-disclosure rather than a simple lack of public search results, necessitating the use of formal information requests rather than assuming the data exists online.
+
+I have learned that regulatory compliance for energy efficiency and decarbonization in public infrastructure is often driven by broad national frameworks and funding conditions (such as PNRR requirements) rather than specific sectoral mandates, meaning the operational trigger for upgrades is the funding eligibility rather than a specific law targeting water management HVAC systems.
+
+I have learned that in highly specialized or critical environments, maintenance and service contracts are frequently awarded via direct mechanisms to Original Equipment Manufacturers (OEMs) to ensure technical compatibility, creating a procedural barrier that bypasses open competitive tendering and obscures vendor identity in public records.
+
+I have learned that in marine or high-corrosion environments, the primary architectural constraints for HVAC systems are defined by environmental durability (salt-air, humidity) and fail-safe power redundancy requirements rather than just thermal load calculations, requiring a shift in evaluation criteria from standard building performance to industrial resilience.
+
+I have learned that stakeholder analysis in government entities must prioritize specific administrative titles and decree-based structures over generic corporate hierarchy labels, as decision-making authority is often vested in appointed commissioners or technical directors rather than standard executive titles like CTO or Facility Manager.
+
+I have learned that accurate scope definition for infrastructure research requires a rigorous distinction between the managing entity's statutory mandate (e.g., flood control and ecosystem preservation) and general municipal utility responsibilities (e.g., sewage and drinking water), as these are often handled by entirely separate organizations.
+
+I have learned that in data-scarce research contexts, the only reliable method to access specific contract terms, vendor lists, and operational failure histories for public infrastructure is through formal Freedom of Information (FOIA) requests to the specific governing agency, as these details are structurally excluded from general web indexing and summary reports.
+
+I have learned that understanding the lifecycle of an infrastructure project is critical for procurement timing, as the transition from a construction-phase consortium to a dedicated operational agency creates a data gap where historical contractor lists are obsolete and current service providers are held by a new, distinct legal entity.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Adapt search queries to jurisdiction-specific procurement terminology
+When to use: When conducting market research for government or regulated entities in specific countries
+Why it works: Public procurement portals are siloed by nation/region; generic industry terms fail to access localized tender data (e.g., "Portale Appalti" vs generic tender search)
+
+Strategy: Investigate maintenance service contracts separately from construction contracts
+When to use: When identifying current vendors in long-term infrastructure projects
+Why it works: Construction winners often differ from long-term maintenance providers due to technical compatibility requirements and lifecycle handovers
+
+Strategy: Prioritize formal information requests over web indexing for operational history
+When to use: When specific contract terms or failure data is needed for risk assessment
+Why it works: Critical infrastructure operational details are structurally excluded from general public web indexing
+
+Strategy: Map decision-making authority using statutory titles rather than corporate hierarchy
+When to use: When identifying key contacts in government or regulated public entities
+Why it works: Administrative structures dictate power via decrees and appointments rather than standard executive titles like CTO or Facility Manager
+
+Strategy: Verify current operational legal entity status versus historical construction consortium
+When to use: When assessing long-term facility management opportunities in infrastructure
+Why it works: Construction contracts expire upon handover; maintenance contracts are held by operational entities which may change legal status or mandate
+
+## Declarative Cache Updates
+Fact: Infrastructure upgrades in public sectors are frequently triggered by national funding eligibility requirements rather than sector-specific technical mandates
+Domain: Public Sector Infrastructure / Procurement Timing
+Source context: Analysis of regulatory triggers for HVAC upgrades in water authorities (PNRR requirements)
+
+Fact: In marine or high-humidity environments, HVAC architectural constraints prioritize environmental durability over standard thermal load efficiency
+Domain: Industrial HVAC / Environmental Engineering
+Source context: Analysis of Venice Water Authority operational environment
+
+Fact: Specialized procurement in major infrastructure projects frequently embeds specific subsystem suppliers within master EPC contracts as confidential components
+Domain: Public Procurement / Supply Chain
+Source context: Exploration of Venice Water Authority procurement processes
+
+Fact: Scope definition requires distinguishing between an entity's statutory mandate and general utility responsibilities as these are handled by separate organizations
+Domain: Public Sector Organizational Structure
+Source context: Analysis of Venice Water Authority mandate

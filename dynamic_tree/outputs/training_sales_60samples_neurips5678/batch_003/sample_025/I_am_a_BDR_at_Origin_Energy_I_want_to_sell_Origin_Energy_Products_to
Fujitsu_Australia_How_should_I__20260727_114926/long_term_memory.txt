@@ -1,0 +1,161 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current operational status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures
+
+Strategy: Infer urgency and need from industry/regulatory trends when explicit procurement signals (RFPs, tenders) are unavailable
+When to use: In regulated industries (telecom, finance, healthcare) where tender portals are restricted and internal triggers are confidential
+Why it works: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends rather than explicit announcements
+
+Strategy: Prioritize structural friction analysis over self-reported operational failures when identifying pain points
+When to use: When crafting value propositions for complex B2B prospects where KPI failures may be strategically withheld from public filings
+Why it works: Public documents and filings tend to report positive outcomes; the most revealing signals come from tension between legacy infrastructure and new strategic initiatives, which is more likely to appear in industry trend analysis than self-reported metrics
+
+Strategy: Distinguish between different types of sustainability commitments (e.g., green electricity vs. energy efficiency)
+When to use: When building value propositions around environmental/energy-related pain points
+Why it works: A company can claim sustainability leadership in fleet management while having no facility-level efficiency strategy; conflating these creates misaligned messaging
+
+Strategy: Monitor operational data points (permits, hiring, patents) for buying intent when tenders are scarce
+When to use: Sourcing procurement intelligence in regulated or confidential industries where RFPs are not publicly disclosed
+Why it works: Digital intent signals like permits and job postings signal capacity expansion months before formal procurement requests appear, allowing earlier engagement with decision-makers
+
+Strategy: Apply Jobs-to-Be-Done thinking to operational constraints rather than generic pain points
+When to use: When building value propositions for industries with specific operational requirements (cold chain, continuous operations, regulatory compliance)
+Why it works: Operational constraints like maintaining cold chain during upgrades create more specific pain points than generic "efficiency" needs; this enables more atomic, actionable value propositions
+
+Strategy: When direct prospect intelligence is unavailable (common for private companies), shift to indirect signal analysis including job postings for technical capabilities, competitor earnings calls for strategic direction, and industry-wide operational patterns
+When to use: Prospecting private or niche B2B entities where public case studies, technology stack disclosures, and executive bios are unavailable
+Why it works: In sectors like healthcare manufacturing, companies deliberately maintain zero public footprint on technology adoption; job postings for specific skills and competitor strategies provide reliable inference signals about pain points and capability gaps
+
+Strategy: Segment prospects by installed asset age to predict replacement windows
+When to use: Capital equipment sales research where assets have predictable lifecycles (e.g., heavy machinery, industrial systems)
+Why it works: Existing equipment age is a primary driver of replacement probability; targeting the 12–36 month window allows for budget-aligned outreach before competitors are engaged
+
+## Declarative Knowledge
+
+Fact: Heavy equipment replacement planning typically targets a 12–36 month horizon based on install base age
+Domain: Capital Equipment Lifecycle Management
+Context: Capital equipment replacement cycle identification techniques
+
+Fact: Sustainability commitments in logistics/manufacturing companies are often segmented by operational area (fleet vs. facilities)
+Domain: Corporate Sustainability Strategy Structure
+Context: Observations of how green transition claims map to specific operational domains rather than organization-wide
+
+Fact: The distinction between purchasing renewable energy and improving building envelope efficiency is meaningful to facility decision-makers
+Domain: Energy Efficiency vs. Green Energy Procurement
+Context: Research on corporate sustainability claim specificity
+
+Fact: B2B buying cycles typically span 3-9 months with multiple stakeholders involved; decision influence grows more concentrated than committee size suggests
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings on purchase timeline and stakeholder concentration
+
+Fact: 57% of B2B buying process completes before initial sales rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Context: Research on buyer behavior completion rates prior to rep engagement
+
+Fact: Industry verticals share common threat patterns that can be leveraged for value proposition building when prospect-specific threat intelligence is unavailable
+Domain: Cybersecurity Industry Knowledge
+Context: Learnings about using sector-level threat patterns as sales research proxy
+
+Fact: Regulatory compliance frameworks for critical infrastructure impose mandatory vendor standards on security, supply chain, and incident reporting that shape procurement
+Domain: Industrial Cybersecurity Compliance
+Context: German KRITIS regulations and their impact on vendor qualification
+
+Fact: Decarbonization and energy transition in heavy industry creates new IT infrastructure requirements for digital twins and scenario modeling to optimize volatile renewable energy inputs
+Domain: Industrial Energy Transition Technology
+Context: Steel industry hydrogen electrolysis and renewable energy management
+
+I have learned that a critical constraint for EV fleet transitions is the frequent exclusion of electricity costs and public charging fees from vehicle subscription or leasing bundles, requiring organizations to maintain separate utility accounts or partnerships to fully cover operational expenses.
+
+I have learned that in regulated industries or for companies with global mandates, internal procurement decisions are often driven by the need to reduce Scope 1 and Scope 3 emissions for reporting compliance (such as NGER) rather than by direct federal legislative mandates for specific vehicle models.
+
+I have learned that the "Green Vehicle Guide" often functions as the de facto industry standard for private fleet procurement, where companies use star ratings to evaluate emissions and fuel consumption, even in the absence of specific laws mandating the selection of high-rated vehicles.
+
+I have learned that the EV fleet management market functions as a hybrid ecosystem where enterprises typically need to layer specialized telematics software (for real-time monitoring and battery health) on top of broader hardware and energy management solutions provided by leasing or utility partners.
+
+I have learned that when public case studies or named success stories are unavailable for a specific product, an organization's selection for government incentive programs serves as a valid proxy indicator for proven deployment and operational capability.
+
+I have learned that project timelines in the technology sector are increasingly shifting from gradual multi-year rollouts to aggressive, compressed implementation schedules (e.g., 18 months) driven by urgent global parent-company mandates rather than local strategic planning.
+
+I have learned that the Total Cost of Ownership (TCO) analysis for fleet electrification is frequently stalled by high upfront Capital Expenditure (CapEx) for both vehicles and infrastructure, creating a significant opportunity for value propositions that convert these costs into predictable monthly Operating Expenditure (OpEx) via bundled subscription models.
+
+I have learned that infrastructure CapEx risks, such as grid upgrade costs ranging from $20,000 to $50,000 per site, are critical variables that can significantly extend payback periods if not managed through turnkey solutions that bundle site preparation and installation.
+
+I have learned that decision-making authority for fleet electrification is often fragmented across a cross-functional hierarchy where Sustainability Directors set the strategic targets, Procurement acts as the gatekeeper for capital expenditure, and Facilities Management handles the physical logistics, requiring a multi-pronged approach to value proposition alignment.
+
+I have learned that while global corporate entities often have ambitious net-zero mandates (such as "net-zero ready by FY2030"), their local subsidiaries frequently lack publicly disclosed, quantified regional targets, creating a data gap that requires direct engagement to uncover specific local metrics and performance baselines.
+
+I have learned that in the absence of mature external ecosystems, organizations may develop proprietary technological solutions (such as AI and Digital Twin technology) to monitor battery health and optimize energy loads, indicating a strong preference for integrated, custom-built tools over generic off-the-shelf offerings.
+
+I have learned that a single-provider "hybrid utility" model that bundles electricity supply, solar installation, battery storage, and charging hardware into one invoice offers a distinct competitive advantage by enabling renewable energy guarantees and charging subsidies that pure-play infrastructure providers cannot match.
+
+I have learned that the primary distinction between charging solutions often lies in their intended use case: private destination charging solutions (workplaces/depots) are optimized for overnight scheduling and load management, whereas public rapid charging networks are designed for long-distance travel and cannot manage internal fleet efficiency.
+
+I have learned that high-usage fleets (exceeding 25,000 km annually) achieve significantly faster ROI (2–3 years) compared to standard fleets (3–5 years) due to the aggressive consolidation of energy and maintenance savings, suggesting that usage intensity is a primary driver of financial viability for electrification.
+
+I have learned that the sale or transfer of major business units (such as data centers) to third-party owners can shift energy contract negotiations away from the original parent company's decision-makers, creating a fragmented governance structure that complicates direct procurement engagement.
+
+I have learned that the competitive landscape for fleet solutions is defined by core focus areas, where no single player dominates all aspects; instead, businesses often require a combination of vehicle-centric integration, public network reach, and bundled energy management to achieve a single-point-of-contact strategy that minimizes Total Cost of Ownership.
+
+I have learned that when prospects lack public documentation on specific fleet metrics, the absence of localized breakdowns in global sustainability reports indicates a specific need for partners who can provide bundled verified reporting and carbon offset services to help meet Scope 1/3 compliance requirements.
+
+I have learned that organizational urgency in fleet transitions is often inferred from structural friction points, such as the gap between legacy internal combustion engine vehicles and new global "net-zero ready" mandates, rather than from explicit public statements of failure.
+
+I have learned that value propositions for complex B2B transitions must explicitly map product features to specific internal silos (e.g., converting CapEx to OpEx for Procurement, providing turnkey logistics for Facilities, and bundling ESG reporting for Sustainability) rather than presenting a generic solution to the entire organization.
+
+I have learned that verifying the current operational status and legal distinctness of a prospect entity is a critical first step, as public data may reflect historical structures, acquisitions, or defunct entities that no longer hold decision-making authority.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: When broad research queries yield no results, iteratively narrow to specific frameworks, tool stacks, or methodologies that professionals actually use
+When to use: Initial searches return generic or empty results in B2B prospect research
+Why it works: Generic search terms compete with marketing content; specific professional workflows (e.g., "sales research frameworks," "sales intelligence workflow") surface actual practitioner knowledge
+
+Strategy: Identify multi-stakeholder decision structures (Sustainability, Procurement, Facilities, IT) before crafting value propositions
+When to use: B2B research for capital-intensive solutions requiring cross-functional approval
+Why it works: Different stakeholders evaluate different metrics; a unified message rarely resonates with all decision-makers in complex B2B purchases
+
+Strategy: Distinguish between capability gaps that appear as structural friction versus explicit operational failures
+When to use: When prospects lack public case studies or named successes for specific solutions
+Why it works: Public documents report positive outcomes; structural tension (e.g., legacy infrastructure vs new mandates) reveals pain points more reliably than self-reported KPI failures
+
+Strategy: Treat government incentive program selections as proxy indicators for proven deployment when direct case studies are unavailable
+When to use: Building trust signals for technology solutions in regulated or early-adopter markets
+Why it works: Government programs often require vendor verification and track records; being selected signals operational capability even without named customer references
+
+Strategy: Map value propositions to specific internal silos rather than presenting unified solutions to the entire organization
+When to use: Selling complex transitions that affect multiple departments (capex, compliance, operations)
+Why it works: Departments operate with different KPIs and constraints; "CapEx to OpEx" messaging helps Procurement, "ESG reporting" helps Sustainability, "turnkey logistics" helps Facilities
+
+## Declarative Cache Updates
+
+Fact: EV fleet transitions are frequently stalled by exclusion of electricity costs and public charging fees from vehicle subscription bundles, requiring separate utility partnerships
+Domain: Fleet Electrification Procurement
+Context: Value proposition development for Origin 360 EV Fleet
+
+Fact: Corporate fleet electrification in regulated industries is driven by Scope 1/3 emissions compliance requirements (NGER) rather than direct legislative mandates for specific vehicle models
+Domain: Corporate Sustainability Compliance
+Context: Fujitsu Australia research findings
+
+Fact: The "Green Vehicle Guide" functions as the de facto industry standard for private fleet procurement, where companies use star ratings to evaluate emissions and fuel consumption
+Domain: Fleet Vehicle Selection Standards
+Context: Australian fleet procurement practices
+
+Fact: EV fleet management requires a hybrid ecosystem approach, layering telematics software on top of hardware and energy management solutions from leasing or utility partners
+Domain: EV Fleet Technology Stack
+Context: Enterprise fleet electrification requirements
+
+Fact: High-usage fleets (exceeding 25,000 km annually) achieve significantly faster ROI (2–3 years) compared to standard fleets (3–5 years) due to energy and maintenance consolidation
+Domain: Fleet Electrification Economics
+Context: Use intensity as ROI driver
+
+Fact: Infrastructure CapEx risks include grid upgrade costs of $20,000 to $50,000 per site, which can significantly extend payback periods if not managed through turnkey solutions
+Domain: EV Charging Infrastructure Economics
+Context: Site deployment cost variables
+
+Fact: Single-provider "hybrid utility" models that bundle electricity supply, solar, battery storage, and charging hardware into one invoice offer distinct competitive advantage over pure-play infrastructure providers
+Domain: EV Fleet Solution Bundling
+Context: Origin 360 business model differentiation

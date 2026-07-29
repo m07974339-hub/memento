@@ -1,0 +1,131 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Verify prospect entity existence and current status before investing research effort
+When to use: Any prospect research scenario where the company name may be ambiguous, historical, or uncertain
+Why it works: Searching for prospect intelligence on entities that are defunct, acquired, or misidentified wastes significant time; confirming the company is actively operating first is a critical gating step
+
+Strategy: Map the full buying committee composition and identify champion roles before initiating outreach
+When to use: When prospecting enterprise-level targets where multiple stakeholders influence the decision
+Why it works: Research indicates enterprise buying committees have grown in size and complexity; understanding the committee composition allows for tailored messaging to specific decision-makers rather than generic outreach
+
+Strategy: Distinguish "Not Interested" vs "Not Qualified" when handling objections or rejections
+When to use: Upon any prospect rejection, pushback, or clarification about fit
+Why it works: "Not Qualified" indicates research failure and a wrong audience; "Not Interested" may still represent future opportunity if addressed differently. This distinction prevents wasting effort on disqualified prospects while preserving relationships with uninterested but qualified ones
+
+Strategy: Conduct pre-outreach role verification before crafting any messaging
+When to use: Before creating any sales pitch, email, or outreach material for a target prospect
+Why it works: A pitch sent to a business owner assuming they're a hiring manager fails immediately. Verifying job title, function, and decision authority ensures messaging aligns with their actual needs and authority level
+
+Strategy: Apply a positioning exercise to create value propositions
+When to use: When building sales messaging or value propositions for any product/service
+Why it works: This framework prevents "me too" messaging and feature dumping by forcing specificity around actual competitive advantage and audience fit rather than company history
+
+Strategy: Derive messaging FROM positioning, not the other way around
+When to use: When developing sales scripts, emails, or pitch decks
+Why it works: Positioning is the strategic foundation; messaging is the tactical communication. Without clear positioning first, messaging becomes inconsistent, generic, and fails to resonate
+
+Strategy: Use industry-specific vulnerability patterns when direct prospect threat data is unavailable
+When to use: When specific threat intelligence for a prospect's sector is not publicly documented
+Why it works: Industry verticals share common threat patterns; leveraging sector-level patterns provides reasonable assumptions for sales positioning even without prospect-specific data
+
+Strategy: Validate product/model specificity before making technical sales claims
+When to use: When pitching specific hardware or legacy products to prospects
+Why it works: Outdated product documentation may reference non-existent model numbers or End-of-Life hardware that won't meet modern requirements; verifying current model validity prevents pitching ineffective solutions
+
+## Declarative Knowledge
+
+Fact: B2B sales cycles average 3-9 months with 6-10 decision-makers involved
+Domain: B2B Sales Process Dynamics
+Context: General enterprise sales research findings
+
+Fact: Technical sales for security hardware must account for product lifecycle status and End-of-Life considerations
+Domain: Enterprise Security Sales
+Context: Exploration revealed that legacy product series research requires validation against current support
+
+Fact: Creative and media industry security priorities are uniquely driven by intellectual property protection and rapid project delivery
+Domain: Industry-specific Cybersecurity Requirements
+Context: Industry analysis showing IP theft and ransomware are primary threats
+
+Fact: Infrastructure information about private companies' technology stacks is rarely publicly available through general web search
+Domain: Prospecting and Intelligence Gathering
+Context: Failed search attempts to identify prospect technology infrastructure
+
+Fact: Buying committees have grown from 5.4 to 6.8 average participants over time
+Domain: B2B Sales Dynamics / Buying Committee Research
+Context: ABM research methodology guides
+
+Fact: Champion influence holds 59% of purchasing power, and champions often make 97% of their purchasing decision before the committee fully forms
+Domain: B2B Sales Strategy / Stakeholder Influence
+Context: ABM research on buying committee dynamics
+
+Fact: 57% of B2B buying process completes before rep contact
+Domain: B2B Sales Process Timing
+Context: Research on buyer behavior
+
+Fact: Cross-border data requirements and data sovereignty become compliance drivers when companies operate in regulated markets
+Domain: Regulatory Compliance in Cybersecurity
+Context: Research on media agencies servicing different jurisdictions
+
+I have learned that when researching a specific industry vertical with unique physical-digital convergence, I must synthesize sector-wide patterns of threat to build a value proposition when prospect-specific intelligence is unavailable, as these shared vulnerabilities often manifest in physical consequences that distinguish the sector from general IT risks.
+
+I have learned that in global operations spanning multiple jurisdictions, data sovereignty and cross-border data flow regulations create specific compliance friction that must be addressed not just as a legal constraint but as a tangible operational risk requiring localized infrastructure and specific technical controls like device posture checks.
+
+I have learned that when evaluating specific hardware models for a sales pitch, I must rigorously validate their lifecycle status (e.g., end-of-sale or end-of-life) and differentiate them from current offerings, as marketing legacy equipment requires a strategic value proposition focused on bridging gaps rather than offering modern capability.
+
+I have learned that for private companies or cooperatives with low public digital footprints, obtaining current operational metrics like employee counts and technology stack details often requires navigating non-standard data sources such as annual filings or government registries, as general web searches are frequently skewed toward historical or irrelevant data.
+
+I have learned that for cooperative or member-owned business structures, the buying committee hierarchy often follows a distinct path where executive financial sponsorship and board-level approval are required for significant capital expenditures, differing from the typical CIO-led enterprise purchasing model.
+
+I have learned that an effective sales pitch for security hardware in a manufacturing or logistics context should be structured around atomic value propositions that isolate specific pain points—such as OT integration, supply chain continuity, or regulatory compliance—rather than presenting a generic feature list that dilutes the message.
+
+I have learned that when pitching security features to industries handling sensitive trade secrets or physical production parameters, I must frame the value of detection and prevention tools in terms of protecting proprietary data and preventing physical operational disruption, rather than solely focusing on standard malware blocking or data confidentiality.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Iterate search query specificity when initial searches return irrelevant results; pivot terminology to match the industry's actual digital maturity level
+When to use: When prospect research queries consistently return generic, historical, or off-topic results (e.g., government budgets instead of company intelligence)
+Why it works: Traditional industries like agriculture often have minimal public digital footprint; queries should target public filings, annual reports, or regulatory disclosures rather than tech stack assumptions
+
+Strategy: Validate entity existence and operational status before investing deep research effort
+When to use: Any prospect research scenario involving company names that may have changed, been acquired, or are historical entities
+Why it works: Research on defunct or changed entities wastes resources; SunRice search required confirming it's actively operating as Ricegrowers Ltd before crafting intelligence
+
+Strategy: Use industry-vertical threat patterns as proxy when prospect-specific threat data is unavailable
+When to use: When direct security vulnerability data for a specific prospect cannot be discovered through public research
+Why it works: Traditional industries (agriculture, manufacturing, logistics) share sector-specific risk patterns that can be used to build reasonable value propositions even without prospect-specific intelligence
+
+Strategy: Distinguish organizational structure type (cooperative, corporation, private, public) before researching buying committees
+When to use: When identifying decision-makers and approval workflows for any enterprise prospect
+Why it works: Cooperative/membership structures follow different authorization chains than traditional CIO-led corporate purchasing; research methodology must adapt accordingly
+
+Strategy: Recognize when general web search is inadequate for private/non-tech companies and pivot to alternative sources
+When to use: When technology stack, employee count, or operational metrics cannot be found through standard search
+Why it works: Private companies and traditional industries rarely publish infrastructure details; annual filings, government registries, or professional networks become necessary sources
+
+## Declarative Cache Updates
+
+Fact: Private and non-technology companies typically do not publicly disclose their IT infrastructure or technology stack details
+Domain: Prospecting and Intelligence Gathering
+Source context: Multiple failed search attempts to identify prospect technology infrastructure for non-tech company
+
+Fact: Cooperative and membership-based organizational structures have distinct buying committee pathways involving executive financial sponsorship and board-level approval for capital expenditures
+Domain: B2B Buying Committee Structure
+Source context: Research findings on cooperative purchasing models vs corporate CIO-led models
+
+Fact: Traditional industries with physical-digital convergence (agriculture, manufacturing, logistics) have unique security concerns tied to operational technology (OT) integration and supply chain continuity
+Domain: Industry-specific Cybersecurity Requirements
+Source context: Research on how physical production systems require different security framing than standard IT infrastructure
+
+Fact: B2B buying cycles typically span 3-9 months with multiple stakeholders involved; decision influence grows more concentrated than committee size suggests
+Domain: B2B Sales Process Dynamics
+Source context: General enterprise sales research findings on purchase timeline and stakeholder concentration
+
+Fact: Industry verticals share common threat patterns that can be leveraged for value proposition building when prospect-specific threat intelligence is unavailable
+Domain: Cybersecurity Industry Knowledge
+Source context: Learnings about using sector-level threat patterns as sales research proxy
+
+Fact: 57% of B2B buying process completes before initial sales rep contact; prospect research must happen in advance of outreach
+Domain: B2B Sales Timing and Behavior
+Source context: Research on buyer behavior completion rates prior to rep engagement

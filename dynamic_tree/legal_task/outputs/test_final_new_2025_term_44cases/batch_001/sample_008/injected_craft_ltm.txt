@@ -1,0 +1,232 @@
+[Craft Knowledge — research methodology learnings]
+Strategy: Identify canonical precedent cases early in the research process
+When to use: When researching statutory interpretation, civil procedure, or remedial framework questions
+Why it works: Finding controlling precedent quickly reveals the governing legal framework, providing the analytical foundation before deeper research and signaling when "precedent saturation" has been reached
+
+Strategy: Decompose complex legal questions into distinct sub-questions before predicting outcomes
+When to use: When analyzing cases with multiple legal questions, jurisdictional issues, or layered procedural history
+Why it works: Decomposition improves judgment accuracy by preventing conflation of issues and allows independent analysis of precedent for each issue
+
+Strategy: Verify jurisdiction and court hierarchy before trusting legal research sources
+When to use: Any legal research task involving courts, case law, or statutory interpretation
+Why it works: Legal frameworks, rules, and court structures are jurisdiction-specific; search engines index content across jurisdictions indiscriminately without explicit query constraints
+
+Strategy: Verify Supreme Court final disposition and direction of ruling before attempting to predict a winning party
+When to use: When analyzing appellate outcomes, predicting case results, or mapping winning parties to Petitioner/Respondent
+Why it works: Procedural dismissals or cert denials do not yield a standard outcome; direction of ruling (reversed vs. affirmed) is critical to correctly map the winning party
+
+Strategy: Distinguish between Supreme Court decisions and lower court rulings
+When to use: When identifying controlling authority, analyzing circuit splits, or assessing national legal consensus
+Why it works: Lower court rulings may not settle the substantive validity of a legal theory, and conflating them with Supreme Court precedent leads to incorrect assumptions about judicial consensus
+
+Strategy: Synthesize the holding with the applicable standard of review
+When to use: When analyzing case outcomes, predicting appellate reversals, or assessing the likelihood of a lower court's decision being overturned
+Why it works: Understanding whether a decision is reviewed for abuse of discretion, clear error, or de novo determines the likelihood of reversal, as appellate courts can only overturn if the lower court exceeded its bounds
+
+Strategy: Triangulate judicial predictions using competing theoretical models (attitudinal, legal, strategic)
+When to use: When forecasting judicial outcomes or analyzing Supreme Court decision-making processes
+Why it works: Relying on a single heuristic ignores the complex drivers of behavior; combining ideological, precedent-based, and institutional constraints provides a more robust analytical framework
+
+Strategy: Verify opinion authorship and vote counts before analyzing the case's significance
+When to use: When analyzing Supreme Court cases for prediction, understanding judicial reasoning, or mapping winning parties
+Why it works: The majority author signals the legal reasoning framework; vote counts reveal ideological divides; errors in authorship attribution lead to incorrect predictions about which legal theory controls
+
+Strategy: Search for substantive legal doctrine rather than general research methodology when predicting case outcomes
+When to use: When conducting predictive legal research for appellate court decisions or case disposition analysis
+Why it works: General methodology searches yield minimal actionable insights; substantive legal framework research (e.g., specific statutes, standards of review, precedent cases) provides the analytical foundation needed for prediction
+
+Strategy: Verify case authenticity and distinguish from similar precedents before researching outcomes
+When to use: When the case name or parties are unfamiliar or potentially confused with other cases
+Why it works: Conflicting data points regarding vote counts, participating judges, or case existence indicate high risk of conflation with distinct precedents; verification prevents prediction errors based on non-existent or misidentified cases
+
+Strategy: Analyze procedural posture and standard of review before substantive merits analysis
+When to use: When evaluating habeas corpus cases or any appellate litigation where procedural gatekeeping issues exist
+Why it works: Procedural thresholds (e.g., whether state decisions were adjudicated on the merits) can dispositive outcomes regardless of substantive claim strength; missing this layer leads to incorrect prediction of winning party
+
+Strategy: Verify that cited authority is actually controlling precedent, not just a passing reference
+When to use: When building arguments or predictions around case law, especially regarding statutory interpretation or appellate standards
+Why it works: Search results frequently return cases that merely cite a precedent rather than one that establishes binding precedent itself; distinguishing between "citing Hughes v. Rowe" and "Hughes v. Rowe actually being the governing framework" requires verifying the depth and purpose of each citation in secondary sources
+
+Strategy: Distinguish between procedural authority questions and substantive standard questions when researching administrative law cases
+When to use: When predicting outcomes in administrative review, agency deference, or judicial review cases
+Why it works: Courts may uphold an agency's authority to set rules while still reviewing whether those rules were applied correctly; conflating these two types of questions leads to prediction errors about the scope of review
+
+Strategy: Map the full chain of precedent from agency history to current proceedings
+When to use: When analyzing whether administrative agencies can change longstanding practices or when predicting deference to agency interpretations
+Why it works: Agencies may cite decades of prior practice to justify current rules; understanding this historical lineage reveals whether Congress intended continuity or change
+
+Strategy: Prioritize substantive legal research over meta-methodology searches
+When to use: At the initiation of any predictive legal task or research workflow design
+Why it works: The exploration demonstrated that searching for "methodology" yields abstract citations or cross-disciplinary work (economics/CS) rather than actionable pipeline instructions, whereas substantive law research (statutes, precedents) is the actual driver of accurate prediction
+
+Strategy: Apply competing theoretical models simultaneously to legal predictions
+When to use: Forecasting judicial outcomes, analyzing case outcomes, or mapping winning parties
+Why it works: Relying on a single heuristic ignores complex drivers of behavior; combining attitudinal (ideology), legal (precedent/text), and strategic (institutional constraint) models provides a more robust analytical framework
+
+Strategy: Identify canonical precedent cases early in the research process
+When to use: When researching statutory interpretation, civil procedure, or remedial framework questions
+Why it works: Finding controlling precedent quickly reveals the governing legal framework, providing the analytical foundation before deeper research and signaling when "precedent saturation" has been reached
+
+Strategy: Complex legal questions involving layered procedural history or multiple constitutional claims must be decomposed into distinct sub-questions to ensure independent analysis of the applicable precedent for each specific issue
+When to use: When analyzing Supreme Court briefs, appellate decisions, or cases with layered constitutional claims
+Why it works: Different legal questions often have distinct controlling precedents; conflating them obscures which precedent governs each issue and risks incorrect outcome prediction for individual questions
+
+Strategy: Determining the precise final disposition of a court ruling and the direction of that ruling is essential for correctly identifying the winning party
+When to use: When analyzing appellate outcomes, predicting case results, or mapping winning parties to Petitioner/Respondent
+Why it works: Procedural dismissals or denials of certiorari do not yield substantive outcomes regarding the merits of a legal theory
+
+Strategy: Predicting judicial outcomes requires triangulating competing theoretical models—specifically the Attitudinal model (ideology), the Legal model (precedent and text), and the Strategic model (institutional constraints)—rather than relying on a single heuristic
+When to use: Forecasting judicial outcomes or analyzing Supreme Court decision-making processes
+Why it works: Relying on a single heuristic ignores the complex drivers of behavior; combining ideological, precedent-based, and institutional constraints provides a more robust analytical framework
+
+Strategy: Decompose multi-issue cases at the research phase before predicting outcomes, analyzing each legal question with its own precedent
+When to use: When analyzing Supreme Court briefs, appellate decisions, or cases with layered constitutional claims
+Why it works: Different legal questions often have distinct controlling precedents; conflating them obscures which precedent governs each issue and risks incorrect outcome prediction for individual questions
+
+Strategy: Prioritize identification of the doctrinal framework (test/standard) before researching factual predictions
+When to use: When analyzing constitutional or statutory interpretation cases
+Why it works: The applicable standard of review determines what evidence matters; knowing whether a case uses strict scrutiny, rational basis, or government speech doctrine guides which factual elements will be outcome-determinative
+
+Strategy: Recognize when a case involves "government speech" doctrine to anticipate the government's viewpoint discretion
+When to use: When analyzing cases involving government programs, public forums, or government contracting
+Why it works: This doctrinal classification acts as a gateway that fundamentally alters the constitutional analysis, often determining the outcome before factual dispute resolution
+
+Fact: Sovereign immunity waivers are narrowly construed, and prospective injunctive relief against officials is distinct from suits against the state
+Domain: Constitutional law / Federal jurisdiction
+Context: Constitutional law / Federal jurisdiction
+
+Fact: The absence of an explicit private right of action in statutory text generally precludes litigation by third parties
+Domain: Administrative law / Statutory interpretation
+Context: Administrative law / Statutory interpretation
+
+Fact: Pure questions of statutory construction are reviewed de novo, while factual findings are reviewed for clear error
+Domain: Appellate court standards of review / Federal procedure
+Context: Appellate court standards of review / Federal procedure
+
+Fact: Citation analysis has predictive value for judicial decisions, while oral arguments often play a minimal role in final outcomes
+Domain: Legal informatics / Judicial behavior analysis
+Context: Legal informatics / Judicial behavior analysis
+
+Fact: The "clearly established" standard requires the contours of a right to be specific to the factual context of the case, such that a reasonable official would understand that their specific conduct is unlawful
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The "clearly established" standard often creates a gap in liability for systemic failures or protocol deviations where the lack of specific, binding precedent allows officials to rely on general information available to them
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The timeline of legal precedent is a decisive factor in qualified immunity analysis, meaning that officials are judged by the law as it existed at the time of the incident
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The "clearly established" standard requires the contours of a right to be specific to the factual context of the case, such that a reasonable official would understand that their specific conduct is unlawful
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The existence of administrative or aspirational protocols does not automatically constitute "clearly established law" for qualified immunity purposes unless a court decision has explicitly elevated those specific protocols to the level of a constitutional mandate
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The shift from a subjective "bad faith" standard to an objective "clearly established law" standard in qualified immunity analysis fundamentally protects officials from liability for reasonable mistakes of law
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The procedural hierarchy established by cases like *Pearson v. Callahan* grants courts the discretion to bypass the threshold question of whether a constitutional violation occurred and instead rule immediately on whether the law was "clearly established"
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: Even when an individual has a known history of a specific condition or distress, the law is not necessarily "clearly established" as requiring immediate intervention or specific screening protocols unless there are current, observable indicators of imminent risk
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: Distinguishing between a pretrial detainee's Due Process rights and a convicted prisoner's Eighth Amendment rights is critical, as the "shocks the conscience" standard technically applies to detainees
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: General medical negligence or medical judgment errors are insufficient to overcome qualified immunity; a plaintiff must demonstrate that the specific conduct was so obviously unlawful that no reasonably competent official could have believed it was legal
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The timeline of legal precedent is a decisive factor in qualified immunity analysis, meaning that officials are judged by the law as it existed at the time of the incident
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The "clearly established" standard often creates a gap in liability for systemic failures or protocol deviations where the lack of specific, binding precedent allows officials to rely on general information available to them
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: Judicial decision-making is theoretically categorized into three primary models: Attitudinal (ideology), Legal (precedent/text), and Strategic (institutional constraints)
+Domain: Legal theory / Political science of law
+Context: Legal theory / Political science of law
+
+Fact: The Solicitor General's position before the Supreme Court is the single strongest empirical predictor of case outcomes, with success rates historically exceeding 75%
+Domain: Supreme Court prediction / Federal litigation
+Context: Supreme Court prediction / Federal litigation
+
+Fact: The Spaeth Supreme Court Database is the primary empirical resource for statistical analysis of Supreme Court decision-making, containing detailed codes on cases, justices, issues, and outcomes
+Domain: Judicial research / Empirical legal studies
+Context: Judicial research / Empirical legal studies
+
+Fact: Lower court reversal rates vary significantly by circuit and issue area, with some circuits historically more prone to Supreme Court reversal than others
+Domain: Appellate litigation / Circuit dynamics
+Context: Appellate litigation / Circuit dynamics
+
+Fact: Statistical models for Supreme Court prediction achieve approximately 70% accuracy on orally argued cases, with lower accuracy on unpublished or summary disposition cases
+Domain: Legal forecasting / Quantitative judicial research
+Context: Legal forecasting / Quantitative judicial research
+
+Fact: The "clearly established" standard requires the contours of a right to be specific to the factual context of the case, such that a reasonable official would understand that their specific conduct is unlawful
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The existence of administrative or aspirational protocols does not automatically constitute "clearly established law" for qualified immunity purposes unless a court decision has explicitly elevated those specific protocols to the level of a constitutional mandate
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The shift from a subjective "bad faith" standard to an objective "clearly established law" standard in qualified immunity analysis fundamentally protects officials from liability for reasonable mistakes of law
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The procedural hierarchy established by cases like *Pearson v. Callahan* grants courts the discretion to bypass the threshold question of whether a constitutional violation occurred and instead rule immediately on whether the law was "clearly established"
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: Even when an individual has a known history of a specific condition or distress, the law is not necessarily "clearly established" as requiring immediate intervention or specific screening protocols unless there are current, observable indicators of imminent risk
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: Distinguishing between a pretrial detainee's Due Process rights and a convicted prisoner's Eighth Amendment rights is critical, as the "shocks the conscience" standard technically applies to detainees
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: General medical negligence or medical judgment errors are insufficient to overcome qualified immunity; a plaintiff must demonstrate that the specific conduct was so obviously unlawful that no reasonably competent official could have believed it was legal
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The timeline of legal precedent is a decisive factor in qualified immunity analysis, meaning that officials are judged by the law as it existed at the time of the incident
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: The "clearly established" standard often creates a gap in liability for systemic failures or protocol deviations where the lack of specific, binding precedent allows officials to rely on general information available to them
+Domain: Civil Rights Litigation / Qualified Immunity
+Context: Civil Rights Litigation / Qualified Immunity
+
+Fact: Judicial decision-making is theoretically categorized into three primary models: Attitudinal (ideology), Legal (precedent/text), and Strategic (institutional constraints)
+Domain: Legal theory / Political science of law
+Context: Legal theory / Political science of law
+
+Fact: The Solicitor General's position before the Supreme Court is the single strongest empirical predictor of case outcomes, with success rates historically exceeding 75%
+Domain: Supreme Court prediction / Federal litigation
+Context: Supreme Court prediction / Federal litigation
+
+Fact: The Spaeth Supreme Court Database is the primary empirical resource for statistical analysis of Supreme Court decision-making, containing detailed codes on cases, justices, issues, and outcomes
+Domain: Judicial research / Empirical legal studies
+Context: Judicial research / Empirical legal studies
+
+Fact: Lower court reversal rates vary significantly by circuit and issue area, with some circuits historically more prone to Supreme Court reversal than others
+Domain: Appellate litigation / Circuit dynamics
+Context: Appellate litigation / Circuit dynamics
+
+Fact: Statistical models for Supreme Court prediction achieve approximately 70% accuracy on orally argued cases, with lower accuracy on unpublished or summary disposition cases
+Domain: Legal forecasting / Quantitative judicial research
+Context: Legal forecasting / Quantitative judicial research

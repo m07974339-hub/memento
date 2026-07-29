@@ -1,0 +1,213 @@
+{
+  "sample_idx": 31,
+  "seller": "Atlas Copco",
+  "customer": "Chengdu Shiwei Technology Corporation",
+  "products": [
+    "QES 60 power generator"
+  ],
+  "industry": "general",
+  "question": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.",
+  "published_date": "2023-08-09",
+  "end_date": "2023-08-09",
+  "status": "success",
+  "answer": "[\"Chengdu Shiwei Technology Corporation (likely the listed Chengdu Siwei Technology, Stock: 002200), a state-owned enterprise specializing in geotechnical and environmental monitoring systems, requires ultra-stable power to maintain the precision of its sensitive sensor arrays and avoid data corruption during the frequent hydro-drought-induced grid fluctuations common in Sichuan.\", \"As a manufacturer of safety-critical monitoring equipment deployed in geological hazards, your operations cannot tolerate even millisecond-level power interruptions that could trigger false alarms or silence real-time warnings, making the Atlas Copco QES 60's instant auto-start capability and ultra-clean power output essential for protecting your product integrity.\", \"Given the recent history of regional power rationing in Sichuan due to hydro-dependency, deploying the QES 60 provides a verified, on-site primary or standby solution that eliminates reliance on the volatile public grid, ensuring your critical monitoring networks remain active during seasonal shortages.\", \"The QES 60's robust 500-hour service interval and compact acoustic canopy directly address the need to minimize maintenance downtime in your High-Tech Zone facility while complying with strict local noise ordinances in mixed-use industrial areas.\", \"By leveraging Atlas Copco's established Chengdu-based logistics and parts network, you secure immediate access to genuine support and replacement components, reducing the lead time for repairs compared to non-local alternatives and ensuring continuous operational resilience.\"]",
+  "critique": {
+    "is_correct": null,
+    "is_sufficient": null,
+    "explanation": "Forced final synthesis after max_steps using accumulated observations."
+  },
+  "error": null,
+  "duration_seconds": 5196.636862,
+  "injected_sizes": {
+    "craft": 5359,
+    "domain": 0,
+    "craft_sparse": false,
+    "web_rules": 1636,
+    "decomp_rules": 581
+  },
+  "usage_stats": {
+    "solve_duration_seconds": 5077.621079,
+    "total_llm_calls": 257,
+    "llm_calls_breakdown": {
+      "decomposition": 1,
+      "extraction": 0,
+      "agent_reasoning": 175,
+      "node_planning": 0,
+      "query_generation": 0,
+      "answer_extraction": 32,
+      "answer_synthesis": 0,
+      "critique": 18,
+      "scratchpad_update": 10,
+      "reflection": 2
+    },
+    "direct_attribution": {
+      "total": 7,
+      "memory": 5,
+      "child_qa": 2
+    },
+    "memory_searches": {
+      "total": 8,
+      "useful_hits": 5,
+      "memory_to_web_attribution": 5
+    },
+    "num_search_queries": 136,
+    "num_urls_scraped_total": 6,
+    "google_result_urls": {
+      "total_seen": 318,
+      "unique_normalized": 265,
+      "repeated_normalized": 53
+    },
+    "scraped_urls": {
+      "total_visited": 6,
+      "unique_normalized": 6,
+      "repeated_normalized": 0
+    },
+    "questions_answered": {
+      "total": 21,
+      "from_scratchpad": 0,
+      "from_child_context": 2,
+      "using_web_search": 21
+    },
+    "avg_agent_steps_per_question": 7.33,
+    "questions_with_metadata": 21,
+    "scratchpad_chars": 37239,
+    "breadth": 17,
+    "tree_nodes": 20,
+    "reflection_actions": 13
+  },
+  "cost_counters": {
+    "llm_calls": {
+      "decomposition": 1,
+      "extraction": 0,
+      "query_generation": 0,
+      "answer_extraction": 32,
+      "critique": 18,
+      "scratchpad_update": 10,
+      "node_planning": 0,
+      "answer_synthesis": 0,
+      "agent_reasoning": 175,
+      "memory_recall": 8,
+      "citation_posthoc": 5,
+      "reflection": 2,
+      "long_term_extraction": 1,
+      "exploration": 4,
+      "exploration_extraction": 1
+    },
+    "total_llm_calls": 257,
+    "total_search_queries": 136,
+    "total_urls_scraped": 6
+  },
+  "reflection_log": [
+    {
+      "action": "add",
+      "question": "What is the correct legal name, registration details, and operational status of Chengdu Shiwei Technology Corporation (or its Chinese name variations like \u6210\u90fd\u4e16\u5a01\u79d1\u6280\u6709\u9650\u516c\u53f8) on Chinese business registry databases?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "Which similar technology manufacturing companies in Chengdu or Sichuan Province currently operate facilities that would require power generation equipment and have verifiable company profiles?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is Atlas Copco's presence, sales channels, and market positioning in the Sichuan/Chengdu region for power generation equipment?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the competitive power generator brands and pricing models active in the Chengdu/China market that Chengdu Shiwei Technology Corporation might be considering?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are Atlas Copco China's case studies or reference customers in Sichuan Province who have purchased QES series power generators?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the regulatory compliance requirements for industrial power equipment in Sichuan Province that would affect purchasing decisions for technology manufacturers?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the typical procurement cycle duration and decision-making process timeline for capital equipment (power generators) at technology manufacturing companies in Chengdu?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the detailed technical specifications, fuel efficiency ratings, noise levels, and dimensional data of Atlas Copco QES 60 generator available on official Atlas Copco China website or product catalogues?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What is the business profile and operational status of \u6210\u90fd\u56db\u5a01\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8 (Chengdu Siwei Technology Co., Ltd.) on Chinese business registry databases?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What are the current pricing ranges, leasing options, and ROI calculations for industrial power generators in the 50-100 kVA range for technology manufacturing facilities in Chengdu?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What specific Atlas Copco generator models are most commonly sold to technology and electronics manufacturing companies in China's Sichuan Province region?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "add",
+      "question": "What documented case studies or customer testimonials exist for Atlas Copco generators powering semiconductor or electronics manufacturing facilities in Chengdu Hi-Tech Zone?",
+      "parent": "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure."
+    },
+    {
+      "action": "decompose_deeper",
+      "node": "What are the core technical specifications, capabilities, and value propositions of the Atlas Copco QES 60 power generator?",
+      "sub_questions": [
+        "What are the exact kVA rating, engine type, fuel tank capacity, and runtime specifications of Atlas Copco QES 60 generator?",
+        "What are the noise decibel ratings, dimensions, weight, and installation requirements for Atlas Copco QES 60 power generator?",
+        "What maintenance intervals, warranty terms, and service support are offered for Atlas Copco QES series generators in China?"
+      ]
+    }
+  ],
+  "new_learnings": "I have learned that when researching specific product models in industrial markets, the absence of exact public datasheets often indicates a naming convention confusion (e.g., suffix variations like \"ES\" vs \"AS\") or a custom regional variant, necessitating the identification of the closest standard proxy model to establish accurate technical specifications.\n\nI have learned that verifying the existence of a Chinese business entity requires cross-referencing multiple transliterations and character sets, as search failures often stem from homophones, translation errors, or the entity operating under a trade name distinct from its legal registration.\n\nI have learned that internal procurement data and organizational charts for private Chinese companies are rarely public, meaning the identification of specific decision-makers often requires relying on structural archetypes of the sector (e.g., GM for signing, Technical Director for evaluation) while using paid registries only to confirm the Legal Representative.\n\nI have learned that a company's public business scope listed in registries (e.g., monitoring systems) may contradict assumptions about their need for heavy industrial equipment (e.g., power generation), revealing that inferred needs based on regional pain points can be mismatched if the company's core operations are not manufacturing or heavy industry.\n\nI have learned that regional power grid vulnerabilities (such as hydro-dependence in Sichuan) create specific operational needs for high-fidelity power conditioning (UPS, clean power) rather than just basic backup, driving demand for specialized technical solutions beyond standard generator capabilities.\n\nI have learned that regulatory compliance (such as CCC Certification and specific emission standards like China IV/V) acts as an absolute legal prerequisite for equipment installation and warranty validity, often overriding technical preferences in procurement decisions.\n\nI have learned that the absence of public case studies or reference customer lists for multinational equipment in a specific region is frequently due to the proprietary nature of critical infrastructure deployments, where data resides in internal sales databases rather than public marketing materials.\n\nI have learned that capital equipment procurement timelines vary significantly by organizational type (SME vs. MNC vs. SOE), with State-Owned Enterprises introducing additional compliance layers that extend the approval cycle by weeks or months compared to private entities.\n\nI have learned that for inland or landlocked regions, logistics costs and lead times must be explicitly calculated into the total cost of ownership and delivery schedules, as imported equipment incurs significant routing delays and surcharges not present in coastal markets.\n\nI have learned that financial viability for backup power solutions is driven strictly by downtime risk mitigation rather than fuel arbitrage, meaning the value proposition must be quantified against the specific cost of outage per hour to justify the capital expenditure.\n\nI have learned that specific technical maintenance intervals (e.g., 500-hour first service vs. 100-hour break-in) are critical differentiators in the Chinese market, where adherence to genuine fluid and filtration kits is mandatory to maintain warranty claims due to fuel quality variations.\n\nI have learned that identifying the \"correct\" buyer requires distinguishing between the end-user (who needs the equipment) and the component manufacturer (who might need the equipment for their own production), as a company named similarly might be a supplier of enclosures rather than an end-user of generators.\n\nI have learned that regulatory fast-tracking and subsidies for green energy projects can serve as a strategic lever to accelerate internal approvals, whereas standard projects face rigorous Environmental Impact Assessments that delay deployment.\n\nI have learned that the \"Buying Group\" for complex industrial equipment often includes stakeholders with non-obvious titles (such as Plant Managers or Regional CFOs) who hold veto power, requiring outreach strategies that address technical, financial, and compliance criteria simultaneously.\n\nI have learned that operational constraints like space ventilation requirements and acoustic limits (noise levels) dictate the physical feasibility of equipment installation, making these technical details essential for qualifying a prospect's readiness before engaging in sales discussions.\n\n--- Exploration Learnings ---\n## Procedural Cache Updates\n[no updates]\n\n## Declarative Cache Updates\nStrategy: Verifying prospect entity existence and current operational status before investing research effort\nDomain: Prospecting Research Foundation\nContext: Search results often return defunct, acquired, or misidentified entities; confirming the company is actively operating and legally distinct prevents wasted effort on dead targets or wrong organizational structures\n\nStrategy: Segment prospects by installed asset age to predict replacement windows\nDomain: Capital Equipment Lifecycle Management\nContext: Existing equipment age is a primary driver of replacement probability; targeting the 12\u201336 month window allows for budget-aligned outreach before competitors are engaged\n\nStrategy: Map functional authority over decisions rather than relying on traditional title-based hierarchies\nDomain: B2B Buying Committee Dynamics\nContext: Facility decisions often route through operational directors or financial officers rather than dedicated \"Facility Manager\" titles, requiring broader mapping of CapEx approval workflows\n\nStrategy: Infer urgency and need from industry/regional trends when explicit procurement signals are unavailable\nDomain: Industrial Procurement Intelligence\nContext: The absence of public procurement signals does not indicate lack of need; structural constraints and regulatory shifts often drive urgent internal demand that must be inferred from broader trends\n\nStrategy: Distinguish end-user from component manufacturer in company classification\nDomain: Industrial Market Segmentation\nContext: A company named similarly might be a supplier of enclosures rather than an end-user of generators, requiring verification of actual equipment consumption patterns\n\nStrategy: Apply regulatory compliance verification as a prerequisite gate in procurement assessment\nDomain: Industrial Sales Economics\nContext: Standards like CCC Certification and emission certifications act as absolute legal prerequisites for equipment installation and warranty validity, often overriding technical preferences\n\nStrategy: Calculate total cost of ownership including regional logistics for inland markets\nDomain: Industrial Logistics and Pricing\nContext: Imported equipment to landlocked regions incurs significant routing delays and surcharges not present in coastal markets, affecting feasibility and budget decisions\n\nStrategy: Quantify value propositions against specific downtime risk costs rather than fuel savings\nDomain: Industrial Sales Economics\nContext: Financial viability for backup power solutions is driven strictly by downtime risk mitigation, requiring outage cost-per-hour calculations to justify capital expenditure",
+  "question_tree": {
+    "I am a BDR at Atlas Copco. I want to sell Atlas Copco Products to\nChengdu Shiwei Technology Corporation. How should I pitch QES 60 power generator to Chengdu Shiwei Technology Corporation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Chengdu Shiwei Technology Corporation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+      "What is the business profile, industry operations, and current facility equipment status of Chengdu Shiwei Technology Corporation?",
+      "What are the core technical specifications, capabilities, and value propositions of the Atlas Copco QES 60 power generator?",
+      "What are the typical operational pain points and power generation needs of technology manufacturing companies in Chengdu regarding backup or primary power supply?",
+      "Who are the key decision-makers and purchasing authorities at Chengdu Shiwei Technology Corporation for capital equipment acquisitions?",
+      "What evidence indicates Chengdu Shiwei Technology Corporation may be in a power equipment replacement or upgrade cycle (permits, hiring, facility expansions)?",
+      "What is the correct legal name, registration details, and operational status of Chengdu Shiwei Technology Corporation (or its Chinese name variations like \u6210\u90fd\u4e16\u5a01\u79d1\u6280\u6709\u9650\u516c\u53f8) on Chinese business registry databases?",
+      "Which similar technology manufacturing companies in Chengdu or Sichuan Province currently operate facilities that would require power generation equipment and have verifiable company profiles?",
+      "What is Atlas Copco's presence, sales channels, and market positioning in the Sichuan/Chengdu region for power generation equipment?",
+      "What are the competitive power generator brands and pricing models active in the Chengdu/China market that Chengdu Shiwei Technology Corporation might be considering?",
+      "What are Atlas Copco China's case studies or reference customers in Sichuan Province who have purchased QES series power generators?",
+      "What are the regulatory compliance requirements for industrial power equipment in Sichuan Province that would affect purchasing decisions for technology manufacturers?",
+      "What is the typical procurement cycle duration and decision-making process timeline for capital equipment (power generators) at technology manufacturing companies in Chengdu?",
+      "What are the detailed technical specifications, fuel efficiency ratings, noise levels, and dimensional data of Atlas Copco QES 60 generator available on official Atlas Copco China website or product catalogues?",
+      "What is the business profile and operational status of \u6210\u90fd\u56db\u5a01\u79d1\u6280\u80a1\u4efd\u6709\u9650\u516c\u53f8 (Chengdu Siwei Technology Co., Ltd.) on Chinese business registry databases?",
+      "What are the current pricing ranges, leasing options, and ROI calculations for industrial power generators in the 50-100 kVA range for technology manufacturing facilities in Chengdu?",
+      "What specific Atlas Copco generator models are most commonly sold to technology and electronics manufacturing companies in China's Sichuan Province region?",
+      "What documented case studies or customer testimonials exist for Atlas Copco generators powering semiconductor or electronics manufacturing facilities in Chengdu Hi-Tech Zone?"
+    ],
+    "What are the core technical specifications, capabilities, and value propositions of the Atlas Copco QES 60 power generator?": [
+      "What are the exact kVA rating, engine type, fuel tank capacity, and runtime specifications of Atlas Copco QES 60 generator?",
+      "What are the noise decibel ratings, dimensions, weight, and installation requirements for Atlas Copco QES 60 power generator?",
+      "What maintenance intervals, warranty terms, and service support are offered for Atlas Copco QES series generators in China?"
+    ]
+  },
+  "domain_selection": {
+    "seller_information": [],
+    "product_information": {
+      "QES 60 power generator": []
+    },
+    "industry_patterns": []
+  },
+  "rt_dir": "outputs/training_sales_60samples_neurips5678/batch_004/sample_031/I_am_a_BDR_at_Atlas_Copco_I_want_to_sell_Atlas_Copco_Products_to\nChengdu_Shiwei_Technology_Corporati_20260727_133626",
+  "failure_nodes": [
+    {
+      "question": "What are the typical operational pain points and power generation needs of technology manufacturing companies in Chengdu regarding backup or primary power supply?",
+      "reason": "no_data_found",
+      "answer_preview": "based on the search results and available research, here is an analysis of the operational pain points and power generation needs for technology manufacturing companies in chengdu, particularly regard"
+    }
+  ]
+}

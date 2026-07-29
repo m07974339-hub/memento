@@ -1,0 +1,53 @@
+{
+  "customer_company": "Selfnet",
+  "seller_company": "Huawei",
+  "industry": "",
+  "products": [
+    "AirEngine 6761-22T, AC6805, AirEngine 5760-10, AirEngine 8771-X1T"
+  ],
+  "story_url": "",
+  "published_date": "2023-04-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Huawei AirEngine 8771-X1T solved the need for higher bandwidth and faster connectivity of Selfnet because of its support for Wi-Fi 7 technology, 6 GHz band, and dynamic-zoom smart antennas, resulting in connection rates of 5764 Mbps and download speeds of over 1 gigabit at distances over 10 meters.",
+      "Huawei AirEngine 6761-22T, AC6805, and AirEngine 5760-10 solved Selfnet\u2019s challenge of providing high-density, low-latency Wi-Fi access in diverse dormitory environments because of their multi-band capabilities, Gigabit connection speeds, and smart antennas, enabling 4,000 simultaneous client connections.",
+      "Huawei Wi-Fi 7 products solved Selfnet's need to support emerging ICT professionals because of their cutting-edge Wi-Fi 7 capabilities like 6 GHz band utilization and hybrid cables, enabling better hands-on experiences and online resources for students.",
+      "Huawei AirEngine 8771-X1T solved Selfnet\u2019s need for improved campus network performance in office spaces because of its tri-band Wi-Fi 7 AP capabilities, resulting in seamless indoor and outdoor network experiences."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Huawei AirEngine 8771-X1T solved the need for higher bandwidth and faster connectivity of Selfnet because of its support for Wi-Fi 7 technology, 6 GHz band, and dynamic-zoom smart antennas, resulting in connection rates of 5764 Mbps and download speeds of over 1 gigabit at distances over 10 meters.",
+        "evidence": [
+          "Selfnet once again became an early adopter of Huawei Wi-Fi 7 APs.",
+          "While Wi-Fi 6 establishes a connection rate of 2401 Mbps between the smartphone and AP, Wi-Fi 7 surpasses this with a more than doubled rate of 5764 Mbps under optimal conditions.",
+          "Particularly impressive was the fact that at distances of over 10 meters, download speeds of over 1 gigabit were achieved."
+        ]
+      },
+      {
+        "summary": "Huawei AirEngine 6761-22T, AC6805, and AirEngine 5760-10 solved Selfnet\u2019s challenge of providing high-density, low-latency Wi-Fi access in diverse dormitory environments because of their multi-band capabilities, Gigabit connection speeds, and smart antennas, enabling 4,000 simultaneous client connections.",
+        "evidence": [
+          "Currently, 24 residential halls have Wi-Fi access, covering around 4,400 students (more than half of Selfnet\u2019s total members) with a peak of around 4,000 clients accessing the network simultaneously.",
+          "Huawei\u2019s latest Wi-Fi 6E AP AirEngine 6761-22T, Huawei wireless access controller (WAC) AC6805, Huawei Wi-Fi 6 AP AirEngine 5760-10 are used in different dorm sites at Selfnet.",
+          "They provide the students with multi-band access, Gigabit connection speeds, and low latencies by leveraging Huawei\u2019s innovative technologies such as multimedia intelligent scheduling and smart antennas."
+        ]
+      },
+      {
+        "summary": "Huawei Wi-Fi 7 products solved Selfnet's need to support emerging ICT professionals because of their cutting-edge Wi-Fi 7 capabilities like 6 GHz band utilization and hybrid cables, enabling better hands-on experiences and online resources for students.",
+        "evidence": [
+          "Selfnet builds and manages student dormitory networks that are constructed entirely by students, for students.",
+          "Working with Huawei, Selfnet will continuously follow up with new offerings to support the development of a new wave of ICT professionals, thereby giving them better online resources and hands-on experiences they need to get to where they want to be.",
+          "Huawei AirEngine 8771-X1T has built-in dynamic-zoom smart antennas, on-demand 5G/6G switching, exclusive hybrid cables with 300 m PoE++ power supply, and many other features."
+        ]
+      },
+      {
+        "summary": "Huawei AirEngine 8771-X1T solved Selfnet\u2019s need for improved campus network performance in office spaces because of its tri-band Wi-Fi 7 AP capabilities, resulting in seamless indoor and outdoor network experiences.",
+        "evidence": [
+          "To further advance Selfnet\u2019s both indoor and outdoor campus network experience, Selfnet chose Huawei Wi-Fi 7 APs AirEngine 8771-X1T in some specific locations such as its office spaces and the common areas outside the dorm rooms.",
+          "Huawei enterprise-level Wi-Fi 7 AP AirEngine 8771-X1T offers impressive capabilities in terms of bandwidth and performance, which is better than Wi-Fi 6 significantly."
+        ]
+      }
+    ]
+  }
+}

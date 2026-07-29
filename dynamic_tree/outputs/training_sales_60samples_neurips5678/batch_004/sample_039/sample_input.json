@@ -1,0 +1,59 @@
+{
+  "customer_company": "Chambers Gasket & Manufacturing Co.",
+  "seller_company": "Salesforce",
+  "industry": "",
+  "products": [
+    "B2B Commerce"
+  ],
+  "story_url": "",
+  "published_date": "2020-11-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Salesforce B2B Commerce solved the excessive time spent on manual data entry by Chambers Gasket sales reps because of its self-service online storefront, resulting in 18 minutes saved per transaction and $7.50 in savings per transaction.",
+      "Salesforce B2B Commerce solved Chambers Gasket's inability to efficiently handle small-revenue accounts because of its streamlined self-service portal, resulting in freeing up sales reps to quote new business and pursue growth opportunities.",
+      "Salesforce B2B Commerce solved the inefficiency of Chambers Gasket's order fulfillment process because of its automation capabilities that integrate with ERP systems, resulting in immediate order placement and faster processing.",
+      "Salesforce B2B Commerce solved Chambers Gasket's inability to scale during high-demand periods because of its automation and streamlined processes, resulting in a sevenfold increase in medical technology business in Q1 of 2020.",
+      "Salesforce B2B Commerce solved the difficulty customers faced in quickly ordering products because of its frictionless, streamlined shopping experience with features like tiered pricing and quick order, encouraging higher purchase volumes."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Salesforce B2B Commerce solved the excessive time spent on manual data entry by Chambers Gasket sales reps because of its self-service online storefront, resulting in 18 minutes saved per transaction and $7.50 in savings per transaction.",
+        "evidence": [
+          "Sales representatives were spending too much time entering information rather than pursuing new client opportunities. This was stifling business growth.",
+          "Converting an online sales order to B2B Commerce will save 18 minutes of human time per transaction, which translates to, on average, $7.50 in savings per transaction."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved Chambers Gasket's inability to efficiently handle small-revenue accounts because of its streamlined self-service portal, resulting in freeing up sales reps to quote new business and pursue growth opportunities.",
+        "evidence": [
+          "About 75% of our accounts are under $10,000, but that\u2019s only 11% of our revenue. I really wanted to drive those accounts to online ordering. That would free up my people to quote new business and create new opportunities because that\u2019s the only way we grow.",
+          "Customers are doing that themselves through the self-service portal."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved the inefficiency of Chambers Gasket's order fulfillment process because of its automation capabilities that integrate with ERP systems, resulting in immediate order placement and faster processing.",
+        "evidence": [
+          "Once completed, an order automatically becomes a Salesforce record and is placed in the ERP. Customers are notified right away that their order is being fulfilled.",
+          "Now the customer doesn\u2019t have to deal with, potentially, an out-of-office notice, or go back and forth to get their order filled."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved Chambers Gasket's inability to scale during high-demand periods because of its automation and streamlined processes, resulting in a sevenfold increase in medical technology business in Q1 of 2020.",
+        "evidence": [
+          "Without being able to drive many customer orders to B2B Commerce and lower that cost and time, I wouldn\u2019t have time to chase these new opportunities.",
+          "As a result, Chambers Gasket saw its business in the medical technology sphere jump sevenfold in the first quarter of 2020, its best quarter ever, revenue-wise."
+        ]
+      },
+      {
+        "summary": "Salesforce B2B Commerce solved the difficulty customers faced in quickly ordering products because of its frictionless, streamlined shopping experience with features like tiered pricing and quick order, encouraging higher purchase volumes.",
+        "evidence": [
+          "Kenny\u2019s customers already know the items and quantities they need. They don\u2019t want bells and whistles from a digital commerce site, sales pitches, or hand-holding to help them select an item.",
+          "Shoppers have multiple ways to quickly find the items they want, drill down for more details, enter the quantity, add it to the cart, and check out.",
+          "The B2B portal includes tiered pricing to encourage orders of higher quantities. Customers can also use the quick order feature to paste the part number and quantity right into their cart."
+        ]
+      }
+    ]
+  }
+}

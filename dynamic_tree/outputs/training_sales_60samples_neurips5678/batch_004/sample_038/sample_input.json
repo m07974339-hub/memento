@@ -1,0 +1,67 @@
+{
+  "customer_company": "Columbia Machine",
+  "seller_company": "Rockwell Automation",
+  "industry": "",
+  "products": [
+    "Allen\u2010Bradley CompactLogix programmable automation controller, Allen\u2010Bradley Kinetix 5700 EtherNet/IP servo drive, Allen\u2010Bradley VPL servo motors, Allen\u2010Bradley PowerFlex 525 AC drive"
+  ],
+  "story_url": "",
+  "published_date": "2015-07-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The Allen\u2010Bradley CompactLogix programmable automation controller solved the customer's need for a unified control environment because of its ability to maintain a common control architecture across the entire system, resulting in simplified operations and reduced complexity.",
+      "The Allen\u2010Bradley Kinetix 5700 EtherNet/IP servo drive and VPL servo motors solved the issue of achieving high-speed, precise performance during palletizing and wrapping because of their integrated motion control capabilities, enabling smooth and accurate movements.",
+      "The Allen\u2010Bradley PowerFlex 525 AC drive solved the challenge of variable speed control for hoist, turntable, and film pre-stretch because of its ability to precisely adjust speed, resulting in better load stability during wrapping.",
+      "The FL6200SW palletizer solved the problem of space constraints and load instability because of its integrated stretch wrapping feature and smaller footprint, resulting in stabilized column-stacked loads and efficient use of space.",
+      "The FL6200SW palletizer solved the need for flexible and rapid packaging transitions because of its 'zero-time' changeover capability, enabling automatic adjustments based on barcode inputs.",
+      "The FL6200SW system solved the issue of maintaining operator safety because of its Category 3, Performance Level D safety components, ensuring industry-leading safety standards."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The Allen\u2010Bradley CompactLogix programmable automation controller solved the customer's need for a unified control environment because of its ability to maintain a common control architecture across the entire system, resulting in simplified operations and reduced complexity.",
+        "evidence": [
+          "Maintained a common control environment across entire system.",
+          "To minimize complexity, the FL6200SW is built on a single control architecture featuring an Allen\u2010Bradley\u00ae CompactLogixTM controller."
+        ]
+      },
+      {
+        "summary": "The Allen\u2010Bradley Kinetix 5700 EtherNet/IP servo drive and VPL servo motors solved the issue of achieving high-speed, precise performance during palletizing and wrapping because of their integrated motion control capabilities, enabling smooth and accurate movements.",
+        "evidence": [
+          "Achieved high-speed, precise performance regardless of product being palletized and stretch wrapped.",
+          "For integrated motion, the palletizer includes Allen\u2010Bradley Kinetix\u00ae 5700 servo drives and VPL servo motors.",
+          "The servo technology delivers the accurate, smooth movement you would expect with a robotic system."
+        ]
+      },
+      {
+        "summary": "The Allen\u2010Bradley PowerFlex 525 AC drive solved the challenge of variable speed control for hoist, turntable, and film pre-stretch because of its ability to precisely adjust speed, resulting in better load stability during wrapping.",
+        "evidence": [
+          "For variable speed control of the hoist, turntable and film pre-stretch, the wrapper relies on Allen\u2010Bradley PowerFlex\u00ae 525 AC drives.",
+          "With variable speed drives controlling the film carriage rolls, pre-stretch can be precisely controlled throughout pallet wrapping cycle."
+        ]
+      },
+      {
+        "summary": "The FL6200SW palletizer solved the problem of space constraints and load instability because of its integrated stretch wrapping feature and smaller footprint, resulting in stabilized column-stacked loads and efficient use of space.",
+        "evidence": [
+          "The integrated system has a significantly smaller footprint than two separate machines.",
+          "A concurrent stretch wrapping feature helps stabilize even difficult to manage column-stacked loads.",
+          "The addition of an integrated stretch wrapper helps when load stability or space constraints are a challenge."
+        ]
+      },
+      {
+        "summary": "The FL6200SW palletizer solved the need for flexible and rapid packaging transitions because of its 'zero-time' changeover capability, enabling automatic adjustments based on barcode inputs.",
+        "evidence": [
+          "The FL6200SW can transition from one package type, layer pattern or wrapping pattern to another automatically, based on information received from barcode scanners or other input methods.",
+          "The smart machine features 'zero-time' changeover."
+        ]
+      },
+      {
+        "summary": "The FL6200SW system solved the issue of maintaining operator safety because of its Category 3, Performance Level D safety components, ensuring industry-leading safety standards.",
+        "evidence": [
+          "Safety is a key priority for Columbia Machine and the FL6200SW system features an industry-leading safety and guarding package that includes Category 3, Performance Level D safety components."
+        ]
+      }
+    ]
+  }
+}

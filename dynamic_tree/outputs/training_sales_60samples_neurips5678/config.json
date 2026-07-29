@@ -1,0 +1,17 @@
+{
+  "batch_size": 10,
+  "question_budget": 25,
+  "initial_wave_budget": 5,
+  "num_reflection_checkpoints": 2,
+  "max_agent_steps": 10,
+  "max_workers": 20,
+  "exploration_budget": 3,
+  "base_urls": [
+    "http://pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1",
+    "http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1",
+    "http://pluto-prod-anon-neurips-7-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1",
+    "http://pluto-prod-anon-neurips-8-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1"
+  ],
+  "data_path": "data/ground_truth_as_train_set_minus_6_months_sample_60_seed42.json",
+  "total_samples": 60
+}

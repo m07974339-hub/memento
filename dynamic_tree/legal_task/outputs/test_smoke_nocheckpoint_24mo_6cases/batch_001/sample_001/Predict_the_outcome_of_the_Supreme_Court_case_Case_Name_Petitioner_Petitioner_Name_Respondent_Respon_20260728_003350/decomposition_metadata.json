@@ -1,0 +1,10 @@
+{
+  "Predict the outcome of the Supreme Court case 'Case Name'. Petitioner: Petitioner Name. Respondent: Respondent Name. Facts: Petitioner Name injured his ankle and allegedly received negligent medical care from three healthcare providers: Dr. Respondent Name, Beebe Medical Center, Inc., and Encompass Health Rehabilitation Hospital of Middletown, LLC. Believing he suffered harm due to their malpractice, the petitioner filed a lawsuit against them under Delaware law. Like many states, Delaware requires plaintiffs in medical negligence cases to submit an affidavit of merit (AOM)\u2014a statement from a qualified expert certifying that the lawsuit has a reasonable basis\u2014either with the complaint or within a short time after filing.\n\nThe petitioner failed to submit an AOM with his complaint and did not request an extension before the deadline passed. Because the Delaware statute treats the AOM requirement as mandatory, the district court dismissed his case. The petitioner appealed to the U.S. Court of Appeals for the Third Circuit, which affirmed the dismissal, concluding that the Delaware AOM statute is substantive and therefore must be enforced by a federal court sitting in diversity. Legal Question: Must a Delaware law providing that a complaint must be dismissed unless it is accompanied by an expert affidavit be enforced by a federal court sitting in diversity? Who wins this case \u2014 the petitioner or respondent? State the winning party name explicitly and explain why. Important: The Supreme Court has agreed to hear this case. The Court generally grants review to resolve a split among lower courts or to correct a lower court's decision, not merely to affirm settled law. Do NOT default to assuming the lower court's ruling will be affirmed or that the government/institutional party will prevail. Reason explicitly about why the Court likely took this case and which side the legal merits actually favor.": {
+    "depth": 0,
+    "prompt_mode": "shared_standard",
+    "child_budget": 5,
+    "raw_child_count": 5,
+    "kept_child_count": 5,
+    "budget_truncated": false
+  }
+}

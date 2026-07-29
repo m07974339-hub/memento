@@ -1,0 +1,61 @@
+{
+  "customer_company": "Rowan Companies",
+  "seller_company": "PTC",
+  "industry": "",
+  "products": [
+    "Kepware Server, Kepware Server IoT Gateway advanced plug-in, Manufacturing Suite, WITS Suite, Hortonworks Data Platform (HDP\u00ae), Hortonworks DataFlow (HDFTM)"
+  ],
+  "story_url": "",
+  "published_date": "2018-02-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "Kepware Server IoT Gateway advanced plug-in solved Rowan's inability to transfer real-time offshore data to onshore teams due to intermittent satellite connectivity and network latency because of its ability to reliably collect real-time industrial data and instantly stream it into Hortonworks DataFlow (HDF), prioritizing, compressing, and encrypting data[, resulting in secure and reliable data transfer and compliance with 2019 BSEE regulations].",
+      "Manufacturing Suite and WITS Suite for Kepware Server solved Rowan's inability to connect diverse industrial control systems (ICS) because of their capability to connect blowout preventer (BOP) control systems, drilling systems, and power generation systems[, enabling real-time monitoring, troubleshooting, diagnostics, and performance measurement].",
+      "Hortonworks Data Platform (HDP\u00ae) and Hortonworks DataFlow (HDFTM) solved Rowan's lack of scalable offshore-to-onshore data architecture because of their ability to seamlessly stream data, prioritize its importance, compress, and encrypt it[, resulting in near real-time transmission windows using 3,200 tags and 50 kilobytes of bandwidth during initial deployment].",
+      "Hortonworks DataFlow (HDFTM) solved Rowan's challenge of ensuring that critical offshore data reached onshore teams securely and efficiently because of its ability to prioritize, compress, and encrypt data[, allowing Rowan to deploy the solution on 25 rigs within six months and scale up to 10,000 tags and 150 kilobytes of bandwidth].",
+      "The combined Kepware Server IoT Gateway, Hortonworks Data Platform, and Hortonworks DataFlow solved Rowan's inefficiency in predictive analytics and maintenance forecasting because of their ability to collect and analyze real-time industrial data[, reducing downtime and alleviating troubleshooting trips to rigs]."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "Kepware Server IoT Gateway advanced plug-in solved Rowan's inability to transfer real-time offshore data to onshore teams due to intermittent satellite connectivity and network latency because of its ability to reliably collect real-time industrial data and instantly stream it into Hortonworks DataFlow (HDF), prioritizing, compressing, and encrypting data[, resulting in secure and reliable data transfer and compliance with 2019 BSEE regulations].",
+        "evidence": [
+          "Rowan\u2019s offshore drillships can be located in remote parts of the world where intermittent satellite connectivity\u2014along with network latency and bandwidth issues\u2014make communication with onshore support very difficult.",
+          "By leveraging the IoT Gateway advanced plug-in, Rowan reliably collects real-time industrial data from the multiple systems and instantly streams it into HDF, which Rowan has set up to prioritize, compress and encrypt data before storing it locally.",
+          "In addition, Rowan will be able to comply with the important BSEE regulations going into effect in 2019."
+        ]
+      },
+      {
+        "summary": "Manufacturing Suite and WITS Suite for Kepware Server solved Rowan's inability to connect diverse industrial control systems (ICS) because of their capability to connect blowout preventer (BOP) control systems, drilling systems, and power generation systems[, enabling real-time monitoring, troubleshooting, diagnostics, and performance measurement].",
+        "evidence": [
+          "Rowan utilizes the Manufacturing and WITS suites for Kepware Server to connect various ICS. These systems include the blowout preventer (BOP) control system, drilling systems and power generation systems.",
+          "Enabled the real-time monitoring, troubleshooting, diagnostics and performance measurement of rigs\u2014regardless of location."
+        ]
+      },
+      {
+        "summary": "Hortonworks Data Platform (HDP\u00ae) and Hortonworks DataFlow (HDFTM) solved Rowan's lack of scalable offshore-to-onshore data architecture because of their ability to seamlessly stream data, prioritize its importance, compress, and encrypt it[, resulting in near real-time transmission windows using 3,200 tags and 50 kilobytes of bandwidth during initial deployment].",
+        "evidence": [
+          "Recognizing the need for reliable offshore-to-onshore connectivity for global, near real-time data access and advanced scalability, the Rowan team worked to develop a competitive strategy that would capitalize on the Internet of Things (IoT).",
+          "After seeing how well the Hortonworks tools worked with the IoT Gateway, it was easy to move forward with this decision.",
+          "Rowan implemented the Hortonworks and Kepware solutions on its first drillship in less than 90 days, utilizing 3,200 tags and 50 kilobytes of bandwidth."
+        ]
+      },
+      {
+        "summary": "Hortonworks DataFlow (HDFTM) solved Rowan's challenge of ensuring that critical offshore data reached onshore teams securely and efficiently because of its ability to prioritize, compress, and encrypt data[, allowing Rowan to deploy the solution on 25 rigs within six months and scale up to 10,000 tags and 150 kilobytes of bandwidth].",
+        "evidence": [
+          "Rowan has set up [HDF] to prioritize, compress and encrypt data before storing it locally.",
+          "The idea that we\u2019d be able to deploy this solution on 25 rigs within six months seemed unfathomable to me.",
+          "When complete, the solution will utilize up to 10,000 tags and 150 kilobytes of bandwidth."
+        ]
+      },
+      {
+        "summary": "The combined Kepware Server IoT Gateway, Hortonworks Data Platform, and Hortonworks DataFlow solved Rowan's inefficiency in predictive analytics and maintenance forecasting because of their ability to collect and analyze real-time industrial data[, reducing downtime and alleviating troubleshooting trips to rigs].",
+        "evidence": [
+          "We realized that we would be able to use this data acquisition for advanced intelligence, including analytics and maintenance.",
+          "With predictive analytics and maintenance forecasting, Rowan expects to reduce downtime and alleviate future troubleshooting trips to the rigs."
+        ]
+      }
+    ]
+  }
+}

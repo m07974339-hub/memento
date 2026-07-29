@@ -1,0 +1,12 @@
+{
+  "solver_mode": "iterative_decompose",
+  "max_attempts": 3,
+  "max_workers": 20,
+  "base_urls": [
+    "http://pluto-prod-anon-neurips-5-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1",
+    "http://pluto-prod-anon-neurips-6-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1",
+    "http://pluto-prod-anon-neurips-7-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1",
+    "http://pluto-prod-anon-neurips-8-1-0.tenant-ea37ae57a28d44f485b7ca993efe3e6e-firefly-project-uv.svc.cluster.local:8000/v1"
+  ],
+  "child_budget_by_depth": {}
+}

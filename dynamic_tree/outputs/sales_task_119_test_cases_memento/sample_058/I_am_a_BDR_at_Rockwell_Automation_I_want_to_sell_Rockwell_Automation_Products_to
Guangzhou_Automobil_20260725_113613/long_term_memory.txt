@@ -1,0 +1,171 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Distinguish between manufacturer direct content and partner ecosystem content
+When to use: When researching vendor partnerships, channel capabilities, or deployment intelligence
+Why it works: Manufacturer content focuses on product marketing while partner content focuses on implementation realities
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: In highly regulated industries, the evaluation criteria for Economic Buyers often shift to "Audit-Ready reporting capabilities"
+Domain: Enterprise Security / Value Proposition Design
+Context: Making regulatory compliance a primary dealbreaker
+
+I have learned that understanding the strategic drivers and timing for enterprise procurement requires looking beyond generic industry trends to specific internal initiatives and frameworks that create a demand for unified platforms over disparate, decentralized systems.
+
+I have learned that the critical window for decision-making in large enterprises is often dictated by the need to support a specific operational ramp-up or a shift in production strategy, such as moving from high-volume legacy models to high-mix flexible manufacturing, which triggers urgent procurement cycles.
+
+I have learned that legacy product lines are often effectively obsolete and have been fully superseded by newer, cloud-native architectures that inherit and expand previous capabilities, meaning research must identify the current standard recommendation rather than the historical product name.
+
+I have learned that a key differentiator for modern industrial software in regulated supply chains is the presence of pre-configured best practices for specific industry compliance standards (such as quality management or safety regulations), which makes the solution a natural fit compared to generalist alternatives.
+
+I have learned that in certain regions, critical regulatory pillars like data sovereignty and cybersecurity laws strictly dictate procurement criteria, prioritizing compliance and local data residency over pure functional capability, often creating a hard stop for foreign vendors without local infrastructure.
+
+I have learned that mandates for end-to-end traceability in specific product lines (such as battery cells or components) often require native API integration with national regulatory platforms, making manual entry non-compliant and necessitating automated data capture at the granular level.
+
+I have learned that in highly regulated industries, there is often implicit pressure to prioritize domestic vendors or heavily localized solutions to align with supply chain security regulations, which may disfavor foreign software giants despite their technical superiority.
+
+I have learned that for State-Owned Enterprises (SOEs) and large conglomerates, specific vendor selection details are intentionally kept proprietary and rarely disclosed in public press releases, meaning that identification of vendors is often an inference based on historical ties rather than confirmed fact.
+
+I have learned that large enterprises often operate a hybrid or split architecture where joint ventures may use systems derived from global parent standards that differ significantly from the systems used by domestic operations, creating a complexity that public data often obscures.
+
+I have learned that operational challenges driving modernization are frequently tied to specific internal strategic priorities like refining quality, managing supply chain reconfiguration, and meeting energy efficiency goals, which require capabilities that legacy systems cannot support.
+
+I have learned that public search results for enterprise technology deployments are often dominated by outdated documents or generic vocabulary, with a complete absence of specific technical whitepapers or confirmed deployment news for recent years, indicating that general search is a flawed method for pinpointing current vendors.
+
+I have learned that definitive answers regarding specific vendor stacks often require accessing internal procurement data, attending specialized technical conferences where partners are named, or consulting paid industry analyst reports rather than relying on general search results.
+
+I have learned that modern industrial systems often leverage specific protocols and edge gateways to connect with a wide range of vendor hardware, meaning that legacy hardware does not strictly need to be replaced if edge connectivity is used to translate data into modern formats.
+
+I have learned that the data flow mechanics in modern manufacturing execution systems involve establishing connections to operational technology networks, mapping specific tags directly into a central database, and using auto-triggering logic to prompt operator actions without manual intervention.
+
+I have learned that the critical failure of legacy systems often lies in their batch processing nature, which prevents real-time correlation of operational variables (like energy spikes) with production metrics, a granularity that modern architectures must provide for sustainability tracking.
+
+I have learned that legacy systems often lack the capability to natively generate auditable data trails for environmental compliance or carbon accounting, making them unable to support financial incentives or green factory certifications that require continuous, tamper-proof digital logs.
+
+I have learned that modern cloud-native architectures treat traceability of complex components (like batteries) as a first-class data point, whereas legacy architectures struggle to support this without heavy, unstable customization.
+
+I have learned that strategic alignment between internal digital transformation frameworks and the architectural features of modern software (such as single-database architecture) is a primary driver for replacing decentralized, plant-level procurement models with unified, group-wide platforms.
+
+I have learned that the absence of specific public case studies for enterprise software implementations in a specific region is often a structural reality due to confidentiality and non-disclosure agreements, rather than a lack of actual deployments or activity.
+
+I have learned that public discourse on large enterprises is often exclusively positive, focusing on achievements and strategic partnerships, meaning that operational gaps, inefficiencies, and system failures are unrecorded in the public domain and only found in confidential consulting reports.
+
+I have learned that competitive differentiators in specific industry clusters are often defined by distinct strategic claims, such as vertical integration, full-stack software integration, or the use of proprietary operating systems, rather than generic digital transformation claims.
+
+I have learned that large OEMs and SOEs strictly treat internal decision-making roles, committees, and vendor evaluation processes as proprietary information, with governance structures that are typically overseen by cross-functional committees involving IT, Operations, Engineering, and Finance.
+
+I have learned that standard industry procurement protocols for enterprise software typically follow a strict sequence of RFP issuance, technical and commercial scoring based on specific weighted criteria, and a pilot phase before full-scale rollout, even when the specific details are hidden from public view.
+
+I have learned that uncovering hidden internal information regarding governance and decision-making requires highly specialized actions such as direct inquiry to procurement offices, analysis of government tender platforms, or attendance at specific industry events, as general web searches offer zero visibility.
+
+I have learned that large-scale enterprise implementations in specific markets often rely on a "Global + Local" hybrid strategy where local System Integrators are critical for adapting global standards to local realities, proprietary hardware, and specific safety compliance standards.
+
+I have learned that the ecosystem for enterprise software often includes "Tier 0" Strategic Partners who co-develop industry-specific solutions for complex processes rather than just executing standard implementations, moving beyond standard implementation to address market-specific pain points.
+
+I have learned that implementation realities in specific regions may include rapid response requirements for 24/7 on-site support, specific workforce upskilling channels to address skills gaps, and the use of pre-packaged modular designs to manage the complexity of high-volume production.
+
+I have learned that the specific prioritization of software capabilities for modern manufacturing lines has shifted distinctly toward AI-driven predictive quality control and integration with over-the-air software updates, bridging the gap between physical manufacturing and the vehicle's digital lifecycle.
+
+I have learned that modern manufacturing ecosystems often demand hyper-connectivity with real-time integration into private 5G networks to support extremely tight cycle times, a throughput requirement that legacy system latency cannot support.
+
+I have learned that localization in enterprise software involves more than simple translation, requiring native localization of the entire stack (interfaces, HMIs, and reporting) to allow operators to use native languages while maintaining aggregated global reporting for executives.
+
+I have learned that specific regulatory mandates now drive the creation of digital twins for critical components (such as battery packs) to comply with material origin tracking and carbon footprint requirements, making this a non-negotiable feature for new deployments in the sector.
+
+I have learned that enterprise selection criteria in the EV transition are heavily derived from specific trends like EV-specific traceability, AI/ML capabilities for quality control, and the need for modular configuration to handle radical shifts in production architecture.
+
+I have learned that large vendors often position themselves by avoiding direct price wars and instead competing on distinct pillars such as global standardization versus local customization, vertical expertise versus ERP-first approaches, and infrastructure versus application layers.
+
+I have learned that architectural superiority in high-volume assembly is often confirmed through mechanisms like cloud-native multi-tenancy, native ERP/MES integration to eliminate silos, and plant edge orchestration for real-time error proofing and dynamic setup.
+
+I have learned that specific product lines may be superseded by newer branding, correcting previous knowledge where a system previously known by a generic suite name is actually a specific standalone product marketed under a different name.
+
+I have learned that the architectural distinction between legacy and new systems often reinforces the necessity of migration, as legacy systems were asset-centric and on-premise, whereas modern systems offer a unified data model that eliminates silos without custom middleware.
+
+I have learned that the timeline and resource advantages of modern architecture are often defined by deployment speed, with pre-configured industry workflows enabling rapid deployment in months rather than the years required for heavy custom engineering.
+
+I have learned that update mechanisms in modern software offer continuous, automatic weekly updates including security and regulatory patches without user downtime, contrasting with the risky, disruptive major releases of legacy systems.
+
+I have learned that the integration capabilities of modern software address supply chain needs by extending traceability from raw material suppliers through to the end customer, providing real-time status visibility that legacy systems focused only on factory walls could not achieve.
+
+I have learned that the core architectural philosophy of legacy systems was often asset-centric, focusing on machines and production orders rather than the holistic product lifecycle, which contrasts sharply with the modern product-centric approach of successors.
+
+I have learned that legacy systems often had strict dependencies on specific relational database management requiring specialized administrators for optimization, a resource-intensive requirement that contrasts with the managed, elastic nature of modern cloud architectures.
+
+I have learned that the implementation cadence of legacy systems relied on periodic, major version releases every few years which were disruptive, contrasting with the continuous update mechanisms of modern platforms.
+
+I have learned that legacy systems included specific functional workflows like Just-in-Sequence support and automated statistical process control, but these were often rigid compared to the flexibility required by modern manufacturing strategies.
+
+I have learned that the integration depth of legacy systems was defined by deep native ties to specific hardware ecosystems, creating seamless loops for data ingestion and operator alerts that were key differentiators against generalist systems of that era.
+
+I have learned that the structural financial implications of legacy system architecture often involved silos between MES and ERP requiring complex custom interfaces, leading to data latency that prevented real-time cost tracking.
+
+I have learned that scalability constraints in legacy systems were tied directly to hardware provisioning, requiring the purchase of additional physical servers and increased administrative capacity during peak periods, a rigid limitation that cloud-based scaling has rendered obsolete.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+Strategy: Construct search queries using site-specific operators targeting technical documentation hubs rather than broad industry keywords.
+When to use: When researching specific sales methodologies, technical playbooks, or operational workflows for B2B prospecting.
+Why it works: General search engines rank high-traffic social media profiles and SEO-driven marketing content above specialized technical documentation, creating research noise that obscures actionable intelligence.
+
+## Declarative Cache Updates
+Fact: Technology stack adoption indicators are often more visible through technical hiring patterns and job requirement analysis than through public vendor announcements.
+Domain: Enterprise Technology Procurement / Talent Intelligence
+Source context: LinkedIn profile analysis during general prospect research showing technical roles and titles.

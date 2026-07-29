@@ -1,0 +1,106 @@
+{
+  "customer_company": "MulticoreWare",
+  "seller_company": "Oracle",
+  "industry": "",
+  "products": [
+    "OCI Virtual Cloud Network (VCN), OCI Object Storage, OCI File Storage, OCI Boot Volumes, OCI Vault, OCI Network Load Balancer, OCI Networking, OCI Kubernetes Engine (OKE), OCI Identity and Access Management (IAM), OCI Container Registry"
+  ],
+  "story_url": "",
+  "published_date": "2023-07-11",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "OCI Virtual Cloud Network (VCN) solved MulticoreWare\u2019s issue of customizable and secure networking environments because of its ability to provide complete control over cloud networking environments like a traditional data center network.",
+      "OCI Object Storage solved MulticoreWare\u2019s challenge of securely storing large amounts of data for application base models because of its ability to consolidate multiple data sources for analytics and storage.",
+      "OCI File Storage solved MulticoreWare\u2019s issue of scalable file management for their application because of its elastic file system that scales automatically to accommodate growth up to 8 exabytes.",
+      "OCI Container Registry solved MulticoreWare\u2019s problem of high costs for pulling container images because of its cost-efficient Docker registry service integrated with Kubernetes deployments, resulting in reduced costs for this service.",
+      "OCI Kubernetes Engine (OKE) solved MulticoreWare\u2019s challenge of managing containerized workloads with high performance because of its free, Oracle-managed container orchestration service that integrates seamlessly with OCI services and supports preemptible instances configuration, resulting in scalable and cost-efficient operations.",
+      "OCI Vault solved MulticoreWare\u2019s security challenges of managing encryption keys and secrets because of its management service that stores and secures access to resources.",
+      "OCI Identity and Access Management (IAM) solved MulticoreWare\u2019s difficulty in enforcing security policies because of its integrated service that simplifies access policy enforcement through least privilege and zero-trust principles.",
+      "OCI Boot Volumes solved MulticoreWare\u2019s issue of managing instance scaling and troubleshooting because of its feature that preserves boot volume data even after instance termination, enabling better control and repair.",
+      "OCI Networking solved MulticoreWare\u2019s challenge of reducing data transfer costs because of its inexpensive data egress charges and customizable, isolated VCNs, resulting in significant cost savings.",
+      "OCI Load Balancer solved MulticoreWare\u2019s need for fault-tolerant application traffic routing because of its ability to distribute web requests across servers and automatically route traffic across availability domains.",
+      "OCI services collectively solved MulticoreWare\u2019s existing challenge of high operational costs because of their preemptible instances configuration, integrated container registry, and efficient Compute shapes, resulting in 60% cost savings and a projected 75% savings with further optimizations."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "OCI Virtual Cloud Network (VCN) solved MulticoreWare\u2019s issue of customizable and secure networking environments because of its ability to provide complete control over cloud networking environments like a traditional data center network.",
+        "evidence": [
+          "VCNs are customizable and private cloud networks on OCI.",
+          "The VCN provides complete control over cloud networking environment like a traditional data center network."
+        ]
+      },
+      {
+        "summary": "OCI Object Storage solved MulticoreWare\u2019s challenge of securely storing large amounts of data for application base models because of its ability to consolidate multiple data sources for analytics and storage.",
+        "evidence": [
+          "OCI Object Storage enables you to securely store any type of data in its native format.",
+          "Integration of application base models in Kubernetes deployments using Object Storage."
+        ]
+      },
+      {
+        "summary": "OCI File Storage solved MulticoreWare\u2019s issue of scalable file management for their application because of its elastic file system that scales automatically to accommodate growth up to 8 exabytes.",
+        "evidence": [
+          "File Storage is a fully managed elastic file system built for the cloud that enables customers to migrate their enterprise workloads to the cloud.",
+          "Integrating network file system (NFS) client provisioner with the file storage system was required for file management of the application."
+        ]
+      },
+      {
+        "summary": "OCI Container Registry solved MulticoreWare\u2019s problem of high costs for pulling container images because of its cost-efficient Docker registry service integrated with Kubernetes deployments, resulting in reduced costs for this service.",
+        "evidence": [
+          "Before migrating, MulticoreWare\u2019s deployment of Kubernetes applications incurred extra costs for pulling the images from the container registry.",
+          "OCI\u2019s Container Registry has helped in reducing the cost for this service."
+        ]
+      },
+      {
+        "summary": "OCI Kubernetes Engine (OKE) solved MulticoreWare\u2019s challenge of managing containerized workloads with high performance because of its free, Oracle-managed container orchestration service that integrates seamlessly with OCI services and supports preemptible instances configuration, resulting in scalable and cost-efficient operations.",
+        "evidence": [
+          "OCI Kubernetes Engine (OKE) is an Oracle-managed container orchestration service that can reduce the time and cost to build modern cloud native applications.",
+          "The configuration of preemptible instances in the OKE node pool makes the offering available better and cheaper."
+        ]
+      },
+      {
+        "summary": "OCI Vault solved MulticoreWare\u2019s security challenges of managing encryption keys and secrets because of its management service that stores and secures access to resources.",
+        "evidence": [
+          "OCI Vault is a management service that stores and manages master encryption keys and secrets for secure access to resources.",
+          "OCI security zones help secure the sensitive data storage and database resources by making security mandatory and always on."
+        ]
+      },
+      {
+        "summary": "OCI Identity and Access Management (IAM) solved MulticoreWare\u2019s difficulty in enforcing security policies because of its integrated service that simplifies access policy enforcement through least privilege and zero-trust principles.",
+        "evidence": [
+          "OCI IAM provides an innovative, fully integrated service that delivers all the core identity and access management capabilities through a multitenant cloud platform.",
+          "OCI simplifies the access policy by enforcing least privilege and zero-trust principles and makes it easy to understand identity and access management (IAM) policies."
+        ]
+      },
+      {
+        "summary": "OCI Boot Volumes solved MulticoreWare\u2019s issue of managing instance scaling and troubleshooting because of its feature that preserves boot volume data even after instance termination, enabling better control and repair.",
+        "evidence": [
+          "When you terminate the instance, you can preserve the boot volume and its data.",
+          "This feature gives you more control and management options for your compute instance boot volumes, and enables instance scaling, and troubleshooting and repair."
+        ]
+      },
+      {
+        "summary": "OCI Networking solved MulticoreWare\u2019s challenge of reducing data transfer costs because of its inexpensive data egress charges and customizable, isolated VCNs, resulting in significant cost savings.",
+        "evidence": [
+          "OCI networking and connectivity products and services enable customers to manage and scale their networks.",
+          "Before migrating, MulticoreWare was charged for various inter- and intralevel data transfer, inbound and outbound. With OCI, they\u2019ve been using this service with sufficient service limits."
+        ]
+      },
+      {
+        "summary": "OCI Load Balancer solved MulticoreWare\u2019s need for fault-tolerant application traffic routing because of its ability to distribute web requests across servers and automatically route traffic across availability domains.",
+        "evidence": [
+          "The OCI Load Balancing service enables you to distribute web requests across an array of servers and automatically route traffic across availability domains resulting in high availability and fault tolerance for applications or data sources.",
+          "Implementation of NGINX ingress controller for exposing applications service to the customer."
+        ]
+      },
+      {
+        "summary": "OCI services collectively solved MulticoreWare\u2019s existing challenge of high operational costs because of their preemptible instances configuration, integrated container registry, and efficient Compute shapes, resulting in 60% cost savings and a projected 75% savings with further optimizations.",
+        "evidence": [
+          "With OCI, MulticoreWare has realized cost savings of around 60% when compared to the prior cloud provider since their migration.",
+          "They\u2019re anticipating around 75% of cost savings with more added functionalities to the instance configurations, such as preemptible instances configuration for OKE node pools."
+        ]
+      }
+    ]
+  }
+}

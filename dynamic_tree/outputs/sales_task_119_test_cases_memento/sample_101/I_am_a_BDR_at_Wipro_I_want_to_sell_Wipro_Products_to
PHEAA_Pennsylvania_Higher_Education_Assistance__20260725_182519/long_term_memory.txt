@@ -1,0 +1,141 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Prioritize customer commercial reality over seller internal capabilities
+When to use: When conducting prospect research for sales opportunity identification
+Why it works: Research quality depends on understanding the customer's current vendors, pain points, and triggers
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Hybrid service-platform solutions face operational dependencies rather than technical license limits
+Domain: Enterprise Solution Positioning / Deployment
+Context: Primary deployment constraints are rarely technical license limits but rather operational dependencies such as data maturity requirements and the complexity of customizing unique business logic
+
+I have learned that proprietary internal terms and branded campaign names found in vendor materials often require independent verification through general web searches, as their public existence is uncertain and they may represent internal rebranding or marketing concepts rather than verifiable public facts.
+
+I have learned that in quasi-governmental or state-related agencies, internal stakeholder hierarchies and procurement approval chains are rarely published online and must be inferred based on standard public sector models where business owners define needs, technical leads validate feasibility, and executive bodies oversee high-value expenditures.
+
+I have learned that strategic technology drivers for specific state-affiliated agencies are often not explicitly stated in public documents but can be reliably inferred by analyzing their core public-facing programs, such as student loan programs, for patterns like the need for mobile-first customer experiences, operational efficiency through automation, and strict data sovereignty requirements.
+
+I have learned that the current technology infrastructure of state agencies is rarely documented in full public detail, necessitating the use of general industry patterns (such as hybrid cloud models separating sensitive and non-sensitive workloads) as a baseline for inference while acknowledging that specific vendor names and deployment architectures often remain commercially confidential until contract awards.
+
+I have learned that timing indicators for government technology modernization projects are frequently triggered by external federal regulatory changes or statutory deadlines rather than internal strategic planning, creating critical stabilization windows that dictate the urgency of technology adoption cycles.
+
+I have learned that state higher education assistance agencies often operate with significant procurement autonomy distinct from central state mandates, meaning they may bypass standard centralized "cloud-first" edicts and rely on specialized portals or independent master service agreements rather than unified state-wide vendor contracts.
+
+I have learned that large IT contracts in the state sector often utilize Indefinite Delivery/Indefinite Quantity (IDIQ) vehicles with task orders that are legally protected from public disclosure under trade secret exemptions, creating a visibility gap where specific vendor relationships remain hidden even in comprehensive public records searches.
+
+I have learned that federal regulatory frameworks often supersede state-level technology mandates for agencies handling federal funds, meaning that compliance with federal security and data standards effectively overrides or renders secondary any state-specific "cloud-first" strategies or cost-reduction goals.
+
+I have learned that the compliance landscape for financial-aid agencies involves a unique convergence of education, finance, and government regulations, where overlapping mandates like FERPA, GLBA, and state breach notification laws create a complex constraint matrix that dictates specific technical architectures and vendor selection criteria.
+
+I have learned that the technical pain points caused by federal legislative changes often manifest as schema incompatibility and data field migration issues rather than simple software updates, requiring fundamental code rewrites or API integration workarounds that create immediate operational bottlenecks.
+
+I have learned that technology spending in state education agencies is frequently absorbed into operating budgets or federal pass-through grants rather than distinct capital IT line items, which complicates the identification of funding sources for large-scale modernization projects through traditional public budget analysis.
+
+I have learned that state agency access to cloud services is often mediated through third-party system integrators or consolidated procurement vehicles rather than direct contracts with cloud providers, resulting in a distributed decision-making process where the "winner" of a cloud engagement varies by specific task order rather than a single entity winning the whole modernization effort.
+
+I have learned that verified industry-wide pain points and modernization challenges for specific government sub-sectors are best sourced from specialized industry associations and annual reports rather than general web searches or federal news snippets, as these bodies track structured data on staffing gaps and technical hurdles.
+
+I have learned that distinguishing between an agency's core operational brands and its historical affiliates is critical for accurate vendor mapping, as spin-offs or separate nonprofit entities can obscure the current direct service delivery model and the true scope of legacy system dependencies.
+
+I have learned that the specific confirmation of legacy infrastructure vendors, such as those employing mainframe engineers, provides a concrete entry point for value propositions aimed at replacing aging systems, transforming general assumptions about technical debt into specific, evidence-based competitive opportunities.
+
+I have learned that state-related agencies defining their own technology standards are primarily driven by federal mandates for interoperability and security rather than state-level consortia, meaning their architectural constraints are defined by federal guidelines rather than shared state service standards.
+
+I have learned that embedding compliance and automated auditing capabilities directly into cloud solutions can serve as a powerful differentiator in regulated industries, specifically addressing the dual pressures of financial and educational data protection without requiring a top-down architectural overhaul.
+
+I have learned that modernizing platforms for agility and dynamic adaptation can be a compelling narrative to address the specific technical friction caused by rapidly changing federal data requirements, transforming regulatory delays into an opportunity to demonstrate operational resilience.
+
+I have learned that identifying specific business outcomes, such as the unification of siloed data streams between savings and loan platforms to eliminate latency, provides a concrete and measurable value proposition that bridges distinct operational silos within a single agency.
+
+I have learned that quantified metrics regarding migration speed and efficiency, such as the potential to reduce timelines by a specific percentage through automated pipelines, can be effectively used to address the rigid budgetary and regulatory deadlines that constrain state agency execution.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Use employee profiles and job postings to infer incumbent technology stack when vendor information is undisclosed
+When to use: When researching government agencies, state-related organizations, or entities with confidential vendor relationships
+Why it works: Employee roles (e.g., "Senior Mainframe Engineer") and company affiliations reveal specific technology dependencies and legacy systems that create concrete modernization entry points
+
+Strategy: Accept low public visibility on IT infrastructure as baseline for government and regulated sector prospects
+When to use: When conducting prospect research for quasi-governmental entities, state-related organizations, or financial/healthcare agencies
+Why it works: Prevents wasted cycles seeking unavailable public data and enables alternative inference strategies from indirect signals
+
+Strategy: Leverage hiring patterns as technology indicators to identify infrastructure gaps and modernization priorities
+When to use: When prospect capabilities are undisclosed, outdated, or when competing against incumbents
+Why it works: Job postings for maintenance/legacy roles signal systems needing replacement; postings for cloud/data skills reveal modernization gaps
+
+## Declarative Cache Updates
+
+Fact: State-affiliated agencies often operate with independent procurement authority, separate from centralized state technology mandates
+Domain: Public Sector Procurement
+Context: Higher education assistance agencies and similar quasi-governmental entities frequently maintain distinct vendor relationships and contract vehicles from standard state government procurement
+
+Fact: Presence of mainframe or legacy-focused engineers in employee profiles signals specific infrastructure that can be targeted for modernization
+Domain: Technology Infrastructure Assessment
+Context: Legacy system detection through personnel indicators provides stronger evidence than general assumptions about technical debt
+
+Fact: Financial aid and education assistance organizations face multi-regulatory compliance environments (FERPA, GLBA, breach notification laws)
+Domain: Regulated Industry Compliance
+Context: This regulatory convergence creates specific architectural constraints that shape technology vendor selection and solution design requirements
+
+Fact: Federal regulatory deadlines often override state-level technology priorities in government-related organizations
+Domain: Public Sector Technology Planning
+Context: Compliance windows from federal law create natural timing triggers for technology investment regardless of state mandates or strategic plans

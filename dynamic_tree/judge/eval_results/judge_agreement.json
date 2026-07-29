@@ -1,0 +1,93 @@
+{
+  "n_sample_items": 416,
+  "n_point_items": 1948,
+  "judges": [
+    "qwen",
+    "gpt5mini",
+    "gpt4omini"
+  ],
+  "sample_level": {
+    "pairwise_correlation": {
+      "qwen vs gpt5mini": {
+        "pearson": 0.8942,
+        "spearman": 0.878
+      },
+      "qwen vs gpt4omini": {
+        "pearson": 0.8109,
+        "spearman": 0.8106
+      },
+      "gpt5mini vs gpt4omini": {
+        "pearson": 0.8429,
+        "spearman": 0.8466
+      }
+    },
+    "icc_2_1": 0.8098,
+    "icc_2_k": 0.9274
+  },
+  "point_level": {
+    "pairwise_quadratic_weighted_kappa": {
+      "qwen vs gpt5mini": 0.8287,
+      "qwen vs gpt4omini": 0.7639,
+      "gpt5mini vs gpt4omini": 0.787
+    },
+    "pairwise_exact_agreement": {
+      "qwen vs gpt5mini": 56.16,
+      "qwen vs gpt4omini": 49.85,
+      "gpt5mini vs gpt4omini": 52.0
+    },
+    "pairwise_adjacent_agreement": {
+      "qwen vs gpt5mini": 90.25,
+      "qwen vs gpt4omini": 80.65,
+      "gpt5mini vs gpt4omini": 83.83
+    }
+  },
+  "method_ranking": {
+    "mean_score_per_judge": {
+      "qwen": {
+        "memento": 2.2347,
+        "react": 0.911,
+        "react_qr": 1.0513,
+        "react_rerank": 0.8044,
+        "react_qr_rerank": 1.0213
+      },
+      "gpt5mini": {
+        "memento": 1.8164,
+        "react": 0.7089,
+        "react_qr": 0.8862,
+        "react_rerank": 0.6809,
+        "react_qr_rerank": 0.7826
+      },
+      "gpt4omini": {
+        "memento": 2.3668,
+        "react": 0.7744,
+        "react_qr": 0.9232,
+        "react_rerank": 0.7591,
+        "react_qr_rerank": 0.9057
+      }
+    },
+    "rank_per_judge": {
+      "qwen": {
+        "memento": 1,
+        "react_qr": 2,
+        "react_qr_rerank": 3,
+        "react": 4,
+        "react_rerank": 5
+      },
+      "gpt5mini": {
+        "memento": 1,
+        "react_qr": 2,
+        "react_qr_rerank": 3,
+        "react": 4,
+        "react_rerank": 5
+      },
+      "gpt4omini": {
+        "memento": 1,
+        "react_qr": 2,
+        "react_qr_rerank": 3,
+        "react": 4,
+        "react_rerank": 5
+      }
+    },
+    "kendalls_w": 1.0
+  }
+}

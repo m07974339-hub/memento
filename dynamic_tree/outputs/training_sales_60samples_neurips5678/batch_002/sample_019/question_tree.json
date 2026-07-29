@@ -1,0 +1,21 @@
+{
+  "I am a BDR at Tietoevry. I want to sell Tietoevry Products to\nGabriel Group. How should I pitch EDI solutions, M3/ERP system to Gabriel Group?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Gabriel Group or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What are the core capabilities, features, and value propositions of Tietoevry's EDI solutions and M3/ERP system?",
+    "What is the current status, industry, size, and business operations of Gabriel Group?",
+    "What are the typical technology pain points and operational challenges faced by companies in Gabriel Group's industry sector?",
+    "Who are the key decision-makers and stakeholders at Gabriel Group involved in software procurement and IT investments?",
+    "What specific metrics or KPIs would be most relevant for Gabriel Group to evaluate EDI and ERP solutions?",
+    "Which specific Gabriel Group entity is the actual target prospect - foodservice, real estate, furniture/retail, or auto components - and what evidence confirms this identification?",
+    "What Tietoevry partnership agreements or implementation certifications exist for IFS Cloud, SAP, or other ERP platforms relevant to Gabriel Group's industry sector?",
+    "What recent acquisitions, expansions, or regulatory compliance triggers has the target Gabriel Group entity faced in the past 12-24 months?",
+    "What competitor ERP/EDI solutions or vendors are currently engaged with Gabriel Group's industry peers in the same region?",
+    "What Tietoevry case studies or customer success stories exist specifically for Gabriel Group's industry vertical?",
+    "What is Tietoevry's specific value proposition for Nordic/Scandinavian companies undergoing digital transformation or regulatory compliance projects?",
+    "What is the definitive corporate identity of Gabriel Group based on headquarters location, parent company structure, and industry focus - and which specific Gabriel Group entity has made technology procurement announcements or IT investments in 2023-2024?",
+    "What ERP systems or EDI platforms is Gabriel Group currently using or has previously used according to vendor partnerships, job postings, or technology stack disclosures?",
+    "Does Tietoevry have any official partnerships, certifications, or implementation expertise specifically with Exact Globe or SAP Business One that could be positioned as 'M3/ERP solutions' in pitches?",
+    "What specific EDI trading partners or B2B integration requirements does Gabriel Group face based on their supply chain complexity, international operations, or retail distribution network?",
+    "What regulatory compliance requirements (ESG, sustainability reporting, data privacy) specifically affect Gabriel Group's operations in their primary geographic markets?",
+    "What comparable Tietoevry customer implementations in Gabriel Group's industry vertical show measurable ROI or efficiency improvements that can be used as case study references?"
+  ]
+}

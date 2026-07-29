@@ -1,0 +1,157 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Verify factual accuracy regarding product availability and entity status
+When to use: Before constructing value propositions or sales narratives based on research findings
+Why it works: High-scoring runs proactively correct false premises (e.g., discontinued products) rather than building pitches on assumptions
+
+Strategy: Expect multi-cycle exploration before finding actionable insights
+When to use: When researching complex enterprise topics, sales methodologies, or industry-specific value propositions
+Why it works: Deep B2B research requires pattern recognition across iterations to move from generic to specific content
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: The most potent competitive narrative against incumbents is to act as the "orchestrator" that connects them
+Domain: Enterprise Sales / Competitive Positioning
+Context: Emphasizing "Speed-to-Revenue" and "Zero Defect" governance models that pure software vendors cannot natively manage
+
+I have learned that specific software brand names and incumbent providers are often treated as proprietary operational data and will not appear in public sustainability reports unless the vendor is highlighted as a case study, requiring direct inquiry or job posting analysis to uncover.
+
+I have learned that regulatory mandates like the CSRD double-materiality assessment and the German Supply Chain Due Diligence Act (LkSG) create legally binding data collection requirements that force companies to integrate HSE metrics into their core financial and supply chain reporting, moving beyond voluntary frameworks.
+
+I have learned that high-value procurement for safety functions in complex organizations often involves a "decision-making triad" consisting of an Executive Board Member for ultimate accountability, a Functional Head for policy validation, and a Procurement Head for vendor management, making these three roles the primary targets for engagement.
+
+I have learned that effective research into executive ownership requires using specific local language terms (e.g., "Vorstand" for Board of Management) and targeting the Corporate Governance Report sections within annual filings, rather than relying on generic English search terms which often yield directory-less results.
+
+I have learned that enterprise security and data sovereignty requirements in regulated industries necessitate flexible deployment models (multi-region, private cloud, on-premise) and specific technical controls like immutable audit trails and granular role-based access to satisfy both local laws and international standards.
+
+I have learned that public case studies often validate operational scale and structural outcomes (such as a 360-degree view of incidents) but rarely disclose specific quantitative financial ROI or hard dollar savings, meaning sales narratives must rely on qualitative resilience and process maturity arguments.
+
+I have learned that technical integration challenges in heavy manufacturing frequently stem from the lack of modern APIs in legacy Manufacturing Execution Systems (MES) and the absence of standardized data schemas, creating friction points for real-time data streaming and AI-driven analytics.
+
+I have learned that industry-specific hazards, such as those involving large-scale structural handling, hazardous resin infusion chemicals, and human-robot collaboration, require HSE platforms to ingest specialized sensor data and correlate it with maintenance history, which often exceeds the capabilities of standard office software.
+
+I have learned that the architectural choice to use a "report-first" design with pull-down menus and automated prioritization is critical for high-stress incident management, as it minimizes data entry friction and ensures a unified narrative across all stakeholders during a crisis.
+
+I have learned that competitors in the enterprise HSE space typically trade off between the deep integration of legacy suites (which suffer from long implementation cycles) and the agility of modern SaaS tools (which often lack deep ERP connectivity), creating an opportunity for hybrid solutions.
+
+I have learned that a hierarchy of regulations exists where EU Framework Directives are operationalized through specific national statutes and Technical Rules (TRBS), which provide the actionable "how-to" guidelines for compliance that companies must follow in specific jurisdictions.
+
+I have learned that supplier compliance requirements are often inferred from investor side letters and global logistics complexity rather than public documents, forcing vendors to provide granular data on Scope 3 emissions and root cause analysis to satisfy private contractual covenants.
+
+I have learned that successful HSE implementations face a critical bottleneck in Computer System Validation (CSV) for regulated manufacturing, which can extend deployment timelines significantly beyond standard setup and necessitates a phased rollout approach rather than a "big bang" launch.
+
+I have learned that a primary failure point in HSE software adoption is digitizing inefficient manual processes without first simplifying them, meaning successful deployments require executive sponsorship and iterative feedback loops to actually improve the Safety Management System.
+
+I have learned that vendor product boundaries often reveal that a "System Integrator" brand may not own a proprietary suite but instead provides managed services and configuration on top of a platform like SAP or ServiceNow, fundamentally changing the value proposition from selling software to selling expertise.
+
+I have learned that the timing of a system's actual "go-live" and stabilization is a critical indicator of sales cycles, as organizations entering an adoption phase after a recent launch are typically focused on optimization rather than evaluating replacements for 12 to 18 months.
+
+I have learned that executive KPI pressure in modern HSE roles has shifted from standard injury rates to specific metrics like Contractor Safety Performance and Root Cause Analysis completion rates, driven by the need to prove proactive risk management and cost reduction.
+
+I have learned that investor-side ESG covenants can mandate the collection of vendor-level safety data and Scope 3 emissions, turning the ability to capture external supply chain data into a legal compliance necessity rather than just a strategic initiative.
+
+I have learned that the strategic driver for HSE platform deployment is often a specific upcoming regulatory deadline (such as the CSRD or Landfill Ban) rather than a generic annual review, creating a specific window of urgency for implementation.
+
+I have learned that a hybrid architectural approach is increasingly common in enterprise safety, utilizing a robust ERP-integrated system (like SAP EHS) for long-term compliance and audit trails while pairing it with an agile, mobile-first platform (like ServiceNow) for rapid crisis coordination and field reporting.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Segment prospect research into two distinct signal types — structural changes (hiring, funding, expansion) and negative events (layoffs, legal issues, performance gaps)
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Trigger event methodology shows both positive structural shifts and negative pain points serve as valid buying signals; framing negative events as solution opportunities improves prospecting pipeline quality
+
+Strategy: Build a two-layer source monitoring system — manual public sources (SEC filings, LinkedIn, Google Alerts) combined with automated intelligence platforms (UserGems, Contify)
+When to use: When researching target accounts for trigger event identification
+Why it works: Manual sources capture qualitative context and press narratives while automated tools provide real-time alerts and CRM integration; combining both reduces missed opportunities and manual data entry
+
+Strategy: Define specific trigger events relevant to the target account category before configuring monitoring tools
+When to use: When setting up ongoing prospect research workflows
+Why it works: Generic alerts generate noise; pre-defining relevant triggers (e.g., "New CTO hire" or "Series B funding") enables template-driven personalization and faster action timing
+
+Strategy: Execute the complete trigger identification workflow — identification, tool setup, template creation, immediate action, CRM integration — before deploying outreach
+When to use: When implementing a new prospect research and engagement system
+Why it works: This end-to-end process ensures signals are actionable, time-sensitive engagement is prioritized, and data feeds into pipeline management for measurement
+
+Strategy: Apply stakeholder mapping that prioritizes individuals who affect the business itself, not just those in the sales decision chain
+When to use: When constructing value propositions or sales narratives for enterprise accounts
+Why it works: Influencers who impact business operations often have different concerns than formal decision-makers; addressing both improves narrative relevance across the decision-making unit
+
+## Declarative Cache Updates
+
+Fact: B2B sales trigger events fall into six primary categories — leadership changes, financial shifts, operational expansion, product initiatives, legislation, and reputation events
+Domain: Enterprise Sales / Opportunity Identification
+Context: Each category has distinct detection methods (LinkedIn for hiring, earnings calls for financials, press releases for expansion) and implies different solution needs (scalability, efficiency, compliance)
+
+Fact: The timing window for trigger-based engagement is typically immediate to 6 months after the event occurs, before competitive response dilutes the opportunity
+Domain: Enterprise Sales / Timing Strategy
+Context: Acting on trigger signals is claimed to result in reduced cold outreach time, increased conversion rates, and higher likelihood of closing deals as the first vendor to engage
+
+Fact: Public enterprise financial data from SEC filings, earnings calls, and investor relations sections provides reliable insight into budget capacity, expansion signals, and performance pressure
+Domain: Enterprise Sales / Financial Intelligence
+Context: Missed revenue targets, stock decreases, and funding announcements signal specific solution needs (cost reduction, infrastructure investment, market expansion) that sales teams can address
+
+Fact: Negative trigger events (layoffs, bad quarters, legal battles, product recalls) represent valid sales opportunities if positioned as efficiency, cost-saving, or risk mitigation solutions
+Domain: Enterprise Sales / Risk-Based Positioning
+Context: Traditional prospecting focuses on positive signals; successful sellers reframe negative events as pain points requiring immediate solution deployment
+
+Fact: Enterprise buying signals often precede formal RFP processes by 6–18 months, with trigger events serving as early indicators of evaluation cycles
+Domain: Enterprise Sales / Pipeline Forecasting
+Context: Monitoring for new C-suite appointments, maintenance contract expiration, and regulatory deadlines allows sales teams to engage during solution exploration rather than RFP response phase
+
+Fact: Sales intelligence platforms (UserGems, Contify, etc.) automate trigger aggregation and CRM integration but require targeted configuration around account-specific triggers to be effective
+Domain: Enterprise Sales / Tool Selection
+Context: These tools enable SDRs to prioritize "hottest leads" without manual data entry, but effectiveness depends on pre-defining relevant trigger categories for each account

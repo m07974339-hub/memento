@@ -1,0 +1,33 @@
+{
+  "I am a BDR at Adobe. I want to sell Adobe Products to\nDeloitte. How should I pitch Adobe Creative Cloud for enterprise, Adobe Experience Manager Assets, Adobe Experience Manager Sites, Adobe Workfront, Adobe Analytics, Adobe Target to Deloitte?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Deloitte or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What specific operational challenges does Deloitte face in creative asset management, digital content delivery, and project workflow coordination that align with Adobe's product portfolio?",
+    "What publicly available information reveals Deloitte's current technology infrastructure for creative collaboration, digital experience management, and marketing analytics?",
+    "What evidence demonstrates Adobe Creative Cloud Enterprise, Experience Manager Assets, Experience Manager Sites, Workfront, Analytics, and Target delivering measurable ROI for consulting or professional services organizations?",
+    "What industry trends or regulatory pressures in professional services affect Deloitte's digital transformation and client service delivery that align with Adobe's value proposition?",
+    "What decision-making roles and approval hierarchies exist at Deloitte for enterprise software procurement related to creative, content management, and analytics platforms?",
+    "What specific digital transformation initiatives, technology partnerships, or strategic announcements has Deloitte made publicly between 2023-2024 that indicate priorities around customer experience, digital content, or marketing technology?",
+    "What Deloitte job postings from 2023-2024 mention requirements for tools or skills in content management, digital marketing analytics, project management, or creative collaboration that would indicate technology stack priorities?",
+    "Which Adobe or Adobe competitor vendors are publicly mentioned as partners, integrations, or preferred technology providers in Deloitte's client case studies or solution offerings?",
+    "What measurable outcomes or efficiency improvements has Deloitte reported in its annual reports or ESG reports related to digital operations, creative productivity, or client service delivery?",
+    "What enterprise software procurement patterns does Deloitte publicly discuss in their own client advisory content about technology decision-making for consulting and professional services firms?",
+    "What specific Adobe Experience Cloud AI and Generative AI capabilities are explicitly integrated into Deloitte's client service offerings or solution frameworks as of 2023-2024?",
+    "What specific Workfront implementation case studies, success metrics, or adoption patterns does Deloitte publicly highlight as a Workfront Global System Integrator Partner?",
+    "What operational technology platforms and tooling categories does Deloitte explicitly recommend to clients for the 'Operate' phase of digital transformation in their advisory content?",
+    "What specific technology limitations or gaps does Deloitte identify in Salesforce Experience Cloud or Microsoft 365 ecosystems that Adobe Experience Cloud uniquely addresses in their partnership materials?",
+    "What volume metrics, content delivery scale, or creative production requirements does Deloitte report for their digital marketing and client service deliverables that indicate demand for Creative Cloud Enterprise capabilities?"
+  ],
+  "What publicly available information reveals Deloitte's current technology infrastructure for creative collaboration, digital experience management, and marketing analytics?": [
+    "What technology vendors does Deloitte list as solution partners in their Digital Experience Cloud, Customer Experience, or Creative Solutions service pages?",
+    "What technology case studies in Deloitte's website or press releases demonstrate use of Adobe or competitor tools in client implementations that may reflect internal patterns?",
+    "What executive speeches or thought leadership from Deloitte Global Digital leaders mentions specific technology platforms, tools, or vendor relationships for marketing, content, or analytics?",
+    "What Deloitte-acquired companies (like BigID, Workday in certain areas) have technology capabilities that might integrate with or replace Adobe products internally?",
+    "What public awards, certifications, or partnerships has Deloitte earned that mention specific technology platforms in their marketing or digital services?"
+  ],
+  "What decision-making roles and approval hierarchies exist at Deloitte for enterprise software procurement related to creative, content management, and analytics platforms?": [
+    "What Chief Digital Officer, Chief Technology Officer, or Chief Information Officer roles exist at Deloitte and what are their stated priorities in public interviews or LinkedIn profiles?",
+    "What Deloitte committee structures for technology investment, innovation, or digital transformation are mentioned in Deloitte's sustainability reports or investor relations documents?",
+    "What vendor relationship or partnership management frameworks does Deloitte use according to their own supplier diversity or procurement policy pages?",
+    "What technology governance roles are posted in Deloitte's career pages that might indicate approval workflows for marketing and creative platforms?",
+    "What Deloitte internal policies or guidelines about technology adoption, security compliance, or data privacy exist publicly that would affect Adobe product sales?"
+  ]
+}

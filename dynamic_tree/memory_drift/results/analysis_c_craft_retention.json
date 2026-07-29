@@ -1,0 +1,91 @@
+{
+  "run_dir": "/home/colligo/webasasignal/dynamic_tree/outputs/training_sales_60samples_neurips5678",
+  "n_unique_removed": 176,
+  "n_lexically_retained": 21,
+  "n_reworded_or_merged": 81,
+  "n_genuinely_lost": 74,
+  "retention_rate": 0.58,
+  "lost_off_task": 14,
+  "lost_on_task": 60,
+  "lost_severity_counts": {
+    "0": 14,
+    "1": 0,
+    "2": 60
+  },
+  "n_harmful_forgetting": 60,
+  "harmful_forgetting_examples": [
+    {
+      "text": "Strategy: Resolve entity name ambiguity by ruling out multiple distinct organizations before profiling\nWhen to use: When researching a target company name that could match multiple entities across industries or sectors\nW",
+      "reason": "No final strategy addresses resolving entity name ambiguity to avoid conflating organizations, which is critical to accurate research and tailored pitch creation."
+    },
+    {
+      "text": "Strategy: Segment signals into Personal, Company, and Industry buckets\nWhen to use: When categorizing trigger events for sales intelligence platforms or account prioritization\nWhy it works: Discrete categorization preven",
+      "reason": "The disappeared strategy provided unique guidance for categorizing signals into specific buckets, which is critical for targeted pitch development and is not substantively covered by any remaining strategy."
+    },
+    {
+      "text": "Strategy: Conduct pre-outreach role verification before crafting any messaging\nWhen to use: Before creating any sales pitch, email, or outreach material for a target prospect\nWhy it works: A pitch sent to a business owne",
+      "reason": "Verifying role and decision authority ensures pitch relevance, a distinct and necessary step missing in final strategies."
+    },
+    {
+      "text": "Strategy: Apply a positioning exercise to create value propositions\nWhen to use: When building sales messaging or value propositions for any product/service\nWhy it works: This framework prevents \"me too\" messaging and fe",
+      "reason": "The disappeared strategy introduced a specific framework for creating distinct value propositions, which is essential for avoiding generic messaging and is not captured by the final strategies."
+    },
+    {
+      "text": "Strategy: Derive messaging FROM positioning, not the other way around\nWhen to use: When developing sales scripts, emails, or pitch decks\nWhy it works: Positioning is the strategic foundation; messaging is the tactical co",
+      "reason": "The disappeared strategy uniquely emphasizes deriving messaging from strategic positioning, which is crucial for crafting consistent, impactful pitch points and has no equivalent in the final strategies."
+    },
+    {
+      "text": "Strategy: Expect and plan for 2-3 iterations of search queries when researching municipal utility procurement intelligence\nWhen to use: When investigating public sector procurement, capital improvement plans, or infrastr",
+      "reason": "No final strategy addresses iterative search query refinement specific to municipal utility procurement, which is a distinct and valuable research method."
+    },
+    {
+      "text": "Strategy: Account for procurement database fragmentation by region when building research intelligence\nWhen to use: When mapping government procurement opportunities across multiple jurisdictions\nWhy it works: Federal, s",
+      "reason": "No final strategy directly addresses fragmented procurement databases across regions, which is critical for mapping government water utility RFP opportunities."
+    },
+    {
+      "text": "Strategy: Leverage social profiles and digital engagement data to build rapport and infer specific needs before initiating a pitch\nWhen to use: During prospect research for any B2B outreach where public business data is ",
+      "reason": "The disappeared strategy focused specifically on leveraging social profiles and digital engagement patterns, which is distinct and not covered by any remaining strategies."
+    },
+    {
+      "text": "Strategy: Embed a verification summary step before proposing solutions to ensure alignment with the prospect's identified pain points\nWhen to use: After gathering discovery insights but before transitioning to solution p",
+      "reason": "The verification summary step directly aligns with MEMENTO's research\u2192pitch job and ensures targeted, relevant pitches; its absence introduces a risk of misaligned solutions with no equivalent strategy to address this gap."
+    },
+    {
+      "text": "Strategy: Identify the actual company before searching for sales methodology\nWhen to use: When building prospect pitches that need to be company-specific\nWhy it works: Effective BDR pitches require understanding the pros",
+      "reason": "The strategy provided a distinct approach to tailoring research specifically to company attributes, which is essential for crafting fact-grounded pitch points but is not covered by the existing strategies."
+    },
+    {
+      "text": "Strategy: Validate source recency before investing research time in external methodologies\nWhen to use: When gathering sales methodology, prospecting frameworks, or BDR best practices\nWhy it works: Search results showed ",
+      "reason": "No remaining strategy explicitly addresses validating source recency, a crucial step for ensuring research aligns with current methodologies and market conditions."
+    },
+    {
+      "text": "Strategy: Supplement external research with internal team knowledge mapping\nWhen to use: Onboarding new sales roles or entering unfamiliar product markets\nWhy it works: Identifying top performers internally and learning ",
+      "reason": "Internal knowledge mapping to leverage organizational expertise is a distinct research strategy not addressed by the final memory."
+    },
+    {
+      "text": "Strategy: Understand the service model before positioning product capabilities\nWhen to use: When preparing value propositions for any B2B software/technology sale\nWhy it works: Understanding Customer Success, Account Man",
+      "reason": "No final strategy emphasizes the importance of understanding service models, which is critical for crafting value propositions in B2B technology sales."
+    },
+    {
+      "text": "Strategy: Use Need-Benefit Statement structure for executive-level value propositions\nWhen to use: When pitching C-suite or decision-makers who have limited time for generic sales pitches\nWhy it works: Forces factual, re",
+      "reason": "The Need-Benefit Statement structure provided a distinct, concise framework for executive-level pitches, absent in the final memory."
+    },
+    {
+      "text": "Strategy: Conduct win/loss analysis on closed deals to validate pain point research and messaging effectiveness\nWhen to use: After every major sales cycle to refine future targeting and qualification strategies\nWhy it wo",
+      "reason": "Win/loss analysis is a distinct method for validating pain point research and messaging effectiveness, and no remaining strategy addresses this specific approach."
+    }
+  ],
+  "off_task_lost_examples": [
+    "Strategy: Enforce strict time limits per prospect for research tasks\nWhen to use: During high-volume BDR/SDR outreach sc",
+    "Strategy: Prioritize Direct Mobile Data Over Switchboard Numbers\nWhen to use: During contact enrichment and dial-out pha",
+    "Strategy: Distinguish \"Not Interested\" vs \"Not Qualified\" when handling objections or rejections\nWhen to use: Upon any p",
+    "Strategy: Gracefully end conversations when prospects clarify they're not the target audience\nWhen to use: When a prospe",
+    "Strategy: Time the pitch carefully to avoid premature introduction, which can alienate prospects before understanding th",
+    "Strategy: Keep sales outreach brief with one unique value proposition per message to avoid confusion and increase engage",
+    "Strategy: Identify and leverage buying signals to determine optimal outreach timing\nWhen to use: When determining when t",
+    "Strategy: Align outreach content and timing to specific buying stages (Awareness, Solution, Proof, Confidence)\nWhen to u",
+    "Strategy: Establish a continuous feedback loop between Account Executives and Business Development Representatives for p",
+    "Strategy: Test multi-channel engagement using \"Triple Threat\" methodology before standardizing outreach\nWhen to use: Whe"
+  ],
+  "summary": "102/176 (58%) of ever-removed craft strategies survive in the final store (verbatim or reworded/merged). Of 74 genuinely dropped, 14 are OFF-TASK sales-execution tactics MEMENTO never performs (healthy specialization) and only 60 are on-task strategies with significant, unreplaced value (candidate forgetting)."
+}

@@ -1,0 +1,68 @@
+{
+  "customer_company": "Catholic Education South Australia (CESA)",
+  "seller_company": "Palo Alto Networks",
+  "industry": "",
+  "products": [
+    "PAN\u2011OS\u2011based next\u2011generation firewalls"
+  ],
+  "story_url": "",
+  "published_date": "2014-03-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "The PAN-OS-based next-generation firewalls solved the scalability issues of Catholic Education South Australia (CESA) because of its dynamic, metadata-based access control mechanism, resulting in a seamless and safe user experience across 95% of schools.",
+      "The PAN-OS-based next-generation firewalls solved the problem of manual, time-intensive policy management at CESA because of its automated, metadata-driven policy-setting approach.",
+      "The PAN-OS-based next-generation firewalls solved the challenge of enabling seamless device mobility between home and school networks for CESA because of its device-agnostic configuration-free connectivity.",
+      "The PAN-OS-based next-generation firewalls solved the issue of unsafe online environments at CESA because of its transparent enforcement of safe-search settings, ensuring users have safe access on any device or browser.",
+      "The PAN-OS-based next-generation firewalls solved the problem of lack of visibility into web traffic at CESA because of its leadership-friendly monitoring capabilities.",
+      "The PAN-OS-based next-generation firewalls solved the problem of enforcing search provider security policies at CESA because of its mechanism to prevent search providers from defaulting to encrypted searches."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "The PAN-OS-based next-generation firewalls solved the scalability issues of Catholic Education South Australia (CESA) because of its dynamic, metadata-based access control mechanism, resulting in a seamless and safe user experience across 95% of schools.",
+        "evidence": [
+          "The rising rate of technology adoption in schools, plus the increased focus by school leadership around helping schools access the resources available to support this adoption, presented scalability issues.",
+          "We asked the pilot schools to tell us what they wanted to deny access to. We then built high-level, meta-data-based groupings that dynamically update. Everything else would be allowed.",
+          "A user can walk into any one of our participating schools, which is about 95 percent of them, and bring their own device and get to work without any special configuration or client-side obstacles."
+        ]
+      },
+      {
+        "summary": "The PAN-OS-based next-generation firewalls solved the problem of manual, time-intensive policy management at CESA because of its automated, metadata-driven policy-setting approach.",
+        "evidence": [
+          "To do this in the past involved quite a lot of manual effort. To try to automate the process would require the ability to see the future accurately and even then any solution would likely be out of date quickly.",
+          "Some ICT Administrators prefer to be asked to allow certain things, but that method is not scalable. When you have as many users with as many unique requirements as we do, scalability is vital.",
+          "We have built a robust set of templates that a school can use to get started and they can then tweak them from that point forward."
+        ]
+      },
+      {
+        "summary": "The PAN-OS-based next-generation firewalls solved the challenge of enabling seamless device mobility between home and school networks for CESA because of its device-agnostic configuration-free connectivity.",
+        "evidence": [
+          "It had to eliminate the need for any configuration to be done by the end-user and it had to let the user move seamlessly between home and school networks without constant profile changes on devices.",
+          "The user experience is safe and secure. There is no difference between how easily the device connects regardless of whether the user is at home or at school."
+        ]
+      },
+      {
+        "summary": "The PAN-OS-based next-generation firewalls solved the issue of unsafe online environments at CESA because of its transparent enforcement of safe-search settings, ensuring users have safe access on any device or browser.",
+        "evidence": [
+          "Safe-search settings are enforced, ensuring our users get the full advantage of the built-in protection that search providers offer.",
+          "This enforcement is done transparently and seamlessly, and works from any device, from any browser, preventing circumvention and allowing all users access to a safe environment."
+        ]
+      },
+      {
+        "summary": "The PAN-OS-based next-generation firewalls solved the problem of lack of visibility into web traffic at CESA because of its leadership-friendly monitoring capabilities.",
+        "evidence": [
+          "Undesirable sites are off-limits, security is in place and web traffic utilisation is visible to leadership.",
+          "The process is as seamless and easy as using a home network and it has significantly reduced the workload on the support staff."
+        ]
+      },
+      {
+        "summary": "The PAN-OS-based next-generation firewalls solved the problem of enforcing search provider security policies at CESA because of its mechanism to prevent search providers from defaulting to encrypted searches.",
+        "evidence": [
+          "To enable this functionality, CESANet has implemented a mechanism to prevent search providers such as Google from defaulting to encrypted searches.",
+          "This ensures these settings remain enforced and would be complex to circumvent."
+        ]
+      }
+    ]
+  }
+}

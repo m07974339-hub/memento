@@ -1,0 +1,37 @@
+{
+  "I am a BDR at DXC Technology. I want to sell DXC Technology Products to\nBrussels Taxation. How should I pitch Data & Analytics, SAP-based automation system to Brussels Taxation?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Brussels Taxation or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What is the official organizational status and operational structure of Brussels Taxation as a government entity?",
+    "What specific data and analytics pain points exist for tax authorities in Belgium/EU regarding legacy system modernization?",
+    "What are the core capabilities, properties, and constraints of DXC Technology's Data & Analytics and SAP-based automation system products?",
+    "What regulatory compliance requirements are mandatory for Belgian/EU tax authorities regarding data security and automation?",
+    "Who are the key decision-makers and functional authority holders within Brussels Taxation responsible for technology procurement and automation decisions?",
+    "What are the specific public sector IT budget cycles, procurement windows, and approval processes for Belgian federal government entities like SPF Finances/FOD Financi\u00ebn?",
+    "What are DXC Technology's documented case studies, references, or public sector wins specifically within Belgium or EU government/taxation organizations?",
+    "What specific legacy IT systems and software platforms is the Belgian Federal Public Service Finance (SPF Finances/FOD Financi\u00ebn) currently operating that are candidates for Data & Analytics or SAP-based automation modernization?",
+    "What specific Belgian government or public sector case studies has DXC Technology publicly documented, including client names, project outcomes, and technology solutions delivered in Belgium between 2020-2024?",
+    "What is the operational distinction between the Brussels-Capital Region tax administration and the Belgian Federal Public Service Finance (SPF Finances/FOD Financi\u00ebn) regarding which entity controls technology procurement budgets and decision-making for tax modernization?",
+    "What specific interoperability challenges or data silo incidents have been publicly documented in Belgian tax administration modernization efforts, including any audit reports or parliamentary commission findings?",
+    "What are the specific budget approval workflows and procurement decision committees within SPF Finances/FOD Financi\u00ebn for technology contracts above 1 million euros that would require DXC Technology pitch points to address?",
+    "What operational implementation challenges and taxpayer-facing issues has Belgium's mandatory e-invoicing mandate (Inbound Release Platform) created for tax authorities that could be addressed by Data & Analytics or automation solutions?"
+  ],
+  "What specific data and analytics pain points exist for tax authorities in Belgium/EU regarding legacy system modernization?": [
+    "What are specific Belgium-level tax administration digital transformation initiatives or public reports identifying modernization challenges?",
+    "What documented interoperability or data silo issues exist between Belgian tax systems and other government platforms (VAT, income tax, customs)?",
+    "What quantified efficiency or revenue collection improvement targets has the Belgian government set for tax administration digital transformation?"
+  ],
+  "What are the core capabilities, properties, and constraints of DXC Technology's Data & Analytics and SAP-based automation system products?": [
+    "What specific SAP-based automation solutions does DXC Technology offer for public sector/government clients?",
+    "What Data & Analytics tools and platforms does DXC integrate as part of their public sector service offerings?",
+    "What are DXC Technology's specific differentiators and competitive advantages for public sector data analytics projects versus other system integrators?"
+  ],
+  "What is the official organizational status and operational structure of Brussels Taxation as a government entity?": [
+    "What is the specific name, organizational chart structure, and IT governance model of the Belgian Federal Public Service Finance (SPF Finances/FOD Financi\u00ebn)?",
+    "What are the specific departments within SPF Finances responsible for IT systems, data management, and digital transformation?",
+    "What is the relationship between Brussels-Capital Region tax administration and Belgian Federal tax administration regarding technology and data systems?"
+  ],
+  "What regulatory compliance requirements are mandatory for Belgian/EU tax authorities regarding data security and automation?": [
+    "What are the specific Belgian law implementations of GDPR that apply to tax authority data processing and automation?",
+    "What are the specific EU regulations governing tax data sharing and cross-border information exchange that Belgian tax authorities must comply with?",
+    "What Belgian public procurement law (MPD/GP) requirements apply to technology contracts above certain value thresholds for government entities?"
+  ]
+}

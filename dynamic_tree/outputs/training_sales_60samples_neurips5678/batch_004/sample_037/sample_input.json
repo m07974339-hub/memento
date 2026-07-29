@@ -1,0 +1,60 @@
+{
+  "customer_company": "Brussels Taxation",
+  "seller_company": "DXC Technology",
+  "industry": "",
+  "products": [
+    "Data & Analytics, SAP-based automation system"
+  ],
+  "story_url": "",
+  "published_date": "2025-03-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "DXC Technology's Data & Analytics with SAP-based automation system solved the issue of manually managing vehicle compliance and enforcement for the Brussels Low Emission Zone (LEZ) because of its automated data processing and enforcement mechanisms, resulting in a decline in air pollution and increased compliance.",
+      "DXC Technology's SAP-based automation system solved the problem of inefficient manual fiscal operations for Brussels Taxation because of its ability to digitally restructure and automate fiscal processes, enabling the system to expand to support the LEZ project in just 6 months.",
+      "DXC Technology's analytics program solved the challenge of identifying and tracking high-polluting vehicles in Brussels because of its advanced blacklist and camera-based data collection system, resulting in the processing of 4 million license plate photos daily and building a database of over 9.6 million vehicles.",
+      "DXC Technology's website and data analytics infrastructure solved the issue of ensuring compliance for both local and foreign vehicle owners because of its user-friendly vehicle registration platform that verifies compliance with LEZ regulations.",
+      "DXC Technology's Data & Analytics program addressed Brussels' challenge of maintaining fairness and exceptions in LEZ regulations because of its ability to incorporate exemption categories and manage custom rules, resulting in tailored compliance mechanisms."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "DXC Technology's Data & Analytics with SAP-based automation system solved the issue of manually managing vehicle compliance and enforcement for the Brussels Low Emission Zone (LEZ) because of its automated data processing and enforcement mechanisms, resulting in a decline in air pollution and increased compliance.",
+        "evidence": [
+          "The data is then automatically compared in our database with data from the Vehicle Registration Service so that the technical characteristics of the vehicle are checked and compared against the rules of the LEZ.",
+          "DXC also manages the enforcement function, sending out fine notices to violators, collecting payments, sending reminders and handling debt recovery.",
+          "So far, an estimated 6,500 fines have been levied on polluting vehicles, but the number of fines is declining over time, indicating that voluntary compliance is increasing."
+        ]
+      },
+      {
+        "summary": "DXC Technology's SAP-based automation system solved the problem of inefficient manual fiscal operations for Brussels Taxation because of its ability to digitally restructure and automate fiscal processes, enabling the system to expand to support the LEZ project in just 6 months.",
+        "evidence": [
+          "DXC designed a new system that enabled the Brussels tax administration department to digitally restructure and automate all its fiscal processes.",
+          "That SAP-based automation system facilitates both data processing and invoice processing, and the system was expanded to support the LEZ project in just 6 months."
+        ]
+      },
+      {
+        "summary": "DXC Technology's analytics program solved the challenge of identifying and tracking high-polluting vehicles in Brussels because of its advanced blacklist and camera-based data collection system, resulting in the processing of 4 million license plate photos daily and building a database of over 9.6 million vehicles.",
+        "evidence": [
+          "Two hundred strategically placed cameras equipped with automatic number plate recognition technology take 4 million license plate photos per day.",
+          "DXC Technology data science experts created and continue to update the blacklist, which now stands at 430,000 vehicles but will grow every year as the clean air regulations become more stringent.",
+          "The rest of that year was spent doing an architectural study to determine where to put the cameras, building the database of 9.6 million vehicles and rolling out specific functions."
+        ]
+      },
+      {
+        "summary": "DXC Technology's website and data analytics infrastructure solved the issue of ensuring compliance for both local and foreign vehicle owners because of its user-friendly vehicle registration platform that verifies compliance with LEZ regulations.",
+        "evidence": [
+          "DXC also built a website where all vehicle owners, whether Belgian or foreign, can plug in their information and find out if their vehicle is allowed in the city.",
+          "Even if an outside vehicle is allowed to enter, the driver must still visit the website and register the vehicle."
+        ]
+      },
+      {
+        "summary": "DXC Technology's Data & Analytics program addressed Brussels' challenge of maintaining fairness and exceptions in LEZ regulations because of its ability to incorporate exemption categories and manage custom rules, resulting in tailored compliance mechanisms.",
+        "evidence": [
+          "There are several categories of exemptions: Vehicles more than 30 years old that are registered as 'Oldtimers' are automatically exempt... There are also exemptions for handicapped people and for food trucks.",
+          "In addition, people can buy day passes for 35 euros, up to eight per year."
+        ]
+      }
+    ]
+  }
+}

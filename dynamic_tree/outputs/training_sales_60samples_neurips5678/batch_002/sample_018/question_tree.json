@@ -1,0 +1,27 @@
+{
+  "I am a BDR at Computacenter. I want to sell Computacenter Products to\nSalzgitter AG. How should I pitch Microsoft 365 to Salzgitter AG?\nI need to generate 5 targeted pitch points and value propositions that address\nthe customer's pain point which I can send to Salzgitter AG or their\nCEO/Leads/Decision Makers. Make sure to give me reasoning to each pitch point.\n\n        Requirements for each pitch point:\n            - Must be specific to the target company (use real facts you discover)\n            - Should connect the sender's products/services to the target's needs/pain points\n            - Must be atomic (one clear value proposition per point)\n            - Should be compelling and actionable\n\n        After researching, generate 5 pitch points which have a single value proposition\n        per point addressing the customer's pain point. Each pitch point should be unique\n        and not repeat the same value proposition.\n\n        Respond with a JSON array of pitch point strings:\n            [\n                \"First pitch point text here\",\n                \"Second pitch point text here\",\n                \"Third pitch point text here\",\n                \"Fourth pitch point text here\",\n                \"Fifth pitch point text here\"\n            ]\n        Strictly stick to the above JSON format and structure.": [
+    "What is the current operational status, industry sector, and organizational size of Salzgitter AG?",
+    "What specific IT infrastructure needs, pain points, or digital transformation triggers are currently associated with Salzgitter AG?",
+    "Who are the key decision-makers, stakeholders, and buying committee members responsible for technology procurement at Salzgitter AG?",
+    "What specific value-added services and support capabilities does Computacenter offer when reselling Microsoft 365 to enterprise clients?",
+    "How do the specific capabilities of Microsoft 365 address the specific operational challenges and IT infrastructure needs of Salzgitter AG?",
+    "What is Salzgitter AG's current Microsoft 365 adoption level and what Microsoft services/products are already in use at the company?",
+    "What are the German regulatory compliance requirements (GDPR, IT Security Act, Industry 4.0 standards) that affect enterprise IT infrastructure procurement for steel manufacturing companies?",
+    "What recent IT budget announcements, digital transformation investment signals, or technology procurement tenders has Salzgitter AG published in 2023-2024?",
+    "What Microsoft partnership tier level does Computacenter hold and what specific Microsoft-certified professionals does Computacenter employ for enterprise clients?",
+    "What is the current relationship status between Salzgitter AG and Computacenter following their Microsoft 365 implementation, and what specific services do they continue to use?",
+    "What Microsoft 365 services or capabilities do Salzgitter AG currently NOT use but would benefit from based on their operational complexity across 25 subsidiaries?",
+    "What post-migration challenges or gaps did Salzgitter AG experience after their Microsoft 365 rollout with Computacenter that could be addressed?"
+  ],
+  "What specific value-added services and support capabilities does Computacenter offer when reselling Microsoft 365 to enterprise clients?": [
+    "What Microsoft 365 migration services and implementation support does Computacenter provide to enterprise clients in Europe?",
+    "What cybersecurity and data governance services does Computacenter include with Microsoft 365 enterprise implementations?",
+    "What 24/7 support tiers and SLA options does Computacenter offer for Microsoft 365 enterprise deployments?"
+  ],
+  "How do the specific capabilities of Microsoft 365 address the specific operational challenges and IT infrastructure needs of Salzgitter AG?": [
+    "What Microsoft 365 security and compliance features are specifically relevant for German steel manufacturing and industrial companies?",
+    "How does Microsoft 365 collaboration functionality support digital-physical transformation projects like Salzgitter's Green Steel initiative?",
+    "What Microsoft 365 analytics and business intelligence capabilities can support operational efficiency improvements for Salzgitter's manufacturing operations?",
+    "What specific digital technology requirements does Salzgitter AG's Green Steel (SALCOS) initiative have for collaboration, data management, and OT/IT convergence?"
+  ]
+}

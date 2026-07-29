@@ -1,0 +1,50 @@
+{
+  "customer_company": "Worcestershire Acute Hospitals NHS Trust",
+  "seller_company": "Computacenter",
+  "industry": "",
+  "products": [
+    "VMware Cloud Foundation on VxRail"
+  ],
+  "story_url": "",
+  "published_date": "2022-08-01",
+  "ground_truth_pitch": {
+    "customer_challenge": "",
+    "Value_Proposition": [
+      "VMware Cloud Foundation on VxRail solved the outdated legacy IT infrastructure challenge of Worcestershire Acute Hospitals NHS Trust because of its hyperconverged infrastructure (HCI) capabilities, enabling the deployment of an Electronic Patient Record (EPR) system and future digital healthcare solutions.",
+      "VMware Cloud Foundation on VxRail solved slow access to patient admin data at Worcestershire Acute Hospitals NHS Trust because of its scalable and high-performance infrastructure, resulting in 50% faster access for healthcare staff.",
+      "VMware Cloud Foundation on VxRail solved inefficiencies in managing hardware at Worcestershire Acute Hospitals NHS Trust because of its hardware consolidation capability, improving manageability and reducing power usage for greater sustainability.",
+      "VMware Cloud Foundation on VxRail solved accessibility issues with digital care records at Worcestershire Acute Hospitals NHS Trust because of its 24x7 access capability, enabling streamlined patient journeys and bedside access to care systems."
+    ],
+    "business_outcomes": [],
+    "pitch_points": [
+      {
+        "summary": "VMware Cloud Foundation on VxRail solved the outdated legacy IT infrastructure challenge of Worcestershire Acute Hospitals NHS Trust because of its hyperconverged infrastructure (HCI) capabilities, enabling the deployment of an Electronic Patient Record (EPR) system and future digital healthcare solutions.",
+        "evidence": [
+          "The Trust had to overhaul its legacy IT infrastructure and find a solution that could support the EPR alongside other digital healthcare solutions in the future.",
+          "Computacenter delivered a hyperconverged infrastructure (HCI) solution that underpins the Trust\u2019s EPR system and other digital healthcare systems."
+        ]
+      },
+      {
+        "summary": "VMware Cloud Foundation on VxRail solved slow access to patient admin data at Worcestershire Acute Hospitals NHS Trust because of its scalable and high-performance infrastructure, resulting in 50% faster access for healthcare staff.",
+        "evidence": [
+          "The new solution is providing healthcare staff with 50% faster access to patient admin data.",
+          "The Trust replaced the legacy technology with VMware Cloud Foundation on VxRail, the jointly engineered HCI by Dell Technologies and VMware."
+        ]
+      },
+      {
+        "summary": "VMware Cloud Foundation on VxRail solved inefficiencies in managing hardware at Worcestershire Acute Hospitals NHS Trust because of its hardware consolidation capability, improving manageability and reducing power usage for greater sustainability.",
+        "evidence": [
+          "It also consolidated its hardware, improving manageability and reducing power usage for greater sustainability.",
+          "Computacenter delivered a hyperconverged infrastructure (HCI) solution that underpins the Trust\u2019s EPR system and other digital healthcare systems."
+        ]
+      },
+      {
+        "summary": "VMware Cloud Foundation on VxRail solved accessibility issues with digital care records at Worcestershire Acute Hospitals NHS Trust because of its 24x7 access capability, enabling streamlined patient journeys and bedside access to care systems.",
+        "evidence": [
+          "The new solution is providing better patient services with access to digital care records from bedsides and streamlined patient journeys with 24x7 access to care systems.",
+          "Computacenter delivered a hyperconverged infrastructure (HCI) solution that underpins the Trust\u2019s EPR system and other digital healthcare systems."
+        ]
+      }
+    ]
+  }
+}

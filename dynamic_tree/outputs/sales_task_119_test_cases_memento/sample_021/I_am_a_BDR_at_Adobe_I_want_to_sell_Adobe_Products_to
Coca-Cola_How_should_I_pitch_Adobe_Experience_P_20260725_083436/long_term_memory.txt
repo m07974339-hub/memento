@@ -1,0 +1,108 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Prioritize quantified operational metrics alongside technical specifications
+When to use: When constructing research pipelines for sales strategies
+Why it works: Technical specs alone do not indicate market fit; pricing, implementation timelines, and ROI metrics are required to build credible financial cases
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Hybrid service-platform solutions face operational dependencies rather than technical license limits
+Domain: Enterprise Solution Positioning / Deployment
+Context: Primary deployment constraints are rarely technical license limits but rather operational dependencies such as data maturity requirements and the complexity of customizing unique business logic
+
+I have learned that understanding the strategic conflict between historical platform dominance and recent large-scale ecosystem pivots is critical, as a "best-of-breed" approach often coexists with a newer, overarching infrastructure strategy that redefines the system of record.
+
+I have learned that in highly fragmented enterprise environments, the "System of Record" for core transactions often differs fundamentally from the "System of Engagement" for customer experience, requiring a middleware layer that can bridge legacy ERP data with real-time consumer data platforms.
+
+I have learned that the most effective procurement strategy for massive digital transformations relies on a formalized Investment Review Committee for high-value deals rather than standard IT approvals, necessitating direct alignment with C-suite economic buyers and Chief Risk Officers rather than just operational managers.
+
+I have learned that mid-level operational leaders serve as the critical "Sales Champions" in enterprise transactions, requiring vendors to provide data-backed battle cards and ROI calculators to enable these users to translate technical features into business value for upper management.
+
+I have learned that public case studies for major Fortune 500 brands frequently rely on qualitative descriptors due to strict NDAs, forcing sales strategies to substitute specific client metrics with adjacent sector benchmarks or first-party data proxies derived from the client's own known success factors.
+
+I have learned that in global CPG organizations, the "best-of-breed" technology strategy often allows specialized, agile vendors to handle high-velocity execution layers (like onsite personalization) alongside a core backbone platform, creating a hybrid stack rather than a monolithic lock-in.
+
+I have learned that enterprise procurement roadmaps for 2024-2026 are often characterized by "strategic silence" where contract expiration dates and implementation schedules are strictly internal, requiring researchers to identify trigger events like structural changes or new C-suite appointments rather than public contract renewals.
+
+I have learned that successful vendor selection in enterprise environments increasingly depends on compatibility with a new strategic AI partnership, where cloud-native integration with specific ecosystem providers (like Microsoft Azure or Dynamics) acts as a hard filter that can override traditional cost-benefit analysis.
+
+I have learned that the primary value proposition for complex CPG data stacks must focus on solving the "B2B2C blind spot" by unifying internal manufacturing data with external retailer data, enabling real-time engagement despite the brand not owning the direct transaction.
+
+I have learned that the "Build Once, Roll Out Globally" architectural mandate is not merely a technical standard but a governance rule that rejects solutions creating regional silos, requiring vendors to demonstrate the ability to standardize portfolios while simultaneously supporting hundreds of distinct brand variations.
+
+I have learned that identity resolution in fragmented marketing stacks faces specific friction points when merging anonymous web data with transactional B2B data and B2C CRM data, requiring robust identity graphs to handle the "unknown" versus "known" consumer split across disparate systems.
+
+I have learned that for $10B+ CPG enterprises, the actual product being purchased is often a consulting and solution architecture service delivered by top-tier partners rather than a static software license, with the "bundle" defined by the strategic outcome rather than the technology itself.
+
+I have learned that regulatory compliance requirements for global technology vendors are often implicitly mandated through supplier codes of conduct rather than explicit public technical checklists, requiring vendors to proactively demonstrate data residency and certification capabilities without specific client directives.
+
+I have learned that the "Data Mesh" architecture in modern enterprises often utilizes a multi-cloud data strategy where separate repositories (like Snowflake, Databricks, and Azure) serve as aggregation points before feeding into specific execution platforms, rather than relying on a single data lake.
+
+I have learned that agency consolidation (e.g., appointing a global media and data partner like WPP Open X) is a specific trigger event that centralizes data strategy and influences the technical selection of vendors by aligning them with a unified creative and media buy environment.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+[one entry per strategy, separated by blank lines]
+
+## Declarative Cache Updates
+[one entry per fact, separated by blank lines]
+
+If you have nothing useful for a cache, write "(no updates)" under that section.
+Focus on quality over quantity — only include genuinely useful, TRANSFERABLE learnings.

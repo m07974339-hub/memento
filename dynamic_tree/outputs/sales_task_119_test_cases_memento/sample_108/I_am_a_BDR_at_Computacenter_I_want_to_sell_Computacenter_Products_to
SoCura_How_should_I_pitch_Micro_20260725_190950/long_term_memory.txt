@@ -1,0 +1,121 @@
+[Craft Knowledge — research methodology learnings]
+## Procedural Learnings
+
+Strategy: Explicitly research the customer's current incumbent providers and competitive landscape
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Asking about the customer's current incumbent providers is a high-leverage question type that significantly improves value proposition relevance and differentiation
+
+Strategy: Align value propositions with customer strategic goals rather than just transactional technical requirements
+When to use: When constructing value propositions or sales narratives based on research findings
+Why it works: Value propositions gain higher scores when they align with customer strategic goals (e.g., sustainability, security compliance, digital transformation) rather than just transactional technical requirements
+
+Strategy: Prioritize identifying specific stakeholder hierarchies and decision-making roles over broad industry sector analysis
+When to use: When mapping stakeholder influence for enterprise sales
+Why it works: Identifying specific stakeholder hierarchies and decision-making roles is a stronger predictor of answer quality than broad industry sector analysis
+
+Strategy: Identify timing indicators or trigger events at the customer site
+When to use: When conducting enterprise prospect research for sales opportunity identification
+Why it works: Identifying timing indicators or trigger events at the customer site is a critical question type that motivates sales engagement and improves pitch relevance
+
+Strategy: Prioritize integration requirements and interoperability over standalone product capabilities
+When to use: When evaluating technical solutions or architectural fit
+Why it works: Integration requirements drive higher relevance than standalone product capabilities in complex enterprise environments
+
+Strategy: Prioritize customer commercial reality over seller internal capabilities
+When to use: When conducting prospect research for sales opportunity identification
+Why it works: Research quality depends on understanding the customer's current vendors, pain points, and triggers
+
+Strategy: Focus research on executional gaps rather than static product data
+When to use: When developing sales strategies or competitive positioning
+Why it works: Reflection actions should prioritize executional gaps (sales cadence, implementation timelines, decision triggers) over static product data which rarely drives engagement
+
+Strategy: Validate source substance and depth before scraping
+When to use: When conducting initial research to select sources for deeper analysis
+Why it works: Search snippets frequently truncate critical evidence; quality gating prevents wasting effort on unusable data
+
+## Declarative Knowledge
+
+Fact: Enterprise B2B buying decisions involve distinct stakeholder tiers requiring tailored narratives for each
+Domain: Enterprise Sales Strategy / Stakeholder Analysis
+Context: Decision-making units typically include Economic Buyers, Technical Decision Makers, and Operational Decision Makers, each with differentiated pain points and evaluation criteria
+
+Fact: Timing indicators for enterprise evaluations often stem from structural changes rather than product obsolescence
+Domain: Enterprise Sales / Opportunity Identification
+Context: New C-suite appointments, maintenance contract expiration, and regulatory deadlines serve as reliable trigger events 6–18 months before RFP issuance
+
+Fact: Successful enterprise pitches must be explicitly segmented to address three distinct stakeholder tiers
+Domain: Enterprise Sales / Value Proposition Design
+Context: The Economic Buyer focuses on revenue growth, the Technical Decision Maker on interoperability, and the Operational Decision Maker on stability and execution speed
+
+Fact: Integration patterns in modern enterprise systems often require middleware layers rather than direct native connections
+Domain: Enterprise Software / Technical Architecture
+Context: Connecting complex legacy systems frequently requires translation and protocol bridging, making middleware a critical component of seamless data flow
+
+Fact: Regulatory frameworks create functional residency and architecture requirements that may override technical capabilities
+Domain: Regulated Industries / Compliance Technology
+Context: Compliance mandates (e.g., GDPR, DORA, HIPAA) force specific regional deployments or data segregation, acting as hard constraints on infrastructure architecture
+
+Fact: Public enterprise case studies rarely disclose quantified ROI, with detailed metrics reserved for private discussions
+Domain: Enterprise Marketing / Sales Intelligence
+Context: Large enterprise success metrics are typically proprietary; sales teams must construct narratives around industry benchmarks rather than disclosed client numbers
+
+Fact: Sales champions in enterprise transformation are typically mid-level operational leaders rather than C-suite executives
+Domain: Enterprise Sales / Decision Influence Mapping
+Context: Operational leaders require data-backed battle cards and ROI calculators to validate initiatives to higher-level economic buyers
+
+Fact: Vendor documentation and partner ecosystem content serve fundamentally different information purposes
+Domain: Solution Research / Technical Intelligence
+Context: Manufacturers focus on product capabilities and roadmap while partners disclose implementation realities, success patterns, and customer-facing operational details
+
+I have learned that when a search query yields ambiguous results for a specific entity name, the critical first step is to resolve the entity's exact legal identity, jurisdiction, and organizational structure before attempting to infer any strategic needs or technical pain points, as distinct entities with similar names may have entirely different operational models and regulatory constraints.
+
+I have learned that in highly regulated sectors like healthcare and financial services, the absence of public technical disclosures regarding internal IT infrastructure should not be interpreted as a lack of need, but rather as a result of confidentiality requirements; the most reliable indicator of compliance necessity is the regulatory framework itself (such as GDPR or NHS standards), which allows for the deduction of required security controls even without public confirmation of their implementation.
+
+I have learned that when public case studies and press releases are unavailable for a target organization, job descriptions and recruitment postings serve as the most viable proxy for inferring operational maturity, specific technology stacks, and current pain points, as they reveal the specific skill gaps and tools the organization is actively trying to acquire.
+
+I have learned that identifying a company's role within a partner ecosystem (e.g., whether they are a customer, a service provider, or a specific type of partner) provides critical context for their procurement behavior, as an organization acting as a Microsoft Cloud Solution Provider may face a "trust paradox" where their own internal security posture is scrutinized by their clients, creating unique urgency for security upgrades.
+
+I have learned that regulatory compliance requirements often function as implicit, non-negotiable deadlines for technology evaluations, where the need to pass an upcoming audit cycle or renew a critical certification acts as a stronger trigger for engagement than product expiration dates or market trends.
+
+I have learned that in sectors serving non-profits or decentralized workforces, investment priorities typically favor stability, security, and simplified vendor management (single-source consolidation) over cutting-edge innovation, driven by funding constraints and the need to manage fragmented volunteer or distributed employee populations efficiently.
+
+I have learned that distinguishing between different licensing models is essential for understanding vendor lock-in risks and exit strategies, as Enterprise Agreements often impose rigid three-year terms with high exit barriers, whereas Cloud Solution Provider models offer the flexibility required by organizations facing uncertain future needs or budget constraints.
+
+I have learned that data sovereignty requirements in specific regions (such as Germany) often mandate more than just a general EU presence; they require explicit tenant anchoring in specific data centers (e.g., Frankfurt) and precise configuration of audit logging and retention policies to meet local standards like BSI IT-Grundschutz, making generic "cloud" solutions insufficient for compliance.
+
+I have learned that public procurement data is frequently absent for internal IT initiatives of government or non-profit entities, meaning that researchers must rely on indirect signals such as partnership announcements, managed service provider relationships, and historical digital transformation events to estimate budget availability and strategic direction.
+
+I have learned that the "Partner Paradox" exists where an organization selling advanced digital services to clients may internally operate on legacy or fragmented infrastructure, creating a specific opportunity to position modernization not just as a cost-saving measure but as a critical necessity to maintain the credibility required to serve their market.
+
+--- Exploration Learnings ---
+## Procedural Cache Updates
+
+Strategy: Validate search result card types before investing time in deep research
+When to use: During initial search attempts for practitioner-level operational content (workflows, checklists, playbooks)
+Why it works: Search algorithms systematically deprioritize practitioner operational content in favor of domain-authority academic/enterprise sites, leading to time-wasted scraping if not validated early
+
+Strategy: Use site-specific search queries when targeting enablement platform content
+When to use: Searching for sales methodology, research checklists, or BDR workflow documentation
+Why it works: Practitioner enablement content (SalesLoft, Outreach, vendor partner documentation) is not well-indexed broadly but concentrated on specific vendor domains
+
+Strategy: Pivot search strategy after 2 failed attempts with similar result types
+When to use: When initial search queries consistently return academic papers, job posts, or marketing content instead of operational documentation
+Why it works: A pattern of irrelevant result types indicates a fundamentally misaligned query, not just poor results on a good query
+
+Strategy: Target partner ecosystem documentation for implementation realities vs vendor documentation for product capabilities
+When to use: When constructing value propositions that require understanding operational, customer-facing truths
+Why it works: Partners disclose implementation patterns and customer realities; vendors focus on capabilities and roadmap—both are needed for complete prospect intelligence
+
+## Declarative Cache Updates
+
+Fact: Practitioner-level BDR research workflows are concentrated on sales enablement platforms rather than publicly indexed search results
+Domain: Sales Operations / Research Methodology
+Context: BDR workflows, checklists, and prospect research methodologies are primarily documented internally by sales platforms (SalesLoft, Outreach, ZoomInfo) and often behind login walls
+
+Fact: Search algorithms systematically deprioritize operational practitioner content in favor of domain-authority academic and enterprise publications
+Domain: Search Intelligence / Information Discovery
+Context: University repositories, government sites, and major publisher content rank higher than practical sales enablement documentation regardless of topical relevance
+
+Fact: Microsoft partner ecosystem documentation contains different information value than Microsoft product documentation
+Domain: Partner Intelligence / Research Sourcing
+Context: Partner ecosystem materials reveal customer implementation patterns and operational realities, while vendor documentation reveals product capabilities and technical specifications—both layers needed for complete prospect understanding
