@@ -1,9 +1,0 @@
-{
-  "label": "react_legal_baseline",
-  "data": "data/legal_new_cases_2025_term.json",
-  "cutoff_months": 60,
-  "num_samples": 44,
-  "num_success": 43,
-  "num_correct": 18,
-  "accuracy": 0.419
-}

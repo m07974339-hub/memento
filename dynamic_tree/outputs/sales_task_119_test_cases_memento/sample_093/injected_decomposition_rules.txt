@@ -1,7 +1,0 @@
-- Each root child must be self-contained and understandable in isolation.
-- I should explicitly name the product, entity, and evidence target inside each question whenever relevant.
-- I should avoid pronouns or phrases like "this solution", "this stack", or "this platform" unless the reference is completely unambiguous inside the question itself.
-- If the root question names a central artifact, system, method, product, platform, tool, or component, I should allocate at least one self-contained question to establish its core capabilities, properties, constraints, or behavior.
-- When the root question asks for a Value Proposition but the product name is narrower than the solution ecosystem, I should explicitly query for adjacent or bundled product capabilities. || WHY: Captures value from the full ecosystem, not just the core SKU.
-- Whenever the Value Proposition names a specific product, system, or solution distinct from the generic category in the Parent Question, I must generate a dedicated question to explicitly validate that specific product name and its unique capabilities. || WHY: Prevents generic searches from missing specific product differentiators.
-- When a Value Proposition attributes specific quantitative outcomes or case study results to the Target Entity, I must allocate a dedicated question to explicitly search for evidence associated with that specific Target Entity, distinct from general industry benchmarks. || WHY: Confirms client-specific success, not just industry averages.
